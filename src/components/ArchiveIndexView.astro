@@ -11,10 +11,11 @@ interface Props {
 const { locale } = Astro.props;
 const t = UI_TEXT[locale];
 
-const allMaterials = await getCollection('materials', ({ data }) => data.locale === locale);
+const allMaterials = await getCollection('materials', ({ data }) => data.locale === locale && !data.isPlaceholder);
 const sortedMaterials = [...allMaterials].sort(
   (a, b) => (a.data.year ?? 9999) - (b.data.year ?? 9999) || a.data.archiveId.localeCompare(b.data.archiveId)
 );
+const activeCategories = CATEGORIES.filter((c) => sortedMaterials.some((m) => m.data.category === c.id));
 ---
 
 <BaseLayout locale={locale} title={t.archive.title} description={t.archive.subtitle.text} activeNav="archive">
@@ -41,7 +42,7 @@ const sortedMaterials = [...allMaterials].sort(
           <button type="button" class="filter-tab is-active" data-filter="all">
             {t.archive.allCategories}
           </button>
-          {CATEGORIES.map((category) => (
+          {activeCategories.map((category) => (
             <button type="button" class="filter-tab" data-filter={category.id}>
               {category.shortName[locale]}
             </button>
@@ -105,9 +106,6 @@ const sortedMaterials = [...allMaterials].sort(
               </div>
               <div class="catalog-tags">
                 <span class="badge badge-category">{cat.shortName[locale]}</span>
-                {item.data.isPlaceholder && (
-                  <span class="badge badge-placeholder">{t.featured.placeholderTag}</span>
-                )}
               </div>
             </a>
           );

@@ -1,9 +1,12 @@
 ---
+import { getCollection } from 'astro:content';
 import CollectionView from '../../components/CollectionView.astro';
 import { CATEGORIES, type CategoryId } from '../../i18n/ui';
 
-export function getStaticPaths() {
-  return CATEGORIES.map((category) => ({
+export async function getStaticPaths() {
+  const entries = await getCollection('materials', ({ data }) => data.locale === 'zh' && !data.isPlaceholder);
+  const activeIds = new Set(entries.map((e) => e.data.category));
+  return CATEGORIES.filter((category) => activeIds.has(category.id)).map((category) => ({
     params: { category: category.id },
     props: { categoryId: category.id },
   }));

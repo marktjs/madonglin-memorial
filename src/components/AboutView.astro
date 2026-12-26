@@ -47,8 +47,8 @@ const t = UI_TEXT[locale];
             <OriginTag locale={locale} origin="建站计划书（plan.md）" />
           </p>
           <p>
-            目前站内已录入三件民国报纸原件档案（<code>MDL-DOC-001</code> 至 <code>MDL-DOC-003</code>），其余分卷仍保留空白结构与占位模板，待后续收到正式材料后陆续录入。
-            <OriginTag locale={locale} origin="本站建设状态说明" />
+            目前站内仅公开展示已录入的三件民国报纸原件档案（<code>MDL-DOC-001</code> 至 <code>MDL-DOC-003</code>），其余尚未录入史料的空分卷与模板条目均已停用并从公开站点隐藏。
+            <OriginTag locale={locale} origin="本站馆藏目录与发布状态" />
           </p>
 
           <h2>逐句溯源体例</h2>
@@ -73,7 +73,7 @@ const t = UI_TEXT[locale];
 
           <h2>首页临时肖像说明</h2>
           <p>
-            首页目前暂用公开网络流传的马东林黑白历史照片作为占位主图，并另行制作了数字化上色版本供并置切换查看。
+            首页目前暂用公开网络流传的马东林黑白历史照片作为首页主图，并另行制作了数字化上色版本供并置切换查看。
             <OriginTag locale={locale} origin="搜狐公开文章历史照片（2021-07-10）" href={PORTRAIT_SOURCE_URL} />
           </p>
           <p>
@@ -92,7 +92,7 @@ const t = UI_TEXT[locale];
           </p>
 
           <p style="margin-top: 2.2em;">
-            <a class="btn btn-primary" href={localePath(locale, '/archive/')}>浏览史料占位目录</a>
+            <a class="btn btn-primary" href={localePath(locale, '/archive/')}>浏览史料馆藏</a>
           </p>
         </>
       ) : (
@@ -107,8 +107,8 @@ const t = UI_TEXT[locale];
             <OriginTag locale={locale} origin="Project brief (plan.md)" />
           </p>
           <p>
-            The archive now holds three primary Republican-era newspaper records (<code>MDL-DOC-001</code> through <code>MDL-DOC-003</code>), while remaining series keep structural placeholders until additional verified materials are supplied.
-            <OriginTag locale={locale} origin="Site build status note" />
+            Only the three verified Republican-era newspaper records (<code>MDL-DOC-001</code> through <code>MDL-DOC-003</code>) are publicly displayed; unpopulated template entries and empty series are disabled until verified materials are added.
+            <OriginTag locale={locale} origin="Archive catalog & publication status" />
           </p>
 
           <h2>Sentence-Level Origin Policy</h2>
@@ -152,7 +152,7 @@ const t = UI_TEXT[locale];
           </p>
 
           <p style="margin-top: 2.2em;">
-            <a class="btn btn-primary" href={localePath(locale, '/archive/')}>Browse Placeholder Catalog</a>
+            <a class="btn btn-primary" href={localePath(locale, '/archive/')}>Browse Archive</a>
           </p>
         </>
       )}

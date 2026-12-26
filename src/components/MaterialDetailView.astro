@@ -19,6 +19,7 @@ const relatedItems = (
     'materials',
     ({ data }) =>
       data.locale === locale &&
+      !data.isPlaceholder &&
       data.category === entry.data.category &&
       data.slugKey !== entry.data.slugKey
   )

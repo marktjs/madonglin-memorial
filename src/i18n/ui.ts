@@ -201,7 +201,7 @@ export const UI_TEXT = {
   zh: {
     siteTitle: '马东林纪念史料馆',
     siteSubtitle: 'Ma Donglin Historical Archive',
-    siteDescription: '用于存放马东林生平与同时期杭州一手历史资料的双语数字史料馆（当前为占位框架）。',
+    siteDescription: '用于保存马东林生平与同时期杭州一手历史资料的双语数字史料馆，现已录入 1927–1929 年民国报刊原件档案。',
     nav: {
       home: '首页',
       archive: '史料馆藏',
@@ -218,8 +218,8 @@ export const UI_TEXT = {
       name: '马东林',
       courtesy: 'Ma Donglin',
       metaPrimary: {
-        text: '生卒年待考 · 籍贯与活动地点待补',
-        origin: '待补一手史料',
+        text: '现藏 1927–1929 年一手民国报刊档案 3 件（MDL-DOC-001 至 MDL-DOC-003）',
+        origin: '本站馆藏目录（MDL-DOC-001 至 MDL-DOC-003）',
       } as CitedText,
       leadSentences: [
         {
@@ -231,12 +231,12 @@ export const UI_TEXT = {
           origin: '建站计划书（plan.md）',
         },
         {
-          text: '目前馆藏已开始陆续录入经提供的一手史料，其余分卷仍保留占位模板以备扩充。',
-          origin: '本站建设状态说明',
+          text: '目前公开展示 1927–1929 年三件民国报纸原件档案（MDL-DOC-001 至 MDL-DOC-003），全部条目均逐句标明来源。',
+          origin: '本站馆藏目录（MDL-DOC-001 至 MDL-DOC-003）',
         },
       ] as CitedText[],
-      browseBtn: '浏览史料占位目录',
-      timelineBtn: '查看年表框架',
+      browseBtn: '浏览史料馆藏',
+      timelineBtn: '查看史料年表',
       portraitCaptionColor: {
         text: '马东林历史肖像（暂由公开网络黑白照片数字化上色，待替换为正式馆藏照片）。',
         origin: '搜狐公开文章历史照片（2021-07-10）及数字化上色处理',
@@ -255,18 +255,18 @@ export const UI_TEXT = {
       eyebrow: '馆藏目录',
       title: '史料分类',
       subtitle: {
-        text: '按文献类型划分为五个分卷，已录入首批一手史料，其余条目仍保持占位结构。',
-        origin: '本站建设状态说明',
+        text: '按文献类型编目，仅公开展示已录入一手史料的分卷；后续新增其他分卷材料后将自动显示。',
+        origin: '本站馆藏目录状态',
       } as CitedText,
       itemCount: (n: number) => `${n} 件录存`,
       enterCollection: '进入分卷',
     },
     featured: {
       eyebrow: '馆藏总目',
-      title: '已录入史料与预留条目',
+      title: '已录入一手史料',
       subtitle: {
-        text: '目前已录入三件民国报纸原件档案（MDL-DOC-001 至 MDL-DOC-003），其余分卷暂保留占位模板待后续补充。',
-        origin: '本站建设状态说明',
+        text: '目前已公开展示三件民国报纸原件档案（MDL-DOC-001 至 MDL-DOC-003），全部提供影印扫描、原件 PDF 及逐句来源校录。',
+        origin: '本站馆藏目录（MDL-DOC-001 至 MDL-DOC-003）',
       } as CitedText,
       viewAll: '查看全部条目',
       placeholderTag: '占位模板',
@@ -275,8 +275,8 @@ export const UI_TEXT = {
       eyebrow: '总目检索',
       title: '史料馆藏',
       subtitle: {
-        text: '汇总已录入的一手史料档案与尚待补充的各分卷占位模板。',
-        origin: '本站建设状态说明',
+        text: '检索本馆已公开展示的全部一手历史资料与原件档案。',
+        origin: '本站馆藏目录状态',
       } as CitedText,
       allCategories: '全部',
       searchPlaceholder: '搜索标题、编号或摘要…',
@@ -326,17 +326,17 @@ export const UI_TEXT = {
       printAction: '打印本页档案',
     },
     timeline: {
-      eyebrow: '年表框架',
-      title: '生平年表',
+      eyebrow: '一手史料脉络',
+      title: '史料年表',
       subtitle: {
-        text: '当前尚未录入具体年代与事件，此页面仅保留时间轴结构以备后续据一手史料增补。',
-        origin: '本站建设状态说明',
+        text: '严格依据本馆已录入的三件民国报纸原件（1927–1929 年）编排的时间节点。',
+        origin: '本站馆藏目录（MDL-DOC-001 至 MDL-DOC-003）',
       } as CitedText,
       note: {
-        text: '所有历史日期、地点与事迹将在提供一手文献并逐句注明出处后方予填入。',
+        text: '所有日期、地点与引述均直接取自原报影印件并逐句标明来源，不含任何未经文献证实的推测。',
         origin: '本站编纂体例',
       } as CitedText,
-      viewMaterial: '查看对应占位条目',
+      viewMaterial: '查看对应一手档案',
     },
     about: {
       eyebrow: '缘起与凡例',
@@ -353,8 +353,8 @@ export const UI_TEXT = {
         origin: '本站编纂体例',
       } as CitedText,
       note: {
-        text: '已录入三件一手报纸档案，其余历史材料将于后续陆续补充。',
-        origin: '本站建设状态说明',
+        text: '已公开展示 1927–1929 年三件民国报纸原件档案，托管于 GitHub Pages。',
+        origin: '本站馆藏目录与部署说明',
       } as CitedText,
       domain: 'madonglin.syson.top',
       backToTop: '返回顶部',
@@ -367,7 +367,7 @@ export const UI_TEXT = {
   en: {
     siteTitle: 'Ma Donglin Historical Archive',
     siteSubtitle: '马东林纪念史料馆',
-    siteDescription: 'A bilingual digital archive placeholder for first-hand historical materials on Ma Donglin and Hangzhou in his era.',
+    siteDescription: 'A bilingual digital archive preserving first-hand historical materials on Ma Donglin and Hangzhou in his era (1927–1929 Republican-era newspaper records).',
     nav: {
       home: 'Home',
       archive: 'Archive',
@@ -384,8 +384,8 @@ export const UI_TEXT = {
       name: 'Ma Donglin',
       courtesy: '马东林',
       metaPrimary: {
-        text: 'Dates & places TBD',
-        origin: 'Pending primary source',
+        text: '3 cataloged primary Republican-era newspaper records, 1927–1929 (MDL-DOC-001 to MDL-DOC-003)',
+        origin: 'Archive catalog (MDL-DOC-001 through MDL-DOC-003)',
       } as CitedText,
       leadSentences: [
         {
@@ -397,12 +397,12 @@ export const UI_TEXT = {
           origin: 'Project brief (plan.md)',
         },
         {
-          text: 'The archive has begun cataloging submitted primary materials while keeping remaining series ready as placeholders.',
-          origin: 'Site build status note',
+          text: 'Three verified Republican-era newspaper records (1927–1929, MDL-DOC-001 through MDL-DOC-003) are currently published with per-sentence origin attribution.',
+          origin: 'Archive catalog (MDL-DOC-001 through MDL-DOC-003)',
         },
       ] as CitedText[],
-      browseBtn: 'Browse Placeholder Catalog',
-      timelineBtn: 'Timeline Framework',
+      browseBtn: 'Browse Archive',
+      timelineBtn: 'View Chronology',
       portraitCaptionColor: {
         text: 'Historical portrait of Ma Donglin (temporarily colorized from a publicly circulated monochrome photo pending replacement with archival prints).',
         origin: 'Publicly circulated Sohu article photo (2021-07-10) & digital colorization',
@@ -421,18 +421,18 @@ export const UI_TEXT = {
       eyebrow: 'Collections',
       title: 'Historical Materials',
       subtitle: {
-        text: 'Organized into five archival series, combining newly cataloged primary records with placeholder slots ready for expansion.',
-        origin: 'Site build status note',
+        text: 'Showing archival series with published primary records; additional series appear automatically as verified materials are added.',
+        origin: 'Archive catalog status',
       } as CitedText,
       itemCount: (n: number) => `${n} ${n === 1 ? 'record' : 'records'}`,
       enterCollection: 'Open series',
     },
     featured: {
       eyebrow: 'Catalog Index',
-      title: 'Cataloged Records & Placeholders',
+      title: 'Published Primary Records',
       subtitle: {
-        text: 'Includes three cataloged Republican-era newspaper records (MDL-DOC-001 through MDL-DOC-003) alongside placeholder templates for series awaiting materials.',
-        origin: 'Site build status note',
+        text: 'Features three Republican-era newspaper records (MDL-DOC-001 through MDL-DOC-003) with full-page scans, downloadable PDFs, and per-sentence origin citations.',
+        origin: 'Archive catalog (MDL-DOC-001 through MDL-DOC-003)',
       } as CitedText,
       viewAll: 'View full catalog',
       placeholderTag: 'Placeholder',
@@ -441,8 +441,8 @@ export const UI_TEXT = {
       eyebrow: 'Catalog Index',
       title: 'Archive Collection',
       subtitle: {
-        text: 'Brings together cataloged primary historical records and structural placeholders awaiting future additions.',
-        origin: 'Site build status note',
+        text: 'Browse and search all published primary historical records in the archive.',
+        origin: 'Archive catalog status',
       } as CitedText,
       allCategories: 'All',
       searchPlaceholder: 'Search by title, archive ID, or summary…',
@@ -492,17 +492,17 @@ export const UI_TEXT = {
       printAction: 'Print archival sheet',
     },
     timeline: {
-      eyebrow: 'Chronology Framework',
+      eyebrow: 'Primary-Source Chronology',
       title: 'Chronology',
       subtitle: {
-        text: 'No specific dates or historical events have been entered yet; this page preserves the timeline structure for future primary-source additions.',
-        origin: 'Site build status note',
+        text: 'Milestones drawn strictly from the three published Republican-era newspaper records (1927–1929).',
+        origin: 'Archive catalog (MDL-DOC-001 through MDL-DOC-003)',
       } as CitedText,
       note: {
-        text: 'Exact dates, places, and descriptions will be added only after primary sources are supplied and cited sentence by sentence.',
+        text: 'Every date, location, and summary statement cites the original newspaper scan with no unverified additions.',
         origin: 'Archive editorial policy',
       } as CitedText,
-      viewMaterial: 'Open placeholder record',
+      viewMaterial: 'Open primary record',
     },
     about: {
       eyebrow: 'Purpose & Editorial Notes',
@@ -519,8 +519,8 @@ export const UI_TEXT = {
         origin: 'Archive editorial policy',
       } as CitedText,
       note: {
-        text: 'Three primary newspaper records cataloged; additional historical materials will be added over time.',
-        origin: 'Site build status note',
+        text: 'Three published Republican-era newspaper records (1927–1929), hosted on GitHub Pages.',
+        origin: 'Archive catalog & deployment documentation',
       } as CitedText,
       domain: 'madonglin.syson.top',
       backToTop: 'Back to top',

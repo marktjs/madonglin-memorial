@@ -3,7 +3,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import MaterialDetailView from '../../components/MaterialDetailView.astro';
 
 export async function getStaticPaths() {
-  const entries = await getCollection('materials', ({ data }) => data.locale === 'zh');
+  const entries = await getCollection('materials', ({ data }) => data.locale === 'zh' && !data.isPlaceholder);
   return entries.map((entry) => ({
     params: { slug: entry.data.slugKey },
     props: { entry },

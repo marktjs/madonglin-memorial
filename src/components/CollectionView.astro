@@ -13,15 +13,16 @@ const { locale, categoryId } = Astro.props;
 const t = UI_TEXT[locale];
 const category = CATEGORY_MAP[categoryId];
 const catDesc = category.description[locale];
-const catHint = category.placeholderHint[locale];
 
-const items = (
-  await getCollection('materials', ({ data }) => data.locale === locale && data.category === categoryId)
-).sort(
-  (a, b) => (a.data.year ?? 9999) - (b.data.year ?? 9999) || a.data.archiveId.localeCompare(b.data.archiveId)
-);
+const allActive = await getCollection('materials', ({ data }) => data.locale === locale && !data.isPlaceholder);
+const items = allActive
+  .filter((e) => e.data.category === categoryId)
+  .sort(
+    (a, b) => (a.data.year ?? 9999) - (b.data.year ?? 9999) || a.data.archiveId.localeCompare(b.data.archiveId)
+  );
 
-const otherCategories = CATEGORIES.filter((c) => c.id !== categoryId);
+const activeCategoryIds = new Set(allActive.map((e) => e.data.category));
+const otherCategories = CATEGORIES.filter((c) => c.id !== categoryId && activeCategoryIds.has(c.id));
 ---
 
 <BaseLayout
@@ -67,9 +68,6 @@ const otherCategories = CATEGORIES.filter((c) => c.id !== categoryId);
               </div>
               <div class="catalog-tags">
                 <span class="badge badge-category">{item.data.date}</span>
-                {item.data.isPlaceholder && (
-                  <span class="badge badge-placeholder">{t.featured.placeholderTag}</span>
-                )}
               </div>
             </a>
           ))}
@@ -84,22 +82,18 @@ const otherCategories = CATEGORIES.filter((c) => c.id !== categoryId);
         </div>
       )}
 
-      <div class="notice-banner" style="margin-top: 32px;">
-        <strong>{locale === 'zh' ? '增补提示' : 'Collection Note'}</strong>
-        {catHint.text}
-        <OriginTag locale={locale} origin={catHint.origin} href={catHint.originUrl} />
-      </div>
-
-      <div class="other-collections">
-        <h2 class="other-collections-title">{t.collection.allCollections}</h2>
-        <div class="other-collections-links">
-          {otherCategories.map((other) => (
-            <a class="chip-link" href={localePath(locale, `/collections/${other.id}/`)}>
-              {locale === 'zh' ? other.numeralZh : other.numeralEn} · {other.name[locale]}
-            </a>
-          ))}
+      {otherCategories.length > 0 && (
+        <div class="other-collections">
+          <h2 class="other-collections-title">{t.collection.allCollections}</h2>
+          <div class="other-collections-links">
+            {otherCategories.map((other) => (
+              <a class="chip-link" href={localePath(locale, `/collections/${other.id}/`)}>
+                {locale === 'zh' ? other.numeralZh : other.numeralEn} · {other.name[locale]}
+              </a>
+            ))}
+          </div>
         </div>
-      </div>
+      )}
     </div>
   </section>
 </BaseLayout>

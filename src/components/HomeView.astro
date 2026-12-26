@@ -11,7 +11,7 @@ interface Props {
 const { locale } = Astro.props;
 const t = UI_TEXT[locale];
 
-const allMaterials = await getCollection('materials', ({ data }) => data.locale === locale);
+const allMaterials = await getCollection('materials', ({ data }) => data.locale === locale && !data.isPlaceholder);
 const sortedMaterials = [...allMaterials].sort(
   (a, b) => (a.data.year ?? 9999) - (b.data.year ?? 9999) || a.data.archiveId.localeCompare(b.data.archiveId)
 );
@@ -21,6 +21,7 @@ const countByCategory = new Map<string, number>();
 for (const entry of allMaterials) {
   countByCategory.set(entry.data.category, (countByCategory.get(entry.data.category) ?? 0) + 1);
 }
+const activeCategories = CATEGORIES.filter((c) => (countByCategory.get(c.id) ?? 0) > 0);
 
 const formatOriginInline = (origin: string) =>
   locale === 'zh' ? `〔来源：${origin}〕` : `[Origin: ${origin}]`;
@@ -139,7 +140,7 @@ const formatOriginInline = (origin: string) =>
       </div>
 
       <div class="directory-grid">
-        {CATEGORIES.map((category) => {
+        {activeCategories.map((category) => {
           const count = countByCategory.get(category.id) ?? 0;
           const desc = category.description[locale];
           return (
@@ -166,7 +167,7 @@ const formatOriginInline = (origin: string) =>
     </div>
   </section>
 
-  <!-- Placeholder Catalog -->
+  <!-- Cataloged Primary Records -->
   <section class="featured-section">
     <div class="container">
       <div class="section-header">
@@ -199,9 +200,6 @@ const formatOriginInline = (origin: string) =>
               </div>
               <div class="catalog-tags">
                 <span class="badge badge-category">{cat.shortName[locale]}</span>
-                {item.data.isPlaceholder && (
-                  <span class="badge badge-placeholder">{t.featured.placeholderTag}</span>
-                )}
               </div>
             </a>
           );

@@ -12,7 +12,7 @@ Please help me build the page with a simple but classy design. the first page I 
 - **Temporary Colored Portrait**: Sourced a clean, watermark-free historical monochrome photo of Ma Donglin online and created a restrained 1920s studio digital colorization for the homepage hero, alongside a toggle to compare with the original black-and-white print.
 - **Target Domain & Hosting**: Configured for GitHub Pages (`marktjs/madonglin-memorial`, `.github/workflows/deploy.yml` with `SITE_URL=https://madonglin.syson.top`, `BASE_PATH=/`, and `public/CNAME`), with `madonglin.syson.top` routed via Cloudflare DNS `CNAME -> marktjs.github.io` (DNS-only, zero local-machine hosting).
 - **Technology Stack**: **Astro 5 + Markdown Content Collections** (static build, zero database lock-in, easy long-term maintenance and backup).
-- **Placeholder-First Structure (Now Populating)**: Unprovided historical narratives, dates, and third-party biographical claims were stripped out. Verified primary materials supplied by the user are now being added one record at a time alongside remaining structural placeholders (currently `MDL-DOC-001`, *Shishi Xinbao*, April 3, 1927; `MDL-DOC-002`, *Huabei Ribao*, April 12, 1929 — Ma Donglin excerpt; and `MDL-DOC-003`, *Shishi Xinbao*, April 2, 1927).
+- **Published Primary Sources Only (Placeholders Disabled)**: Unprovided historical narratives, dates, and third-party biographical claims are excluded, and all `isPlaceholder: true` template entries and empty series are filtered out from the live build. Only verified primary materials supplied by the user are published (`MDL-DOC-001`, *Shishi Xinbao*, April 3, 1927; `MDL-DOC-002`, *Huabei Ribao*, April 12, 1929 — Ma Donglin excerpt; and `MDL-DOC-003`, *Shishi Xinbao*, April 2, 1927).
 - **Mandatory Sentence-Level Origin Attribution**: Every sentence across the website visibly displays its information origin via an inline archival citation tag (`〔来源：……〕` in Chinese / `[Origin: ...]` in English).
 
 ---
@@ -51,23 +51,19 @@ Please help me build the page with a simple but classy design. the first page I 
 
 ---
 
-## 4. Bilingual Architecture & Route Map (32 Static Pages)
-Both locales share reusable view components in `src/components/` (`HomeView`, `ArchiveIndexView`, `CollectionView`, `MaterialDetailView`, `TimelineView`, `AboutView`) wrapped by `src/layouts/BaseLayout.astro`:
+## 4. Bilingual Architecture & Route Map (16 Static Pages)
+Both locales share reusable view components in `src/components/` (`HomeView`, `ArchiveIndexView`, `CollectionView`, `MaterialDetailView`, `TimelineView`, `AboutView`) wrapped by `src/layouts/BaseLayout.astro`. Placeholder records (`isPlaceholder: true`) and empty series are excluded automatically at build time:
 
 | Page | Chinese Route (Default) | English Route |
 | --- | --- | --- |
 | Home (portrait + directory) | `/` | `/en/` |
 | Full Archive Index (filter + search) | `/archive/` | `/en/archive/` |
-| Series: Biography & Chronology | `/collections/biography/` | `/en/collections/biography/` |
-| Series: Primary Documents | `/collections/documents/` | `/en/collections/documents/` |
-| Series: Archival Photographs | `/collections/photographs/` | `/en/collections/photographs/` |
-| Series: Hangzhou in His Era | `/collections/hangzhou/` | `/en/collections/hangzhou/` |
-| Series: Memoirs & Oral Histories | `/collections/memoirs/` | `/en/collections/memoirs/` |
-| Archive Entry Pages (3 real + 4 placeholders, paired) | `/archive/<slugKey>/` | `/en/archive/<slugKey>/` |
-| Chronology Framework | `/timeline/` | `/en/timeline/` |
+| Series: Primary Documents (auto-shows populated series only) | `/collections/documents/` | `/en/collections/documents/` |
+| Archive Entry Pages (3 verified primary records, paired) | `/archive/<slugKey>/` | `/en/archive/<slugKey>/` |
+| Primary-Source Chronology | `/timeline/` | `/en/timeline/` |
 | About & Editorial Policy | `/about/` | `/en/about/` |
 
-Every page emits `canonical`, `hreflang="zh-Hans"`, `hreflang="en"`, and `hreflang="x-default"` links paired between both locales.
+Other series routes (`/collections/{biography,photographs,hangzhou,memoirs}/`) are automatically re-enabled as soon as a verified `isPlaceholder: false` entry is added for that series. Every page emits `canonical`, `hreflang="zh-Hans"`, `hreflang="en"`, and `hreflang="x-default"` links paired between both locales.
 
 ---
 
@@ -77,16 +73,13 @@ Defined in `src/content.config.ts` (Astro 5 `glob` loader pointing at `./src/con
 - **Optional fields**: `subtitle`, `year` (optional so placeholders omit unverified years), `location`, `image`, `imageCaption`.
 - **Flags**: `isPlaceholder` (defaults `true`), `featured` (defaults `false`).
 
-Current cataloged entries (14 total, 7 paired `zh`/`en` records):
+Current repository entries (3 paired verified records published; 4 paired `isPlaceholder: true` templates retained on disk only for authoring reference and disabled from the live site):
 - **`1927-04-02-shishi-xinbao-delegation-arrival.md` (`MDL-DOC-003`, verified primary record)** — *Shishi Xinbao* (April 2, 1927, Sheet 2, p. 1) reporting the Hangzhou delegation's April 1 visit to Commander-in-Chief Chiang's headquarters in Shanghai (`〈杭州总工会代表来沪〉`, naming Ma Donglin) and the union's March 29 welcome telegram (`〈杭总工会电迎蒋总司令〉`), with downloadable PDF, full-page scan, side-by-side cropped scan, English translations, and verbatim Traditional Chinese transcriptions.
 - **`1927-04-03-shishi-xinbao-shanghai-trip.md` (`MDL-DOC-001`, verified primary record)** — Complete Hangzhou coverage from *Shishi Xinbao* (April 3, 1927, Sheet 1, p. 4): headline lead, Oriental News Agency Hangzhou wire, railway union notice, editor's note, `〈袭击总工会经过〉`, `〈总罢工决定办法〉`, `〈各团体致中央电〉`, Ma Donglin's delegation report and petition (`〈来沪代表之报告〉`, `〈代表上总司令文〉`), and the opposing Workers' Federation account (`〈另一方面之报告〉`, Dagong News Agency), with downloadable PDF, five cropped zoomable scans, bilingual summaries, English translation excerpts, and full verbatim Traditional Chinese transcriptions.
 - **`1929-04-12-huabei-ribao-qingdang-list.md` (`MDL-DOC-002`, verified primary record — Ma Donglin excerpt only)** — *Huabei Ribao* (April 12, 1929, Page 7, Party Affairs) reprinting the April 9, 1927 KMT Central Supervisory Committee telegram signatories and `〈中央监察委员会举发之共党名单〉`, focusing strictly on **`馬東林`** listed beside Hangzhou delegation co-signers `宓維琮`, `裘英`, and `梁子光` (cross-referenced to `MDL-DOC-001`), with downloadable PDF, full-page scan, and composite zoomable crop.
-- `placeholder-biography.md` (`MDL-BIO-000`, placeholder)
-- `placeholder-photographs.md` (`MDL-PHO-000`, placeholder)
-- `placeholder-hangzhou.md` (`MDL-HZ-000`, placeholder)
-- `placeholder-memoirs.md` (`MDL-MEM-000`, placeholder)
+- `placeholder-biography.md`, `placeholder-photographs.md`, `placeholder-hangzhou.md`, `placeholder-memoirs.md` (`isPlaceholder: true`, **disabled / excluded from site build**)
 
-Timeline (`src/data/timeline.ts`) holds 3 neutral structural placeholder slots (`时期一 / Period I`, `时期二 / Period II`, `时期三 / Period III`) with zero unprovided dates or historical claims; Period II links to `1927-04-03-shishi-xinbao-shanghai-trip`.
+Timeline (`src/data/timeline.ts`) now holds 3 verified primary-source milestones strictly grounded in `MDL-DOC-003` (Mar 29 – Apr 1, 1927), `MDL-DOC-001` (April 3, 1927), and `MDL-DOC-002` (published April 12, 1929 / original telegram April 9, 1927), each with per-sentence origin citations and direct links to its archive record.
 
 ---
 
@@ -145,9 +138,9 @@ src/
 
 ## 9. Verification Checklist
 - `npm run check` — 0 errors, 0 warnings, 0 hints.
-- `npm run build` — 32 static HTML pages + `sitemap-index.xml`.
+- `npm run build` — 16 static HTML pages + `sitemap-index.xml` (only verified `isPlaceholder: false` entries and non-empty series).
 - Automated link & SEO audit — 0 broken internal links/assets, valid paired `zh-Hans`/`en` `hreflang` targets.
-- Placeholder purity audit — 0 unprovided historical claims present in `dist/`.
+- Disabled-placeholder audit — 0 `placeholder` routes/files in `dist/` and 0 visible `占位` / `placeholder` text across all rendered pages.
 - Sentence-origin audit — every prose sentence across all rendered pages displays an inline `.origin-tag`.
 - `.gitignore` excludes `node_modules/`, `dist/`, and `.astro/`.
 
@@ -169,4 +162,5 @@ src/
 | 2026-12-25 | Prepared standalone repository for GitHub Pages preview (`*.github.io/madonglin-memorial/`): added `SITE_URL`/`BASE_PATH` env support in `astro.config.mjs`, created `src/utils/rehype-base-path.mjs` for Markdown links/scans, added `withBase`/`assetPath` helpers in `src/i18n/ui.ts`, updated `BaseLayout`/`HomeView`/`MaterialDetailView`, temporarily removed `public/CNAME`, added `.github/workflows/deploy.yml`, updated `README.md`, and initialized standalone git repo on `main`. | `astro.config.mjs`, `src/utils/rehype-base-path.mjs`, `src/i18n/ui.ts`, `src/layouts/BaseLayout.astro`, `src/components/{HomeView,MaterialDetailView}.astro`, `.github/workflows/deploy.yml`, `public/CNAME` (removed), `README.md`, `plan.md` (Sections 1, 7, 8, 10) |
 | 2026-12-25 | Added third verified primary historical material **`MDL-DOC-003`**: *《时事新报》民国十六年四月二日* (Sheet 2, Page 1) — transcribing and summarizing `〈杭州总工会代表来沪〉` (April 1 visit to Chiang's headquarters naming Ma Donglin) and `〈杭总工会电迎蒋总司令〉` (March 29 welcome telegram), with PDF, full-page scan, composite scan, cross-references to `MDL-DOC-001` & `MDL-DOC-002`, and per-sentence origin citations; deployed live to **`https://madonglin.syson.top`** via Cloudflare Workers Static Assets (`madonglin-memorial`). | `public/docs/shishi-xinbao-1927-04-02.pdf`, `public/images/materials/shishi-xinbao-1927-04-02-{full,hangzhou}.jpg`, `src/content/materials/{zh,en}/1927-04-02-shishi-xinbao-delegation-arrival.md`, `src/i18n/ui.ts`, `src/components/AboutView.astro`, `plan.md` (Sections 1, 4, 5, 7, 8, 9, 10) |
 | 2026-12-25 | Configured repository for **GitHub Pages** custom-domain hosting at `https://madonglin.syson.top` (`marktjs/madonglin-memorial`): restored `public/CNAME`, switched `.github/workflows/deploy.yml` to `SITE_URL=https://madonglin.syson.top` and `BASE_PATH=/`, and updated `README.md` and `plan.md` for Cloudflare DNS `CNAME -> marktjs.github.io` (DNS-only). | `public/CNAME`, `.github/workflows/deploy.yml`, `README.md`, `plan.md` (Sections 1, 7, 8, 10) |
+| 2026-12-25 | Disabled all placeholders (`isPlaceholder: true`) and empty series across the live build (16 static HTML pages), replaced `timeline.ts` placeholder slots with 3 primary-source milestones strictly cited from `MDL-DOC-001`–`003`, cleaned placeholder copy across `ui.ts` and `AboutView.astro`, and synced `plan.md` and `README.md`. | `src/pages/archive/[slug].astro`, `src/pages/en/archive/[slug].astro`, `src/pages/collections/[category].astro`, `src/pages/en/collections/[category].astro`, `src/components/{HomeView,ArchiveIndexView,CollectionView,MaterialDetailView,AboutView}.astro`, `src/data/timeline.ts`, `src/i18n/ui.ts`, `README.md`, `plan.md` (Sections 1, 4, 5, 9, 10) |
 
