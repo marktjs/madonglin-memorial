@@ -361,7 +361,9 @@ export const UI_TEXT = {
     },
     lightbox: {
       close: '关闭',
-      zoomHint: '按 Esc 键或点击空白处关闭',
+      zoomIn: '放大原图',
+      zoomFit: '适应屏幕',
+      zoomHint: '点击放大或双指缩放 · 按 Esc 关闭',
     },
   },
   en: {
@@ -527,7 +529,9 @@ export const UI_TEXT = {
     },
     lightbox: {
       close: 'Close',
-      zoomHint: 'Press Esc or click outside to close',
+      zoomIn: 'Zoom in',
+      zoomFit: 'Fit screen',
+      zoomHint: 'Tap Zoom or pinch · Press Esc to close',
     },
   },
 } as const;

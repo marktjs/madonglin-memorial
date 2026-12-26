@@ -38,7 +38,8 @@ const navItems = [
 <html lang={locale === 'zh' ? 'zh-Hans' : 'en'}>
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#faf7f0" />
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
     <link rel="icon" type="image/svg+xml" href={assetPath('/favicon.svg')} />
@@ -126,7 +127,18 @@ const navItems = [
     <dialog id="lightbox-dialog" class="lightbox-dialog" aria-label={t.lightbox.close}>
       <div class="lightbox-header">
         <span class="lightbox-hint">{t.lightbox.zoomHint}</span>
-        <button type="button" id="lightbox-close" class="lightbox-close">{t.lightbox.close}</button>
+        <div class="lightbox-actions">
+          <button
+            type="button"
+            id="lightbox-zoom"
+            class="lightbox-btn"
+            data-label-in={t.lightbox.zoomIn}
+            data-label-fit={t.lightbox.zoomFit}
+          >
+            {t.lightbox.zoomIn}
+          </button>
+          <button type="button" id="lightbox-close" class="lightbox-close">{t.lightbox.close}</button>
+        </div>
       </div>
       <div class="lightbox-body">
         <img id="lightbox-img" class="lightbox-img" src="" alt="" />
@@ -137,10 +149,25 @@ const navItems = [
     <script is:inline>
       (() => {
         const dialog = document.getElementById('lightbox-dialog');
+        const bodyEl = dialog ? dialog.querySelector('.lightbox-body') : null;
         const img = document.getElementById('lightbox-img');
         const caption = document.getElementById('lightbox-caption');
+        const zoomBtn = document.getElementById('lightbox-zoom');
         const closeBtn = document.getElementById('lightbox-close');
         if (!dialog || !img || !caption || !closeBtn) return;
+
+        const setZoom = (zoomed) => {
+          img.classList.toggle('is-zoomed', zoomed);
+          if (zoomBtn) {
+            const labelIn = zoomBtn.getAttribute('data-label-in') || 'Zoom in';
+            const labelFit = zoomBtn.getAttribute('data-label-fit') || 'Fit screen';
+            zoomBtn.textContent = zoomed ? labelFit : labelIn;
+            zoomBtn.setAttribute('aria-pressed', zoomed ? 'true' : 'false');
+          }
+          if (!zoomed && bodyEl) {
+            bodyEl.scrollTo({ top: 0, left: 0 });
+          }
+        };
 
         document.addEventListener('click', (event) => {
           const trigger = event.target.closest('[data-zoom-src]');
@@ -152,14 +179,25 @@ const navItems = [
           img.setAttribute('src', src);
           img.setAttribute('alt', alt);
           caption.textContent = cap;
+          setZoom(false);
           if (typeof dialog.showModal === 'function') {
             dialog.showModal();
           } else {
             dialog.setAttribute('open', '');
           }
+          if (bodyEl) {
+            bodyEl.scrollTo({ top: 0, left: 0 });
+          }
         });
 
+        const toggleZoom = () => setZoom(!img.classList.contains('is-zoomed'));
+        if (zoomBtn) {
+          zoomBtn.addEventListener('click', toggleZoom);
+        }
+        img.addEventListener('click', toggleZoom);
+
         const closeDialog = () => {
+          setZoom(false);
           if (typeof dialog.close === 'function') {
             dialog.close();
           } else {
@@ -168,6 +206,7 @@ const navItems = [
         };
 
         closeBtn.addEventListener('click', closeDialog);
+        dialog.addEventListener('close', () => setZoom(false));
         dialog.addEventListener('click', (event) => {
           if (event.target === dialog) {
             closeDialog();
