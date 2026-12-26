@@ -16,6 +16,60 @@ export interface TimelineEntry {
 
 export const TIMELINE_ENTRIES: TimelineEntry[] = [
   {
+    yearLabelZh: '1926',
+    yearLabelEn: '1926',
+    dateZh: '年内',
+    dateEn: 'During the year',
+    titleZh: '因讼辍耕，发愤读书',
+    titleEn: 'A Lawsuit and Self-Education',
+    locationZh: '杭县',
+    locationEn: 'Hang County',
+    sentencesZh: [
+      {
+        text: '马东林因家庭与人涉讼而辍耕，开始努力读书。',
+        origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'A family lawsuit took Ma Donglin away from farming, and Ma began studying hard.',
+        origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+      },
+    ],
+    relatedSlugKey: '1928-02-25-lanfang-mourning-ma-donglin',
+  },
+  {
+    yearLabelZh: '1927',
+    yearLabelEn: '1927',
+    dateZh: '年初（北伐军到杭州前后）',
+    dateEn: 'Early 1927',
+    titleZh: '参加革命，领导农民运动',
+    titleEn: 'Joining the Revolution',
+    locationZh: '杭县 · 杭州',
+    locationEn: 'Hang County · Hangzhou',
+    sentencesZh: [
+      {
+        text: '马东林开始参加革命工作，任国民党杭县县党部农运主任。',
+        origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+      },
+      {
+        text: '北伐军尚未到杭州时，马东林领导西湖农民组织别动队破坏孙传芳军。',
+        origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'Ma Donglin began revolutionary work as peasant-movement director of the Kuomintang’s Hang County branch.',
+        origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+      },
+      {
+        text: 'Before the Northern Expedition army reached Hangzhou, Ma led West Lake peasants in an action corps against Sun Chuanfang’s forces.',
+        origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+      },
+    ],
+    relatedSlugKey: '1928-02-25-lanfang-mourning-ma-donglin',
+  },
+  {
     yearLabelZh: '1927',
     yearLabelEn: '1927',
     dateZh: '3月29日—4月1日',
@@ -76,6 +130,91 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       },
     ],
     relatedSlugKey: '1927-04-03-shishi-xinbao-shanghai-trip',
+  },
+  {
+    yearLabelZh: '1927',
+    yearLabelEn: '1927',
+    dateZh: '6月—10月以后',
+    dateEn: 'June – after October 1927',
+    titleZh: '转入秘密工作',
+    titleEn: 'Underground Work',
+    locationZh: '杭县 · 湖州',
+    locationEn: 'Hang County · Huzhou',
+    sentencesZh: [
+      {
+        text: '马东林遭通缉后从事秘密工作，6月任中共浙江省委农民部秘书，并担任杭县农民运动。',
+        origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+      },
+      {
+        text: '10月以后省委改组，马东林任候补委员，一度派往湖州负责工作。',
+        origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'Wanted by the authorities, Ma Donglin worked underground and in June became secretary of the peasant department of the Communist Party’s Zhejiang Provincial Committee, also taking charge of the Hang County peasant movement.',
+        origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+      },
+      {
+        text: 'After the committee was reorganized in October, Ma became an alternate member and was for a time sent to run work in Huzhou.',
+        origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+      },
+    ],
+    relatedSlugKey: '1928-02-25-lanfang-mourning-ma-donglin',
+  },
+  {
+    yearLabelZh: '1928',
+    yearLabelEn: '1928',
+    dateZh: '1月20日（农历丁卯年腊月廿八）',
+    dateEn: 'January 20, 1928 (lunar 12th month, 28th day)',
+    titleZh: '在家中被捕',
+    titleEn: 'Arrest at Home',
+    locationZh: '杭县',
+    locationEn: 'Hang County',
+    sentencesZh: [
+      {
+        text: '马东林从湖州回杭，回家后的一个晚上（原文作“抵家之一日晚上（舊歷去年十二月二十八日）”；“抵家之一日”可解作到家当天，也可解作到家后的某一天，本馆不作确定）因告密与妻子、两名雇工及一名友人同时被捕。',
+        origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+      },
+      {
+        text: '马东林被捕后未供出任何同志的姓名与党的机关。',
+        origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'Back from Huzhou, Ma Donglin was informed on and arrested at home one evening after returning (the original reads “抵家之一日晚上（舊歷去年十二月二十八日）”, which can mean the evening of the day Ma got home or an evening some days later; the archive leaves this open), with Ma’s wife, two hired hands and a friend.',
+        origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+      },
+      {
+        text: 'Ma gave away no comrades’ names or Party offices after the arrest.',
+        origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+      },
+    ],
+    relatedSlugKey: '1928-02-25-lanfang-mourning-ma-donglin',
+  },
+  {
+    yearLabelZh: '1928',
+    yearLabelEn: '1928',
+    dateZh: '2月8日',
+    dateEn: 'February 8, 1928',
+    titleZh: '马东林就义',
+    titleEn: 'Execution of Ma Donglin',
+    locationZh: '浙江（原文未记刑场）',
+    locationEn: 'Zhejiang (place of execution not stated)',
+    sentencesZh: [
+      {
+        text: '马东林与张秋人等同志被国民党政府枪决，就刑时高呼“共产党万岁”。',
+        origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'The Kuomintang government shot Ma Donglin together with Zhang Qiuren and others, who shouted “Long live the Communist Party” as they died.',
+        origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+      },
+    ],
+    relatedSlugKey: '1928-02-25-lanfang-mourning-ma-donglin',
   },
   {
     yearLabelZh: '1929',

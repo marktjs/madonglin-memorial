@@ -40,12 +40,12 @@ export const CATEGORIES: CategoryMeta[] = [
     },
     description: {
       zh: {
-        text: '预留用于存放记述马东林生平经历与时间节点的核实材料。',
-        origin: '建站计划书（plan.md）与分卷占位结构',
+        text: '收录记述马东林生平经历、家世与事迹的一手传记与悼念文献（现已录入 MDL-BIO-001）。',
+        origin: '本站馆藏目录状态',
       },
       en: {
-        text: 'Reserved for verified materials documenting Ma Donglin’s life and chronology.',
-        origin: 'Project brief (plan.md) & series structure',
+        text: 'Primary biographical records and memorial essays documenting Ma Donglin’s life and chronology (now holding MDL-BIO-001).',
+        origin: 'Archive catalog status',
       },
     },
     placeholderHint: {
@@ -218,8 +218,8 @@ export const UI_TEXT = {
       name: '马东林',
       courtesy: 'Ma Donglin',
       metaPrimary: {
-        text: '现藏 1927–1929 年一手民国报刊档案 3 件（MDL-DOC-001 至 MDL-DOC-003）',
-        origin: '本站馆藏目录（MDL-DOC-001 至 MDL-DOC-003）',
+        text: '现藏 1927–1929 年一手史料 4 件（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003）',
+        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003）',
       } as CitedText,
       leadSentences: [
         {
@@ -231,8 +231,8 @@ export const UI_TEXT = {
           origin: '建站计划书（plan.md）',
         },
         {
-          text: '目前公开展示 1927–1929 年三件民国报纸原件档案（MDL-DOC-001 至 MDL-DOC-003），全部条目均逐句标明来源。',
-          origin: '本站馆藏目录（MDL-DOC-001 至 MDL-DOC-003）',
+          text: '目前公开展示 1927–1929 年三件民国报纸原件档案与一篇悼念文章（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003），全部条目均逐句标明来源。',
+          origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003）',
         },
       ] as CitedText[],
       browseBtn: '浏览史料馆藏',
@@ -265,8 +265,8 @@ export const UI_TEXT = {
       eyebrow: '馆藏总目',
       title: '已录入一手史料',
       subtitle: {
-        text: '目前已公开展示三件民国报纸原件档案（MDL-DOC-001 至 MDL-DOC-003），全部提供影印扫描、原件 PDF 及逐句来源校录。',
-        origin: '本站馆藏目录（MDL-DOC-001 至 MDL-DOC-003）',
+        text: '目前已公开展示三件民国报纸原件档案与一篇悼念文章（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003），全部提供影印扫描、原件 PDF 及逐句来源校录。',
+        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003）',
       } as CitedText,
       viewAll: '查看全部条目',
       placeholderTag: '占位模板',
@@ -329,8 +329,8 @@ export const UI_TEXT = {
       eyebrow: '一手史料脉络',
       title: '史料年表',
       subtitle: {
-        text: '严格依据本馆已录入的三件民国报纸原件（1927–1929 年）编排的时间节点。',
-        origin: '本站馆藏目录（MDL-DOC-001 至 MDL-DOC-003）',
+        text: '严格依据本馆已录入的三件民国报纸原件与一篇悼念文章（1927–1929 年）编排的时间节点。',
+        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003）',
       } as CitedText,
       note: {
         text: '所有日期、地点与引述均直接取自原报影印件并逐句标明来源，不含任何未经文献证实的推测。',
@@ -353,7 +353,7 @@ export const UI_TEXT = {
         origin: '本站编纂体例',
       } as CitedText,
       note: {
-        text: '已公开展示 1927–1929 年三件民国报纸原件档案，托管于 GitHub Pages。',
+        text: '已公开展示 1927–1929 年三件民国报纸原件档案与一篇悼念文章，托管于 GitHub Pages。',
         origin: '本站馆藏目录与部署说明',
       } as CitedText,
       domain: 'madonglin.syson.top',
@@ -386,8 +386,8 @@ export const UI_TEXT = {
       name: 'Ma Donglin',
       courtesy: '马东林',
       metaPrimary: {
-        text: '3 cataloged primary Republican-era newspaper records, 1927–1929 (MDL-DOC-001 to MDL-DOC-003)',
-        origin: 'Archive catalog (MDL-DOC-001 through MDL-DOC-003)',
+        text: '4 cataloged primary records, 1927–1929 (MDL-BIO-001 and MDL-DOC-001 to MDL-DOC-003)',
+        origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003)',
       } as CitedText,
       leadSentences: [
         {
@@ -399,8 +399,8 @@ export const UI_TEXT = {
           origin: 'Project brief (plan.md)',
         },
         {
-          text: 'Three verified Republican-era newspaper records (1927–1929, MDL-DOC-001 through MDL-DOC-003) are currently published with per-sentence origin attribution.',
-          origin: 'Archive catalog (MDL-DOC-001 through MDL-DOC-003)',
+          text: 'Three Republican-era newspaper records and one memorial essay (1927–1929, MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003) are currently published with per-sentence origin attribution.',
+          origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003)',
         },
       ] as CitedText[],
       browseBtn: 'Browse Archive',
@@ -433,8 +433,8 @@ export const UI_TEXT = {
       eyebrow: 'Catalog Index',
       title: 'Published Primary Records',
       subtitle: {
-        text: 'Features three Republican-era newspaper records (MDL-DOC-001 through MDL-DOC-003) with full-page scans, downloadable PDFs, and per-sentence origin citations.',
-        origin: 'Archive catalog (MDL-DOC-001 through MDL-DOC-003)',
+        text: 'Features three Republican-era newspaper records and one memorial essay (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003) with full-page scans, downloadable PDFs, and per-sentence origin citations.',
+        origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003)',
       } as CitedText,
       viewAll: 'View full catalog',
       placeholderTag: 'Placeholder',
@@ -497,8 +497,8 @@ export const UI_TEXT = {
       eyebrow: 'Primary-Source Chronology',
       title: 'Chronology',
       subtitle: {
-        text: 'Milestones drawn strictly from the three published Republican-era newspaper records (1927–1929).',
-        origin: 'Archive catalog (MDL-DOC-001 through MDL-DOC-003)',
+        text: 'Milestones drawn strictly from the three published Republican-era newspaper records and one memorial essay (1927–1929).',
+        origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003)',
       } as CitedText,
       note: {
         text: 'Every date, location, and summary statement cites the original newspaper scan with no unverified additions.',
@@ -521,7 +521,7 @@ export const UI_TEXT = {
         origin: 'Archive editorial policy',
       } as CitedText,
       note: {
-        text: 'Three published Republican-era newspaper records (1927–1929), hosted on GitHub Pages.',
+        text: 'Three Republican-era newspaper records and one memorial essay (1927–1929), hosted on GitHub Pages.',
         origin: 'Archive catalog & deployment documentation',
       } as CitedText,
       domain: 'madonglin.syson.top',
