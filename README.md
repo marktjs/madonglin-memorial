@@ -2,7 +2,7 @@
 
 A bilingual (Chinese / English) static archival website built with **Astro 5 + Markdown Content Collections**, configured for **`https://madonglin.syson.top`**.
 
-Currently, all historical material sections contain **structural placeholders only** so verified primary sources can be added later. Every sentence displayed on the website includes an inline origin tag (`〔来源：……〕` / `[Origin: ...]`).
+Three verified primary historical document records (`MDL-DOC-001` through `MDL-DOC-003`) are currently published alongside **structural placeholders** for the remaining four series so additional verified primary sources can be added over time. Every sentence displayed on the website includes an inline origin tag (`〔来源：……〕` / `[Origin: ...]`).
 
 ---
 
@@ -106,42 +106,33 @@ Verified statement from a primary source. <cite class="origin-tag">[Origin: Repo
 
 ---
 
-## Deploying Preview to GitHub Pages (`*.github.io`)
+## Deployment: GitHub Pages (`https://madonglin.syson.top`)
 
-This repository is configured as a standalone Astro site with a GitHub Actions workflow at `.github/workflows/deploy.yml`.
+This repository is configured to deploy directly to **GitHub Pages** at the custom domain **`https://madonglin.syson.top`** (zero local-machine hosting):
+
+- `public/CNAME` contains `madonglin.syson.top`.
+- `.github/workflows/deploy.yml` builds with `SITE_URL=https://madonglin.syson.top` and `BASE_PATH=/`, then deploys `./dist` via `actions/deploy-pages@v4`.
+- Cloudflare DNS routes `madonglin.syson.top` using a **DNS-only** `CNAME` record pointing to `marktjs.github.io`, allowing GitHub Pages to provision and enforce HTTPS.
+
+### First-Time GitHub Setup
 
 1. Sign in with the GitHub CLI in your terminal (no API keys pasted into chat):
    ```bash
-   gh auth login
+   gh auth login -h github.com -p https -w && gh auth setup-git
    ```
-2. Create a public repo named `madonglin-memorial` and push `main`:
+2. Create the public repository `madonglin-memorial` and push `main`:
    ```bash
    gh repo create madonglin-memorial --public --source=. --remote=origin --push
    ```
-3. Enable GitHub Pages (using GitHub Actions):
+3. Enable GitHub Pages (Actions) and set the custom domain:
    ```bash
-   gh api -X POST repos/$(gh api user --jq .login)/madonglin-memorial/pages -f build_type=workflow
+   gh api -X POST repos/marktjs/madonglin-memorial/pages -f build_type=workflow
+   gh api -X PUT repos/marktjs/madonglin-memorial/pages -f build_type=workflow -f cname=madonglin.syson.top
    ```
-   *(Or in GitHub → **Settings** → **Pages** → **Build and deployment** → **Source: GitHub Actions**.)*
+   *(Or in GitHub → **Settings** → **Pages** → **Build and deployment** → **Source: GitHub Actions**, set Custom domain to `madonglin.syson.top`, and enable **Enforce HTTPS**.)*
 
-The workflow builds with `SITE_URL=https://<owner>.github.io` and `BASE_PATH=/<repo>`, and all internal links, assets, and Markdown scans automatically respect the subpath via `withBase()` and `src/utils/rehype-base-path.mjs`.
-
-## Switching to Custom Domain (`madonglin.syson.top`)
-
-When you are ready to move off the `.github.io` preview URL:
-
-### Option A: GitHub Pages Custom Domain
-1. Recreate `public/CNAME` containing `madonglin.syson.top`.
-2. In `.github/workflows/deploy.yml`, change `SITE_URL` to `https://madonglin.syson.top` and `BASE_PATH` to `/`.
-3. At your DNS provider for `syson.top`, create a `CNAME` record:
+4. At your DNS provider (Cloudflare for `syson.top`), add or update:
+   - **Type**: `CNAME`
    - **Name / Host**: `madonglin`
-   - **Target**: `<your-github-username>.github.io`
-4. Push to `main`, confirm `madonglin.syson.top` in **Settings → Pages**, and enable **Enforce HTTPS**.
-
-### Option B: Cloudflare Pages (Recommended)
-1. Push this repository to GitHub/GitLab.
-2. In Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → connect your repo.
-3. Configure build settings:
-   - **Build command**: `npm run build`
-   - **Build output directory**: `dist`
-4. Go to **Custom domains** → add `madonglin.syson.top`. Cloudflare configures DNS and HTTPS automatically if `syson.top` is managed on Cloudflare (otherwise add the CNAME record it displays).
+   - **Target**: `marktjs.github.io`
+   - **Proxy status**: DNS only (grey cloud)

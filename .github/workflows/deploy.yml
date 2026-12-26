@@ -32,12 +32,8 @@ jobs:
 
       - name: Build with Astro
         env:
-          # Preview deployment on https://<owner>.github.io/<repo>/
-          # When switching to the custom domain https://madonglin.syson.top:
-          #   1. Restore public/CNAME containing "madonglin.syson.top"
-          #   2. Change SITE_URL to https://madonglin.syson.top and BASE_PATH to /
-          SITE_URL: https://${{ github.repository_owner }}.github.io
-          BASE_PATH: /${{ github.event.repository.name }}
+          SITE_URL: https://madonglin.syson.top
+          BASE_PATH: /
         run: npm run build
 
       - name: Setup Pages

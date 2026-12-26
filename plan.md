@@ -10,7 +10,7 @@ Please help me build the page with a simple but classy design. the first page I 
 ## 1. Confirmed Requirements
 - **Bilingual (中文 / EN)**: Chinese as the default locale (`/`), English mounted under `/en/`, with matching `slugKey` pairs and a clean header switcher (`中文 / EN`).
 - **Temporary Colored Portrait**: Sourced a clean, watermark-free historical monochrome photo of Ma Donglin online and created a restrained 1920s studio digital colorization for the homepage hero, alongside a toggle to compare with the original black-and-white print.
-- **Target Domain & Preview Hosting**: Configured for `https://madonglin.syson.top` by default (`SITE_URL` / `BASE_PATH` env vars in `astro.config.mjs`), with a standalone GitHub Pages workflow (`.github/workflows/deploy.yml`) deploying a `.github.io/<repo>/` preview first (`public/CNAME` temporarily removed until custom-domain DNS is ready).
+- **Target Domain & Hosting**: Configured for GitHub Pages (`marktjs/madonglin-memorial`, `.github/workflows/deploy.yml` with `SITE_URL=https://madonglin.syson.top`, `BASE_PATH=/`, and `public/CNAME`), with `madonglin.syson.top` routed via Cloudflare DNS `CNAME -> marktjs.github.io` (DNS-only, zero local-machine hosting).
 - **Technology Stack**: **Astro 5 + Markdown Content Collections** (static build, zero database lock-in, easy long-term maintenance and backup).
 - **Placeholder-First Structure (Now Populating)**: Unprovided historical narratives, dates, and third-party biographical claims were stripped out. Verified primary materials supplied by the user are now being added one record at a time alongside remaining structural placeholders (currently `MDL-DOC-001`, *Shishi Xinbao*, April 3, 1927; `MDL-DOC-002`, *Huabei Ribao*, April 12, 1929 — Ma Donglin excerpt; and `MDL-DOC-003`, *Shishi Xinbao*, April 2, 1927).
 - **Mandatory Sentence-Level Origin Attribution**: Every sentence across the website visibly displays its information origin via an inline archival citation tag (`〔来源：……〕` in Chinese / `[Origin: ...]` in English).
@@ -100,7 +100,8 @@ Timeline (`src/data/timeline.ts`) holds 3 neutral structural placeholder slots (
 ## 7. Directory Layout
 ```text
 public/
-  favicon.svg                         # Seal-style site icon (CNAME omitted during .github.io preview)
+  CNAME                               # Custom domain (madonglin.syson.top)
+  favicon.svg                         # Seal-style site icon
   images/
     ma-donglin-portrait-color.jpg     # Temporary colorized youth portrait
     ma-donglin-original.jpg           # Temporary original B&W archival print
@@ -137,8 +138,8 @@ src/
 ## 8. Adding Materials & Deployment (Live on `https://madonglin.syson.top`)
 - **Local Commands**: `npm install`, `npm run dev`, `npm run check`, `npm run build`, `npm run preview`.
 - **Adding Entries**: See `README.md` for the exact Markdown frontmatter template, file paths, and per-sentence `<cite class="origin-tag">` requirement.
-- **Production Hosting (Cloudflare Workers Static Assets)**: Deployed as static-assets-only Worker `madonglin-memorial` on Cloudflare with custom domain **`https://madonglin.syson.top`** attached to the `syson.top` zone (automatic HTTPS + observability logs/traces enabled).
-- **Backup Preview Workflow (GitHub Pages)**: `.github/workflows/deploy.yml` remains available if you also push to GitHub (`SITE_URL` / `BASE_PATH` env vars supported cleanly).
+- **Production Hosting (GitHub Pages + Cloudflare DNS)**: Deployed via GitHub Actions (`.github/workflows/deploy.yml`, `actions/deploy-pages@v4`) from `marktjs/madonglin-memorial` with `public/CNAME`, `SITE_URL=https://madonglin.syson.top`, and `BASE_PATH=/`. Cloudflare DNS routes `madonglin.syson.top` via a DNS-only `CNAME` record pointing to `marktjs.github.io` (HTTPS enforced by GitHub Pages, zero local-machine hosting).
+- **Previous Hosting (Migration Interim)**: Previously deployed as static-assets-only Worker `madonglin-memorial` on Cloudflare Workers during cutover.
 
 ---
 
@@ -167,4 +168,5 @@ src/
 | 2026-12-25 | Added second verified primary historical material **`MDL-DOC-002`**: *《华北日报》民国十八年四月十二日第七版（党务）* focused strictly on Ma Donglin per user instruction — transcribing and summarizing only the April 9, 1927 telegram heading/signatories and the Columns 1–4 excerpt of `〈中央监察委员会举发之共党名单〉` listing **`馬東林`** alongside `宓維琮`, `裘英`, and `梁子光` (cross-referenced to `MDL-DOC-001`), with downloadable PDF, full-page scan, composite cropped scan, per-sentence origin citations, and updated UI status copy. | `public/docs/huabei-ribao-1929-04-12.pdf`, `public/images/materials/huabei-ribao-1929-04-12-{full,ma-donglin-list}.jpg`, `src/content/materials/{zh,en}/1929-04-12-huabei-ribao-qingdang-list.md`, `src/i18n/ui.ts`, `src/components/AboutView.astro`, `plan.md` (Sections 1, 4, 5, 7, 9, 10) |
 | 2026-12-25 | Prepared standalone repository for GitHub Pages preview (`*.github.io/madonglin-memorial/`): added `SITE_URL`/`BASE_PATH` env support in `astro.config.mjs`, created `src/utils/rehype-base-path.mjs` for Markdown links/scans, added `withBase`/`assetPath` helpers in `src/i18n/ui.ts`, updated `BaseLayout`/`HomeView`/`MaterialDetailView`, temporarily removed `public/CNAME`, added `.github/workflows/deploy.yml`, updated `README.md`, and initialized standalone git repo on `main`. | `astro.config.mjs`, `src/utils/rehype-base-path.mjs`, `src/i18n/ui.ts`, `src/layouts/BaseLayout.astro`, `src/components/{HomeView,MaterialDetailView}.astro`, `.github/workflows/deploy.yml`, `public/CNAME` (removed), `README.md`, `plan.md` (Sections 1, 7, 8, 10) |
 | 2026-12-25 | Added third verified primary historical material **`MDL-DOC-003`**: *《时事新报》民国十六年四月二日* (Sheet 2, Page 1) — transcribing and summarizing `〈杭州总工会代表来沪〉` (April 1 visit to Chiang's headquarters naming Ma Donglin) and `〈杭总工会电迎蒋总司令〉` (March 29 welcome telegram), with PDF, full-page scan, composite scan, cross-references to `MDL-DOC-001` & `MDL-DOC-002`, and per-sentence origin citations; deployed live to **`https://madonglin.syson.top`** via Cloudflare Workers Static Assets (`madonglin-memorial`). | `public/docs/shishi-xinbao-1927-04-02.pdf`, `public/images/materials/shishi-xinbao-1927-04-02-{full,hangzhou}.jpg`, `src/content/materials/{zh,en}/1927-04-02-shishi-xinbao-delegation-arrival.md`, `src/i18n/ui.ts`, `src/components/AboutView.astro`, `plan.md` (Sections 1, 4, 5, 7, 8, 9, 10) |
+| 2026-12-25 | Configured repository for **GitHub Pages** custom-domain hosting at `https://madonglin.syson.top` (`marktjs/madonglin-memorial`): restored `public/CNAME`, switched `.github/workflows/deploy.yml` to `SITE_URL=https://madonglin.syson.top` and `BASE_PATH=/`, and updated `README.md` and `plan.md` for Cloudflare DNS `CNAME -> marktjs.github.io` (DNS-only). | `public/CNAME`, `.github/workflows/deploy.yml`, `README.md`, `plan.md` (Sections 1, 7, 8, 10) |
 
