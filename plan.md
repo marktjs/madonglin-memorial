@@ -1,0 +1,165 @@
+I want to build a website to store historical materials for 马东林 
+马东林是中国近代农民运动的领导人物 
+The website will be used for store historical first hand material describing Ma Donglin's life and the history of Hangzhou at his time. 
+Please help me build the page with a simple but classy design. the first page I want a colored photo of him and links to different history materials.
+
+---
+
+# Implemented Website Plan — 马东林纪念史料馆 · Ma Donglin Historical Archive
+
+## 1. Confirmed Requirements
+- **Bilingual (中文 / EN)**: Chinese as the default locale (`/`), English mounted under `/en/`, with matching `slugKey` pairs and a clean header switcher (`中文 / EN`).
+- **Temporary Colored Portrait**: Sourced a clean, watermark-free historical monochrome photo of Ma Donglin online and created a restrained 1920s studio digital colorization for the homepage hero, alongside a toggle to compare with the original black-and-white print.
+- **Target Domain & Preview Hosting**: Configured for `https://madonglin.syson.top` by default (`SITE_URL` / `BASE_PATH` env vars in `astro.config.mjs`), with a standalone GitHub Pages workflow (`.github/workflows/deploy.yml`) deploying a `.github.io/<repo>/` preview first (`public/CNAME` temporarily removed until custom-domain DNS is ready).
+- **Technology Stack**: **Astro 5 + Markdown Content Collections** (static build, zero database lock-in, easy long-term maintenance and backup).
+- **Placeholder-First Structure (Now Populating)**: Unprovided historical narratives, dates, and third-party biographical claims were stripped out. Verified primary materials supplied by the user are now being added one record at a time alongside remaining structural placeholders (currently `MDL-DOC-001`, *Shishi Xinbao*, April 3, 1927; and `MDL-DOC-002`, *Huabei Ribao*, April 12, 1929 — Ma Donglin excerpt).
+- **Mandatory Sentence-Level Origin Attribution**: Every sentence across the website visibly displays its information origin via an inline archival citation tag (`〔来源：……〕` in Chinese / `[Origin: ...]` in English).
+
+---
+
+## 2. Visual & Editorial Design System
+- **Aesthetic**: Quiet museum monograph / archival ledger (`src/styles/global.css`).
+- **Color Palette**:
+  - Background paper: `#FAF7F0`
+  - Subtle parchment / citation tag fill: `#F3EEE3`
+  - Card & frame mount: `#FFFFFF`
+  - Primary ink: `#1D1B18`
+  - Secondary ink: `#5C564D`
+  - Muted ink: `#8A8276`
+  - Cinnabar seal accent: `#8B3427`
+  - Hairline rules: `#DED7C8`, `#C9C0AF`
+- **Typography**: `Noto Serif SC` (Chinese prose), `Newsreader` (English prose), `IBM Plex Mono` (archive IDs, dates, metadata, and inline `.origin-tag` citations).
+- **Interactive Features**:
+  - Homepage archival mat frame with **Colorized / Original B&W** portrait switcher (updates both caption text and linked origin citation).
+  - Native `<dialog>` lightbox zoom viewer for inspecting portraits and future high-resolution document scans.
+  - Client-side category filter tabs and search input on `/archive/` and `/en/archive/`.
+  - Museum-sheet print stylesheet (`@media print`) on archival detail pages, keeping `.origin-tag` citations legible in print.
+- **Favicon**: Traditional cinnabar seal SVG (`public/favicon.svg`) bearing `马`.
+
+---
+
+## 3. Sentence-Level Origin Attribution System
+- **Component**: `src/components/OriginTag.astro` renders `<cite class="origin-tag">`:
+  - Chinese: `〔来源：{origin}〕`
+  - English: `[Origin: {origin}]`
+  - Supports an optional `href` prop to link directly to an external or primary source URL.
+- **Typed Data Contract**: `src/i18n/ui.ts` defines `export interface CitedText { text: string; origin: string; originUrl?: string; }`. All UI sentences, category descriptions, hero statements, portrait captions, timeline placeholder sentences, and footer statements use `CitedText`.
+- **Content Schema Enforcement**: `src/content.config.ts` requires `summaryOrigin: z.string()` on every Markdown entry so catalog cards and detail summaries always show their source.
+- **Markdown Body Convention**: Every sentence written in `src/content/materials/{zh,en}/*.md` ends with:
+  - Chinese: `<cite class="origin-tag">〔来源：……〕</cite>`
+  - English: `<cite class="origin-tag">[Origin: ...]</cite>`
+
+---
+
+## 4. Bilingual Architecture & Route Map (30 Static Pages)
+Both locales share reusable view components in `src/components/` (`HomeView`, `ArchiveIndexView`, `CollectionView`, `MaterialDetailView`, `TimelineView`, `AboutView`) wrapped by `src/layouts/BaseLayout.astro`:
+
+| Page | Chinese Route (Default) | English Route |
+| --- | --- | --- |
+| Home (portrait + directory) | `/` | `/en/` |
+| Full Archive Index (filter + search) | `/archive/` | `/en/archive/` |
+| Series: Biography & Chronology | `/collections/biography/` | `/en/collections/biography/` |
+| Series: Primary Documents | `/collections/documents/` | `/en/collections/documents/` |
+| Series: Archival Photographs | `/collections/photographs/` | `/en/collections/photographs/` |
+| Series: Hangzhou in His Era | `/collections/hangzhou/` | `/en/collections/hangzhou/` |
+| Series: Memoirs & Oral Histories | `/collections/memoirs/` | `/en/collections/memoirs/` |
+| Archive Entry Pages (2 real + 4 placeholders, paired) | `/archive/<slugKey>/` | `/en/archive/<slugKey>/` |
+| Chronology Framework | `/timeline/` | `/en/timeline/` |
+| About & Editorial Policy | `/about/` | `/en/about/` |
+
+Every page emits `canonical`, `hreflang="zh-Hans"`, `hreflang="en"`, and `hreflang="x-default"` links paired between both locales.
+
+---
+
+## 5. Content Collections Schema & Placeholder Structure
+Defined in `src/content.config.ts` (Astro 5 `glob` loader pointing at `./src/content/materials`):
+- **Required fields**: `title`, `locale` (`zh` | `en`), `slugKey`, `category` (`biography` | `documents` | `photographs` | `hangzhou` | `memoirs`), `date`, `materialType`, `source`, `archiveId`, `summary`, `summaryOrigin`.
+- **Optional fields**: `subtitle`, `year` (optional so placeholders omit unverified years), `location`, `image`, `imageCaption`.
+- **Flags**: `isPlaceholder` (defaults `true`), `featured` (defaults `false`).
+
+Current cataloged entries (12 total, 6 paired `zh`/`en` records):
+- **`1927-04-03-shishi-xinbao-shanghai-trip.md` (`MDL-DOC-001`, verified primary record)** — Complete Hangzhou coverage from *Shishi Xinbao* (April 3, 1927, Sheet 1, p. 4): headline lead, Oriental News Agency Hangzhou wire, railway union notice, editor's note, `〈袭击总工会经过〉`, `〈总罢工决定办法〉`, `〈各团体致中央电〉`, Ma Donglin's delegation report and petition (`〈来沪代表之报告〉`, `〈代表上总司令文〉`), and the opposing Workers' Federation account (`〈另一方面之报告〉`, Dagong News Agency), with downloadable PDF, five cropped zoomable scans, bilingual summaries, English translation excerpts, and full verbatim Traditional Chinese transcriptions.
+- **`1929-04-12-huabei-ribao-qingdang-list.md` (`MDL-DOC-002`, verified primary record — Ma Donglin excerpt only)** — *Huabei Ribao* (April 12, 1929, Page 7, Party Affairs) reprinting the April 9, 1927 KMT Central Supervisory Committee telegram signatories and `〈中央监察委员会举发之共党名单〉`, focusing strictly on **`馬東林`** listed beside Hangzhou delegation co-signers `宓維琮`, `裘英`, and `梁子光` (cross-referenced to `MDL-DOC-001`), with downloadable PDF, full-page scan, and composite zoomable crop.
+- `placeholder-biography.md` (`MDL-BIO-000`, placeholder)
+- `placeholder-photographs.md` (`MDL-PHO-000`, placeholder)
+- `placeholder-hangzhou.md` (`MDL-HZ-000`, placeholder)
+- `placeholder-memoirs.md` (`MDL-MEM-000`, placeholder)
+
+Timeline (`src/data/timeline.ts`) holds 3 neutral structural placeholder slots (`时期一 / Period I`, `时期二 / Period II`, `时期三 / Period III`) with zero unprovided dates or historical claims; Period II links to `1927-04-03-shishi-xinbao-shanghai-trip`.
+
+---
+
+## 6. Temporary Portrait Provenance
+- **Original B&W Print**: `public/images/ma-donglin-original.jpg` — watermark-free monochrome portrait downloaded from `https://www.sohu.com/a/476615203_121123831` (published 2021-07-10).
+- **Colorized Restoration**: `public/images/ma-donglin-portrait-color.jpg` — subtle 1920s studio digital colorization generated from the monochrome reference while preserving facial features, hairstyle, and high-collared tunic.
+- Both files are cited directly beneath the homepage portrait and can be replaced later once verified archival or family prints are provided.
+
+---
+
+## 7. Directory Layout
+```text
+public/
+  favicon.svg                         # Seal-style site icon (CNAME omitted during .github.io preview)
+  images/
+    ma-donglin-portrait-color.jpg     # Temporary colorized youth portrait
+    ma-donglin-original.jpg           # Temporary original B&W archival print
+    materials/
+      shishi-xinbao-1927-04-03-full.jpg      # Full-page scan (Sheet 1, Page 4)
+      shishi-xinbao-1927-04-03-headline.jpg  # Composite of headline lead, Oriental wire, railway notice & editor's note
+      shishi-xinbao-1927-04-03-strike-bg.jpg # Cropped scan of attack account, strike terms & Wuhan telegram
+      shishi-xinbao-1927-04-03-report.jpg    # Cropped scan of 〈来沪代表之报告〉
+      shishi-xinbao-1927-04-03-petition.jpg  # Cropped composite of 〈代表上总司令文〉 & signatures
+      shishi-xinbao-1927-04-03-opposite.jpg  # Cropped scan of 〈另一方面之报告〉 (Dagong News Agency)
+      huabei-ribao-1929-04-12-full.jpg       # Full-page scan (Page 7, Party Affairs)
+      huabei-ribao-1929-04-12-ma-donglin-list.jpg # Composite of signatories, heading & Ma Donglin columns
+  docs/
+    shishi-xinbao-1927-04-03.pdf      # Original newspaper PDF
+    huabei-ribao-1929-04-12.pdf       # Original newspaper PDF
+
+src/
+  content.config.ts                   # Astro 5 collection schema
+  content/materials/{zh,en}/*.md      # Paired bilingual entries (MDL-DOC-001, MDL-DOC-002 + 4 placeholders)
+  data/timeline.ts                    # Timeline placeholder framework
+  i18n/ui.ts                          # CitedText type, categories, UI dictionary, base-aware routing helpers
+  utils/rehype-base-path.mjs          # Rehype plugin prefixing Markdown links/scans with Astro base path
+  styles/global.css                   # Archival monograph stylesheet & .origin-tag styling
+  layouts/BaseLayout.astro            # Shared shell, header, lang switcher, footer, lightbox
+  components/                         # Shared Astro views + OriginTag.astro
+  pages/                              # Chinese default routes & /en/ English routes
+```
+
+---
+
+## 8. Adding Materials & Deployment (GitHub Pages Preview → `madonglin.syson.top`)
+- **Local Commands**: `npm install`, `npm run dev`, `npm run check`, `npm run build`, `npm run preview`.
+- **Adding Entries**: See `README.md` for the exact Markdown frontmatter template, file paths, and per-sentence `<cite class="origin-tag">` requirement.
+- **GitHub Pages Preview (`*.github.io`)**: Standalone git repo using `.github/workflows/deploy.yml`, which builds with `SITE_URL=https://${{ github.repository_owner }}.github.io` and `BASE_PATH=/${{ github.event.repository.name }}`. All internal links, assets, and Markdown scans are rewritten cleanly via `withBase()` and `src/utils/rehype-base-path.mjs`.
+- **Cutover to `madonglin.syson.top`**: Restore `public/CNAME` with `madonglin.syson.top` and set `SITE_URL=https://madonglin.syson.top` / `BASE_PATH=/` in `.github/workflows/deploy.yml` (or deploy to Cloudflare Pages directly).
+
+---
+
+## 9. Verification Checklist
+- `npm run check` — 0 errors, 0 warnings, 0 hints.
+- `npm run build` — 30 static HTML pages + `sitemap-index.xml`.
+- Automated link & SEO audit — 0 broken internal links/assets, valid paired `zh-Hans`/`en` `hreflang` targets.
+- Placeholder purity audit — 0 unprovided historical claims present in `dist/`.
+- Sentence-origin audit — every prose sentence across all rendered pages displays an inline `.origin-tag`.
+- `.gitignore` excludes `node_modules/`, `dist/`, and `.astro/`.
+
+---
+
+## 10. Living Plan Policy & Change Log
+
+> **Rule**: Every change made to this website (design, structure, routes, schema, portrait, historical materials, citations, or deployment configuration) **must** be reflected in `plan.md`—updating any affected sections above and recording a brief entry in the change log below.
+
+| Date | Summary of Change | Affected Files / Sections |
+| --- | --- | --- |
+| 2026-12-25 | Initial Astro 5 bilingual (`zh` / `en`) archive scaffold built for `madonglin.syson.top`, with temporary colorized + original B&W portrait switcher, archival monograph styling, lightbox zoom, search/filter index, and 28 static routes. | `astro.config.mjs`, `src/`, `public/`, `README.md`, Sections 1–9 |
+| 2026-12-25 | Removed all unprovided historical content and replaced entries/timeline with clean structural placeholders; added mandatory per-sentence origin attribution (`OriginTag.astro`, `CitedText`, required `summaryOrigin`); documented full implemented plan in `plan.md`. | `src/components/OriginTag.astro`, `src/styles/global.css`, `src/i18n/ui.ts`, `src/content.config.ts`, `src/content/materials/`, `src/data/timeline.ts`, all views/layout, `README.md`, `plan.md` |
+| 2026-12-25 | Established the Living Plan Policy requiring every subsequent website change to be reflected in `plan.md` with an updated change log entry. | `plan.md` (Section 10) |
+| 2026-12-25 | Added first verified primary historical material **`MDL-DOC-001`**: *《时事新报》民国十六年四月三日* (Sheet 1, Page 4) documenting Ma Donglin's delegation trip to Shanghai (`〈来沪代表之报告〉` and `〈代表上总司令文〉`), including bilingual summary, full verbatim Traditional Chinese transcription, English translation excerpts, downloadable PDF, two zoomable cropped scans, and per-sentence origin citations; replaced `placeholder-documents.md`; updated UI status labels, `.inline-scan-figure`/`.download-pdf-link` styles, `timeline.ts` Period II link, and `AboutView.astro`. | `public/docs/shishi-xinbao-1927-04-03.pdf`, `public/images/materials/shishi-xinbao-1927-04-03-*.jpg`, `src/content/materials/{zh,en}/1927-04-03-shishi-xinbao-shanghai-trip.md`, `src/data/timeline.ts`, `src/i18n/ui.ts`, `src/styles/global.css`, `src/components/AboutView.astro`, `plan.md` (Sections 1, 4, 5, 7, 10) |
+| 2026-12-25 | Expanded **`MDL-DOC-001`** to include a dedicated cropped scan, bilingual summary, English translation excerpt, editorial notes, and complete verbatim Traditional Chinese transcription of the opposing party's report **`〈另一方面之报告〉` (大公通信社稿)** printed on the same page, with per-sentence origin citations. | `public/images/materials/shishi-xinbao-1927-04-03-opposite.jpg`, `src/content/materials/{zh,en}/1927-04-03-shishi-xinbao-shanghai-trip.md`, `plan.md` (Sections 5, 7, 10) |
+| 2026-12-25 | Completed **`MDL-DOC-001`** coverage of all remaining Hangzhou background reporting on Sheet 1, Page 4 of *《时事新报》* (headline lead `〈杭州昨日已复业〉`, `〈东方社一日杭州电〉`, `〈沪杭甬铁路南站工会消息〉`, editor's note, `〈袭击总工会经过〉`, `〈总罢工决定办法〉`, and `〈各团体致中央电〉`), adding two zoomable cropped scans, bilingual background summaries, English translation excerpts, full verbatim Traditional Chinese transcriptions, editorial notes, and per-sentence origin citations. | `public/images/materials/shishi-xinbao-1927-04-03-headline.jpg`, `public/images/materials/shishi-xinbao-1927-04-03-strike-bg.jpg`, `src/content/materials/{zh,en}/1927-04-03-shishi-xinbao-shanghai-trip.md`, `plan.md` (Sections 5, 7, 10) |
+| 2026-12-25 | Added second verified primary historical material **`MDL-DOC-002`**: *《华北日报》民国十八年四月十二日第七版（党务）* focused strictly on Ma Donglin per user instruction — transcribing and summarizing only the April 9, 1927 telegram heading/signatories and the Columns 1–4 excerpt of `〈中央监察委员会举发之共党名单〉` listing **`馬東林`** alongside `宓維琮`, `裘英`, and `梁子光` (cross-referenced to `MDL-DOC-001`), with downloadable PDF, full-page scan, composite cropped scan, per-sentence origin citations, and updated UI status copy. | `public/docs/huabei-ribao-1929-04-12.pdf`, `public/images/materials/huabei-ribao-1929-04-12-{full,ma-donglin-list}.jpg`, `src/content/materials/{zh,en}/1929-04-12-huabei-ribao-qingdang-list.md`, `src/i18n/ui.ts`, `src/components/AboutView.astro`, `plan.md` (Sections 1, 4, 5, 7, 9, 10) |
+| 2026-12-25 | Prepared standalone repository for GitHub Pages preview (`*.github.io/madonglin-memorial/`): added `SITE_URL`/`BASE_PATH` env support in `astro.config.mjs`, created `src/utils/rehype-base-path.mjs` for Markdown links/scans, added `withBase`/`assetPath` helpers in `src/i18n/ui.ts`, updated `BaseLayout`/`HomeView`/`MaterialDetailView`, temporarily removed `public/CNAME`, added `.github/workflows/deploy.yml`, updated `README.md`, and initialized standalone git repo on `main`. | `astro.config.mjs`, `src/utils/rehype-base-path.mjs`, `src/i18n/ui.ts`, `src/layouts/BaseLayout.astro`, `src/components/{HomeView,MaterialDetailView}.astro`, `.github/workflows/deploy.yml`, `public/CNAME` (removed), `README.md`, `plan.md` (Sections 1, 7, 8, 10) |
+

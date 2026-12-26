@@ -1,0 +1,264 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import OriginTag from './OriginTag.astro';
+import { CATEGORIES, CATEGORY_MAP, UI_TEXT, assetPath, localePath, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_TEXT[locale];
+
+const allMaterials = await getCollection('materials', ({ data }) => data.locale === locale);
+const sortedMaterials = [...allMaterials].sort(
+  (a, b) => (a.data.year ?? 9999) - (b.data.year ?? 9999) || a.data.archiveId.localeCompare(b.data.archiveId)
+);
+const featuredMaterials = sortedMaterials.filter((item) => item.data.featured);
+
+const countByCategory = new Map<string, number>();
+for (const entry of allMaterials) {
+  countByCategory.set(entry.data.category, (countByCategory.get(entry.data.category) ?? 0) + 1);
+}
+
+const formatOriginInline = (origin: string) =>
+  locale === 'zh' ? `〔来源：${origin}〕` : `[Origin: ${origin}]`;
+---
+
+<BaseLayout locale={locale} activeNav="home">
+  <!-- Hero: Colored Portrait + Sourced Introduction -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="portrait-column">
+        <div class="portrait-frame">
+          <div class="portrait-inner-mat">
+            <button
+              type="button"
+              id="hero-portrait-btn"
+              class="portrait-button"
+              data-zoom-src={assetPath('/images/ma-donglin-portrait-color.jpg')}
+              data-zoom-caption={`${t.hero.portraitCaptionColor.text} ${formatOriginInline(t.hero.portraitCaptionColor.origin)}`}
+              data-zoom-alt={t.hero.name}
+              aria-label={t.hero.portraitZoomHint}
+            >
+              <img
+                id="hero-portrait-img"
+                class="portrait-img"
+                src={assetPath('/images/ma-donglin-portrait-color.jpg')}
+                alt={locale === 'zh' ? '马东林历史肖像（暂由公开网络黑白照片修复上色）' : 'Historical portrait of Ma Donglin (temporarily colorized)'}
+                loading="eager"
+              />
+              <span class="portrait-zoom-badge">{t.hero.portraitZoomHint}</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="portrait-controls">
+          <div class="portrait-toggle-group" role="group" aria-label={locale === 'zh' ? '切换肖像版本' : 'Switch portrait version'}>
+            <button
+              type="button"
+              class="portrait-toggle-btn is-active"
+              data-portrait-src={assetPath('/images/ma-donglin-portrait-color.jpg')}
+              data-portrait-text={t.hero.portraitCaptionColor.text}
+              data-portrait-origin={t.hero.portraitCaptionColor.origin}
+              data-portrait-origin-url={t.hero.portraitCaptionColor.originUrl}
+            >
+              {t.hero.portraitToggleColor}
+            </button>
+            <button
+              type="button"
+              class="portrait-toggle-btn"
+              data-portrait-src={assetPath('/images/ma-donglin-original.jpg')}
+              data-portrait-text={t.hero.portraitCaptionOriginal.text}
+              data-portrait-origin={t.hero.portraitCaptionOriginal.origin}
+              data-portrait-origin-url={t.hero.portraitCaptionOriginal.originUrl}
+            >
+              {t.hero.portraitToggleOriginal}
+            </button>
+          </div>
+          <p id="hero-portrait-caption" class="portrait-caption">
+            <span id="hero-portrait-text">{t.hero.portraitCaptionColor.text}</span>
+            <OriginTag
+              locale={locale}
+              origin={t.hero.portraitCaptionColor.origin}
+              href={t.hero.portraitCaptionColor.originUrl}
+            />
+          </p>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">{t.hero.eyebrow}</p>
+        <h1 class="hero-name">{t.hero.name}</h1>
+        <p class="hero-courtesy">{t.hero.courtesy}</p>
+
+        <div class="hero-meta-strip">
+          <span>
+            {t.hero.metaPrimary.text}
+            <OriginTag locale={locale} origin={t.hero.metaPrimary.origin} />
+          </span>
+        </div>
+
+        <p class="hero-lead">
+          {t.hero.leadSentences.map((s) => (
+            <span class="cited-sentence">
+              {s.text}
+              <OriginTag locale={locale} origin={s.origin} href={s.originUrl} />
+            </span>
+          ))}
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href={localePath(locale, '/archive/')}>
+            {t.hero.browseBtn}
+          </a>
+          <a class="btn btn-secondary" href={localePath(locale, '/timeline/')}>
+            {t.hero.timelineBtn}
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections Directory -->
+  <section class="directory-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">{t.directory.eyebrow}</p>
+          <h2 class="section-title">{t.directory.title}</h2>
+          <p class="section-subtitle">
+            {t.directory.subtitle.text}
+            <OriginTag locale={locale} origin={t.directory.subtitle.origin} />
+          </p>
+        </div>
+        <a class="text-link" href={localePath(locale, '/archive/')}>
+          {t.featured.viewAll} →
+        </a>
+      </div>
+
+      <div class="directory-grid">
+        {CATEGORIES.map((category) => {
+          const count = countByCategory.get(category.id) ?? 0;
+          const desc = category.description[locale];
+          return (
+            <a
+              class="directory-card"
+              href={localePath(locale, `/collections/${category.id}/`)}
+            >
+              <div class="directory-card-top">
+                <span class="directory-numeral">
+                  {locale === 'zh' ? category.numeralZh : category.numeralEn}
+                </span>
+                <span class="directory-count">{t.directory.itemCount(count)}</span>
+              </div>
+              <h3 class="directory-card-title">{category.name[locale]}</h3>
+              <p class="directory-card-desc">
+                {desc.text}
+                <OriginTag locale={locale} origin={desc.origin} href={desc.originUrl} />
+              </p>
+              <span class="directory-card-cta">{t.directory.enterCollection} →</span>
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <!-- Placeholder Catalog -->
+  <section class="featured-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">{t.featured.eyebrow}</p>
+          <h2 class="section-title">{t.featured.title}</h2>
+          <p class="section-subtitle">
+            {t.featured.subtitle.text}
+            <OriginTag locale={locale} origin={t.featured.subtitle.origin} />
+          </p>
+        </div>
+        <a class="text-link" href={localePath(locale, '/archive/')}>
+          {t.featured.viewAll} →
+        </a>
+      </div>
+
+      <div class="catalog-list">
+        {featuredMaterials.map((item) => {
+          const cat = CATEGORY_MAP[item.data.category];
+          return (
+            <a class="catalog-row" href={localePath(locale, `/archive/${item.data.slugKey}/`)}>
+              <span class="catalog-id">{item.data.archiveId}</span>
+              <span class="catalog-year">{item.data.year ?? item.data.date}</span>
+              <div class="catalog-body">
+                <h3 class="catalog-title">{item.data.title}</h3>
+                <p class="catalog-summary">
+                  {item.data.summary}
+                  <OriginTag locale={locale} origin={item.data.summaryOrigin} />
+                </p>
+              </div>
+              <div class="catalog-tags">
+                <span class="badge badge-category">{cat.shortName[locale]}</span>
+                {item.data.isPlaceholder && (
+                  <span class="badge badge-placeholder">{t.featured.placeholderTag}</span>
+                )}
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <script is:inline define:vars={{ locale }}>
+    (() => {
+      const buttons = document.querySelectorAll('[data-portrait-src]');
+      const img = document.getElementById('hero-portrait-img');
+      const zoomBtn = document.getElementById('hero-portrait-btn');
+      const textEl = document.getElementById('hero-portrait-text');
+      const captionEl = document.getElementById('hero-portrait-caption');
+      if (!buttons.length || !img || !zoomBtn || !textEl || !captionEl) return;
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const src = btn.getAttribute('data-portrait-src');
+          const txt = btn.getAttribute('data-portrait-text') || '';
+          const origin = btn.getAttribute('data-portrait-origin') || '';
+          const originUrl = btn.getAttribute('data-portrait-origin-url') || '';
+          if (!src) return;
+
+          const originLabel =
+            locale === 'zh' ? `〔来源：${origin}〕` : `[Origin: ${origin}]`;
+
+          img.setAttribute('src', src);
+          zoomBtn.setAttribute('data-zoom-src', src);
+          zoomBtn.setAttribute('data-zoom-caption', `${txt} ${originLabel}`);
+          textEl.textContent = txt;
+
+          const cite = captionEl.querySelector('.origin-tag');
+          if (cite) {
+            const prefix = locale === 'zh' ? '来源：' : 'Origin: ';
+            const open = locale === 'zh' ? '〔' : '[';
+            const close = locale === 'zh' ? '〕' : ']';
+            cite.textContent = '';
+            cite.append(document.createTextNode(`${open}${prefix}`));
+            if (originUrl) {
+              const a = document.createElement('a');
+              a.href = originUrl;
+              a.target = '_blank';
+              a.rel = 'noopener noreferrer';
+              a.textContent = origin;
+              cite.append(a);
+            } else {
+              cite.append(document.createTextNode(origin));
+            }
+            cite.append(document.createTextNode(close));
+          }
+
+          buttons.forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+        });
+      });
+    })();
+  </script>
+</BaseLayout>

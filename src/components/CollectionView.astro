@@ -1,0 +1,105 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import OriginTag from './OriginTag.astro';
+import { CATEGORIES, CATEGORY_MAP, UI_TEXT, localePath, type CategoryId, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+  categoryId: CategoryId;
+}
+
+const { locale, categoryId } = Astro.props;
+const t = UI_TEXT[locale];
+const category = CATEGORY_MAP[categoryId];
+const catDesc = category.description[locale];
+const catHint = category.placeholderHint[locale];
+
+const items = (
+  await getCollection('materials', ({ data }) => data.locale === locale && data.category === categoryId)
+).sort(
+  (a, b) => (a.data.year ?? 9999) - (b.data.year ?? 9999) || a.data.archiveId.localeCompare(b.data.archiveId)
+);
+
+const otherCategories = CATEGORIES.filter((c) => c.id !== categoryId);
+---
+
+<BaseLayout
+  locale={locale}
+  title={category.name[locale]}
+  description={catDesc.text}
+  activeNav="archive"
+>
+  <header class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={localePath(locale, '/')}>{t.nav.home}</a>
+        <span>/</span>
+        <a href={localePath(locale, '/archive/')}>{t.nav.archive}</a>
+        <span>/</span>
+        <span>{category.name[locale]}</span>
+      </nav>
+      <p class="eyebrow">
+        {locale === 'zh' ? `第${category.numeralZh}卷` : `Series ${category.numeralEn}`}
+      </p>
+      <h1 class="page-title">{category.name[locale]}</h1>
+      <p class="page-subtitle">
+        {catDesc.text}
+        <OriginTag locale={locale} origin={catDesc.origin} href={catDesc.originUrl} />
+      </p>
+    </div>
+  </header>
+
+  <section class="page-section">
+    <div class="container">
+      {items.length > 0 ? (
+        <div class="catalog-list">
+          {items.map((item) => (
+            <a class="catalog-row" href={localePath(locale, `/archive/${item.data.slugKey}/`)}>
+              <span class="catalog-id">{item.data.archiveId}</span>
+              <span class="catalog-year">{item.data.year ?? item.data.date}</span>
+              <div class="catalog-body">
+                <h2 class="catalog-title">{item.data.title}</h2>
+                <p class="catalog-summary">
+                  {item.data.summary}
+                  <OriginTag locale={locale} origin={item.data.summaryOrigin} />
+                </p>
+              </div>
+              <div class="catalog-tags">
+                <span class="badge badge-category">{item.data.date}</span>
+                {item.data.isPlaceholder && (
+                  <span class="badge badge-placeholder">{t.featured.placeholderTag}</span>
+                )}
+              </div>
+            </a>
+          ))}
+        </div>
+      ) : (
+        <div class="empty-state">
+          <h3>{t.collection.emptyTitle}</h3>
+          <p>
+            {t.collection.emptyDesc.text}
+            <OriginTag locale={locale} origin={t.collection.emptyDesc.origin} />
+          </p>
+        </div>
+      )}
+
+      <div class="notice-banner" style="margin-top: 32px;">
+        <strong>{locale === 'zh' ? '增补提示' : 'Collection Note'}</strong>
+        {catHint.text}
+        <OriginTag locale={locale} origin={catHint.origin} href={catHint.originUrl} />
+      </div>
+
+      <div class="other-collections">
+        <h2 class="other-collections-title">{t.collection.allCollections}</h2>
+        <div class="other-collections-links">
+          {otherCategories.map((other) => (
+            <a class="chip-link" href={localePath(locale, `/collections/${other.id}/`)}>
+              {locale === 'zh' ? other.numeralZh : other.numeralEn} · {other.name[locale]}
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

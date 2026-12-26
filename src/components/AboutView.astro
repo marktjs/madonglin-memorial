@@ -1,0 +1,161 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import OriginTag from './OriginTag.astro';
+import { PORTRAIT_SOURCE_URL, UI_TEXT, localePath, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_TEXT[locale];
+---
+
+<BaseLayout
+  locale={locale}
+  title={t.about.title}
+  description={t.about.subtitle.text}
+  activeNav="about"
+>
+  <header class="page-header">
+    <div class="container reading-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={localePath(locale, '/')}>{t.nav.home}</a>
+        <span>/</span>
+        <span>{t.about.title}</span>
+      </nav>
+      <p class="eyebrow">{t.about.eyebrow}</p>
+      <h1 class="page-title">{t.about.title}</h1>
+      <p class="page-subtitle">
+        {t.about.subtitle.text}
+        <OriginTag locale={locale} origin={t.about.subtitle.origin} />
+      </p>
+    </div>
+  </header>
+
+  <section class="page-section">
+    <div class="container reading-container prose">
+      {locale === 'zh' ? (
+        <>
+          <h2>建馆初衷</h2>
+          <p>
+            马东林是中国近代农民运动的领导人物。
+            <OriginTag locale={locale} origin="建站计划书（plan.md）" />
+          </p>
+          <p>
+            本网站用于保存记述马东林生平及同时期杭州历史的一手历史资料。
+            <OriginTag locale={locale} origin="建站计划书（plan.md）" />
+          </p>
+          <p>
+            目前站内已录入两件民国报纸原件档案（<code>MDL-DOC-001</code>、<code>MDL-DOC-002</code>），其余分卷仍保留空白结构与占位模板，待后续收到正式材料后陆续录入。
+            <OriginTag locale={locale} origin="本站建设状态说明" />
+          </p>
+
+          <h2>逐句溯源体例</h2>
+          <ul>
+            <li>
+              <strong>句句标注来源</strong>：站内每一句陈述末尾均附带行内来源标记，清楚写明该信息的出处。
+              <OriginTag locale={locale} origin="本站编纂体例" />
+            </li>
+            <li>
+              <strong>零未核实填充</strong>：在未收到用户提供的一手史料前，不填入推测性的生平年代、事件或引文。
+              <OriginTag locale={locale} origin="本站编纂体例" />
+            </li>
+            <li>
+              <strong>双语对应</strong>：中英文页面通过同一 <code>slugKey</code> 配对，便于跨语言对照查阅。
+              <OriginTag locale={locale} origin="本站技术架构（astro.config.mjs / src/content.config.ts）" />
+            </li>
+            <li>
+              <strong>耐久归档</strong>：全站基于 Astro 与纯文本 Markdown 构建，不依赖闭源数据库。
+              <OriginTag locale={locale} origin="本站技术架构（package.json）" />
+            </li>
+          </ul>
+
+          <h2>首页临时肖像说明</h2>
+          <p>
+            首页目前暂用公开网络流传的马东林黑白历史照片作为占位主图，并另行制作了数字化上色版本供并置切换查看。
+            <OriginTag locale={locale} origin="搜狐公开文章历史照片（2021-07-10）" href={PORTRAIT_SOURCE_URL} />
+          </p>
+          <p>
+            若日后取得更清晰的馆藏或家族原照，可直接替换 <code>public/images/</code> 下的对应文件。
+            <OriginTag locale={locale} origin="本站维护说明（README.md）" />
+          </p>
+
+          <h2>后续增补方式</h2>
+          <p>
+            新增正式史料只需在 <code>src/content/materials/zh/</code> 与 <code>src/content/materials/en/</code> 中添加 Markdown 文件，并将扫描影像放入 <code>public/images/materials/</code> 即可。
+            <OriginTag locale={locale} origin="本站维护说明（README.md）" />
+          </p>
+          <p>
+            详细操作步骤与 <code>madonglin.syson.top</code> 部署方式请参阅根目录下的 <code>README.md</code>。
+            <OriginTag locale={locale} origin="本站维护说明（README.md）" />
+          </p>
+
+          <p style="margin-top: 2.2em;">
+            <a class="btn btn-primary" href={localePath(locale, '/archive/')}>浏览史料占位目录</a>
+          </p>
+        </>
+      ) : (
+        <>
+          <h2>Purpose</h2>
+          <p>
+            Ma Donglin was a leader of the modern Chinese peasant movement.
+            <OriginTag locale={locale} origin="Project brief (plan.md)" />
+          </p>
+          <p>
+            This website preserves first-hand historical materials describing Ma Donglin’s life and the history of Hangzhou during his era.
+            <OriginTag locale={locale} origin="Project brief (plan.md)" />
+          </p>
+          <p>
+            The archive now holds two primary Republican-era newspaper records (<code>MDL-DOC-001</code> and <code>MDL-DOC-002</code>), while remaining series keep structural placeholders until additional verified materials are supplied.
+            <OriginTag locale={locale} origin="Site build status note" />
+          </p>
+
+          <h2>Sentence-Level Origin Policy</h2>
+          <ul>
+            <li>
+              <strong>Explicit Origins</strong>: Every sentence on this site ends with an inline citation tag identifying where that information comes from.
+              <OriginTag locale={locale} origin="Archive editorial policy" />
+            </li>
+            <li>
+              <strong>No Unverified Fillers</strong>: Until primary sources are provided, no speculative dates, events, or quotations are added to the archive.
+              <OriginTag locale={locale} origin="Archive editorial policy" />
+            </li>
+            <li>
+              <strong>Bilingual Pairing</strong>: Chinese and English entries share a matching <code>slugKey</code> for reliable side-by-side navigation.
+              <OriginTag locale={locale} origin="Site architecture (astro.config.mjs / src/content.config.ts)" />
+            </li>
+            <li>
+              <strong>Long-Term Durability</strong>: Built with Astro and plain-text Markdown files so the archive stays portable without database lock-in.
+              <OriginTag locale={locale} origin="Site architecture (package.json)" />
+            </li>
+          </ul>
+
+          <h2>Temporary Homepage Portrait</h2>
+          <p>
+            The homepage temporarily displays a publicly circulated monochrome historical portrait of Ma Donglin alongside a digital colorization for comparison.
+            <OriginTag locale={locale} origin="Publicly circulated Sohu article photo (2021-07-10)" href={PORTRAIT_SOURCE_URL} />
+          </p>
+          <p>
+            Once higher-resolution archival or family prints are available, overwrite the image files inside <code>public/images/</code>.
+            <OriginTag locale={locale} origin="Authoring guide (README.md)" />
+          </p>
+
+          <h2>Adding Future Materials</h2>
+          <p>
+            Add new entries by creating paired Markdown files inside <code>src/content/materials/zh/</code> and <code>src/content/materials/en/</code> and placing scans inside <code>public/images/materials/</code>.
+            <OriginTag locale={locale} origin="Authoring guide (README.md)" />
+          </p>
+          <p>
+            Full authoring and deployment steps for <code>madonglin.syson.top</code> are documented in <code>README.md</code>.
+            <OriginTag locale={locale} origin="Authoring guide (README.md)" />
+          </p>
+
+          <p style="margin-top: 2.2em;">
+            <a class="btn btn-primary" href={localePath(locale, '/archive/')}>Browse Placeholder Catalog</a>
+          </p>
+        </>
+      )}
+    </div>
+  </section>
+</BaseLayout>

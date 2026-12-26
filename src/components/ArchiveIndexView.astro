@@ -1,0 +1,173 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import OriginTag from './OriginTag.astro';
+import { CATEGORIES, CATEGORY_MAP, UI_TEXT, localePath, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_TEXT[locale];
+
+const allMaterials = await getCollection('materials', ({ data }) => data.locale === locale);
+const sortedMaterials = [...allMaterials].sort(
+  (a, b) => (a.data.year ?? 9999) - (b.data.year ?? 9999) || a.data.archiveId.localeCompare(b.data.archiveId)
+);
+---
+
+<BaseLayout locale={locale} title={t.archive.title} description={t.archive.subtitle.text} activeNav="archive">
+  <header class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={localePath(locale, '/')}>{t.nav.home}</a>
+        <span>/</span>
+        <span>{t.archive.title}</span>
+      </nav>
+      <p class="eyebrow">{t.archive.eyebrow}</p>
+      <h1 class="page-title">{t.archive.title}</h1>
+      <p class="page-subtitle">
+        {t.archive.subtitle.text}
+        <OriginTag locale={locale} origin={t.archive.subtitle.origin} />
+      </p>
+    </div>
+  </header>
+
+  <section class="page-section">
+    <div class="container">
+      <div class="filter-bar">
+        <div class="filter-tabs" role="tablist" aria-label={locale === 'zh' ? '按分卷筛选' : 'Filter by series'}>
+          <button type="button" class="filter-tab is-active" data-filter="all">
+            {t.archive.allCategories}
+          </button>
+          {CATEGORIES.map((category) => (
+            <button type="button" class="filter-tab" data-filter={category.id}>
+              {category.shortName[locale]}
+            </button>
+          ))}
+        </div>
+
+        <div class="search-box">
+          <label for="archive-search" class="sr-only">{t.archive.searchPlaceholder}</label>
+          <input
+            id="archive-search"
+            type="search"
+            class="search-input"
+            placeholder={t.archive.searchPlaceholder}
+            autocomplete="off"
+          />
+        </div>
+      </div>
+
+      <p
+        id="results-meta"
+        class="results-meta"
+        data-total={sortedMaterials.length}
+        data-locale={locale}
+      >
+        {t.archive.resultsCount(sortedMaterials.length, sortedMaterials.length)}
+      </p>
+
+      <div id="catalog-list" class="catalog-list">
+        {sortedMaterials.map((item) => {
+          const cat = CATEGORY_MAP[item.data.category];
+          const searchBlob = [
+            item.data.title,
+            item.data.subtitle ?? '',
+            item.data.archiveId,
+            item.data.year !== undefined ? String(item.data.year) : '',
+            item.data.date,
+            item.data.location ?? '',
+            item.data.materialType,
+            item.data.summary,
+            item.data.summaryOrigin,
+            cat.name[locale],
+          ]
+            .join(' ')
+            .toLowerCase();
+
+          return (
+            <a
+              class="catalog-row"
+              href={localePath(locale, `/archive/${item.data.slugKey}/`)}
+              data-category={item.data.category}
+              data-search={searchBlob}
+            >
+              <span class="catalog-id">{item.data.archiveId}</span>
+              <span class="catalog-year">{item.data.year ?? item.data.date}</span>
+              <div class="catalog-body">
+                <h2 class="catalog-title">{item.data.title}</h2>
+                <p class="catalog-summary">
+                  {item.data.summary}
+                  <OriginTag locale={locale} origin={item.data.summaryOrigin} />
+                </p>
+              </div>
+              <div class="catalog-tags">
+                <span class="badge badge-category">{cat.shortName[locale]}</span>
+                {item.data.isPlaceholder && (
+                  <span class="badge badge-placeholder">{t.featured.placeholderTag}</span>
+                )}
+              </div>
+            </a>
+          );
+        })}
+      </div>
+
+      <div id="archive-empty" class="empty-state" hidden>
+        <h3>{t.archive.emptyTitle}</h3>
+        <p>
+          {t.archive.emptyDesc.text}
+          <OriginTag locale={locale} origin={t.archive.emptyDesc.origin} />
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (() => {
+      const tabs = document.querySelectorAll('.filter-tab[data-filter]');
+      const searchInput = document.getElementById('archive-search');
+      const rows = Array.from(document.querySelectorAll('#catalog-list .catalog-row'));
+      const meta = document.getElementById('results-meta');
+      const empty = document.getElementById('archive-empty');
+      if (!tabs.length || !searchInput || !meta || !empty) return;
+
+      const locale = meta.getAttribute('data-locale') || 'zh';
+      const total = rows.length;
+      let activeCategory = 'all';
+
+      const update = () => {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        let shown = 0;
+
+        rows.forEach((row) => {
+          const cat = row.getAttribute('data-category') || '';
+          const haystack = row.getAttribute('data-search') || '';
+          const catMatch = activeCategory === 'all' || cat === activeCategory;
+          const queryMatch = !query || haystack.includes(query);
+          const visible = catMatch && queryMatch;
+          row.hidden = !visible;
+          if (visible) shown += 1;
+        });
+
+        meta.textContent =
+          locale === 'zh'
+            ? `显示 ${shown} / ${total} 条记录`
+            : `Showing ${shown} of ${total} records`;
+        empty.hidden = shown > 0;
+      };
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          activeCategory = tab.getAttribute('data-filter') || 'all';
+          tabs.forEach((t) => t.classList.remove('is-active'));
+          tab.classList.add('is-active');
+          update();
+        });
+      });
+
+      searchInput.addEventListener('input', update);
+    })();
+  </script>
+</BaseLayout>

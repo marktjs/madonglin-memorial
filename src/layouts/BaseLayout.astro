@@ -1,0 +1,179 @@
+---
+import '../styles/global.css';
+import OriginTag from '../components/OriginTag.astro';
+import { UI_TEXT, assetPath, localePath, switchLocalePath, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+  title?: string;
+  description?: string;
+  activeNav?: 'home' | 'archive' | 'timeline' | 'about';
+}
+
+const { locale, title, description, activeNav } = Astro.props;
+const t = UI_TEXT[locale];
+
+const pageTitle = title ? `${title} · ${t.siteTitle}` : `${t.siteTitle} · ${t.siteSubtitle}`;
+const pageDescription = description ?? t.siteDescription;
+
+const currentPath = Astro.url.pathname;
+const zhHref = switchLocalePath(currentPath, 'zh');
+const enHref = switchLocalePath(currentPath, 'en');
+
+const siteOrigin = Astro.site ? Astro.site.toString().replace(/\/$/, '') : 'https://madonglin.syson.top';
+const canonicalPath = currentPath.endsWith('/') ? currentPath : `${currentPath}/`;
+const canonicalUrl = `${siteOrigin}${canonicalPath}`;
+const zhCanonical = `${siteOrigin}${zhHref}`;
+const enCanonical = `${siteOrigin}${enHref}`;
+
+const navItems = [
+  { key: 'home', label: t.nav.home, href: localePath(locale, '/') },
+  { key: 'archive', label: t.nav.archive, href: localePath(locale, '/archive/') },
+  { key: 'timeline', label: t.nav.timeline, href: localePath(locale, '/timeline/') },
+  { key: 'about', label: t.nav.about, href: localePath(locale, '/about/') },
+] as const;
+---
+
+<!doctype html>
+<html lang={locale === 'zh' ? 'zh-Hans' : 'en'}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <link rel="icon" type="image/svg+xml" href={assetPath('/favicon.svg')} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" hreflang="zh-Hans" href={zhCanonical} />
+    <link rel="alternate" hreflang="en" href={enCanonical} />
+    <link rel="alternate" hreflang="x-default" href={zhCanonical} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Noto+Serif+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href={localePath(locale, '/')}>
+          <span class="brand-seal" aria-hidden="true">马</span>
+          <span class="brand-text">
+            <span class="brand-title">{t.siteTitle}</span>
+            <span class="brand-subtitle">{t.siteSubtitle}</span>
+          </span>
+        </a>
+
+        <div class="header-right">
+          <nav class="site-nav" aria-label={locale === 'zh' ? '主导航' : 'Primary navigation'}>
+            {navItems.map((item) => (
+              <a
+                href={item.href}
+                class:list={['nav-link', { 'is-active': activeNav === item.key }]}
+                aria-current={activeNav === item.key ? 'page' : undefined}
+              >
+                {item.label}
+              </a>
+            ))}
+          </nav>
+
+          <div class="lang-switch" role="group" aria-label={t.langSwitch.label}>
+            <a
+              href={zhHref}
+              class:list={['lang-option', { 'is-active': locale === 'zh' }]}
+              hreflang="zh-Hans"
+            >
+              {t.langSwitch.zh}
+            </a>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <a
+              href={enHref}
+              class:list={['lang-option', { 'is-active': locale === 'en' }]}
+              hreflang="en"
+            >
+              {t.langSwitch.en}
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-title">{t.footer.title}</p>
+          <p class="footer-motto">
+            {t.footer.motto.text}
+            <OriginTag locale={locale} origin={t.footer.motto.origin} />
+          </p>
+          <p class="footer-note">
+            {t.footer.note.text}
+            <OriginTag locale={locale} origin={t.footer.note.origin} />
+          </p>
+        </div>
+        <div class="footer-right">
+          <span>{t.footer.domain}</span>
+          <a class="footer-top-link" href="#top">{t.footer.backToTop} ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="lightbox-dialog" class="lightbox-dialog" aria-label={t.lightbox.close}>
+      <div class="lightbox-header">
+        <span class="lightbox-hint">{t.lightbox.zoomHint}</span>
+        <button type="button" id="lightbox-close" class="lightbox-close">{t.lightbox.close}</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
+    </dialog>
+
+    <script is:inline>
+      (() => {
+        const dialog = document.getElementById('lightbox-dialog');
+        const img = document.getElementById('lightbox-img');
+        const caption = document.getElementById('lightbox-caption');
+        const closeBtn = document.getElementById('lightbox-close');
+        if (!dialog || !img || !caption || !closeBtn) return;
+
+        document.addEventListener('click', (event) => {
+          const trigger = event.target.closest('[data-zoom-src]');
+          if (!trigger) return;
+          const src = trigger.getAttribute('data-zoom-src');
+          const cap = trigger.getAttribute('data-zoom-caption') || '';
+          const alt = trigger.getAttribute('data-zoom-alt') || cap;
+          if (!src) return;
+          img.setAttribute('src', src);
+          img.setAttribute('alt', alt);
+          caption.textContent = cap;
+          if (typeof dialog.showModal === 'function') {
+            dialog.showModal();
+          } else {
+            dialog.setAttribute('open', '');
+          }
+        });
+
+        const closeDialog = () => {
+          if (typeof dialog.close === 'function') {
+            dialog.close();
+          } else {
+            dialog.removeAttribute('open');
+          }
+        };
+
+        closeBtn.addEventListener('click', closeDialog);
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog) {
+            closeDialog();
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

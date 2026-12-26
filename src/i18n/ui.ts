@@ -1,0 +1,588 @@
+export type Locale = 'zh' | 'en';
+
+export type CategoryId =
+  | 'biography'
+  | 'documents'
+  | 'photographs'
+  | 'hangzhou'
+  | 'memoirs';
+
+export interface CitedText {
+  text: string;
+  origin: string;
+  originUrl?: string;
+}
+
+export interface CategoryMeta {
+  id: CategoryId;
+  numeralZh: string;
+  numeralEn: string;
+  name: Record<Locale, string>;
+  shortName: Record<Locale, string>;
+  description: Record<Locale, CitedText>;
+  placeholderHint: Record<Locale, CitedText>;
+}
+
+export const PORTRAIT_SOURCE_URL = 'https://www.sohu.com/a/476615203_121123831';
+
+export const CATEGORIES: CategoryMeta[] = [
+  {
+    id: 'biography',
+    numeralZh: '壹',
+    numeralEn: 'I',
+    name: {
+      zh: '生平与年表',
+      en: 'Biography & Chronology',
+    },
+    shortName: {
+      zh: '生平',
+      en: 'Biography',
+    },
+    description: {
+      zh: {
+        text: '预留用于存放记述马东林生平经历与时间节点的核实材料。',
+        origin: '建站计划书（plan.md）与分卷占位结构',
+      },
+      en: {
+        text: 'Reserved for verified materials documenting Ma Donglin’s life and chronology.',
+        origin: 'Project brief (plan.md) & series structure',
+      },
+    },
+    placeholderHint: {
+      zh: {
+        text: '本卷目前仅含结构占位条目，正式生平文献将于后续录入并逐句标明来源。',
+        origin: '本站建设状态说明',
+      },
+      en: {
+        text: 'This series currently contains only a structural placeholder; verified biographical sources will be added later with per-sentence origins.',
+        origin: 'Site build status note',
+      },
+    },
+  },
+  {
+    id: 'documents',
+    numeralZh: '贰',
+    numeralEn: 'II',
+    name: {
+      zh: '一手文献',
+      en: 'Primary Documents',
+    },
+    shortName: {
+      zh: '文献',
+      en: 'Documents',
+    },
+    description: {
+      zh: {
+        text: '存放书信、手稿、民国报刊影印及原始档案的扫描件与释文（现已录入 MDL-DOC-001 与 MDL-DOC-002）。',
+        origin: '本站馆藏目录状态',
+      },
+      en: {
+        text: 'Scans and transcriptions of letters, manuscripts, Republican-era newspapers, and archival records (now holding MDL-DOC-001 and MDL-DOC-002).',
+        origin: 'Archive catalog status',
+      },
+    },
+    placeholderHint: {
+      zh: {
+        text: '后续可将扫描件放入 public/images/materials/，并在 Markdown 中逐句注明来源。',
+        origin: '本站维护说明（README.md）',
+      },
+      en: {
+        text: 'Place future scans in public/images/materials/ and cite every sentence’s origin inside the Markdown entry.',
+        origin: 'Authoring guide (README.md)',
+      },
+    },
+  },
+  {
+    id: 'photographs',
+    numeralZh: '叁',
+    numeralEn: 'III',
+    name: {
+      zh: '历史影像',
+      en: 'Archival Photographs',
+    },
+    shortName: {
+      zh: '影像',
+      en: 'Photographs',
+    },
+    description: {
+      zh: {
+        text: '预留用于存放人物肖像、旧址影像与文物照片，支持放大检视。',
+        origin: '本站分卷占位结构',
+      },
+      en: {
+        text: 'Reserved for portraits, historic site images, and artifact photographs with zoom inspection.',
+        origin: 'Archive series structure',
+      },
+    },
+    placeholderHint: {
+      zh: {
+        text: '首页当前仅暂用一张公开网络历史肖像及其数字化上色版，正式馆藏影像待后续替换。',
+        origin: '用户建站要求及首页肖像说明',
+      },
+      en: {
+        text: 'The homepage temporarily displays one publicly circulated historical portrait and its digital colorization pending replacement with archival prints.',
+        origin: 'User brief & portrait provenance note',
+      },
+    },
+  },
+  {
+    id: 'hangzhou',
+    numeralZh: '肆',
+    numeralEn: 'IV',
+    name: {
+      zh: '同时期杭州',
+      en: 'Hangzhou in His Era',
+    },
+    shortName: {
+      zh: '杭州',
+      en: 'Hangzhou',
+    },
+    description: {
+      zh: {
+        text: '预留用于存放记述马东林所处时代杭州历史的一手文献、地图与地方资料。',
+        origin: '建站计划书（plan.md）与分卷占位结构',
+      },
+      en: {
+        text: 'Reserved for primary documents, maps, and local sources describing Hangzhou during Ma Donglin’s era.',
+        origin: 'Project brief (plan.md) & series structure',
+      },
+    },
+    placeholderHint: {
+      zh: {
+        text: '本卷目前仅含占位模板，待后续补入经核实的杭州历史资料并标明出处。',
+        origin: '本站建设状态说明',
+      },
+      en: {
+        text: 'This series currently holds only a placeholder template awaiting verified Hangzhou historical records with full origins.',
+        origin: 'Site build status note',
+      },
+    },
+  },
+  {
+    id: 'memoirs',
+    numeralZh: '伍',
+    numeralEn: 'V',
+    name: {
+      zh: '回忆与口述',
+      en: 'Memoirs & Oral Histories',
+    },
+    shortName: {
+      zh: '回忆',
+      en: 'Memoirs',
+    },
+    description: {
+      zh: {
+        text: '预留用于存放战友追忆、亲属记录、口述访谈文字稿及相关纪念文章。',
+        origin: '本站分卷占位结构',
+      },
+      en: {
+        text: 'Reserved for recollections, family notes, oral history transcripts, and commemorative writings.',
+        origin: 'Archive series structure',
+      },
+    },
+    placeholderHint: {
+      zh: {
+        text: '后续录入口述或回忆材料时，请注明口述人、记录时间、地点及原始出处。',
+        origin: '本站编纂体例',
+      },
+      en: {
+        text: 'When adding memoirs or oral histories, record the narrator, date, location, and original source for every statement.',
+        origin: 'Archive editorial policy',
+      },
+    },
+  },
+];
+
+export const CATEGORY_MAP: Record<CategoryId, CategoryMeta> = Object.fromEntries(
+  CATEGORIES.map((c) => [c.id, c])
+) as Record<CategoryId, CategoryMeta>;
+
+export const UI_TEXT = {
+  zh: {
+    siteTitle: '马东林纪念史料馆',
+    siteSubtitle: 'Ma Donglin Historical Archive',
+    siteDescription: '用于存放马东林生平与同时期杭州一手历史资料的双语数字史料馆（当前为占位框架）。',
+    nav: {
+      home: '首页',
+      archive: '史料馆藏',
+      timeline: '生平年表',
+      about: '关于本馆',
+    },
+    langSwitch: {
+      zh: '中文',
+      en: 'EN',
+      label: '切换语言',
+    },
+    hero: {
+      eyebrow: '历史人物与地方文献数字典藏',
+      name: '马东林',
+      courtesy: 'Ma Donglin',
+      metaPrimary: {
+        text: '生卒年待考 · 籍贯与活动地点待补',
+        origin: '待补一手史料',
+      } as CitedText,
+      leadSentences: [
+        {
+          text: '马东林是中国近代农民运动的领导人物。',
+          origin: '建站计划书（plan.md）',
+        },
+        {
+          text: '本网站用于保存记述马东林生平及同时期杭州历史的一手历史资料。',
+          origin: '建站计划书（plan.md）',
+        },
+        {
+          text: '目前馆藏已开始陆续录入经提供的一手史料，其余分卷仍保留占位模板以备扩充。',
+          origin: '本站建设状态说明',
+        },
+      ] as CitedText[],
+      browseBtn: '浏览史料占位目录',
+      timelineBtn: '查看年表框架',
+      portraitCaptionColor: {
+        text: '马东林历史肖像（暂由公开网络黑白照片数字化上色，待替换为正式馆藏照片）。',
+        origin: '搜狐公开文章历史照片（2021-07-10）及数字化上色处理',
+        originUrl: PORTRAIT_SOURCE_URL,
+      } as CitedText,
+      portraitCaptionOriginal: {
+        text: '马东林历史肖像（暂用公开网络黑白照片，待替换为正式馆藏照片）。',
+        origin: '搜狐公开文章历史照片（2021-07-10）',
+        originUrl: PORTRAIT_SOURCE_URL,
+      } as CitedText,
+      portraitToggleColor: '彩色修复',
+      portraitToggleOriginal: '原始黑白',
+      portraitZoomHint: '点击放大',
+    },
+    directory: {
+      eyebrow: '馆藏目录',
+      title: '史料分类',
+      subtitle: {
+        text: '按文献类型划分为五个分卷，已录入首批一手史料，其余条目仍保持占位结构。',
+        origin: '本站建设状态说明',
+      } as CitedText,
+      itemCount: (n: number) => `${n} 件录存`,
+      enterCollection: '进入分卷',
+    },
+    featured: {
+      eyebrow: '馆藏总目',
+      title: '已录入史料与预留条目',
+      subtitle: {
+        text: '目前已录入两件民国报纸原件档案（MDL-DOC-001、MDL-DOC-002），其余分卷暂保留占位模板待后续补充。',
+        origin: '本站建设状态说明',
+      } as CitedText,
+      viewAll: '查看全部条目',
+      placeholderTag: '占位模板',
+    },
+    archive: {
+      eyebrow: '总目检索',
+      title: '史料馆藏',
+      subtitle: {
+        text: '汇总已录入的一手史料档案与尚待补充的各分卷占位模板。',
+        origin: '本站建设状态说明',
+      } as CitedText,
+      allCategories: '全部',
+      searchPlaceholder: '搜索标题、编号或摘要…',
+      resultsCount: (shown: number, total: number) => `显示 ${shown} / ${total} 条记录`,
+      emptyTitle: '暂无符合条件的记录',
+      emptyDesc: {
+        text: '请尝试更换检索词，或在 src/content/materials/zh/ 目录中新增正式条目。',
+        origin: '本站维护说明（README.md）',
+      } as CitedText,
+      backToArchive: '返回史料总目',
+      backToCollection: (name: string) => `返回「${name}」`,
+      relatedItems: '同卷其他条目',
+      switchLanguageNote: '查看英文版条目',
+    },
+    collection: {
+      emptyTitle: '本卷暂未收录条目',
+      emptyDesc: {
+        text: '史料结构已就绪，可通过新增 Markdown 文件随时扩充本卷内容。',
+        origin: '本站维护说明（README.md）',
+      } as CitedText,
+      allCollections: '其他分卷',
+    },
+    metadata: {
+      heading: '档案著录',
+      archiveId: '档号',
+      date: '年代 / 日期',
+      location: '地点',
+      category: '所属分卷',
+      materialType: '载体类型',
+      source: '来源 / 馆藏说明',
+      originPolicyNote: {
+        text: '本馆所有正式条目均须逐句标注信息来源，未核实内容一律不予写入。',
+        origin: '本站编纂体例',
+      } as CitedText,
+      placeholderBannerTitle: '占位模板（暂无正式史料）',
+      placeholderBannerSentences: [
+        {
+          text: '此页面仅为预留的史料结构占位模板，目前不包含任何未提供的历史正文。',
+          origin: '本站建设状态说明',
+        },
+        {
+          text: '后续录入正式一手史料时，请替换对应 Markdown 文件、补充来源并将 isPlaceholder 设为 false。',
+          origin: '本站维护说明（README.md）',
+        },
+      ] as CitedText[],
+      zoomAction: '点击图像放大检视细节',
+      printAction: '打印本页档案',
+    },
+    timeline: {
+      eyebrow: '年表框架',
+      title: '生平年表',
+      subtitle: {
+        text: '当前尚未录入具体年代与事件，此页面仅保留时间轴结构以备后续据一手史料增补。',
+        origin: '本站建设状态说明',
+      } as CitedText,
+      note: {
+        text: '所有历史日期、地点与事迹将在提供一手文献并逐句注明出处后方予填入。',
+        origin: '本站编纂体例',
+      } as CitedText,
+      viewMaterial: '查看对应占位条目',
+    },
+    about: {
+      eyebrow: '缘起与凡例',
+      title: '关于本馆',
+      subtitle: {
+        text: '本站采用静态档案架构建设，严格执行逐句标注信息来源的编纂原则。',
+        origin: '本站编纂体例',
+      } as CitedText,
+    },
+    footer: {
+      title: '马东林纪念史料馆',
+      motto: {
+        text: '史料贵真，句句有据。',
+        origin: '本站编纂体例',
+      } as CitedText,
+      note: {
+        text: '已录入两件一手报纸档案，其余历史材料将于后续陆续补充。',
+        origin: '本站建设状态说明',
+      } as CitedText,
+      domain: 'madonglin.syson.top',
+      backToTop: '返回顶部',
+    },
+    lightbox: {
+      close: '关闭',
+      zoomHint: '按 Esc 键或点击空白处关闭',
+    },
+  },
+  en: {
+    siteTitle: 'Ma Donglin Historical Archive',
+    siteSubtitle: '马东林纪念史料馆',
+    siteDescription: 'A bilingual digital archive placeholder for first-hand historical materials on Ma Donglin and Hangzhou in his era.',
+    nav: {
+      home: 'Home',
+      archive: 'Archive',
+      timeline: 'Timeline',
+      about: 'About',
+    },
+    langSwitch: {
+      zh: '中文',
+      en: 'EN',
+      label: 'Switch language',
+    },
+    hero: {
+      eyebrow: 'Digital Memorial & Primary Source Archive',
+      name: 'Ma Donglin',
+      courtesy: '马东林',
+      metaPrimary: {
+        text: 'Dates & places TBD',
+        origin: 'Pending primary source',
+      } as CitedText,
+      leadSentences: [
+        {
+          text: 'Ma Donglin was a leader of the modern Chinese peasant movement.',
+          origin: 'Project brief (plan.md)',
+        },
+        {
+          text: 'This website preserves first-hand historical materials describing Ma Donglin’s life and the history of Hangzhou during his era.',
+          origin: 'Project brief (plan.md)',
+        },
+        {
+          text: 'The archive has begun cataloging submitted primary materials while keeping remaining series ready as placeholders.',
+          origin: 'Site build status note',
+        },
+      ] as CitedText[],
+      browseBtn: 'Browse Placeholder Catalog',
+      timelineBtn: 'Timeline Framework',
+      portraitCaptionColor: {
+        text: 'Historical portrait of Ma Donglin (temporarily colorized from a publicly circulated monochrome photo pending replacement with archival prints).',
+        origin: 'Publicly circulated Sohu article photo (2021-07-10) & digital colorization',
+        originUrl: PORTRAIT_SOURCE_URL,
+      } as CitedText,
+      portraitCaptionOriginal: {
+        text: 'Historical portrait of Ma Donglin (temporarily sourced from a publicly circulated monochrome photo pending replacement with archival prints).',
+        origin: 'Publicly circulated Sohu article photo (2021-07-10)',
+        originUrl: PORTRAIT_SOURCE_URL,
+      } as CitedText,
+      portraitToggleColor: 'Colorized',
+      portraitToggleOriginal: 'Original B&W',
+      portraitZoomHint: 'Click to zoom',
+    },
+    directory: {
+      eyebrow: 'Collections',
+      title: 'Historical Materials',
+      subtitle: {
+        text: 'Organized into five archival series, combining newly cataloged primary records with placeholder slots ready for expansion.',
+        origin: 'Site build status note',
+      } as CitedText,
+      itemCount: (n: number) => `${n} ${n === 1 ? 'record' : 'records'}`,
+      enterCollection: 'Open series',
+    },
+    featured: {
+      eyebrow: 'Catalog Index',
+      title: 'Cataloged Records & Placeholders',
+      subtitle: {
+        text: 'Includes two cataloged Republican-era newspaper records (MDL-DOC-001, MDL-DOC-002) alongside placeholder templates for series awaiting materials.',
+        origin: 'Site build status note',
+      } as CitedText,
+      viewAll: 'View full catalog',
+      placeholderTag: 'Placeholder',
+    },
+    archive: {
+      eyebrow: 'Catalog Index',
+      title: 'Archive Collection',
+      subtitle: {
+        text: 'Brings together cataloged primary historical records and structural placeholders awaiting future additions.',
+        origin: 'Site build status note',
+      } as CitedText,
+      allCategories: 'All',
+      searchPlaceholder: 'Search by title, archive ID, or summary…',
+      resultsCount: (shown: number, total: number) => `Showing ${shown} of ${total} records`,
+      emptyTitle: 'No matching records found',
+      emptyDesc: {
+        text: 'Try another search term, or add new entries in src/content/materials/en/.',
+        origin: 'Authoring guide (README.md)',
+      } as CitedText,
+      backToArchive: 'Back to Archive',
+      backToCollection: (name: string) => `Back to ${name}`,
+      relatedItems: 'Related in this series',
+      switchLanguageNote: 'Read Chinese edition',
+    },
+    collection: {
+      emptyTitle: 'No records in this series yet',
+      emptyDesc: {
+        text: 'The series structure is ready. Add Markdown files to populate this collection over time.',
+        origin: 'Authoring guide (README.md)',
+      } as CitedText,
+      allCollections: 'Other series',
+    },
+    metadata: {
+      heading: 'Archival Description',
+      archiveId: 'Archive ID',
+      date: 'Date / Period',
+      location: 'Location',
+      category: 'Series',
+      materialType: 'Format',
+      source: 'Provenance / Source',
+      originPolicyNote: {
+        text: 'Every sentence in this archive must cite the origin of its information; unverified claims are excluded.',
+        origin: 'Archive editorial policy',
+      } as CitedText,
+      placeholderBannerTitle: 'Placeholder Template (No Material Provided Yet)',
+      placeholderBannerSentences: [
+        {
+          text: 'This page is a structural placeholder template and intentionally contains no unprovided historical text.',
+          origin: 'Site build status note',
+        },
+        {
+          text: 'When adding verified primary sources, replace this Markdown file, record citations, and set isPlaceholder to false.',
+          origin: 'Authoring guide (README.md)',
+        },
+      ] as CitedText[],
+      zoomAction: 'Click image to inspect in full detail',
+      printAction: 'Print archival sheet',
+    },
+    timeline: {
+      eyebrow: 'Chronology Framework',
+      title: 'Chronology',
+      subtitle: {
+        text: 'No specific dates or historical events have been entered yet; this page preserves the timeline structure for future primary-source additions.',
+        origin: 'Site build status note',
+      } as CitedText,
+      note: {
+        text: 'Exact dates, places, and descriptions will be added only after primary sources are supplied and cited sentence by sentence.',
+        origin: 'Archive editorial policy',
+      } as CitedText,
+      viewMaterial: 'Open placeholder record',
+    },
+    about: {
+      eyebrow: 'Purpose & Editorial Notes',
+      title: 'About the Archive',
+      subtitle: {
+        text: 'Built as a durable static archive enforcing explicit origin attribution for every sentence.',
+        origin: 'Archive editorial policy',
+      } as CitedText,
+    },
+    footer: {
+      title: 'Ma Donglin Historical Archive',
+      motto: {
+        text: 'Every sentence grounded in a verifiable source.',
+        origin: 'Archive editorial policy',
+      } as CitedText,
+      note: {
+        text: 'Two primary newspaper records cataloged; additional historical materials will be added over time.',
+        origin: 'Site build status note',
+      } as CitedText,
+      domain: 'madonglin.syson.top',
+      backToTop: 'Back to top',
+    },
+    lightbox: {
+      close: 'Close',
+      zoomHint: 'Press Esc or click outside to close',
+    },
+  },
+} as const;
+
+function getBasePrefix(): string {
+  const raw = import.meta.env.BASE_URL || '/';
+  return raw === '/' ? '' : raw.replace(/\/$/, '');
+}
+
+/**
+ * Prefix a root-relative asset or page URL with Astro's configured `base` path.
+ */
+export function withBase(path: string): string {
+  if (!path.startsWith('/') || path.startsWith('//')) {
+    return path;
+  }
+  const prefix = getBasePrefix();
+  if (!prefix) {
+    return path;
+  }
+  if (path === prefix || path.startsWith(`${prefix}/`)) {
+    return path;
+  }
+  return `${prefix}${path}`;
+}
+
+export const assetPath = withBase;
+
+export function localePath(locale: Locale, path = '/'): string {
+  const clean = path.startsWith('/') ? path : `/${path}`;
+  if (locale === 'zh') {
+    return withBase(clean);
+  }
+  if (clean === '/') {
+    return withBase('/en/');
+  }
+  return withBase(`/en${clean}`);
+}
+
+export function switchLocalePath(currentPathname: string, targetLocale: Locale): string {
+  const prefix = getBasePrefix();
+  let normalized = currentPathname.startsWith('/') ? currentPathname : `/${currentPathname}`;
+  if (prefix && (normalized === prefix || normalized.startsWith(`${prefix}/`))) {
+    normalized = normalized.slice(prefix.length) || '/';
+  }
+
+  const withoutEn =
+    normalized === '/en' || normalized === '/en/'
+      ? '/'
+      : normalized.startsWith('/en/')
+        ? normalized.slice(3)
+        : normalized;
+
+  if (targetLocale === 'zh') {
+    return withBase(withoutEn);
+  }
+  return withBase(withoutEn === '/' ? '/en/' : `/en${withoutEn}`);
+}
