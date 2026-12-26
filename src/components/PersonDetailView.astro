@@ -1,0 +1,166 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import OriginTag from './OriginTag.astro';
+import type { PersonRecord } from '../data/people';
+import { UI_TEXT, localePath, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+  person: PersonRecord;
+}
+
+const { locale, person } = Astro.props;
+const t = UI_TEXT[locale];
+const tp = t.people;
+
+const name = locale === 'zh' ? person.nameZh : person.nameEn;
+const aliases = locale === 'zh' ? person.aliasesZh : person.aliasesEn;
+const lifespan = locale === 'zh' ? person.lifespanZh : person.lifespanEn;
+const role = locale === 'zh' ? person.roleInArchiveZh : person.roleInArchiveEn;
+const summary = locale === 'zh' ? person.summaryZh : person.summaryEn;
+const statusBanner = tp.statusBannerDesc[person.wikiStatus];
+
+const alternateLocale: Locale = locale === 'zh' ? 'en' : 'zh';
+const alternateHref = localePath(alternateLocale, `/people/${person.slug}/`);
+---
+
+<BaseLayout
+  locale={locale}
+  title={name}
+  description={summary[0]?.text ?? role}
+  activeNav="people"
+>
+  <article>
+    <header class="detail-header">
+      <div class="container reading-container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={localePath(locale, '/')}>{t.nav.home}</a>
+          <span>/</span>
+          <a href={localePath(locale, '/people/')}>{tp.title}</a>
+          <span>/</span>
+          <span>{name}</span>
+        </nav>
+
+        <div class="detail-top-meta">
+          <span class:list={['status-badge', `status-${person.wikiStatus}`]}>
+            <span class="wiki-dot" aria-hidden="true"></span>
+            {tp.statusLabels[person.wikiStatus]}
+          </span>
+          <span class="badge badge-category">{tp.groupLabels[person.group]}</span>
+        </div>
+
+        <h1 class="detail-title">{name}</h1>
+        <p class="detail-subtitle">{role}</p>
+
+        <div class:list={['status-banner', `status-${person.wikiStatus}`]}>
+          <strong>{tp.statusLabels[person.wikiStatus]}</strong>
+          <span class="cited-sentence">
+            {statusBanner.text}
+            <OriginTag locale={locale} origin={statusBanner.origin} href={statusBanner.originUrl} />
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <div class="container reading-container" style="padding-bottom: 84px;">
+      <section class="metadata-placard" aria-label={tp.profileHeading}>
+        <div class="metadata-placard-header">
+          <h2 class="metadata-placard-title">{tp.profileHeading}</h2>
+        </div>
+
+        <dl class="metadata-grid">
+          <div class="metadata-item">
+            <dt>{tp.labelNameZh}</dt>
+            <dd>{person.nameZh}</dd>
+          </div>
+          <div class="metadata-item">
+            <dt>{tp.labelNameEn}</dt>
+            <dd>{person.nameEn}</dd>
+          </div>
+          {aliases && (
+            <div class="metadata-item">
+              <dt>{tp.labelAliases}</dt>
+              <dd>{aliases}</dd>
+            </div>
+          )}
+          {lifespan && (
+            <div class="metadata-item">
+              <dt>{tp.labelLifespan}</dt>
+              <dd>{lifespan}</dd>
+            </div>
+          )}
+          <div class="metadata-item">
+            <dt>{tp.labelGroup}</dt>
+            <dd>{tp.groupLabels[person.group]}</dd>
+          </div>
+          <div class="metadata-item">
+            <dt>{tp.labelStatus}</dt>
+            <dd>
+              <span class:list={['status-badge', `status-${person.wikiStatus}`]}>
+                <span class="wiki-dot" aria-hidden="true"></span>
+                {tp.statusLabels[person.wikiStatus]}
+              </span>
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <div class="prose">
+        <h2>{tp.summaryHeading}</h2>
+        {summary.map((s) => (
+          <p>
+            {s.text}
+            <OriginTag locale={locale} origin={s.origin} href={s.originUrl} />
+          </p>
+        ))}
+
+        <h2>{tp.externalLinksHeading}</h2>
+        {person.externalLinks.length > 0 ? (
+          <ul class="person-ext-list">
+            {person.externalLinks.map((link) => (
+              <li>
+                <a
+                  class:list={['external-link-pill', `kind-${link.kind}`]}
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {locale === 'zh' ? link.labelZh : link.labelEn} ↗
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p>
+            {tp.noExternalLinks.text}
+            <OriginTag locale={locale} origin={tp.noExternalLinks.origin} />
+          </p>
+        )}
+
+        <h2>{tp.archiveMentionsHeading}</h2>
+        <div class="catalog-list">
+          {person.archiveMentions.map((m) => (
+            <a class="catalog-row person-mention-row" href={localePath(locale, `/archive/${m.slugKey}/`)}>
+              <span class="catalog-id">{m.archiveId}</span>
+              <div class="catalog-body">
+                <p class="catalog-summary" style="color: var(--ink-primary);">
+                  {locale === 'zh' ? m.noteZh : m.noteEn}
+                </p>
+              </div>
+              <span class="text-link">{tp.openArchiveRecord} →</span>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <nav class="detail-footer-nav">
+        <a class="text-link" href={localePath(locale, '/people/')}>
+          ← {tp.backToPeople}
+        </a>
+        <a class="text-link" href={alternateHref}>
+          {tp.switchLanguageNote} →
+        </a>
+      </nav>
+    </div>
+  </article>
+</BaseLayout>

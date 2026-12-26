@@ -196,6 +196,29 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
   {
     yearLabelZh: '1928',
     yearLabelEn: '1928',
+    dateZh: '1月28日见报',
+    dateEn: 'Reported January 28, 1928',
+    titleZh: '《民国日报》报道马东林家被搜捕',
+    titleEn: 'Minguo Ribao Reports the Raid on Ma Donglin’s Home',
+    locationZh: '杭州西湖岳坟',
+    locationEn: 'Yuefen, West Lake, Hangzhou',
+    sentencesZh: [
+      {
+        text: '杭州市公安局长章烈据报马东林家设立共产党秘密机关，派队缉拿到局，并解送特种刑庭讯办。',
+        origin: '《民国日报》民国十七年一月二十八日第二张第三版〈杭州短简〉（MDL-DOC-004）',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'Police chief Zhang Lie, told that Ma Donglin’s home housed a secret Communist Party office, sent a squad to make arrests and passed the case to the Special Criminal Court.',
+        origin: 'Minguo Ribao, January 28, 1928, Sheet 2, p. 3, “Hangzhou Briefs” (MDL-DOC-004)',
+      },
+    ],
+    relatedSlugKey: '1928-01-28-minguo-ribao-arrest-report',
+  },
+  {
+    yearLabelZh: '1928',
+    yearLabelEn: '1928',
     dateZh: '2月8日',
     dateEn: 'February 8, 1928',
     titleZh: '马东林就义',

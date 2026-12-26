@@ -1,0 +1,301 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import OriginTag from './OriginTag.astro';
+import { PEOPLE, PERSON_GROUPS, getPeopleStats } from '../data/people';
+import { UI_TEXT, localePath, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_TEXT[locale];
+const tp = t.people;
+const stats = getPeopleStats();
+---
+
+<BaseLayout
+  locale={locale}
+  title={tp.title}
+  description={tp.subtitle.text}
+  activeNav="people"
+>
+  <header class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={localePath(locale, '/')}>{t.nav.home}</a>
+        <span>/</span>
+        <span>{tp.title}</span>
+      </nav>
+      <p class="eyebrow">{tp.eyebrow}</p>
+      <h1 class="page-title">{tp.title}</h1>
+      <p class="page-subtitle">
+        {tp.subtitle.text}
+        <OriginTag locale={locale} origin={tp.subtitle.origin} />
+      </p>
+    </div>
+  </header>
+
+  <section class="page-section">
+    <div class="container">
+      <!-- Color-Coded Wiki Coverage Legend (interactive quick filter) -->
+      <div class="wiki-legend-panel" aria-label={tp.legendTitle}>
+        <p class="wiki-legend-title">{tp.legendTitle}</p>
+        <div class="wiki-legend-row">
+          <button type="button" class="wiki-legend-chip status-wiki" data-status-filter="wiki">
+            <span class="wiki-dot" aria-hidden="true"></span>
+            <span>{tp.statusLabels.wiki}</span>
+            <strong>{stats.wiki}</strong>
+          </button>
+          <button type="button" class="wiki-legend-chip status-reference" data-status-filter="reference">
+            <span class="wiki-dot" aria-hidden="true"></span>
+            <span>{tp.statusLabels.reference}</span>
+            <strong>{stats.reference}</strong>
+          </button>
+          <button type="button" class="wiki-legend-chip status-archive-only" data-status-filter="archive-only">
+            <span class="wiki-dot" aria-hidden="true"></span>
+            <span>{tp.statusLabels['archive-only']}</span>
+            <strong>{stats.archiveOnly}</strong>
+          </button>
+        </div>
+      </div>
+
+      <!-- Filters & Search -->
+      <div class="people-filter-stack">
+        <div class="filter-bar" style="margin-bottom: 12px;">
+          <div class="filter-tabs" role="tablist" aria-label={locale === 'zh' ? '按词条状态筛选' : 'Filter by wiki status'}>
+            <button type="button" class="filter-tab is-active" data-status-filter="all">
+              {tp.allStatuses} ({stats.total})
+            </button>
+            <button type="button" class="filter-tab status-tab-wiki" data-status-filter="wiki">
+              <span class="wiki-dot" aria-hidden="true"></span>
+              {tp.statusShortLabels.wiki} ({stats.wiki})
+            </button>
+            <button type="button" class="filter-tab status-tab-reference" data-status-filter="reference">
+              <span class="wiki-dot" aria-hidden="true"></span>
+              {tp.statusShortLabels.reference} ({stats.reference})
+            </button>
+            <button type="button" class="filter-tab status-tab-archive-only" data-status-filter="archive-only">
+              <span class="wiki-dot" aria-hidden="true"></span>
+              {tp.statusShortLabels['archive-only']} ({stats.archiveOnly})
+            </button>
+          </div>
+
+          <div class="search-box">
+            <label for="people-search" class="sr-only">{tp.searchPlaceholder}</label>
+            <input
+              id="people-search"
+              type="search"
+              class="search-input"
+              placeholder={tp.searchPlaceholder}
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div class="filter-tabs filter-tabs-groups" role="tablist" aria-label={locale === 'zh' ? '按史料分组筛选' : 'Filter by group'}>
+          <button type="button" class="filter-tab is-active" data-group-filter="all">
+            {tp.allGroups}
+          </button>
+          {PERSON_GROUPS.map((g) => (
+            <button type="button" class="filter-tab" data-group-filter={g}>
+              {tp.groupLabels[g]}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <p
+        id="people-results-meta"
+        class="results-meta"
+        data-total={PEOPLE.length}
+        data-locale={locale}
+        style="margin-top: 18px;"
+      >
+        {tp.resultsCount(PEOPLE.length, PEOPLE.length)}
+      </p>
+
+      <!-- Color-Coded People Cards Grid -->
+      <div id="people-grid" class="people-grid">
+        {PEOPLE.map((person) => {
+          const name = locale === 'zh' ? person.nameZh : person.nameEn;
+          const secondaryName = locale === 'zh' ? person.nameEn : person.nameZh;
+          const aliases = locale === 'zh' ? person.aliasesZh : person.aliasesEn;
+          const lifespan = locale === 'zh' ? person.lifespanZh : person.lifespanEn;
+          const role = locale === 'zh' ? person.roleInArchiveZh : person.roleInArchiveEn;
+          const summary = locale === 'zh' ? person.summaryZh : person.summaryEn;
+          const statusLabel = tp.statusShortLabels[person.wikiStatus];
+          const profileHref = localePath(locale, `/people/${person.slug}/`);
+
+          const searchBlob = [
+            person.nameZh,
+            person.nameEn,
+            person.aliasesZh ?? '',
+            person.aliasesEn ?? '',
+            person.lifespanZh ?? '',
+            person.lifespanEn ?? '',
+            person.roleInArchiveZh,
+            person.roleInArchiveEn,
+            tp.groupLabels[person.group],
+            ...person.archiveMentions.map((m) => m.archiveId),
+            ...summary.map((s) => `${s.text} ${s.origin}`),
+          ]
+            .join(' ')
+            .toLowerCase();
+
+          return (
+            <article
+              class:list={['person-card', `status-${person.wikiStatus}`]}
+              data-status={person.wikiStatus}
+              data-group={person.group}
+              data-search={searchBlob}
+            >
+              <div class="person-card-header">
+                <div class="person-card-title-wrap">
+                  <h2 class="person-card-name">
+                    <a href={profileHref}>{name}</a>
+                  </h2>
+                  <span class="person-card-secondary">{secondaryName}</span>
+                </div>
+                <span class:list={['status-badge', `status-${person.wikiStatus}`]}>
+                  <span class="wiki-dot" aria-hidden="true"></span>
+                  {statusLabel}
+                </span>
+              </div>
+
+              <div class="person-card-body">
+                <div class="person-card-meta">
+                  <span class="person-group-tag">{tp.groupLabels[person.group]}</span>
+                  {lifespan && <span class="person-lifespan">{lifespan}</span>}
+                </div>
+
+                <p class="person-role">{role}</p>
+                {aliases && <p class="person-aliases">{aliases}</p>}
+
+                <div class="person-summary">
+                  {summary.slice(0, 2).map((s) => (
+                    <span class="cited-sentence">
+                      {s.text}
+                      <OriginTag locale={locale} origin={s.origin} href={s.originUrl} />
+                    </span>
+                  ))}
+                </div>
+
+                <div class="person-card-links">
+                  <div class="person-archive-chips">
+                    {person.archiveMentions.map((m) => (
+                      <a
+                        class="archive-ref-chip"
+                        href={localePath(locale, `/archive/${m.slugKey}/`)}
+                      >
+                        {m.archiveId}
+                      </a>
+                    ))}
+                  </div>
+
+                  {person.externalLinks.length > 0 && (
+                    <div class="person-external-pills">
+                      {person.externalLinks.slice(0, 2).map((link) => (
+                        <a
+                          class:list={['external-link-pill', `kind-${link.kind}`]}
+                          href={link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {locale === 'zh' ? link.labelZh : link.labelEn} ↗
+                        </a>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                <a class="person-card-cta" href={profileHref}>
+                  {tp.openProfile} →
+                </a>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+
+      <div id="people-empty" class="empty-state" hidden>
+        <h3>{tp.emptyTitle}</h3>
+        <p>
+          {tp.emptyDesc.text}
+          <OriginTag locale={locale} origin={tp.emptyDesc.origin} />
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (() => {
+      const statusButtons = Array.from(document.querySelectorAll('[data-status-filter]'));
+      const groupButtons = Array.from(document.querySelectorAll('[data-group-filter]'));
+      const searchInput = document.getElementById('people-search');
+      const cards = Array.from(document.querySelectorAll('#people-grid .person-card'));
+      const meta = document.getElementById('people-results-meta');
+      const empty = document.getElementById('people-empty');
+      if (!searchInput || !meta || !empty || !cards.length) return;
+
+      const locale = meta.getAttribute('data-locale') || 'zh';
+      const total = cards.length;
+      let activeStatus = 'all';
+      let activeGroup = 'all';
+
+      const syncActive = () => {
+        statusButtons.forEach((btn) => {
+          const val = btn.getAttribute('data-status-filter');
+          btn.classList.toggle('is-active', val === activeStatus);
+          btn.setAttribute('aria-pressed', val === activeStatus ? 'true' : 'false');
+        });
+        groupButtons.forEach((btn) => {
+          const val = btn.getAttribute('data-group-filter');
+          btn.classList.toggle('is-active', val === activeGroup);
+          btn.setAttribute('aria-pressed', val === activeGroup ? 'true' : 'false');
+        });
+      };
+
+      const update = () => {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        let shown = 0;
+
+        cards.forEach((card) => {
+          const status = card.getAttribute('data-status') || '';
+          const group = card.getAttribute('data-group') || '';
+          const haystack = card.getAttribute('data-search') || '';
+          const visible =
+            (activeStatus === 'all' || status === activeStatus) &&
+            (activeGroup === 'all' || group === activeGroup) &&
+            (!query || haystack.includes(query));
+          card.hidden = !visible;
+          if (visible) shown += 1;
+        });
+
+        meta.textContent =
+          locale === 'zh'
+            ? `显示 ${shown} / ${total} 位人物`
+            : `Showing ${shown} of ${total} figures`;
+        empty.hidden = shown > 0;
+        syncActive();
+      };
+
+      statusButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const next = btn.getAttribute('data-status-filter') || 'all';
+          activeStatus = btn.classList.contains('wiki-legend-chip') && activeStatus === next ? 'all' : next;
+          update();
+        });
+      });
+
+      groupButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeGroup = btn.getAttribute('data-group-filter') || 'all';
+          update();
+        });
+      });
+
+      searchInput.addEventListener('input', update);
+    })();
+  </script>
+</BaseLayout>

@@ -35,6 +35,7 @@ Please help me build the page with a simple but classy design. the first page I 
   - Client-side category filter tabs and search input on `/archive/` and `/en/archive/`.
   - Museum-sheet print stylesheet (`@media print`) on archival detail pages, keeping `.origin-tag` citations legible in print.
   - Cellphone/mobile browsing optimization: compact 2-row sticky header (brand + language toggle on row 1, scrollable nav on row 2), 44px touch targets, 16px iOS-safe search inputs, always-visible zoom hint on touch devices, full-screen touch lightbox with 1-tap `Zoom in / Fit screen` toggle and pinch-zoom, wrapped inline citation tags, `viewport-fit=cover` safe-area insets, and zero horizontal overflow (`overflow-x: clip`).
+  - **People Index Color Coding**: Dedicated palette communicating wiki/reference availability — Archival Jade Green (`--wiki-green` / `#1f5c4e`, independent Wikipedia biography), Warm Archival Ochre (`--wiki-ochre` / `#8c5618`, credible external historical reference without Wikipedia biography), and Muted Archival Stone (`--wiki-stone` / `#6e665c`, archive mention only).
 - **Favicon**: Traditional cinnabar seal SVG (`public/favicon.svg`) bearing `马`.
 
 ---
@@ -52,16 +53,18 @@ Please help me build the page with a simple but classy design. the first page I 
 
 ---
 
-## 4. Bilingual Architecture & Route Map (20 Static Pages)
-Both locales share reusable view components in `src/components/` (`HomeView`, `ArchiveIndexView`, `CollectionView`, `MaterialDetailView`, `TimelineView`, `AboutView`) wrapped by `src/layouts/BaseLayout.astro`. Placeholder records (`isPlaceholder: true`) and empty series are excluded automatically at build time:
+## 4. Bilingual Architecture & Route Map (106 Static Pages)
+Both locales share reusable view components in `src/components/` (`HomeView`, `ArchiveIndexView`, `CollectionView`, `MaterialDetailView`, `PeopleIndexView`, `PersonDetailView`, `TimelineView`, `AboutView`) wrapped by `src/layouts/BaseLayout.astro`. Placeholder records (`isPlaceholder: true`) and empty series are excluded automatically at build time:
 
 | Page | Chinese Route (Default) | English Route |
 | --- | --- | --- |
-| Home (portrait + directory) | `/` | `/en/` |
+| Home (portrait + directory + people summary) | `/` | `/en/` |
 | Full Archive Index (filter + search) | `/archive/` | `/en/archive/` |
 | Series: Biography & Chronology | `/collections/biography/` | `/en/collections/biography/` |
 | Series: Primary Documents (auto-shows populated series only) | `/collections/documents/` | `/en/collections/documents/` |
 | Archive Entry Pages (4 verified primary records, paired) | `/archive/<slugKey>/` | `/en/archive/<slugKey>/` |
+| People Index (color-coded directory of 42 figures) | `/people/` | `/en/people/` |
+| Person Profile Pages (42 figures, paired) | `/people/<slug>/` | `/en/people/<slug>/` |
 | Primary-Source Chronology | `/timeline/` | `/en/timeline/` |
 | About & Editorial Policy | `/about/` | `/en/about/` |
 
@@ -83,6 +86,8 @@ Current repository entries (4 paired verified records published; 4 paired `isPla
 - `placeholder-biography.md`, `placeholder-photographs.md`, `placeholder-hangzhou.md`, `placeholder-memoirs.md` (`isPlaceholder: true`, **disabled / excluded from site build**; `biography` now holds `MDL-BIO-001`)
 
 Timeline (`src/data/timeline.ts`) now holds 9 verified primary-source milestones (1926–1929) grounded in `MDL-BIO-001`, `MDL-DOC-003`, `MDL-DOC-001`, and `MDL-DOC-002`, each with per-sentence origin citations and direct links to its archive record.
+
+People Index (`src/data/people.ts`) catalogs all **42 historical figures** named across the four published primary materials (`MDL-BIO-001`, `MDL-DOC-001`–`003`), grouped into 5 categories (`subject-martyrs`, `hangzhou-delegation`, `officials-opponents`, `kmt-committee`, `qingdang-list`) and color-coded by verified wiki/reference coverage: **15** with independent Wikipedia biographies (Jade Green), **10** with credible external references but no standalone Wikipedia entry (Warm Ochre), and **17** archive-mention-only figures (Muted Stone).
 
 ---
 
@@ -123,7 +128,9 @@ public/
 src/
   content.config.ts                   # Astro 5 collection schema
   content/materials/{zh,en}/*.md      # Paired bilingual entries (MDL-BIO-001, MDL-DOC-001..003 + disabled placeholders)
-  data/timeline.ts                    # Timeline placeholder framework
+  data/
+    people.ts                         # Verified 42-person directory with wiki-status color coding
+    timeline.ts                       # Verified primary-source chronology (9 milestones)
   i18n/ui.ts                          # CitedText type, categories, UI dictionary, base-aware routing helpers
   utils/rehype-base-path.mjs          # Rehype plugin prefixing Markdown links/scans with Astro base path
   styles/global.css                   # Archival monograph stylesheet & .origin-tag styling
@@ -144,7 +151,7 @@ src/
 
 ## 9. Verification Checklist
 - `npm run check` — 0 errors, 0 warnings, 0 hints.
-- `npm run build` — 20 static HTML pages + `sitemap-index.xml` (only verified `isPlaceholder: false` entries and non-empty series).
+- `npm run build` — 106 static HTML pages + `sitemap-index.xml` (only verified `isPlaceholder: false` entries, non-empty series, and 42 paired People profiles).
 - Automated link & SEO audit — 0 broken internal links/assets, valid paired `zh-Hans`/`en` `hreflang` targets.
 - Disabled-placeholder audit — 0 `placeholder` routes/files in `dist/` and 0 visible `占位` / `placeholder` text across all rendered pages.
 - Sentence-origin audit — every prose sentence across all rendered pages displays an inline `.origin-tag`.
@@ -171,3 +178,4 @@ src/
 | 2026-12-25 | Disabled all placeholders (`isPlaceholder: true`) and empty series across the live build (16 static HTML pages), replaced `timeline.ts` placeholder slots with 3 primary-source milestones strictly cited from `MDL-DOC-001`–`003`, cleaned placeholder copy across `ui.ts` and `AboutView.astro`, and synced `plan.md` and `README.md`. | `src/pages/archive/[slug].astro`, `src/pages/en/archive/[slug].astro`, `src/pages/collections/[category].astro`, `src/pages/en/collections/[category].astro`, `src/components/{HomeView,ArchiveIndexView,CollectionView,MaterialDetailView,AboutView}.astro`, `src/data/timeline.ts`, `src/i18n/ui.ts`, `README.md`, `plan.md` (Sections 1, 4, 5, 9, 10) |
 | 2026-12-25 | Optimized website for cellphone/mobile browsing: added `viewport-fit=cover` and `theme-color`, upgraded lightbox to full-screen on mobile with 1-tap zoom toggle (`Zoom in / Fit screen`) and pinch-zoom, implemented compact 2-row sticky mobile header, 44px touch targets, 16px iOS-safe search inputs, touch-visible portrait zoom badge, wrapped `.origin-tag` citations and PDF buttons, safe-area footer insets, and zero horizontal overflow. | `src/layouts/BaseLayout.astro`, `src/i18n/ui.ts`, `src/styles/global.css`, `plan.md` (Sections 2, 10) |
 | 2026-12-25 | Added **`MDL-BIO-001`** (biography): 兰芳〈悼马东林同志〉, dated 1928-02-25, pp. 29–30 (publication title/issue still to be identified), with EXIF-free scan crops, bilingual summary, editorial notes (the text's “去年二月八日” read as 8 Feb 1928) and verbatim transcription; added 5 timeline milestones (1926–1928) and updated record counts. | `src/content/materials/{zh,en}/1928-02-25-lanfang-mourning-ma-donglin.md`, `public/images/materials/lanfang-1928-ma-donglin-{full,p29,p30}.jpg`, `src/data/timeline.ts`, `src/i18n/ui.ts`, `src/components/AboutView.astro` |
+| 2026-12-25 | Added bilingual **人物 / People** section (`/people/`, `/en/people/`, plus 42 paired profile pages — **106 static HTML pages total**) covering all 42 historical figures mentioned in `MDL-BIO-001` and `MDL-DOC-001`–`003`, with verified Wikipedia/external reference links, per-sentence origin citations, interactive status/group filters, search, homepage summary banner, and 3-color wiki-coverage coding (Jade Green = 15 Wikipedia entries, Warm Ochre = 10 external references, Muted Stone = 17 archive-only). | `src/data/people.ts`, `src/components/{PeopleIndexView,PersonDetailView,HomeView}.astro`, `src/pages/{,en/}people/{index,[slug]}.astro`, `src/layouts/BaseLayout.astro`, `src/i18n/ui.ts`, `src/styles/global.css`, `README.md`, `plan.md` (Sections 2, 4, 5, 7, 9, 10) |

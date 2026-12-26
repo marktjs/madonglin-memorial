@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import OriginTag from './OriginTag.astro';
 import { CATEGORIES, CATEGORY_MAP, UI_TEXT, assetPath, localePath, type Locale } from '../i18n/ui';
+import { getPeopleStats } from '../data/people';
 
 interface Props {
   locale: Locale;
@@ -10,6 +11,7 @@ interface Props {
 
 const { locale } = Astro.props;
 const t = UI_TEXT[locale];
+const peopleStats = getPeopleStats();
 
 const allMaterials = await getCollection('materials', ({ data }) => data.locale === locale && !data.isPlaceholder);
 const sortedMaterials = [...allMaterials].sort(
@@ -204,6 +206,46 @@ const formatOriginInline = (origin: string) =>
             </a>
           );
         })}
+      </div>
+    </div>
+  </section>
+
+  <!-- Color-Coded People Index Banner -->
+  <section class="home-people-section">
+    <div class="container">
+      <div class="home-people-card">
+        <div class="home-people-copy">
+          <p class="eyebrow">{t.homePeople.eyebrow}</p>
+          <h2 class="section-title">{t.homePeople.title}</h2>
+          <p class="section-subtitle">
+            {t.homePeople.subtitle.text}
+            <OriginTag locale={locale} origin={t.homePeople.subtitle.origin} />
+          </p>
+
+          <div class="home-people-stats">
+            <a class="wiki-legend-chip status-wiki" href={localePath(locale, '/people/')}>
+              <span class="wiki-dot" aria-hidden="true"></span>
+              <span>{t.people.statusLabels.wiki}</span>
+              <strong>{peopleStats.wiki}</strong>
+            </a>
+            <a class="wiki-legend-chip status-reference" href={localePath(locale, '/people/')}>
+              <span class="wiki-dot" aria-hidden="true"></span>
+              <span>{t.people.statusLabels.reference}</span>
+              <strong>{peopleStats.reference}</strong>
+            </a>
+            <a class="wiki-legend-chip status-archive-only" href={localePath(locale, '/people/')}>
+              <span class="wiki-dot" aria-hidden="true"></span>
+              <span>{t.people.statusLabels['archive-only']}</span>
+              <strong>{peopleStats.archiveOnly}</strong>
+            </a>
+          </div>
+        </div>
+
+        <div class="home-people-action">
+          <a class="btn btn-primary" href={localePath(locale, '/people/')}>
+            {t.homePeople.cta} ({peopleStats.total}) →
+          </a>
+        </div>
       </div>
     </div>
   </section>

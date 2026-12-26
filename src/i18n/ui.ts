@@ -73,11 +73,11 @@ export const CATEGORIES: CategoryMeta[] = [
     },
     description: {
       zh: {
-        text: '存放书信、手稿、民国报刊影印及原始档案的扫描件与释文（现已录入 MDL-DOC-001 至 MDL-DOC-003）。',
+        text: '存放书信、手稿、民国报刊影印及原始档案的扫描件与释文（现已录入 MDL-DOC-001 至 MDL-DOC-004）。',
         origin: '本站馆藏目录状态',
       },
       en: {
-        text: 'Scans and transcriptions of letters, manuscripts, Republican-era newspapers, and archival records (now holding MDL-DOC-001 through MDL-DOC-003).',
+        text: 'Scans and transcriptions of letters, manuscripts, Republican-era newspapers, and archival records (now holding MDL-DOC-001 through MDL-DOC-004).',
         origin: 'Archive catalog status',
       },
     },
@@ -205,6 +205,7 @@ export const UI_TEXT = {
     nav: {
       home: '首页',
       archive: '史料馆藏',
+      people: '人物',
       timeline: '生平年表',
       about: '关于本馆',
     },
@@ -218,8 +219,8 @@ export const UI_TEXT = {
       name: '马东林',
       courtesy: 'Ma Donglin',
       metaPrimary: {
-        text: '现藏 1927–1929 年一手史料 4 件（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003）',
-        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003）',
+        text: '现藏 1927–1929 年一手史料 5 件（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004）',
+        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004）',
       } as CitedText,
       leadSentences: [
         {
@@ -231,8 +232,8 @@ export const UI_TEXT = {
           origin: '建站计划书（plan.md）',
         },
         {
-          text: '目前公开展示 1927–1929 年三件民国报纸原件档案与一篇悼念文章（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003），全部条目均逐句标明来源。',
-          origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003）',
+          text: '目前公开展示 1927–1929 年四件民国报纸原件档案与一篇悼念文章（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004），全部条目均逐句标明来源。',
+          origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004）',
         },
       ] as CitedText[],
       browseBtn: '浏览史料馆藏',
@@ -265,8 +266,8 @@ export const UI_TEXT = {
       eyebrow: '馆藏总目',
       title: '已录入一手史料',
       subtitle: {
-        text: '目前已公开展示三件民国报纸原件档案与一篇悼念文章（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003），全部提供影印扫描、原件 PDF 及逐句来源校录。',
-        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003）',
+        text: '目前已公开展示四件民国报纸原件档案与一篇悼念文章（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004），全部提供影印扫描、原件 PDF 及逐句来源校录。',
+        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004）',
       } as CitedText,
       viewAll: '查看全部条目',
       placeholderTag: '占位模板',
@@ -329,14 +330,91 @@ export const UI_TEXT = {
       eyebrow: '一手史料脉络',
       title: '史料年表',
       subtitle: {
-        text: '严格依据本馆已录入的三件民国报纸原件与一篇悼念文章（1927–1929 年）编排的时间节点。',
-        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003）',
+        text: '严格依据本馆已录入的四件民国报纸原件与一篇悼念文章（1927–1929 年）编排的时间节点。',
+        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004）',
       } as CitedText,
       note: {
         text: '所有日期、地点与引述均直接取自原报影印件并逐句标明来源，不含任何未经文献证实的推测。',
         origin: '本站编纂体例',
       } as CitedText,
       viewMaterial: '查看对应一手档案',
+    },
+    homePeople: {
+      eyebrow: '关联人物',
+      title: '人物志',
+      subtitle: {
+        text: '汇集本馆已录入四件一手史料中提及的全部 42 位历史人物，并以不同颜色标示其维基百科词条与外部史料考证的收录状态。',
+        origin: '本站人物志目录与维基百科API检索',
+      } as CitedText,
+      cta: '浏览全部人物',
+    },
+    people: {
+      eyebrow: '史料关联人物索引',
+      title: '人物志',
+      subtitle: {
+        text: '收录本馆已公布四件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-003）中提及的全部 42 位人物，逐人摘要可信公开信息并附来源链接。',
+        origin: '本馆四件已公布一手史料及维基百科/权威网站检索',
+      } as CitedText,
+      legendTitle: '词条颜色图例（点击可筛选）',
+      statusLabels: {
+        wiki: '有维基百科词条',
+        reference: '有外部史料考证（无维基）',
+        'archive-only': '仅见本馆原件（暂缺词条）',
+      },
+      statusShortLabels: {
+        wiki: '维基词条',
+        reference: '外部考证',
+        'archive-only': '仅见本馆',
+      },
+      allStatuses: '全部状态',
+      allGroups: '全部关联',
+      groupLabels: {
+        'subject-martyrs': '纪念主体与同案烈士',
+        'hangzhou-delegation': '杭州赴沪代表团',
+        'officials-opponents': '军政人物与对立方面',
+        'kmt-committee': '中监委署名委员',
+        'qingdang-list': '清党名单邻列人物',
+      },
+      searchPlaceholder: '搜索姓名、异写、身份或档号…',
+      resultsCount: (shown: number, total: number) => `显示 ${shown} / ${total} 位人物`,
+      emptyTitle: '暂无符合条件的人物',
+      emptyDesc: {
+        text: '请尝试更换关键词，或重置状态与分组筛选。',
+        origin: '本站人物志检索说明',
+      } as CitedText,
+      archiveMentionsHeading: '本馆史料提及',
+      externalLinksHeading: '外部百科与考证链接',
+      noExternalLinks: {
+        text: '暂未检索到可确认为本人的独立外部百科或权威传记链接，本页仅保留馆藏原件记载。',
+        origin: '维基百科API与公开网页检索结果',
+      } as CitedText,
+      summaryHeading: '人物简介与考证',
+      profileHeading: '人物著录',
+      labelNameZh: '中文姓名',
+      labelNameEn: '英文拼写',
+      labelAliases: '异写 / 字号',
+      labelLifespan: '生卒年份',
+      labelGroup: '史料分组',
+      labelStatus: '词条收录状态',
+      labelRole: '本馆角色 / 身份',
+      openProfile: '查看人物详情',
+      backToPeople: '返回人物志',
+      switchLanguageNote: '查看英文版人物志',
+      openArchiveRecord: '查看原件档案',
+      statusBannerDesc: {
+        wiki: {
+          text: '该人物在维基百科拥有独立传记词条，下方摘要依据公开词条及本馆史料核录。',
+          origin: '维基百科API核验结果',
+        } as CitedText,
+        reference: {
+          text: '维基百科尚无该人物的独立词条，但已检索到可靠的党史、报刊或百科参考资料，详见下方链接。',
+          origin: '维基百科API与公开网页检索结果',
+        } as CitedText,
+        'archive-only': {
+          text: '目前在维基百科及公开权威人物库中均暂未查得该人物独立词条，本页严格仅载本馆原件所记信息。',
+          origin: '维基百科API与公开网页检索结果',
+        } as CitedText,
+      },
     },
     about: {
       eyebrow: '缘起与凡例',
@@ -353,7 +431,7 @@ export const UI_TEXT = {
         origin: '本站编纂体例',
       } as CitedText,
       note: {
-        text: '已公开展示 1927–1929 年三件民国报纸原件档案与一篇悼念文章，托管于 GitHub Pages。',
+        text: '已公开展示 1927–1929 年四件民国报纸原件档案与一篇悼念文章，托管于 GitHub Pages。',
         origin: '本站馆藏目录与部署说明',
       } as CitedText,
       domain: 'madonglin.syson.top',
@@ -373,6 +451,7 @@ export const UI_TEXT = {
     nav: {
       home: 'Home',
       archive: 'Archive',
+      people: 'People',
       timeline: 'Timeline',
       about: 'About',
     },
@@ -386,8 +465,8 @@ export const UI_TEXT = {
       name: 'Ma Donglin',
       courtesy: '马东林',
       metaPrimary: {
-        text: '4 cataloged primary records, 1927–1929 (MDL-BIO-001 and MDL-DOC-001 to MDL-DOC-003)',
-        origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003)',
+        text: '5 cataloged primary records, 1927–1929 (MDL-BIO-001 and MDL-DOC-001 to MDL-DOC-004)',
+        origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-004)',
       } as CitedText,
       leadSentences: [
         {
@@ -399,8 +478,8 @@ export const UI_TEXT = {
           origin: 'Project brief (plan.md)',
         },
         {
-          text: 'Three Republican-era newspaper records and one memorial essay (1927–1929, MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003) are currently published with per-sentence origin attribution.',
-          origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003)',
+          text: 'Four Republican-era newspaper records and one memorial essay (1927–1929, MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-004) are currently published with per-sentence origin attribution.',
+          origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-004)',
         },
       ] as CitedText[],
       browseBtn: 'Browse Archive',
@@ -433,8 +512,8 @@ export const UI_TEXT = {
       eyebrow: 'Catalog Index',
       title: 'Published Primary Records',
       subtitle: {
-        text: 'Features three Republican-era newspaper records and one memorial essay (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003) with full-page scans, downloadable PDFs, and per-sentence origin citations.',
-        origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003)',
+        text: 'Features four Republican-era newspaper records and one memorial essay (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-004) with full-page scans, downloadable PDFs, and per-sentence origin citations.',
+        origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-004)',
       } as CitedText,
       viewAll: 'View full catalog',
       placeholderTag: 'Placeholder',
@@ -497,14 +576,91 @@ export const UI_TEXT = {
       eyebrow: 'Primary-Source Chronology',
       title: 'Chronology',
       subtitle: {
-        text: 'Milestones drawn strictly from the three published Republican-era newspaper records and one memorial essay (1927–1929).',
-        origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003)',
+        text: 'Milestones drawn strictly from the four published Republican-era newspaper records and one memorial essay (1927–1929).',
+        origin: 'Archive catalog (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-004)',
       } as CitedText,
       note: {
         text: 'Every date, location, and summary statement cites the original newspaper scan with no unverified additions.',
         origin: 'Archive editorial policy',
       } as CitedText,
       viewMaterial: 'Open primary record',
+    },
+    homePeople: {
+      eyebrow: 'Historical Figures',
+      title: 'People Index',
+      subtitle: {
+        text: 'Catalogs all 42 individuals named across the four published primary sources, color-coded by whether an independent Wikipedia article or external biographical reference exists.',
+        origin: 'Archive People Index & Wikipedia API check',
+      } as CitedText,
+      cta: 'Explore all people',
+    },
+    people: {
+      eyebrow: 'Cross-Referenced Directory',
+      title: 'Historical Figures',
+      subtitle: {
+        text: 'All 42 individuals named in our four published primary sources (MDL-BIO-001 and MDL-DOC-001 through MDL-DOC-003), with sourced summaries and verified external links.',
+        origin: 'Published archive records & Wikipedia / authoritative web search',
+      } as CitedText,
+      legendTitle: 'Wiki Coverage Color Legend (click to filter)',
+      statusLabels: {
+        wiki: 'Wikipedia Entry',
+        reference: 'External Reference (No Wiki)',
+        'archive-only': 'Archive Mention Only (No Wiki)',
+      },
+      statusShortLabels: {
+        wiki: 'Wikipedia',
+        reference: 'External Ref',
+        'archive-only': 'Archive Only',
+      },
+      allStatuses: 'All statuses',
+      allGroups: 'All groups',
+      groupLabels: {
+        'subject-martyrs': 'Subject, Author & Co-Martyrs',
+        'hangzhou-delegation': 'Hangzhou Delegation to Shanghai',
+        'officials-opponents': 'Officials, Military & Opponents',
+        'kmt-committee': 'KMT Supervisory Signatories',
+        'qingdang-list': 'Adjacent Qingdang List Names',
+      },
+      searchPlaceholder: 'Search by name, alias, role, or archive ID…',
+      resultsCount: (shown: number, total: number) => `Showing ${shown} of ${total} figures`,
+      emptyTitle: 'No matching figures found',
+      emptyDesc: {
+        text: 'Try another search term or reset the status and group filters.',
+        origin: 'People Index search note',
+      } as CitedText,
+      archiveMentionsHeading: 'Mentions in This Archive',
+      externalLinksHeading: 'External Wiki & Reference Links',
+      noExternalLinks: {
+        text: 'No confirmed standalone Wikipedia or authoritative online biographical link was found; this profile strictly reflects mentions in our archive.',
+        origin: 'Wikipedia API & web search check',
+      } as CitedText,
+      summaryHeading: 'Biographical Summary & Notes',
+      profileHeading: 'Profile Summary',
+      labelNameZh: 'Chinese Name',
+      labelNameEn: 'English Name',
+      labelAliases: 'Aliases / Variants',
+      labelLifespan: 'Dates',
+      labelGroup: 'Archive Group',
+      labelStatus: 'Wiki Coverage',
+      labelRole: 'Role in Archive',
+      openProfile: 'Open profile',
+      backToPeople: 'Back to People',
+      switchLanguageNote: 'Read Chinese profile',
+      openArchiveRecord: 'Open primary record',
+      statusBannerDesc: {
+        wiki: {
+          text: 'An independent Wikipedia biography exists for this figure; the summary below cites both Wikipedia and our archive records.',
+          origin: 'Wikipedia API verification',
+        } as CitedText,
+        reference: {
+          text: 'No standalone Wikipedia biography exists yet, but credible party-history, newspaper, or encyclopedia references are linked below.',
+          origin: 'Wikipedia API & web search check',
+        } as CitedText,
+        'archive-only': {
+          text: 'No standalone Wikipedia article or authoritative biographical page was located online; this page records only what appears in our primary sources.',
+          origin: 'Wikipedia API & web search check',
+        } as CitedText,
+      },
     },
     about: {
       eyebrow: 'Purpose & Editorial Notes',
@@ -521,7 +677,7 @@ export const UI_TEXT = {
         origin: 'Archive editorial policy',
       } as CitedText,
       note: {
-        text: 'Three Republican-era newspaper records and one memorial essay (1927–1929), hosted on GitHub Pages.',
+        text: 'Four Republican-era newspaper records and one memorial essay (1927–1929), hosted on GitHub Pages.',
         origin: 'Archive catalog & deployment documentation',
       } as CitedText,
       domain: 'madonglin.syson.top',

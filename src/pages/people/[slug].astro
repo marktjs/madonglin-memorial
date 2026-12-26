@@ -1,0 +1,18 @@
+---
+import PersonDetailView from '../../components/PersonDetailView.astro';
+import { PEOPLE, type PersonRecord } from '../../data/people';
+
+export function getStaticPaths() {
+  return PEOPLE.map((person) => ({
+    params: { slug: person.slug },
+    props: { person },
+  }));
+}
+
+interface Props {
+  person: PersonRecord;
+}
+
+const { person } = Astro.props;
+---
+<PersonDetailView locale="zh" person={person} />
