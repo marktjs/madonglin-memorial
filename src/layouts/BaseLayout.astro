@@ -7,7 +7,7 @@ interface Props {
   locale: Locale;
   title?: string;
   description?: string;
-  activeNav?: 'home' | 'archive' | 'people' | 'timeline' | 'about';
+  activeNav?: 'home' | 'archive' | 'people' | 'publications' | 'timeline' | 'about';
 }
 
 const { locale, title, description, activeNav } = Astro.props;
@@ -30,6 +30,7 @@ const navItems = [
   { key: 'home', label: t.nav.home, href: localePath(locale, '/') },
   { key: 'archive', label: t.nav.archive, href: localePath(locale, '/archive/') },
   { key: 'people', label: t.nav.people, href: localePath(locale, '/people/') },
+  { key: 'publications', label: t.nav.publications, href: localePath(locale, '/publications/') },
   { key: 'timeline', label: t.nav.timeline, href: localePath(locale, '/timeline/') },
   { key: 'about', label: t.nav.about, href: localePath(locale, '/about/') },
 ] as const;

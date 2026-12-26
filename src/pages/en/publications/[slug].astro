@@ -1,0 +1,11 @@
+---
+import View from '../../../components/PublicationDetailView.astro';
+import { PUBLICATIONS } from '../../../data/publications';
+
+export function getStaticPaths() {
+  return PUBLICATIONS.map((publication) => ({ params: { slug: publication.slug }, props: { publication } }));
+}
+
+const { publication } = Astro.props;
+---
+<View locale="en" publication={publication} />

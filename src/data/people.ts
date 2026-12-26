@@ -7,7 +7,8 @@ export type PersonGroup =
   | 'hangzhou-delegation'
   | 'officials-opponents'
   | 'kmt-committee'
-  | 'qingdang-list';
+  | 'qingdang-list'
+  | 'publishers';
 
 export interface PersonArchiveMention {
   archiveId: string;
@@ -47,6 +48,7 @@ export const PERSON_GROUPS: PersonGroup[] = [
   'officials-opponents',
   'kmt-committee',
   'qingdang-list',
+  'publishers',
 ];
 
 const QINGDANG_WIKI_URL =
@@ -58,6 +60,7 @@ const HANGZHOU_CCP_WIKI_URL =
 const M_BIO_001 = '1928-02-25-lanfang-mourning-ma-donglin';
 const M_DOC_001 = '1927-04-03-shishi-xinbao-shanghai-trip';
 const M_DOC_002 = '1929-04-12-huabei-ribao-qingdang-list';
+const M_HZ_001 = 'li-yunhan-qingdang-hangzhou';
 const M_DOC_003 = '1927-04-02-shishi-xinbao-delegation-arrival';
 
 const QINGDANG_EVENT_LINK: PersonExternalLink = {
@@ -82,6 +85,12 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '本馆纪念主体 · 杭县农民协会代表、中共浙江省委农运干部',
     roleInArchiveEn: 'Archive subject · Hang County Peasant Association delegate & CCP Zhejiang peasant-movement organizer',
     archiveMentions: [
+      {
+        archiveId: 'MDL-HZ-001',
+        slugKey: M_HZ_001,
+        noteZh: '列名于国民政府通缉名单。',
+        noteEn: 'Named on the National Government’s wanted list.',
+      },
       {
         archiveId: 'MDL-BIO-001',
         slugKey: M_BIO_001,
@@ -899,6 +908,12 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '浙江省会公安局长（代表团请愿要求撤换对象）',
     roleInArchiveEn: 'Zhejiang Provincial Capital Public Security Director (target of dismissal petition)',
     archiveMentions: [
+      {
+        archiveId: 'MDL-HZ-001',
+        slugKey: M_HZ_001,
+        noteZh: '记其在杭州1927年3月冲突中的处置。',
+        noteEn: 'Account of his actions in the Hangzhou clashes of March 1927.',
+      },
       {
         archiveId: 'MDL-DOC-003',
         slugKey: M_DOC_003,
@@ -2103,6 +2118,426 @@ export const PEOPLE: PersonRecord[] = [
       },
     ],
     externalLinks: [QINGDANG_EVENT_LINK],
+  },
+  // People named on the publication pages (publishers)
+  {
+    "slug": "ma-xulun",
+    "nameZh": "马叙伦",
+    "nameEn": "Ma Xulun",
+    "group": "publishers",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "回忆录《我在六十岁以前》作者",
+    "roleInArchiveEn": "Author of the memoir “Before I Was Sixty”",
+    "archiveMentions": [
+      {
+        archiveId: 'MDL-HZ-001',
+        slugKey: M_HZ_001,
+        noteZh: '记其担任中央监察委员会会议记录。',
+        noteEn: 'Recorded as taking the Central Supervisory Committee minutes.',
+      },
+    ],
+    "summaryZh": [
+      {
+        "text": "马叙伦是语言文字学家、哲学家、教育家、书法家及政治人物。",
+        "origin": "维基百科《马叙伦》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%A9%AC%E5%8F%99%E4%BC%A6"
+      },
+      {
+        "text": "马叙伦1927年浙江省政府成立后兼任民政厅长，并在回忆录中记述清党决定的经过。",
+        "origin": "《我在六十岁以前》书页第106页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Ma Xulun was a philologist, philosopher, educator, calligrapher and political figure.",
+        "origin": "Chinese Wikipedia article on 马叙伦",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%A9%AC%E5%8F%99%E4%BC%A6"
+      },
+      {
+        "text": "Ma Xulun headed civil affairs in the Zhejiang government formed in 1927 and recorded in a memoir how the purge was decided.",
+        "origin": "“Before I Was Sixty,” printed p. 106"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：马叙伦",
+        "labelEn": "Wikipedia (ZH): Ma Xulun",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%A9%AC%E5%8F%99%E4%BC%A6",
+        "kind": "wikipedia-zh"
+      },
+      {
+        "labelZh": "英文维基百科：Ma Xulun",
+        "labelEn": "Wikipedia (EN): Ma Xulun",
+        "url": "https://en.wikipedia.org/wiki/Ma_Xulun",
+        "kind": "wikipedia-en"
+      }
+    ],
+    "lifespanZh": "1884年—1970年",
+    "lifespanEn": "1884/1885 – 1970 (sources differ)"
+  },
+  {
+    "slug": "huang-qun",
+    "nameZh": "黄群",
+    "nameEn": "Huang Qun",
+    "group": "publishers",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "《时事新报》主持人",
+    "roleInArchiveEn": "Manager of Shishi Xinbao",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "黄群是浙江永嘉人。",
+        "origin": "维基百科《黄群》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
+      },
+      {
+        "text": "1915年梁启超委托黄群主持进步党在上海所办的《时事新报》。",
+        "origin": "维基百科《黄群》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Huang Qun came from Yongjia, Zhejiang.",
+        "origin": "Chinese Wikipedia article on 黄群",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
+      },
+      {
+        "text": "In 1915 Liang Qichao entrusted Huang Qun with running Shishi Xinbao, the Progressive Party’s Shanghai paper.",
+        "origin": "Chinese Wikipedia article on 黄群",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：黄群",
+        "labelEn": "Wikipedia (ZH): Huang Qun",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1883年—1945年",
+    "lifespanEn": "1883 – 1945"
+  },
+  {
+    "slug": "liang-qichao",
+    "nameZh": "梁启超",
+    "nameEn": "Liang Qichao",
+    "group": "publishers",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "进步党人物，与《时事新报》相关",
+    "roleInArchiveEn": "Progressive Party figure linked to Shishi Xinbao",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "梁启超在清末首次提出中华民族的概念。",
+        "origin": "维基百科《梁启超》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%A2%81%E5%90%AF%E8%B6%85"
+      },
+      {
+        "text": "1915年梁启超委托黄群主持《时事新报》。",
+        "origin": "维基百科《黄群》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Liang Qichao first put forward the concept of the Chinese nation (Zhonghua minzu) in the late Qing.",
+        "origin": "Chinese Wikipedia article on 梁启超",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%A2%81%E5%90%AF%E8%B6%85"
+      },
+      {
+        "text": "In 1915 Liang entrusted Huang Qun with running Shishi Xinbao.",
+        "origin": "Chinese Wikipedia article on 黄群",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：梁启超",
+        "labelEn": "Wikipedia (ZH): Liang Qichao",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%A2%81%E5%90%AF%E8%B6%85",
+        "kind": "wikipedia-zh"
+      },
+      {
+        "labelZh": "英文维基百科：Liang Qichao",
+        "labelEn": "Wikipedia (EN): Liang Qichao",
+        "url": "https://en.wikipedia.org/wiki/Liang_Qichao",
+        "kind": "wikipedia-en"
+      }
+    ],
+    "lifespanZh": "1873年—1929年",
+    "lifespanEn": "1873 – 1929"
+  },
+  {
+    "slug": "zhang-zhuping",
+    "nameZh": "张竹平",
+    "nameEn": "Zhang Zhuping",
+    "group": "publishers",
+    "wikiStatus": "reference",
+    "roleInArchiveZh": "1927年后接办《时事新报》的报人",
+    "roleInArchiveEn": "Newspaper manager who took over Shishi Xinbao after 1927",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "张竹平1927年8月起接办《时事新报》，另有1928年冬取得产权之说。",
+        "origin": "贵州政协网文章检索摘要（原文未能打开）；维基百科《时事新报》条目"
+      },
+      {
+        "text": "中文维基百科的“张竹平”标题指向一位同名的明代人物，并非此人。",
+        "origin": "本馆链接核查"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Zhang Zhuping took over Shishi Xinbao from August 1927; another account dates the ownership to winter 1928.",
+        "origin": "Search summary of a Guizhou CPPCC article (page did not open); Chinese Wikipedia on the paper"
+      },
+      {
+        "text": "The Chinese Wikipedia title for this name leads to a Ming-dynasty namesake, not this newspaperman.",
+        "origin": "Archive link check"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "贵州政协网《张竹平首创报业托拉斯》",
+        "labelEn": "Guizhou CPPCC article on Zhang Zhuping",
+        "url": "https://www.gzszx.gov.cn/wstd/wsmb/35530.shtml",
+        "kind": "reference"
+      }
+    ]
+  },
+  {
+    "slug": "kong-xiangxi",
+    "nameZh": "孔祥熙",
+    "nameEn": "H. H. Kung",
+    "group": "publishers",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "1935年接手《时事新报》财团的首脑",
+    "roleInArchiveEn": "Head of the group that acquired Shishi Xinbao in 1935",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "孔祥熙长期主理国民政府财政，曾任行政院院长。",
+        "origin": "维基百科《孔祥熙》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%AD%94%E7%A5%A5%E7%86%99"
+      },
+      {
+        "text": "1935年《时事新报》产权转让给孔祥熙财团。",
+        "origin": "维基百科《时事新报 (中国)》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5%20%28%E4%B8%AD%E5%9B%BD%29"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "H. H. Kung long directed the Nationalist government’s finances and served as premier.",
+        "origin": "Chinese Wikipedia article on 孔祥熙",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%AD%94%E7%A5%A5%E7%86%99"
+      },
+      {
+        "text": "In 1935 Shishi Xinbao passed to H. H. Kung’s group.",
+        "origin": "Chinese Wikipedia article on 时事新报 (中国)",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5%20%28%E4%B8%AD%E5%9B%BD%29"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：孔祥熙",
+        "labelEn": "Wikipedia (ZH): H. H. Kung",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%AD%94%E7%A5%A5%E7%86%99",
+        "kind": "wikipedia-zh"
+      },
+      {
+        "labelZh": "英文维基百科：H. H. Kung",
+        "labelEn": "Wikipedia (EN): H. H. Kung",
+        "url": "https://en.wikipedia.org/wiki/H._H._Kung",
+        "kind": "wikipedia-en"
+      }
+    ],
+    "lifespanZh": "1880年—1967年",
+    "lifespanEn": "1880 – 1967"
+  },
+  {
+    "slug": "chen-qimei",
+    "nameZh": "陈其美",
+    "nameEn": "Chen Qimei",
+    "group": "publishers",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "《民国日报》创办人",
+    "roleInArchiveEn": "Founder of Minguo Ribao",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "陈其美在辛亥革命初期与黄兴同为孙中山的左右股肱，1916年在上海遇刺身亡。",
+        "origin": "维基百科《陈其美》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%85%B6%E7%BE%8E"
+      },
+      {
+        "text": "《民国日报》由陈其美等人于1916年创立。",
+        "origin": "维基百科《民国日报》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Chen Qimei was, with Huang Xing, one of Sun Yat-sen’s chief lieutenants in the 1911 Revolution and was assassinated in Shanghai in 1916.",
+        "origin": "Chinese Wikipedia article on 陈其美",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%85%B6%E7%BE%8E"
+      },
+      {
+        "text": "Chen Qimei and others founded Minguo Ribao in 1916.",
+        "origin": "Chinese Wikipedia article on 民国日报",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：陈其美",
+        "labelEn": "Wikipedia (ZH): Chen Qimei",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%85%B6%E7%BE%8E",
+        "kind": "wikipedia-zh"
+      },
+      {
+        "labelZh": "英文维基百科：Chen Qimei",
+        "labelEn": "Wikipedia (EN): Chen Qimei",
+        "url": "https://en.wikipedia.org/wiki/Chen_Qimei",
+        "kind": "wikipedia-en"
+      }
+    ],
+    "lifespanZh": "1878年—1916年",
+    "lifespanEn": "1878 – 1916"
+  },
+  {
+    "slug": "ye-chucang",
+    "nameZh": "叶楚伧",
+    "nameEn": "Ye Chucang",
+    "group": "publishers",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "《民国日报》总编辑",
+    "roleInArchiveEn": "Editor-in-chief of Minguo Ribao",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "叶楚伧是南社诗人、报人、作家和教育家。",
+        "origin": "维基百科《叶楚伧》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8F%B6%E6%A5%9A%E4%BC%A7"
+      },
+      {
+        "text": "他与邵力子共同创办《民国日报》并任总编辑。",
+        "origin": "维基百科《叶楚伧》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8F%B6%E6%A5%9A%E4%BC%A7"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Ye Chucang was a Southern Society poet, journalist, writer and educator.",
+        "origin": "Chinese Wikipedia article on 叶楚伧",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8F%B6%E6%A5%9A%E4%BC%A7"
+      },
+      {
+        "text": "He co-founded Minguo Ribao with Shao Lizi and was its editor-in-chief.",
+        "origin": "Chinese Wikipedia article on 叶楚伧",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8F%B6%E6%A5%9A%E4%BC%A7"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：叶楚伧",
+        "labelEn": "Wikipedia (ZH): Ye Chucang",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%8F%B6%E6%A5%9A%E4%BC%A7",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "aliasesZh": "原报繁体：葉楚傖",
+    "aliasesEn": "Traditional: 葉楚傖",
+    "lifespanZh": "1887年—1946年",
+    "lifespanEn": "1887 – 1946"
+  },
+  {
+    "slug": "shao-lizi",
+    "nameZh": "邵力子",
+    "nameEn": "Shao Lizi",
+    "group": "publishers",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "《民国日报》创办人、总主笔",
+    "roleInArchiveEn": "Co-founder and chief writer of Minguo Ribao",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "邵力子是中国共产党发起人之一、南社发起人。",
+        "origin": "维基百科《邵力子》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%8A%9B%E5%AD%90"
+      },
+      {
+        "text": "邵力子与叶楚伧在上海成立《民国日报》并任总主笔（该条目记为1915年，他处记为1916年）。",
+        "origin": "维基百科《邵力子》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%8A%9B%E5%AD%90"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Shao Lizi was among the initiators of the Chinese Communist Party and of the Southern Society.",
+        "origin": "Chinese Wikipedia article on 邵力子",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%8A%9B%E5%AD%90"
+      },
+      {
+        "text": "He set up Minguo Ribao in Shanghai with Ye Chucang and was chief writer (this article says 1915; others say 1916).",
+        "origin": "Chinese Wikipedia article on 邵力子",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%8A%9B%E5%AD%90"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：邵力子",
+        "labelEn": "Wikipedia (ZH): Shao Lizi",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%8A%9B%E5%AD%90",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1882年—1967年",
+    "lifespanEn": "1882 – 1967"
+  },
+  {
+    "slug": "chen-dezheng",
+    "nameZh": "陈德徵",
+    "nameEn": "Chen Dezheng",
+    "group": "publishers",
+    "wikiStatus": "reference",
+    "roleInArchiveZh": "《民国日报》总编辑（总主笔）",
+    "roleInArchiveEn": "Chief editor of Minguo Ribao",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "陈德徵在四一二之后任《民国日报》总主笔，实际负总责。",
+        "origin": "维基百科《民国日报》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "目前未找到可核实的独立传记词条，生卒年待考。",
+        "origin": "本馆链接核查"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "After the April 1927 purge Chen Dezheng ran Minguo Ribao as chief editor.",
+        "origin": "Chinese Wikipedia article on Minguo Ribao",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "No standalone biography could be verified, and his dates are unconfirmed.",
+        "origin": "Archive link check"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "浦江县政府网《浦江百年人物系列：陈德徵》（检索所见，未能核读）",
+        "labelEn": "Pujiang county biography (seen in search only)",
+        "url": "http://www.pj.gov.cn/art/2020/12/3/art_1229397054_59057122.html",
+        "kind": "reference"
+      }
+    ],
+    "aliasesZh": "亦作「陈德征」，维基百科《民国日报》条目误作「陈德微」",
+    "aliasesEn": "Also written 陈德征"
   },
 ];
 

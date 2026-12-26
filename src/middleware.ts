@@ -1,0 +1,77 @@
+// Links every person and publication named in a page to its page on this site.
+import { defineMiddleware } from 'astro:middleware';
+import { PEOPLE } from './data/people';
+import { PUBLICATIONS } from './data/publications';
+import { localePath, type Locale } from './i18n/ui';
+
+const TRADITIONAL: Record<string, string> = {
+  马: '馬', 东: '東', 兰: '蘭', 叶: '葉', 张: '張', 陈: '陳', 蒋: '蔣', 吴: '吳', 邓: '鄧',
+  黄: '黃', 刘: '劉', 陆: '陸', 许: '許', 维: '維', 顺: '順', 华: '華', 罗: '羅', 赵: '趙',
+  卢: '盧', 叙: '敘', 伦: '倫', 启: '啟', 伧: '傖', 陈德: '陳德', 鲲: '鯤', 侠: '俠', 广: '廣', 寿: '壽', 学: '學', 训: '訓', 绍: '紹', 静: '靜',
+};
+const toTraditional = (s: string) => [...s].map((c) => TRADITIONAL[c] ?? c).join('');
+
+const targets = new Map<string, string>();
+const add = (name: string, path: string) => {
+  targets.set(name, path);
+  if (/[\u4e00-\u9fff]/.test(name)) targets.set(toTraditional(name), path);
+};
+for (const person of PEOPLE) {
+  const path = `/people/${person.slug}/`;
+  add(person.nameZh, path);
+  add(person.nameEn, path);
+}
+add('陈德征', '/people/chen-dezheng/');
+add('H. H. Kung', '/people/kong-xiangxi/');
+add('蒋总司令', '/people/chiang-kai-shek/');
+add('兰芳', '/people/zhuo-lanfang/');
+add('徐重平', '/people/xu-zhongping/');
+for (const pub of PUBLICATIONS) {
+  for (const alias of pub.aliases) add(alias, `/publications/${pub.slug}/`);
+}
+
+const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const pattern = new RegExp(
+  [...targets.keys()]
+    .sort((a, b) => b.length - a.length)
+    .map((n) => (/^[\x20-\x7e]+$/.test(n) ? `\\b${escape(n)}\\b` : escape(n)))
+    .join('|'),
+  'g'
+);
+
+// Text inside these elements is left alone (no nested or heading links).
+const SKIP = new Set(['a', 'button', 'h1', 'script', 'style', 'option', 'textarea']);
+
+export function linkNames(html: string, locale: Locale, pathname: string): string {
+  let inMain = false;
+  let skipping = 0;
+  return html
+    .split(/(<!--[\s\S]*?-->|<(?:"[^"]*"|'[^']*'|[^'">])*>)/)
+    .map((part, i) => {
+      if (i % 2) {
+        const tag = /^<(\/?)([a-zA-Z0-9]+)/.exec(part);
+        if (tag) {
+          const [, close, name] = tag;
+          const el = name.toLowerCase();
+          if (el === 'main') inMain = !close;
+          else if (SKIP.has(el) && !part.endsWith('/>')) skipping += close ? -1 : 1;
+        }
+        return part;
+      }
+      if (!inMain || skipping > 0) return part;
+      return part.replace(pattern, (name) => {
+        const href = localePath(locale, targets.get(name)!);
+        return href === pathname ? name : `<a class="entity-link" href="${href}">${name}</a>`;
+      });
+    })
+    .join('');
+}
+
+export const onRequest = defineMiddleware(async (context, next) => {
+  const response = await next();
+  if (!response.headers.get('content-type')?.includes('text/html')) return response;
+  const { pathname } = context.url;
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+  const locale: Locale = pathname.slice(base.length).startsWith('/en/') ? 'en' : 'zh';
+  return new Response(linkNames(await response.text(), locale, pathname), response);
+});

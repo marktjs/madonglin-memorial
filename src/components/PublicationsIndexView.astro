@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import OriginTag from './OriginTag.astro';
+import { PUBLICATIONS } from '../data/publications';
+import { UI_TEXT, localePath, type Locale } from '../i18n/ui';
+
+const { locale } = Astro.props as { locale: Locale };
+const t = UI_TEXT[locale];
+---
+
+<BaseLayout locale={locale} title={t.nav.publications} activeNav="publications">
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-title">{t.nav.publications}</h1>
+    </div>
+  </header>
+  <section class="page-section">
+    <div class="container reading-container">
+      {PUBLICATIONS.map((p) => (
+        <div class="prose">
+          <h2><a href={localePath(locale, `/publications/${p.slug}/`)}>{p.name[locale]}</a></h2>
+          <p>
+            {p[locale][0].text}
+            <OriginTag locale={locale} origin={p[locale][0].origin} href={p[locale][0].originUrl} />
+          </p>
+        </div>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

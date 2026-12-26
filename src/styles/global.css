@@ -2487,3 +2487,13 @@ input {
     color: #333333;
   }
 }
+
+/* Names of people and publications linked to their pages on this site */
+a.entity-link {
+  color: inherit;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+a.entity-link:hover {
+  color: var(--accent, #8b3427);
+}

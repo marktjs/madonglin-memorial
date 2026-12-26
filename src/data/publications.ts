@@ -1,0 +1,368 @@
+import type { CitedText } from '../i18n/ui';
+
+export interface Publication {
+  slug: string;
+  name: { zh: string; en: string };
+  aliases: string[];
+  records: string[];
+  people: string[];
+  zh: CitedText[];
+  en: CitedText[];
+  links: { label: string; url: string }[];
+}
+
+export const PUBLICATIONS: Publication[] = [
+  {
+    "slug": "shishi-xinbao",
+    "name": {
+      "zh": "《时事新报》",
+      "en": "Shishi Xinbao (The China Times)"
+    },
+    "aliases": [
+      "时事新报",
+      "時事新報",
+      "Shishi Xinbao"
+    ],
+    "records": [
+      "1927-04-02-shishi-xinbao-delegation-arrival",
+      "1927-04-03-shishi-xinbao-shanghai-trip"
+    ],
+    "people": [
+      "ma-donglin",
+      "liang-ziguang",
+      "qiu-ying",
+      "huang-qun",
+      "liang-qichao",
+      "zhang-zhuping",
+      "kong-xiangxi"
+    ],
+    "zh": [
+      {
+        "text": "1927年4月本馆所藏两期刊行时，该报属研究系，社长为黄群。",
+        "origin": "研究论文检索摘要（原文未能核读）",
+        "originUrl": "https://core.ac.uk/download/648083811.pdf"
+      },
+      {
+        "text": "1915年起黄群受梁启超委托主持该报。",
+        "origin": "维基百科《黄群》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
+      },
+      {
+        "text": "研究系是由梁启超一派进步党人演变而来的政治派系。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "该报1911年5月18日起以《时事新报》为名。",
+        "origin": "维基百科《时事新报》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"
+      },
+      {
+        "text": "1927年8月起由张竹平等人接办，另有1928年冬取得产权之说。",
+        "origin": "贵州政协网文章检索摘要",
+        "originUrl": "https://www.gzszx.gov.cn/wstd/wsmb/35530.shtml"
+      },
+      {
+        "text": "1935年产权转给孔祥熙财团，1949年5月27日停刊。",
+        "origin": "维基百科《时事新报》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"
+      }
+    ],
+    "en": [
+      {
+        "text": "When the April 1927 issues in this archive appeared, the paper belonged to the Research Clique, with Huang Qun as president.",
+        "origin": "Search summary of a research paper (full text not checked)",
+        "originUrl": "https://core.ac.uk/download/648083811.pdf"
+      },
+      {
+        "text": "From 1915 Huang Qun ran the paper at Liang Qichao’s request.",
+        "origin": "Chinese Wikipedia article on Huang Qun",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
+      },
+      {
+        "text": "The Research Clique was the political group descended from Liang Qichao’s Progressive Party.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "The paper took the name Shishi Xinbao on May 18, 1911.",
+        "origin": "Chinese Wikipedia, “Shishi Xinbao”",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"
+      },
+      {
+        "text": "Zhang Zhuping and partners took it over from August 1927; another account dates their ownership to winter 1928.",
+        "origin": "Search summary of a Guizhou CPPCC article",
+        "originUrl": "https://www.gzszx.gov.cn/wstd/wsmb/35530.shtml"
+      },
+      {
+        "text": "It passed to H. H. Kung’s group in 1935 and closed on May 27, 1949.",
+        "origin": "Chinese Wikipedia, “Shishi Xinbao”",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"
+      }
+    ],
+    "links": [
+      {
+        "label": "维基百科《时事新报》",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"
+      },
+      {
+        "label": "贵州政协网《张竹平首创报业托拉斯》",
+        "url": "https://www.gzszx.gov.cn/wstd/wsmb/35530.shtml"
+      },
+      {
+        "label": "研究论文 PDF",
+        "url": "https://core.ac.uk/download/648083811.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "minguo-ribao",
+    "name": {
+      "zh": "《民国日报》（上海）",
+      "en": "Minguo Ribao (Republican Daily News, Shanghai)"
+    },
+    "aliases": [
+      "民国日报",
+      "民國日報",
+      "Minguo Ribao"
+    ],
+    "records": [
+      "1928-01-28-minguo-ribao-arrest-report"
+    ],
+    "people": [
+      "ma-donglin",
+      "zhang-lie",
+      "chen-qimei",
+      "ye-chucang",
+      "shao-lizi",
+      "chen-dezheng"
+    ],
+    "zh": [
+      {
+        "text": "该报1916年1月由陈其美等创办于上海，叶楚伧、邵力子主持，后为国民党党报。",
+        "origin": "维基百科《民国日报》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "1927年3月复刊后，国民党上海特别市党部和东路军指挥部宣布其为机关报。",
+        "origin": "维基百科《民国日报》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "四一二之后由陈德徵任总主笔，实际负总责。",
+        "origin": "维基百科《民国日报》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "因此本馆所藏1928年1月28日的报道代表当权一方的立场。",
+        "origin": "本馆编者说明"
+      }
+    ],
+    "en": [
+      {
+        "text": "Founded in Shanghai in January 1916 by Chen Qimei and others and run by Ye Chucang and Shao Lizi, it became a Kuomintang party paper.",
+        "origin": "Chinese Wikipedia, “Minguo Ribao”",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "On resuming in March 1927 it was declared the organ of the Kuomintang’s Shanghai headquarters and the Eastern Route Army command.",
+        "origin": "Chinese Wikipedia, “Minguo Ribao”",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "After the April 1927 purge Chen Dezheng ran it as chief editor.",
+        "origin": "Chinese Wikipedia, “Minguo Ribao”",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "Its report of January 28, 1928 therefore states the authorities’ position.",
+        "origin": "Archive editorial note"
+      }
+    ],
+    "links": [
+      {
+        "label": "维基百科《民国日报》",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
+      }
+    ]
+  },
+  {
+    "slug": "huabei-ribao",
+    "name": {
+      "zh": "《华北日报》（北平）",
+      "en": "Huabei Ribao (North China Daily, Beiping)"
+    },
+    "aliases": [
+      "华北日报",
+      "華北日報",
+      "Huabei Ribao"
+    ],
+    "records": [
+      "1929-04-12-huabei-ribao-qingdang-list"
+    ],
+    "people": [
+      "ma-donglin",
+      "li-shizeng"
+    ],
+    "zh": [
+      {
+        "text": "该报1929年元旦在北平创刊，是国民党中央宣传部直属党报。",
+        "origin": "维基百科《华北日报》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "创刊时社长为李石曾。",
+        "origin": "维基百科《华北日报》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "李石曾也是该版重刊的1927年通电的八位署名监察委员之一。",
+        "origin": "本馆 MDL-DOC-002 原件"
+      },
+      {
+        "text": "1949年2月1日停刊。",
+        "origin": "维基百科《华北日报》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"
+      }
+    ],
+    "en": [
+      {
+        "text": "Founded in Beiping on New Year’s Day 1929, it was run directly by the Kuomintang’s Central Propaganda Department.",
+        "origin": "Chinese Wikipedia, “Huabei Ribao”",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "Li Shizeng was its president at the founding.",
+        "origin": "Chinese Wikipedia, “Huabei Ribao”",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"
+      },
+      {
+        "text": "Li Shizeng was also one of the eight signatories of the 1927 telegram reprinted on that page.",
+        "origin": "Archive record MDL-DOC-002"
+      },
+      {
+        "text": "It closed on February 1, 1949.",
+        "origin": "Chinese Wikipedia, “Huabei Ribao”",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"
+      }
+    ],
+    "links": [
+      {
+        "label": "维基百科《华北日报》",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"
+      }
+    ]
+  },
+  {
+    "slug": "wo-men-de-si-zhe",
+    "name": {
+      "zh": "〈我们的死者〉所在刊物",
+      "en": "The publication carrying “Our Dead”"
+    },
+    "aliases": [
+      "我们的死者",
+      "我們的死者"
+    ],
+    "records": [
+      "1928-02-25-lanfang-mourning-ma-donglin"
+    ],
+    "people": [
+      "ma-donglin",
+      "zhuo-lanfang"
+    ],
+    "zh": [
+      {
+        "text": "刊名尚未查明，因此不能确定出版者。",
+        "origin": "本馆原件照片"
+      },
+      {
+        "text": "文章称“本党浙江省委”，据此推断出自中国共产党一方的出版物。",
+        "origin": "本馆据正文推断"
+      },
+      {
+        "text": "中共中央刊物《布尔塞维克》设有同名栏目，但无证据表明本页出自该刊。",
+        "origin": "人民网《〈布尔塞维克〉编辑部故事》检索摘要",
+        "originUrl": "http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"
+      }
+    ],
+    "en": [
+      {
+        "text": "The publication has not been identified, so its publisher cannot be stated.",
+        "origin": "Archive source photograph"
+      },
+      {
+        "text": "The essay speaks of “our Party’s Zhejiang Provincial Committee,” from which the archive infers a Communist Party publication.",
+        "origin": "Archive inference from the text"
+      },
+      {
+        "text": "The Communist journal Bolshevik ran a column of the same name, but nothing shows these pages come from it.",
+        "origin": "Search summary of a People’s Daily Online article",
+        "originUrl": "http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"
+      }
+    ],
+    "links": [
+      {
+        "label": "搜狐“青年话党史”（作者佐证）",
+        "url": "https://www.sohu.com/a/476615203_121123831"
+      },
+      {
+        "label": "人民网《〈布尔塞维克〉编辑部故事》",
+        "url": "http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"
+      }
+    ]
+  },
+  {
+    "slug": "shenghuo-bookstore",
+    "name": {
+      "zh": "生活书店与《我在六十岁以前》",
+      "en": "Shenghuo Bookstore and Ma Xulun’s memoir"
+    },
+    "aliases": [
+      "生活书店",
+      "生活書店",
+      "Shenghuo Bookstore"
+    ],
+    "records": [],
+    "people": [
+      "ma-xulun"
+    ],
+    "zh": [
+      {
+        "text": "马叙伦回忆录《我在六十岁以前》1947年7月由上海生活书店初版。",
+        "origin": "百度百科检索摘要；扫描本〈校后记〉"
+      },
+      {
+        "text": "生活书店是受中国共产党领导和影响的进步出版机构。",
+        "origin": "民进网《生活书店是怎样接受党的南方局领导的》",
+        "originUrl": "https://www.mj.org.cn/mjzt/jnxbxdc100year/xbxzs_1/200504/t20050411_24224.htm"
+      },
+      {
+        "text": "该书是事隔二十年的个人回忆，作者出版时已站在反对国民党政府的一方。",
+        "origin": "本馆编者说明"
+      }
+    ],
+    "en": [
+      {
+        "text": "Ma Xulun’s memoir was first published by Shenghuo Bookstore in Shanghai in July 1947.",
+        "origin": "Search summary of Baidu Baike; afterword in the scanned copy"
+      },
+      {
+        "text": "Shenghuo Bookstore was a progressive press led and influenced by the Chinese Communist Party.",
+        "origin": "China Association for Promoting Democracy website article",
+        "originUrl": "https://www.mj.org.cn/mjzt/jnxbxdc100year/xbxzs_1/200504/t20050411_24224.htm"
+      },
+      {
+        "text": "The book is a recollection written twenty years later by an author who by then opposed the Kuomintang government.",
+        "origin": "Archive editorial note"
+      }
+    ],
+    "links": [
+      {
+        "label": "澎湃《生活书店与民进的渊源》",
+        "url": "https://m.thepaper.cn/baijiahao_15675755"
+      },
+      {
+        "label": "民进网《生活书店是怎样接受党的南方局领导的》",
+        "url": "https://www.mj.org.cn/mjzt/jnxbxdc100year/xbxzs_1/200504/t20050411_24224.htm"
+      }
+    ]
+  }
+];

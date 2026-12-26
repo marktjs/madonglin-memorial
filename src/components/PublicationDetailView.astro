@@ -1,0 +1,60 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import OriginTag from './OriginTag.astro';
+import { PEOPLE } from '../data/people';
+import type { Publication } from '../data/publications';
+import { UI_TEXT, localePath, type Locale } from '../i18n/ui';
+
+const { locale, publication } = Astro.props as { locale: Locale; publication: Publication };
+const t = UI_TEXT[locale];
+const records = await getCollection(
+  'materials',
+  ({ data }) => data.locale === locale && publication.records.includes(data.slugKey)
+);
+const people = PEOPLE.filter((p) => publication.people.includes(p.slug));
+---
+
+<BaseLayout locale={locale} title={publication.name[locale]} activeNav="publications">
+  <header class="detail-header">
+    <div class="container reading-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={localePath(locale, '/')}>{t.nav.home}</a>
+        <span>/</span>
+        <a href={localePath(locale, '/publications/')}>{t.nav.publications}</a>
+      </nav>
+      <h1 class="detail-title">{publication.name[locale]}</h1>
+    </div>
+  </header>
+  <div class="container reading-container" style="padding-bottom: 84px;">
+    <div class="prose">
+      {publication[locale].map((s) => (
+        <p>
+          {s.text}
+          <OriginTag locale={locale} origin={s.origin} href={s.originUrl} />
+        </p>
+      ))}
+
+      <h2>{locale === 'zh' ? '外部链接' : 'External links'}</h2>
+      <ul>
+        {publication.links.map((l) => (
+          <li><a href={l.url} target="_blank" rel="noopener noreferrer">{l.label} ↗</a></li>
+        ))}
+      </ul>
+
+      {people.length > 0 && <h2>{locale === 'zh' ? '相关人物' : 'Related people'}</h2>}
+      <ul>
+        {people.map((p) => (
+          <li><a href={localePath(locale, `/people/${p.slug}/`)}>{locale === 'zh' ? p.nameZh : p.nameEn}</a></li>
+        ))}
+      </ul>
+
+      {records.length > 0 && <h2>{locale === 'zh' ? '本馆史料' : 'Records in this archive'}</h2>}
+      <ul>
+        {records.map((r) => (
+          <li><a href={localePath(locale, `/archive/${r.data.slugKey}/`)}>{r.data.archiveId} · {r.data.title}</a></li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</BaseLayout>
