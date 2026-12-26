@@ -73,11 +73,11 @@ export const CATEGORIES: CategoryMeta[] = [
     },
     description: {
       zh: {
-        text: '存放书信、手稿、民国报刊影印及原始档案的扫描件与释文（现已录入 MDL-DOC-001 与 MDL-DOC-002）。',
+        text: '存放书信、手稿、民国报刊影印及原始档案的扫描件与释文（现已录入 MDL-DOC-001 至 MDL-DOC-003）。',
         origin: '本站馆藏目录状态',
       },
       en: {
-        text: 'Scans and transcriptions of letters, manuscripts, Republican-era newspapers, and archival records (now holding MDL-DOC-001 and MDL-DOC-002).',
+        text: 'Scans and transcriptions of letters, manuscripts, Republican-era newspapers, and archival records (now holding MDL-DOC-001 through MDL-DOC-003).',
         origin: 'Archive catalog status',
       },
     },
@@ -265,7 +265,7 @@ export const UI_TEXT = {
       eyebrow: '馆藏总目',
       title: '已录入史料与预留条目',
       subtitle: {
-        text: '目前已录入两件民国报纸原件档案（MDL-DOC-001、MDL-DOC-002），其余分卷暂保留占位模板待后续补充。',
+        text: '目前已录入三件民国报纸原件档案（MDL-DOC-001 至 MDL-DOC-003），其余分卷暂保留占位模板待后续补充。',
         origin: '本站建设状态说明',
       } as CitedText,
       viewAll: '查看全部条目',
@@ -353,7 +353,7 @@ export const UI_TEXT = {
         origin: '本站编纂体例',
       } as CitedText,
       note: {
-        text: '已录入两件一手报纸档案，其余历史材料将于后续陆续补充。',
+        text: '已录入三件一手报纸档案，其余历史材料将于后续陆续补充。',
         origin: '本站建设状态说明',
       } as CitedText,
       domain: 'madonglin.syson.top',
@@ -431,7 +431,7 @@ export const UI_TEXT = {
       eyebrow: 'Catalog Index',
       title: 'Cataloged Records & Placeholders',
       subtitle: {
-        text: 'Includes two cataloged Republican-era newspaper records (MDL-DOC-001, MDL-DOC-002) alongside placeholder templates for series awaiting materials.',
+        text: 'Includes three cataloged Republican-era newspaper records (MDL-DOC-001 through MDL-DOC-003) alongside placeholder templates for series awaiting materials.',
         origin: 'Site build status note',
       } as CitedText,
       viewAll: 'View full catalog',
@@ -519,7 +519,7 @@ export const UI_TEXT = {
         origin: 'Archive editorial policy',
       } as CitedText,
       note: {
-        text: 'Two primary newspaper records cataloged; additional historical materials will be added over time.',
+        text: 'Three primary newspaper records cataloged; additional historical materials will be added over time.',
         origin: 'Site build status note',
       } as CitedText,
       domain: 'madonglin.syson.top',
