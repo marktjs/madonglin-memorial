@@ -34,6 +34,16 @@ const formatOriginInline = (origin: string) =>
 ---
 
 <BaseLayout locale={locale} activeNav="home">
+  <div class="home-wip-strip" role="status">
+    <div class="container home-wip-inner">
+      <span class="home-wip-badge">{t.homeConstruction.badge}</span>
+      <p class="home-wip-text">
+        {t.homeConstruction.message.text}
+        <OriginTag locale={locale} origin={t.homeConstruction.message.origin} />
+      </p>
+    </div>
+  </div>
+
   <!-- Hero: Colored Portrait + Sourced Introduction -->
   <section class="hero">
     <div class="container hero-grid">

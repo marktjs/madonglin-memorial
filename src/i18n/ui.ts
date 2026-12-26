@@ -250,6 +250,13 @@ export const UI_TEXT = {
       en: 'EN',
       label: '切换语言',
     },
+    homeConstruction: {
+      badge: '施工中…',
+      message: {
+        text: '本网站目前仍在施工建设中，尚未最终完成；当前所见版式、分类与内容均为暂时形态，将随史料整理持续完善更新。',
+        origin: '本站建设状态说明',
+      } as CitedText,
+    },
     hero: {
       eyebrow: '历史人物与地方文献数字典藏',
       name: '马东林',
@@ -538,6 +545,13 @@ export const UI_TEXT = {
       zh: '中文',
       en: 'EN',
       label: 'Switch language',
+    },
+    homeConstruction: {
+      badge: 'Under Construction…',
+      message: {
+        text: 'This website is still under construction and not yet finalized; the current layout, categories, and entries are a temporary work-in-progress that will continue to evolve as materials are organized.',
+        origin: 'Site build status note',
+      } as CitedText,
     },
     hero: {
       eyebrow: 'Digital Memorial & Primary Source Archive',

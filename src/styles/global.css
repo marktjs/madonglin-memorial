@@ -998,6 +998,39 @@ input {
   font-size: 13.5px;
 }
 
+.home-wip-strip {
+  background-color: var(--wiki-ochre-bg);
+  border-bottom: 1px solid var(--wiki-ochre-border);
+  padding: 11px 0;
+}
+
+.home-wip-inner {
+  display: flex;
+  align-items: baseline;
+  gap: 10px 14px;
+}
+
+.home-wip-badge {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: 2px 9px;
+  border-radius: var(--radius-sm);
+  background-color: var(--wiki-ochre);
+  color: var(--bg-paper);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+}
+
+.home-wip-text {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-primary);
+}
+
 .metadata-placard {
   margin: 32px 0 36px;
   padding: 24px 28px;
@@ -2816,6 +2849,20 @@ input {
   }
 
   /* Homepage Biography Feature & Biography Page Mobile */
+  .home-wip-strip {
+    padding: 10px 0;
+  }
+
+  .home-wip-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .home-wip-text {
+    font-size: 13px;
+  }
+
   .home-bio-section {
     padding: 36px 0 4px;
   }
@@ -2921,6 +2968,7 @@ input {
   .site-header,
   .site-footer,
   .print-btn,
+  .home-wip-strip,
   .notice-banner,
   .detail-footer-nav,
   .lightbox-dialog,
