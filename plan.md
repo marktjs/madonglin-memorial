@@ -1,6 +1,6 @@
 I want to build a website to store historical materials for 马东林 
-马东林是中国近代农民运动的领导人物 
-The website will be used for store historical first hand material describing Ma Donglin's life and the history of Hangzhou at his time. 
+马东林是中国近代农民运动领导人物之一 
+The website will be used for store historical first hand and secondary material describing Ma Donglin's life and the history of Hangzhou at his time. 
 Please help me build the page with a simple but classy design. the first page I want a colored photo of him and links to different history materials.
 
 ---
@@ -53,30 +53,34 @@ Please help me build the page with a simple but classy design. the first page I 
 
 ---
 
-## 4. Bilingual Architecture & Route Map (106 Static Pages)
-Both locales share reusable view components in `src/components/` (`HomeView`, `ArchiveIndexView`, `CollectionView`, `MaterialDetailView`, `PeopleIndexView`, `PersonDetailView`, `TimelineView`, `AboutView`) wrapped by `src/layouts/BaseLayout.astro`. Placeholder records (`isPlaceholder: true`) and empty series are excluded automatically at build time:
+## 4. Bilingual Architecture & Route Map (270 Static Pages)
+Both locales share reusable view components in `src/components/` (`HomeView`, `BiographyView`, `ArchiveIndexView`, `CollectionView`, `MaterialDetailView`, `PeopleIndexView`, `PersonDetailView`, `PublicationsIndexView`, `PublicationDetailView`, `TimelineView`, `AboutView`) wrapped by `src/layouts/BaseLayout.astro`. Placeholder records (`isPlaceholder: true`) and empty series are excluded automatically at build time:
 
 | Page | Chinese Route (Default) | English Route |
 | --- | --- | --- |
-| Home (portrait + directory + people summary) | `/` | `/en/` |
+| Home (portrait + 《马东林传》 feature + directory + people summary) | `/` | `/en/` |
+| Editorial Biography (《马东林传》, 6 chapters, sentence-cited) | `/biography/` | `/en/biography/` |
 | Full Archive Index (filter + search) | `/archive/` | `/en/archive/` |
-| Series: Biography & Chronology | `/collections/biography/` | `/en/collections/biography/` |
-| Series: Primary Documents (auto-shows populated series only) | `/collections/documents/` | `/en/collections/documents/` |
-| Archive Entry Pages (4 verified primary records, paired) | `/archive/<slugKey>/` | `/en/archive/<slugKey>/` |
-| People Index (color-coded directory of 42 figures) | `/people/` | `/en/people/` |
-| Person Profile Pages (42 figures, paired) | `/people/<slug>/` | `/en/people/<slug>/` |
-| Primary-Source Chronology | `/timeline/` | `/en/timeline/` |
+| Series: 壹 · Biography & Chronology | `/collections/biography/` | `/en/collections/biography/` |
+| Series: 贰 · Primary Documents | `/collections/documents/` | `/en/collections/documents/` |
+| Series: 叁 · Secondary Sources (`MDL-HZ-001`) | `/collections/secondary/` | `/en/collections/secondary/` |
+| Series: 肆 · Hangzhou in His Era (`MDL-HZ-002`) | `/collections/hangzhou/` | `/en/collections/hangzhou/` |
+| Archive Entry Pages (7 verified records, paired) | `/archive/<slugKey>/` | `/en/archive/<slugKey>/` |
+| People Index (color-coded directory of 108 figures) | `/people/` | `/en/people/` |
+| Person Profile Pages (108 figures, paired) | `/people/<slug>/` | `/en/people/<slug>/` |
+| Publications Index (paired) | `/publications/` | `/en/publications/` |
+| Dual-Sided Life Chronology | `/timeline/` | `/en/timeline/` |
 | About & Editorial Policy | `/about/` | `/en/about/` |
 
-Other series routes (`/collections/{photographs,hangzhou,memoirs}/`) are automatically re-enabled as soon as a verified `isPlaceholder: false` entry is added for that series. Every page emits `canonical`, `hreflang="zh-Hans"`, `hreflang="en"`, and `hreflang="x-default"` links paired between both locales.
+Other series routes (`/collections/{photographs,memoirs}/`) are automatically re-enabled as soon as a verified `isPlaceholder: false` entry is added for that series. Every page emits `canonical`, `hreflang="zh-Hans"`, `hreflang="en"`, and `hreflang="x-default"` links paired between both locales.
 
 ---
 
 ## 5. Content Collections Schema & Placeholder Structure
 Defined in `src/content.config.ts` (Astro 5 `glob` loader pointing at `./src/content/materials`):
-- **Required fields**: `title`, `locale` (`zh` | `en`), `slugKey`, `category` (`biography` | `documents` | `photographs` | `hangzhou` | `memoirs`), `date`, `materialType`, `source`, `archiveId`, `summary`, `summaryOrigin`.
+- **Required fields**: `title`, `locale` (`zh` | `en`), `slugKey`, `category` (`biography` | `documents` | `secondary` | `hangzhou` | `photographs` | `memoirs`), `date`, `materialType`, `source`, `archiveId`, `summary`, `summaryOrigin`.
 - **Optional fields**: `subtitle`, `year` (optional so placeholders omit unverified years), `location`, `image`, `imageCaption`.
-- **Flags**: `isPlaceholder` (defaults `true`), `featured` (defaults `false`).
+- **Flags**: `isPlaceholder` (defaults `true`), `featured` (defaults `false`), `addedOrder` (optional number used to sort newest-added records first on homepage, archive, and collection listings).
 
 Current repository entries (4 paired verified records published; 4 paired `isPlaceholder: true` templates retained on disk only for authoring reference and disabled from the live site):
 - **`1928-02-25-lanfang-mourning-ma-donglin.md` (`MDL-BIO-001`, verified primary record — biography)** — Memorial essay 〈悼马东林同志〉 signed “兰芳” (Zhuo Lanfang), dated February 25, 1928 (pp. 29–30; publication title/issue still to be identified), with EXIF-free scan crops, bilingual summary, editorial notes, and verbatim transcription.
@@ -85,7 +89,9 @@ Current repository entries (4 paired verified records published; 4 paired `isPla
 - **`1929-04-12-huabei-ribao-qingdang-list.md` (`MDL-DOC-002`, verified primary record — Ma Donglin excerpt only)** — *Huabei Ribao* (April 12, 1929, Page 7, Party Affairs) reprinting the April 9, 1927 KMT Central Supervisory Committee telegram signatories and `〈中央监察委员会举发之共党名单〉`, focusing strictly on **`馬東林`** listed beside Hangzhou delegation co-signers `宓維琮`, `裘英`, and `梁子光` (cross-referenced to `MDL-DOC-001`), with downloadable PDF, full-page scan, and composite zoomable crop.
 - `placeholder-biography.md`, `placeholder-photographs.md`, `placeholder-hangzhou.md`, `placeholder-memoirs.md` (`isPlaceholder: true`, **disabled / excluded from site build**; `biography` now holds `MDL-BIO-001`)
 
-Timeline (`src/data/timeline.ts`) now holds 9 verified primary-source milestones (1926–1929) grounded in `MDL-BIO-001`, `MDL-DOC-003`, `MDL-DOC-001`, and `MDL-DOC-002`, each with per-sentence origin citations and direct links to its archive record.
+Editorial Biography (`src/data/biography.ts`, served at `/biography/` & `/en/biography/` and linked from the homepage hero, banner, and header nav) presents a 6-chapter monograph **《马东林传》 / *Biography of Ma Donglin*** synthesized strictly from `MDL-BIO-001`, `MDL-DOC-001`–`004`, `MDL-HZ-002` (`《邵元冲日记》` in `肆 · 同时期杭州`), and `MDL-HZ-001` (`《从容共到清党》` reclassified under `叁 · 二手史料 / Secondary Sources`). Every prose sentence carries an inline origin citation and explicitly notes open gaps (unrecorded birth year, unstated execution site, textual variants, and standpoint of opposing/secondary accounts).
+
+Timeline (`src/data/timeline.ts`) is now a **dual-sided Life Chronology** (`生平年表`, `track: 'ma' | 'hangzhou'`) ordered strictly by event date (**15 milestones total**: 9 Ma Donglin life events on the left in cinnabar `#8b3427` from Early Years → Feb. 8, 1928, opposite 6 contemporary Hangzhou/Zhejiang background events on the right in slate-teal `#285963` from Oct. 16, 1926 → Apr. 27, 1927), with interactive track filters (`全部对照` / `马东林生平` / `杭州同时期背景`), multi-source archive chips, and per-sentence origin citations.
 
 People Index (`src/data/people.ts`) catalogs all **42 historical figures** named across the four published primary materials (`MDL-BIO-001`, `MDL-DOC-001`–`003`), grouped into 5 categories (`subject-martyrs`, `hangzhou-delegation`, `officials-opponents`, `kmt-committee`, `qingdang-list`) and color-coded by verified wiki/reference coverage: **15** with independent Wikipedia biographies (Jade Green), **10** with credible external references but no standalone Wikipedia entry (Warm Ochre), and **17** archive-mention-only figures (Muted Stone).
 
@@ -129,8 +135,10 @@ src/
   content.config.ts                   # Astro 5 collection schema
   content/materials/{zh,en}/*.md      # Paired bilingual entries (MDL-BIO-001, MDL-DOC-001..003 + disabled placeholders)
   data/
-    people.ts                         # Verified 42-person directory with wiki-status color coding
-    timeline.ts                       # Verified primary-source chronology (9 milestones)
+    biography.ts                      # Sentence-cited 6-chapter editorial biography (《马东林传》)
+    people.ts                         # Verified 108-person directory with wiki-status color coding
+    publications.ts                   # Verified publication directory
+    timeline.ts                       # Dual-sided chronology (9 Ma + 6 Hangzhou = 15 milestones)
   i18n/ui.ts                          # CitedText type, categories, UI dictionary, base-aware routing helpers
   utils/rehype-base-path.mjs          # Rehype plugin prefixing Markdown links/scans with Astro base path
   styles/global.css                   # Archival monograph stylesheet & .origin-tag styling
@@ -161,6 +169,8 @@ src/
 
 ## 10. Living Plan Policy & Change Log
 
+> **Rule (materials → wiki)**: Every time a historical material is added, the **people** wiki (`src/data/people.ts`) and the **journal/publication** wiki (`src/data/publications.ts`) must be supplemented in the same change: a page for each newly named person and for each newly used or cited publication, each linked from the text, with a source for every sentence. Outside reference links are kept on these wiki pages; only verified links are added.
+>
 > **Rule**: Every change made to this website (design, structure, routes, schema, portrait, historical materials, citations, or deployment configuration) **must** be reflected in `plan.md`—updating any affected sections above and recording a brief entry in the change log below.
 
 | Date | Summary of Change | Affected Files / Sections |
@@ -182,3 +192,14 @@ src/
 | 2026-12-25 | Added bilingual **报刊 / Publications** pages (`/publications/`, five profiles with outside reference links) and `src/middleware.ts`, which links every person and publication named in page text to its page on this site. Outside links on people pages are kept. | `src/data/publications.ts`, `src/components/Publication{sIndex,Detail}View.astro`, `src/pages/{,en/}publications/`, `src/middleware.ts`, `src/layouts/BaseLayout.astro`, `src/i18n/ui.ts`, `src/styles/global.css` |
 | 2026-12-25 | Added nine people pages for figures named on the publication pages (group `publishers`; 51 people total), linked from those pages and from name mentions. 张竹平 and 陈德徵 have no verified encycledia article and are marked as reference-only. | `src/data/people.ts`, `src/data/publications.ts`, `src/components/PersonDetailView.astro`, `src/i18n/ui.ts`, `src/middleware.ts` |
 | 2026-12-25 | Added **`MDL-HZ-001`**: excerpts from 李云汉《从容共到清党》ch. 10 (passage images rendered from the e-book text and labelled as such, transcription, no book file). `*.epub` added to `.gitignore`. | `src/content/materials/{zh,en}/li-yunhan-qingdang-hangzhou.md`, `public/images/materials/li-yunhan-qingdang-*.jpg`, `src/data/people.ts`, `src/i18n/ui.ts` |
+| 2026-12-25 | Added the materials→wiki rule (§10) and **`MDL-HZ-002`**: Eastern Route Army background excerpts from 李云汉《从容共到清党》chs. 9–10, with 25 people pages (new group `northern-expedition`), two publication pages and a timeline entry. | `src/content/materials/{zh,en}/li-yunhan-dongluju-hangzhou.md`, `public/images/materials/li-yunhan-dongluju-*.jpg`, `src/data/{people,publications,timeline}.ts`, `src/middleware.ts`, `src/i18n/ui.ts` |
+| 2026-12-25 | Revised bilingual mission statement (“建馆初衷” / “Purpose”) and matching homepage/bio/meta copy to “中国近代农民运动领导人物之一” (“one of the leaders of the modern Chinese peasant movement”) and “一手与二手历史资料” (“first-hand and secondary historical materials”). | `src/components/AboutView.astro`, `src/i18n/ui.ts`, `src/data/people.ts`, `plan.md` (top brief & Section 10) |
+| 2026-12-25 | Combined the two Li Yunhan *From Admitting the Communists to the Party Purge* entries (`MDL-HZ-001` and `MDL-HZ-002`) into a single bilingual record **`MDL-HZ-001`** (`li-yunhan-qingdang-hangzhou`, 6 passage images + 6 verbatim passages); removed `li-yunhan-dongluju-hangzhou.md`; updated and deduplicated cross-references across `people.ts`, `publications.ts`, `timeline.ts`, `ui.ts`, and `AboutView.astro`. | `src/content/materials/{zh,en}/li-yunhan-qingdang-hangzhou.md`, `src/content/materials/{zh,en}/li-yunhan-dongluju-hangzhou.md` (removed), `src/data/{people,publications,timeline}.ts`, `src/i18n/ui.ts`, `src/components/AboutView.astro`, `plan.md` (Section 10) |
+| 2026-12-25 | Refactored **`/timeline/` & `/en/timeline/`** into **Ma Donglin’s event-year Life Chronology (`生平年表`)** distinct from source-publication order: 9 biographical milestones (Early Years → 1926 → 1927 → Feb. 8, 1928) extracted from all 6 archive records with multi-source `relatedMaterials` archive chips and updated bilingual UI copy. | `src/data/timeline.ts`, `src/components/TimelineView.astro`, `src/i18n/ui.ts`, `src/styles/global.css`, `plan.md` (Sections 4, 5, 10) |
+| 2026-12-25 | Upgraded **`/timeline/` & `/en/timeline/`** to a **dual-sided timeline**: Ma Donglin’s 9 life milestones on the left (cinnabar `#8b3427`) opposite 6 contemporary Hangzhou/Zhejiang background events on the right (slate-teal `#285963`, Oct. 1926 – Apr. 1927; 15 total), with interactive track filters, desktop column labels, mobile single-spine collapse, and per-sentence origin citations. | `src/data/timeline.ts`, `src/components/TimelineView.astro`, `src/i18n/ui.ts`, `src/styles/global.css`, `plan.md` (Sections 5, 10) |
+| 2026-12-25 | Added category **`叁 · 二手史料` (`secondary`)** and reclassified **`MDL-HZ-001`** (`li-yunhan-qingdang-hangzhou`) under `secondary` while retaining **`MDL-HZ-002`** (`shao-yuanchong-diary-hangzhou-1927`) under **`肆 · 同时期杭州`** (4 active series in 2×2 desktop grid, 7 records total, 108 people); wrote bilingual 6-chapter sentence-cited editorial biography **`《马东林传》`** (`/biography/` & `/en/biography/`) incorporating `MDL-HZ-002`; updated homepage introduction, header nav, and featured biography banner linking to `/biography/`. | `src/content.config.ts`, `src/content/materials/{zh,en}/li-yunhan-qingdang-hangzhou.md`, `src/data/biography.ts`, `src/components/{BiographyView,HomeView}.astro`, `src/pages/{,en/}biography.astro`, `src/layouts/BaseLayout.astro`, `src/i18n/ui.ts`, `src/styles/global.css`, `plan.md` (Sections 4, 5, 7, 10) |
+| 2026-12-26 | Reorganized **`MDL-HZ-001`** (`li-yunhan-qingdang-hangzhou`, zh & en) into two clearly separated in-page sections with jump links: **Part I** (content directly relevant to Ma Donglin — Supervisory Committee meetings & wanted list, 2 images + 2 verbatim passages) and **Part II** (contemporary Hangzhou & Zhejiang background — Eastern Route Army & purge, 4 images + 4 verbatim passages). | `src/content/materials/{zh,en}/li-yunhan-qingdang-hangzhou.md`, `plan.md` (Section 10) |
+| 2026-12-26 | Added `addedOrder` to material schema and all 8 active bilingual records so `已录入史料总目` / `Published Archive Records`, `/archive/`, and series listings display newest-added records first (`MDL-DOC-005` → `MDL-HZ-002` → `MDL-HZ-001` → `MDL-DOC-004` → `MDL-BIO-001` → `MDL-DOC-003` → `MDL-DOC-002` → `MDL-DOC-001`); confirmed and polished **`MDL-HZ-002`** (*Shao Yuanchong Diary*) under **`肆 · 同时期杭州`** and the Hangzhou background track of `/timeline/` (noting April 16 Party HQ and April 22 *Minguo Ribao* takeovers); aligned `MDL-DOC-005` wording in `biography.ts` and `AboutView.astro`. | `src/content.config.ts`, `src/content/materials/{zh,en}/*.md`, `src/components/{HomeView,ArchiveIndexView,CollectionView,AboutView}.astro`, `src/data/{timeline,biography}.ts`, `plan.md` (Sections 5, 10) |
+| 2026-12-25 | Added **`MDL-HZ-002`**: excerpts from 《邵元冲日记》pp. 317–321 (April 10–29, 1927; printed-page scans plus transcription), 32 people pages, two publication pages and a timeline entry. Source PDF kept local (`*z-library*` added to `.gitignore`). | `src/content/materials/{zh,en}/shao-yuanchong-diary-hangzhou-1927.md`, `public/images/materials/shao-yuanchong-diary-*.jpg`, `src/data/{people,publications,timeline}.ts`, `src/middleware.ts`, `src/i18n/ui.ts`, `src/components/AboutView.astro` |
+| 2026-12-26 | Added **`MDL-DOC-005`** (documents): Wu Zhihui’s 1927 petition to the Supervisory Committee (《吴稚晖反共文汇》pp. 1–13) and one Hangzhou passage (p. 94), page images plus transcription; 16 people pages and one publication page. The source PDF is not committed. | `src/content/materials/{zh,en}/wu-zhihui-1927-petition.md`, `public/images/materials/wu-zhihui-fangong-*.jpg`, `src/data/{people,publications,biography}.ts`, `src/middleware.ts`, `src/i18n/ui.ts`, `src/components/AboutView.astro` |
+| 2026-12-26 | Added a “读者须知 / A Note to Readers” section to the About page: the site is primarily an archive, some content is AI-generated from the sources, and readers are encouraged to read the sources and draw their own conclusions. | `src/components/AboutView.astro` |

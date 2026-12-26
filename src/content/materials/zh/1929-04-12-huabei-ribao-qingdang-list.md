@@ -16,6 +16,7 @@ image: /images/materials/huabei-ribao-1929-04-12-full.jpg
 imageCaption: 《华北日报》民国十八年（1929年）四月十二日第七版「党务」全版扫描图（馆藏原件PDF）
 isPlaceholder: false
 featured: true
+addedOrder: 2
 ---
 
 ## 原件下载与马东林列名处影印

@@ -364,5 +364,229 @@ export const PUBLICATIONS: Publication[] = [
         "url": "https://www.mj.org.cn/mjzt/jnxbxdc100year/xbxzs_1/200504/t20050411_24224.htm"
       }
     ]
+  },
+  {
+    "slug": "cong-rong-gong-dao-qing-dang",
+    "name": {
+      "zh": "《从容共到清党》",
+      "en": "From Admitting the Communists to the Party Purge"
+    },
+    "aliases": [
+      "从容共到清党",
+      "從容共到清黨",
+      "From Admitting the Communists to the Party Purge"
+    ],
+    "records": [
+      "li-yunhan-qingdang-hangzhou"
+    ],
+    "people": [
+      "li-yunhan"
+    ],
+    "zh": [
+      {
+        "text": "李云汉著，是记述国民党容共至清党经过的后人研究著作。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "本书叙述立场在清党一方，本馆作为二手文献使用。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "本馆所用为简体转排电子书；初版年份与出版者尚未核实。",
+        "origin": "本馆编者说明"
+      }
+    ],
+    "en": [
+      {
+        "text": "A later study by Li Yunhan of the Kuomintang’s course from admitting Communists to purging them.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "It is written from the side of the purge, and the archive uses it as a secondary source.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "The archive uses a simplified-character e-book; the first edition’s year and publisher are not yet verified.",
+        "origin": "Archive editorial note"
+      }
+    ],
+    "links": []
+  },
+  {
+    "slug": "geming-wenxian",
+    "name": {
+      "zh": "《革命文献》",
+      "en": "Geming Wenxian (Documents of the Revolution)"
+    },
+    "aliases": [
+      "革命文献",
+      "革命文獻",
+      "Geming Wenxian"
+    ],
+    "records": [
+      "li-yunhan-qingdang-hangzhou"
+    ],
+    "people": [],
+    "zh": [
+      {
+        "text": "李云汉书中注明，国民政府秘字第一号命令出自《革命文献》第十六辑总第2825页，全部通缉名单见第2826页。",
+        "origin": "李云汉《从容共到清党》第十章注（电子书）"
+      },
+      {
+        "text": "本馆尚未见到该书原文，其编者与出版者亦未核实。",
+        "origin": "本馆编者说明"
+      }
+    ],
+    "en": [
+      {
+        "text": "Li Yunhan cites Geming Wenxian, vol. 16, p. 2825 for the National Government’s Secret Order No. 1, with the full wanted list on p. 2826.",
+        "origin": "Li Yunhan, ch. 10 note (e-book)"
+      },
+      {
+        "text": "The archive has not seen the volume itself; its editor and publisher are also unverified.",
+        "origin": "Archive editorial note"
+      }
+    ],
+    "links": []
+  },
+  {
+    "slug": "shao-yuanchong-riji",
+    "name": {
+      "zh": "《邵元冲日记》",
+      "en": "Shao Yuanchong Diary"
+    },
+    "aliases": [
+      "邵元冲日记",
+      "邵元冲日記",
+      "Shao Yuanchong Diary",
+      "上海人民出版社",
+      "Shanghai People’s Publishing House"
+    ],
+    "records": [
+      "shao-yuanchong-diary-hangzhou-1927"
+    ],
+    "people": [
+      "shao-yuanchong",
+      "wang-yangqing",
+      "xu-yinghu"
+    ],
+    "zh": [
+      {
+        "text": "本书收1924年至1936年日记，王仰清、许映湖标注，上海人民出版社1990年出版，版权页注“内部发行”。",
+        "origin": "本书版权页与标注说明"
+      },
+      {
+        "text": "标注者称作者政治立场“是反动的”，但为保存原貌，涉及政治的内容全文照录。",
+        "origin": "本书标注说明"
+      },
+      {
+        "text": "上海人民出版社成立于1951年，前身华东人民出版社隶属中共中央华东局宣传部，现为上海世纪出版集团成员单位。",
+        "origin": "维基百科《上海人民出版社》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E4%B8%8A%E6%B5%B7%E4%BA%BA%E6%B0%91%E5%87%BA%E7%89%88%E7%A4%BE"
+      }
+    ],
+    "en": [
+      {
+        "text": "The diary for 1924–1936, annotated by Wang Yangqing and Xu Yinghu, was published by Shanghai People’s Publishing House in 1990, marked for internal circulation.",
+        "origin": "Copyright page and preface of the book"
+      },
+      {
+        "text": "The annotators call the author’s politics reactionary but say they reproduce the political content in full.",
+        "origin": "Annotators’ preface"
+      },
+      {
+        "text": "The publisher was founded in 1951; its predecessor belonged to the propaganda department of the CCP East China Bureau, and it is now part of Shanghai Century Publishing Group.",
+        "origin": "Chinese Wikipedia article on the publisher",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E4%B8%8A%E6%B5%B7%E4%BA%BA%E6%B0%91%E5%87%BA%E7%89%88%E7%A4%BE"
+      }
+    ],
+    "links": [
+      {
+        "label": "维基百科：上海人民出版社",
+        "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%8A%E6%B5%B7%E4%BA%BA%E6%B0%91%E5%87%BA%E7%89%88%E7%A4%BE"
+      }
+    ]
+  },
+  {
+    "slug": "hangzhou-minguo-ribao",
+    "name": {
+      "zh": "《民国日报》（杭州）",
+      "en": "Minguo Ribao (Republican Daily News, Hangzhou)"
+    },
+    "aliases": [
+      "杭州《民国日报》",
+      "Hangzhou Minguo Ribao"
+    ],
+    "records": [
+      "shao-yuanchong-diary-hangzhou-1927"
+    ],
+    "people": [
+      "shao-yuanchong",
+      "chen-bojun",
+      "zheng-binggeng"
+    ],
+    "zh": [
+      {
+        "text": "1927年4月22日，浙江省党部宣传部长邵元冲接洽接收该报，派陈伯君为总编辑、郑炳庚为总经理。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第318、320页"
+      },
+      {
+        "text": "此报与上海《民国日报》分别立页；本馆尚未核实其创刊与停刊年份。",
+        "origin": "本馆编者说明"
+      }
+    ],
+    "en": [
+      {
+        "text": "On April 22, 1927 Shao Yuanchong, the provincial party’s propaganda head, arranged the takeover of the paper and named Chen Bojun chief editor and Zheng Binggeng general manager.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318, 320"
+      },
+      {
+        "text": "It has its own page, separate from the Shanghai paper of the same name; its founding and closing years are not yet verified.",
+        "origin": "Archive editorial note"
+      }
+    ],
+    "links": []
+  },
+  {
+    "slug": "wu-zhihui-fangong-wenhui",
+    "name": {
+      "zh": "《吴稚晖反共文汇》",
+      "en": "Wu Zhihui fangong wenhui (Collected Anti-Communist Writings of Wu Zhihui)"
+    },
+    "aliases": [
+      "吴稚晖反共文汇",
+      "吳稚暉反共文匯",
+      "待旦书社",
+      "Wu Zhihui fangong wenhui"
+    ],
+    "records": [
+      "wu-zhihui-1927-petition"
+    ],
+    "people": [
+      "wu-zhihui",
+      "wang-jingwei",
+      "chen-duxiu"
+    ],
+    "zh": [
+      {
+        "text": "本书汇集吴稚晖1927年前后的反共文章，目录首篇为〈呈国民党监察委员会文〉。",
+        "origin": "本书目次"
+      },
+      {
+        "text": "封面题“待旦书社印行”；本馆所见版本无版权页，出版年份、主持者均未核实。",
+        "origin": "本馆编者说明"
+      }
+    ],
+    "en": [
+      {
+        "text": "The book collects Wu Zhihui’s anti-Communist writings of around 1927; the petition opens its contents.",
+        "origin": "Table of contents of the book"
+      },
+      {
+        "text": "The title page names the Daidan Book Society; the copy seen has no copyright page, and the year and who ran the publisher are unverified.",
+        "origin": "Archive editorial note"
+      }
+    ],
+    "links": []
   }
 ];

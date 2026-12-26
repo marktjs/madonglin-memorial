@@ -35,7 +35,7 @@ const people = PEOPLE.filter((p) => publication.people.includes(p.slug));
         </p>
       ))}
 
-      <h2>{locale === 'zh' ? '外部链接' : 'External links'}</h2>
+      {publication.links.length > 0 && <h2>{locale === 'zh' ? '外部链接' : 'External links'}</h2>}
       <ul>
         {publication.links.map((l) => (
           <li><a href={l.url} target="_blank" rel="noopener noreferrer">{l.label} ↗</a></li>

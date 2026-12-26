@@ -16,6 +16,7 @@ image: /images/materials/minguo-ribao-1928-01-28-full.jpg
 imageCaption: Full-page scan of Minguo Ribao, January 28, 1928, Sheet 2, Page 3
 isPlaceholder: false
 featured: true
+addedOrder: 5
 ---
 
 ## Original PDF & Cropped Scans

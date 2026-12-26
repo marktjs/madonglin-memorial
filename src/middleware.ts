@@ -7,7 +7,7 @@ import { localePath, type Locale } from './i18n/ui';
 const TRADITIONAL: Record<string, string> = {
   马: '馬', 东: '東', 兰: '蘭', 叶: '葉', 张: '張', 陈: '陳', 蒋: '蔣', 吴: '吳', 邓: '鄧',
   黄: '黃', 刘: '劉', 陆: '陸', 许: '許', 维: '維', 顺: '順', 华: '華', 罗: '羅', 赵: '趙',
-  卢: '盧', 叙: '敘', 伦: '倫', 启: '啟', 伧: '傖', 陈德: '陳德', 鲲: '鯤', 侠: '俠', 广: '廣', 寿: '壽', 学: '學', 训: '訓', 绍: '紹', 静: '靜',
+  卢: '盧', 叙: '敘', 伦: '倫', 启: '啟', 伧: '傖', 陈德: '陳德', 鲲: '鯤', 侠: '俠', 广: '廣', 寿: '壽', 学: '學', 训: '訓', 钊: '釗', 独: '獨', 鲍: '鮑', 卫: '衛', 冯: '馮', 钮: '鈕', 铨: '銓', 农: '農', 贺: '賀', 济: '濟', 发: '發', 孙: '孫', 宁: '寧', 飞: '飛', 龙: '龍', 应: '應', 钦: '欽', 继: '繼', 辅: '輔', 毕: '畢', 庶: '庶', 烈: '烈', 钧: '鈞', 郑: '鄭', 异: '異', 体: '體', 诚: '誠', 宝: '寶', 韩: '韓', 驹: '駒', 岳: '嶽', 树: '樹', 庄: '莊', 杨: '楊', 棨: '棨', 葛: '葛', 绍: '紹', 静: '靜',
 };
 const toTraditional = (s: string) => [...s].map((c) => TRADITIONAL[c] ?? c).join('');
 
@@ -24,6 +24,10 @@ for (const person of PEOPLE) {
 add('陈德征', '/people/chen-dezheng/');
 add('H. H. Kung', '/people/kong-xiangxi/');
 add('蒋总司令', '/people/chiang-kai-shek/');
+for (const [n, s] of [['张人杰', 'zhang-jingjiang'], ['吴敬恒', 'wu-zhihui'], ['李煜瀛', 'li-shizeng']]) add(n, `/people/${s}/`);
+add('薛岳', '/people/xue-yue/');
+for (const [n, s] of [["夷初", "ma-xulun"], ["马夷初", "ma-xulun"], ["孑民", "cai-yuanpei"], ["静江", "zhang-jingjiang"], ["健生", "bai-chongxi"], ["梦麟", "jiang-menglin"], ["伯诚", "jiang-bocheng"], ["蔼士", "chen-qicai"], ["褚慧僧", "chu-fucheng"], ["沈衡山", "shen-junru"], ["肖铮", "xiao-zheng"], ["姜次烈", "jiang-cilie"], ["蒋中正", "chiang-kai-shek"], ["程振均", "cheng-zhenjun"]]) add(n, `/people/${s}/`);
+for (const [n, s] of [["楊委員銓", "yang-xingfo"], ["鈕委員永建", "niu-yongjian"], ["孫總理", "sun-yat-sen"], ["孫文", "sun-yat-sen"], ["列甯", "lenin"], ["吳稚暉", "wu-zhihui"], ["黃季寬", "huang-shaohong"]]) add(n, `/people/${s}/`);
 add('兰芳', '/people/zhuo-lanfang/');
 add('徐重平', '/people/xu-zhongping/');
 for (const pub of PUBLICATIONS) {

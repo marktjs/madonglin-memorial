@@ -16,6 +16,7 @@ image: /images/materials/shishi-xinbao-1927-04-03-full.jpg
 imageCaption: 《时事新报》民国十六年（1927年）四月三日第一张第四版全版扫描图（馆藏原件PDF）
 isPlaceholder: false
 featured: true
+addedOrder: 1
 ---
 
 ## 原件下载与局部影印

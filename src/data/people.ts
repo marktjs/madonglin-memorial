@@ -8,7 +8,8 @@ export type PersonGroup =
   | 'officials-opponents'
   | 'kmt-committee'
   | 'qingdang-list'
-  | 'publishers';
+  | 'publishers'
+  | 'northern-expedition';
 
 export interface PersonArchiveMention {
   archiveId: string;
@@ -49,6 +50,7 @@ export const PERSON_GROUPS: PersonGroup[] = [
   'kmt-committee',
   'qingdang-list',
   'publishers',
+  'northern-expedition',
 ];
 
 const QINGDANG_WIKI_URL =
@@ -118,7 +120,7 @@ export const PEOPLE: PersonRecord[] = [
     ],
     summaryZh: [
       {
-        text: '马东林为中国近代农民运动领导人物，截至目前主流中文与英文维基百科尚无其独立传记条目。',
+        text: '马东林为中国近代农民运动领导人物之一，截至目前主流中文与英文维基百科尚无其独立传记条目。',
         origin: '建站计划书（plan.md）及维基百科API检索结果',
       },
       {
@@ -133,7 +135,7 @@ export const PEOPLE: PersonRecord[] = [
     ],
     summaryEn: [
       {
-        text: 'Ma Donglin was a leader of the modern Chinese peasant movement; neither Chinese nor English Wikipedia currently has an independent biography entry for him.',
+        text: 'Ma Donglin was one of the leaders of the modern Chinese peasant movement; neither Chinese nor English Wikipedia currently has an independent biography entry for him.',
         origin: 'Project brief (plan.md) & Wikipedia API check',
       },
       {
@@ -778,6 +780,9 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '国民革命军总司令（代表团请愿与迎电对象）',
     roleInArchiveEn: 'Commander-in-Chief of the National Revolutionary Army (recipient of petition & telegram)',
     archiveMentions: [
+      {"archiveId": "MDL-DOC-005", "slugKey": "wu-zhihui-1927-petition", "noteZh": "呈文称共产党视其为可利用的军人。", "noteEn": "The petition says the Communists meant to use him."},
+      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "列名浙江政治分会委员及省政委员。", "noteEn": "Listed on both Zhejiang bodies."},
+      {"archiveId": "MDL-HZ-001", "slugKey": "li-yunhan-qingdang-hangzhou", "noteZh": "记其下令东路军进攻上海，并解散第一、二师政治部。", "noteEn": "Ordered the Eastern Route Army toward Shanghai and dissolved the 1st and 2nd Division political departments."},
       {
         archiveId: 'MDL-DOC-003',
         slugKey: M_DOC_003,
@@ -843,6 +848,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '北伐入浙前控制浙江的军阀',
     roleInArchiveEn: 'Warlord defeated in Zhejiang during the Northern Expedition',
     archiveMentions: [
+      {"archiveId": "MDL-HZ-001", "slugKey": "li-yunhan-qingdang-hangzhou", "noteZh": "记其部将孟昭月重据浙江。", "noteEn": "Sun’s general Meng Zhaoyue retook Zhejiang."},
       {
         archiveId: 'MDL-BIO-001',
         slugKey: M_BIO_001,
@@ -1338,6 +1344,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '国民党中央监察委员（〈护党救国通电〉署名者）',
     roleInArchiveEn: 'KMT Central Supervisory Committee member (April 9, 1927 telegram signatory)',
     archiveMentions: [
+      {"archiveId": "MDL-DOC-005", "slugKey": "wu-zhihui-1927-petition", "noteZh": "第94页以字“季宽”提及。", "noteEn": "Mentioned by courtesy name Jikuan on p. 94."},
       {
         archiveId: 'MDL-DOC-002',
         slugKey: M_DOC_002,
@@ -1387,6 +1394,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '国民党中央监察委员（〈护党救国通电〉署名者）',
     roleInArchiveEn: 'KMT Central Supervisory Committee member (April 9, 1927 telegram signatory)',
     archiveMentions: [
+      {"archiveId": "MDL-DOC-005", "slugKey": "wu-zhihui-1927-petition", "noteZh": "呈文作者。", "noteEn": "Author of the petition."},
       {
         archiveId: 'MDL-DOC-002',
         slugKey: M_DOC_002,
@@ -1485,6 +1493,8 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '国民党中央监察委员（〈护党救国通电〉署名者）',
     roleInArchiveEn: 'KMT Central Supervisory Committee member (April 9, 1927 telegram signatory)',
     archiveMentions: [
+      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "商浙省党务，4月24日到杭。", "noteEn": "Consulted on Zhejiang affairs; reached Hangzhou on April 24."},
+      {"archiveId": "MDL-HZ-001", "slugKey": "li-yunhan-qingdang-hangzhou", "noteZh": "浙江临时政治会议组成人员。", "noteEn": "Member of the provisional political council of Zhejiang."},
       {
         archiveId: 'MDL-DOC-002',
         slugKey: M_DOC_002,
@@ -1577,6 +1587,8 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '国民党中央监察委员（〈护党救国通电〉署名者）',
     roleInArchiveEn: 'KMT Central Supervisory Committee member (April 9, 1927 telegram signatory)',
     archiveMentions: [
+      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "4月24日到杭，出席政治分会与省政府成立。", "noteEn": "Reached Hangzhou on April 24 for the inaugurations."},
+      {"archiveId": "MDL-HZ-001", "slugKey": "li-yunhan-qingdang-hangzhou", "noteZh": "记其（张人杰）联络夏超，并主持浙江临时政治会议。", "noteEn": "As Zhang Renjie, arranged contact with Xia Chao and headed Zhejiang’s provisional government."},
       {
         archiveId: 'MDL-DOC-002',
         slugKey: M_DOC_002,
@@ -2129,12 +2141,13 @@ export const PEOPLE: PersonRecord[] = [
     "roleInArchiveZh": "回忆录《我在六十岁以前》作者",
     "roleInArchiveEn": "Author of the memoir “Before I Was Sixty”",
     "archiveMentions": [
+      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "与邵元冲同赴杭州，任省政常务委员兼民政。", "noteEn": "Went to Hangzhou with Shao; standing member for civil affairs."},
       {
-        archiveId: 'MDL-HZ-001',
-        slugKey: M_HZ_001,
-        noteZh: '记其担任中央监察委员会会议记录。',
-        noteEn: 'Recorded as taking the Central Supervisory Committee minutes.',
-      },
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "记其联络夏超，并组织浙江革命同志会；另记其担任中央监察委员会会议记录。",
+        "noteEn": "Made contact with Xia Chao and formed a Zhejiang revolutionary comrades’ society. Also recorded as taking the Central Supervisory Committee minutes."
+      }
     ],
     "summaryZh": [
       {
@@ -2538,6 +2551,3334 @@ export const PEOPLE: PersonRecord[] = [
     ],
     "aliasesZh": "亦作「陈德征」，维基百科《民国日报》条目误作「陈德微」",
     "aliasesEn": "Also written 陈德征"
+  },
+  {
+    "slug": "he-yingqin",
+    "nameZh": "何应钦",
+    "nameEn": "He Yingqin",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "东路军总指挥，奉命由闽浙进攻上海。",
+    "roleInArchiveEn": "Commander of the Eastern Route Army, ordered to advance on Shanghai through Fujian and Zhejiang.",
+    "archiveMentions": [
+      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "列名浙江政治分会委员。", "noteEn": "Listed as a member of the political sub-council."},
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "东路军总指挥，奉命由闽浙进攻上海。",
+        "noteEn": "Commander of the Eastern Route Army, ordered to advance on Shanghai through Fujian and Zhejiang."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "何应钦生卒年为1890—1987。",
+        "origin": "维基百科《何应钦》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E4%BD%95%E5%BA%94%E9%92%A6"
+      },
+      {
+        "text": "东路军总指挥，奉命由闽浙进攻上海。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "He Yingqin (1890–1987).",
+        "origin": "Chinese Wikipedia article on He Yingqin",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E4%BD%95%E5%BA%94%E9%92%A6"
+      },
+      {
+        "text": "Commander of the Eastern Route Army, ordered to advance on Shanghai through Fujian and Zhejiang.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：何应钦",
+        "labelEn": "Wikipedia (ZH): He Yingqin",
+        "url": "https://zh.wikipedia.org/zh-hans/%E4%BD%95%E5%BA%94%E9%92%A6",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1890—1987",
+    "lifespanEn": "1890–1987"
+  },
+  {
+    "slug": "li-zongren",
+    "nameZh": "李宗仁",
+    "nameEn": "Li Zongren",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "记为中央军江左军总指挥。",
+    "roleInArchiveEn": "Named as commander of the Central Army’s Left River force.",
+    "archiveMentions":     [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "记为中央军江左军总指挥；4月2日出席中央监察委员会全体会议。",
+        "noteEn": "Named as commander of the Central Army’s Left River force. Attended the April 2 Supervisory Committee plenum."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "李宗仁生卒年为1891—1969。",
+        "origin": "维基百科《李宗仁》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E5%AE%97%E4%BB%81"
+      },
+      {
+        "text": "记为中央军江左军总指挥。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Li Zongren (1891–1969).",
+        "origin": "Chinese Wikipedia article on Li Zongren",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E5%AE%97%E4%BB%81"
+      },
+      {
+        "text": "Named as commander of the Central Army’s Left River force.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：李宗仁",
+        "labelEn": "Wikipedia (ZH): Li Zongren",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E5%AE%97%E4%BB%81",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1891—1969",
+    "lifespanEn": "1891–1969"
+  },
+  {
+    "slug": "cheng-qian",
+    "nameZh": "程潜",
+    "nameEn": "Cheng Qian",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "记为江右军总指挥。",
+    "roleInArchiveEn": "Named as commander of the Right River force.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "记为江右军总指挥。",
+        "noteEn": "Named as commander of the Right River force."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "程潜生卒年为1882—1968。",
+        "origin": "维基百科《程潜》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E7%A8%8B%E6%BD%9C"
+      },
+      {
+        "text": "记为江右军总指挥。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Cheng Qian (1882–1968).",
+        "origin": "Chinese Wikipedia article on Cheng Qian",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E7%A8%8B%E6%BD%9C"
+      },
+      {
+        "text": "Named as commander of the Right River force.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：程潜",
+        "labelEn": "Wikipedia (ZH): Cheng Qian",
+        "url": "https://zh.wikipedia.org/zh-hans/%E7%A8%8B%E6%BD%9C",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1882—1968",
+    "lifespanEn": "1882–1968"
+  },
+  {
+    "slug": "bai-chongxi",
+    "nameZh": "白崇禧",
+    "nameEn": "Bai Chongxi",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "东路军前敌总指挥，进驻龙华，并奉令查封总政治部上海办事处。",
+    "roleInArchiveEn": "Front-line commander of the Eastern Route Army; moved into Longhua and was ordered to seal the General Political Department’s Shanghai office.",
+    "archiveMentions":     [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "东路军前敌总指挥，进驻龙华，并奉令查封总政治部上海办事处；记其率部占领上海。",
+        "noteEn": "Front-line commander of the Eastern Route Army; moved into Longhua and was ordered to seal the General Political Department’s Shanghai office. Recorded as occupying Shanghai."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "白崇禧生卒年为1893—1966。",
+        "origin": "维基百科《白崇禧》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E7%99%BD%E5%B4%87%E7%A6%A7"
+      },
+      {
+        "text": "东路军前敌总指挥，进驻龙华，并奉令查封总政治部上海办事处。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Bai Chongxi (1893–1966).",
+        "origin": "Chinese Wikipedia article on Bai Chongxi",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E7%99%BD%E5%B4%87%E7%A6%A7"
+      },
+      {
+        "text": "Front-line commander of the Eastern Route Army; moved into Longhua and was ordered to seal the General Political Department’s Shanghai office.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：白崇禧",
+        "labelEn": "Wikipedia (ZH): Bai Chongxi",
+        "url": "https://zh.wikipedia.org/zh-hans/%E7%99%BD%E5%B4%87%E7%A6%A7",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1893—1966",
+    "lifespanEn": "1893–1966"
+  },
+  {
+    "slug": "bi-shucheng",
+    "nameZh": "毕庶澄",
+    "nameEn": "Bi Shucheng",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "3月21日派代表与白崇禧谈判投诚条件。",
+    "roleInArchiveEn": "Sent a representative on March 21 to negotiate surrender terms with Bai Chongxi.",
+    "archiveMentions": [
+      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "4月11日邵元冲至龙华与之接洽（日记作“健生”）。", "noteEn": "Met Shao at Longhua on April 11."},
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "3月21日派代表与白崇禧谈判投诚条件。",
+        "noteEn": "Sent a representative on March 21 to negotiate surrender terms with Bai Chongxi."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "毕庶澄生卒年为1894—1927。",
+        "origin": "维基百科《毕庶澄》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%AF%95%E5%BA%B6%E6%BE%84"
+      },
+      {
+        "text": "3月21日派代表与白崇禧谈判投诚条件。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Bi Shucheng (1894–1927).",
+        "origin": "Chinese Wikipedia article on Bi Shucheng",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%AF%95%E5%BA%B6%E6%BE%84"
+      },
+      {
+        "text": "Sent a representative on March 21 to negotiate surrender terms with Bai Chongxi.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：毕庶澄",
+        "labelEn": "Wikipedia (ZH): Bi Shucheng",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%AF%95%E5%BA%B6%E6%BE%84",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1894—1927",
+    "lifespanEn": "1894–1927"
+  },
+  {
+    "slug": "xue-yue",
+    "nameZh": "薛岳",
+    "nameEn": "Xue Yue",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "所部3月22日将毕庶澄残部缴械。",
+    "roleInArchiveEn": "Xue’s force disarmed the remaining troops of Bi Shucheng on March 22.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "所部3月22日将毕庶澄残部缴械。",
+        "noteEn": "Xue’s force disarmed the remaining troops of Bi Shucheng on March 22."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "薛岳生卒年为1896—1998。广东乐昌人，北伐时任国民革命军第一军第一师师长。",
+        "origin": "维基百科《薛岳》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%96%9B%E5%B2%B3"
+      },
+      {
+        "text": "所部3月22日将毕庶澄残部缴械。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Xue Yue (1896–1998). A native of Lechang, Guangdong, who commanded the 1st Division of the First Army during the Northern Expedition.",
+        "origin": "Chinese Wikipedia article on Xue Yue",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%96%9B%E5%B2%B3"
+      },
+      {
+        "text": "Xue’s force disarmed the remaining troops of Bi Shucheng on March 22.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：薛岳",
+        "labelEn": "Wikipedia (ZH): Xue Yue",
+        "url": "https://zh.wikipedia.org/zh-hans/%E8%96%9B%E5%B2%B3",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1896—1998",
+    "lifespanEn": "1896–1998"
+  },
+  {
+    "slug": "chen-qun",
+    "nameZh": "陈群",
+    "nameEn": "Chen Qun",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "接替江董琴任东路军政治部主任。",
+    "roleInArchiveEn": "Replaced Jiang Dongqin as the army’s political department director.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "接替江董琴任东路军政治部主任。",
+        "noteEn": "Replaced Jiang Dongqin as the army’s political department director."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "陈群生卒年为1890—1945。曾任东路军前敌总指挥部政治部主任。",
+        "origin": "维基百科《陈群》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BE%A4_(1890%E5%B9%B4)"
+      },
+      {
+        "text": "接替江董琴任东路军政治部主任。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Chen Qun (1890–1945). Served as political department director of the Eastern Route Army front command.",
+        "origin": "Chinese Wikipedia article on Chen Qun",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BE%A4_(1890%E5%B9%B4)"
+      },
+      {
+        "text": "Replaced Jiang Dongqin as the army’s political department director.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：陈群",
+        "labelEn": "Wikipedia (ZH): Chen Qun",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BE%A4_(1890%E5%B9%B4)",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1890—1945",
+    "lifespanEn": "1890–1945"
+  },
+  {
+    "slug": "yang-shuzhuang",
+    "nameZh": "杨树庄",
+    "nameEn": "Yang Shuzhuang",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "以海军总司令身份领衔通告清党。",
+    "roleInArchiveEn": "As navy commander-in-chief, headed the public announcement of the purge.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "以海军总司令身份领衔通告清党。",
+        "noteEn": "As navy commander-in-chief, headed the public announcement of the purge."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "杨树庄生卒年为1882—1934。福建侯官人，海军上将，1927年3月14日率海军归附国民革命军。",
+        "origin": "维基百科《杨树庄》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%A8%E6%A0%91%E5%BA%84"
+      },
+      {
+        "text": "以海军总司令身份领衔通告清党。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Yang Shuzhuang (1882–1934). A native of Houguan, Fujian; an admiral who brought the navy over to the National Revolutionary Army on March 14, 1927.",
+        "origin": "Chinese Wikipedia article on Yang Shuzhuang",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%A8%E6%A0%91%E5%BA%84"
+      },
+      {
+        "text": "As navy commander-in-chief, headed the public announcement of the purge.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：杨树庄",
+        "labelEn": "Wikipedia (ZH): Yang Shuzhuang",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%9D%A8%E6%A0%91%E5%BA%84",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1882—1934",
+    "lifespanEn": "1882–1934"
+  },
+  {
+    "slug": "xia-chao",
+    "nameZh": "夏超",
+    "nameEn": "Xia Chao",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "1926年10月宣言响应革命，不久败亡。",
+    "roleInArchiveEn": "Declared for the revolution in October 1926 and was soon defeated.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "1926年10月宣言响应革命，不久败亡。",
+        "noteEn": "Declared for the revolution in October 1926 and was soon defeated."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "夏超生卒年为1882—1926。曾任浙江省省长。",
+        "origin": "维基百科《夏超》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%A4%8F%E8%B6%85_(1882%E5%B9%B4)"
+      },
+      {
+        "text": "1926年10月宣言响应革命，不久败亡。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Xia Chao (1882–1926). Served as governor of Zhejiang.",
+        "origin": "Chinese Wikipedia article on Xia Chao",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%A4%8F%E8%B6%85_(1882%E5%B9%B4)"
+      },
+      {
+        "text": "Declared for the revolution in October 1926 and was soon defeated.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：夏超",
+        "labelEn": "Wikipedia (ZH): Xia Chao",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%A4%8F%E8%B6%85_(1882%E5%B9%B4)",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1882—1926",
+    "lifespanEn": "1882–1926"
+  },
+  {
+    "slug": "meng-zhaoyue",
+    "nameZh": "孟昭月",
+    "nameEn": "Meng Zhaoyue",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "记为孙传芳部将，重据浙江并大事搜捕。",
+    "roleInArchiveEn": "Recorded as Sun Chuanfang’s general who retook Zhejiang and carried out wide arrests.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "记为孙传芳部将，重据浙江并大事搜捕。",
+        "noteEn": "Recorded as Sun Chuanfang’s general who retook Zhejiang and carried out wide arrests."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "孟昭月生卒年为1887—1943（该条目另记有1967年卒年之说）。",
+        "origin": "维基百科《孟昭月》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%AD%9F%E6%98%AD%E6%9C%88"
+      },
+      {
+        "text": "记为孙传芳部将，重据浙江并大事搜捕。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Meng Zhaoyue (1887–1943; the article also notes a claimed death year of 1967).",
+        "origin": "Chinese Wikipedia article on Meng Zhaoyue",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%AD%9F%E6%98%AD%E6%9C%88"
+      },
+      {
+        "text": "Recorded as Sun Chuanfang’s general who retook Zhejiang and carried out wide arrests.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：孟昭月",
+        "labelEn": "Wikipedia (ZH): Meng Zhaoyue",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%AD%9F%E6%98%AD%E6%9C%88",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1887—1943（该条目另记有1967年卒年之说）",
+    "lifespanEn": "1887–1943; the article also notes a claimed death year of 1967"
+  },
+  {
+    "slug": "jiang-zungui",
+    "nameZh": "蒋尊簋",
+    "nameEn": "Jiang Zungui",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "浙江临时政治会议组成人员。",
+    "roleInArchiveEn": "Member of the provisional political council of Zhejiang.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "浙江临时政治会议组成人员。",
+        "noteEn": "Member of the provisional political council of Zhejiang."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "蒋尊簋生卒年为1882—1931。",
+        "origin": "维基百科《蒋尊簋》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%92%8B%E5%B0%8A%E7%B0%8B"
+      },
+      {
+        "text": "浙江临时政治会议组成人员。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Jiang Zungui (1882–1931).",
+        "origin": "Chinese Wikipedia article on Jiang Zungui",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%92%8B%E5%B0%8A%E7%B0%8B"
+      },
+      {
+        "text": "Member of the provisional political council of Zhejiang.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：蒋尊簋",
+        "labelEn": "Wikipedia (ZH): Jiang Zungui",
+        "url": "https://zh.wikipedia.org/zh-hans/%E8%92%8B%E5%B0%8A%E7%B0%8B",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1882—1931",
+    "lifespanEn": "1882–1931"
+  },
+  {
+    "slug": "chu-fucheng",
+    "nameZh": "褚辅成",
+    "nameEn": "Chu Fucheng",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "浙江临时政务委员会代理主席。",
+    "roleInArchiveEn": "Acting chair of Zhejiang’s provisional administrative committee.",
+    "archiveMentions": [
+      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "4月14日记其被看守于行营。", "noteEn": "Recorded on April 14 as held at the field headquarters."},
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "浙江临时政务委员会代理主席。",
+        "noteEn": "Acting chair of Zhejiang’s provisional administrative committee."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "褚辅成生卒年为1873—1948。九三学社发起人之一。",
+        "origin": "维基百科《褚辅成》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%A4%9A%E8%BE%85%E6%88%90"
+      },
+      {
+        "text": "浙江临时政务委员会代理主席。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Chu Fucheng (1873–1948). One of the founders of the Jiusan Society.",
+        "origin": "Chinese Wikipedia article on Chu Fucheng",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%A4%9A%E8%BE%85%E6%88%90"
+      },
+      {
+        "text": "Acting chair of Zhejiang’s provisional administrative committee.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：褚辅成",
+        "labelEn": "Wikipedia (ZH): Chu Fucheng",
+        "url": "https://zh.wikipedia.org/zh-hans/%E8%A4%9A%E8%BE%85%E6%88%90",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1873—1948",
+    "lifespanEn": "1873–1948"
+  },
+  {
+    "slug": "xu-baoju",
+    "nameZh": "许宝驹",
+    "nameEn": "Xu Baoju",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "受张人杰派遣与夏超联络。",
+    "roleInArchiveEn": "Sent by Zhang Renjie to make contact with Xia Chao.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "受张人杰派遣与夏超联络。",
+        "noteEn": "Sent by Zhang Renjie to make contact with Xia Chao."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "许宝驹生卒年为1899—1960。",
+        "origin": "维基百科《许宝驹》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%AE%B8%E5%AE%9D%E9%A9%B9"
+      },
+      {
+        "text": "受张人杰派遣与夏超联络。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Xu Baoju (1899–1960).",
+        "origin": "Chinese Wikipedia article on Xu Baoju",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%AE%B8%E5%AE%9D%E9%A9%B9"
+      },
+      {
+        "text": "Sent by Zhang Renjie to make contact with Xia Chao.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：许宝驹",
+        "labelEn": "Wikipedia (ZH): Xu Baoju",
+        "url": "https://zh.wikipedia.org/zh-hans/%E8%AE%B8%E5%AE%9D%E9%A9%B9",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1899—1960",
+    "lifespanEn": "1899–1960"
+  },
+  {
+    "slug": "han-baohua",
+    "nameZh": "韩宝华",
+    "nameEn": "Han Baohua",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "书中记其与宣中华把持浙江党务。",
+    "roleInArchiveEn": "The book says Han and Xuan Zhonghua controlled the party apparatus in Zhejiang.",
+    "archiveMentions":     [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "书中记其与宣中华把持浙江党务；列名于通缉名单。",
+        "noteEn": "The book says Han and Xuan Zhonghua controlled the party apparatus in Zhejiang. Named on the wanted list."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "韩宝华生卒年为1878—1930。教育家、政治人物，属国民党左派。",
+        "origin": "维基百科《韩宝华》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%9F%A9%E5%AE%9D%E5%8D%8E"
+      },
+      {
+        "text": "书中记其与宣中华把持浙江党务。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Han Baohua (1878–1930). An educator and politician of the Kuomintang left.",
+        "origin": "Chinese Wikipedia article on Han Baohua",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%9F%A9%E5%AE%9D%E5%8D%8E"
+      },
+      {
+        "text": "The book says Han and Xuan Zhonghua controlled the party apparatus in Zhejiang.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：韩宝华",
+        "labelEn": "Wikipedia (ZH): Han Baohua",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%9F%A9%E5%AE%9D%E5%8D%8E",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1878—1930",
+    "lifespanEn": "1878–1930"
+  },
+  {
+    "slug": "chen-jicheng",
+    "nameZh": "陈继承",
+    "nameEn": "Chen Jicheng",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "1927年3月杭州冲突后到场处置的师长。",
+    "roleInArchiveEn": "Division commander who arrived to settle the Hangzhou clashes of March 1927.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "1927年3月杭州冲突后到场处置的师长。",
+        "noteEn": "Division commander who arrived to settle the Hangzhou clashes of March 1927."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "陈继承生卒年为1893—1971。",
+        "origin": "维基百科《陈继承》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BB%A7%E6%89%BF"
+      },
+      {
+        "text": "1927年3月杭州冲突后到场处置的师长。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Chen Jicheng (1893–1971).",
+        "origin": "Chinese Wikipedia article on Chen Jicheng",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BB%A7%E6%89%BF"
+      },
+      {
+        "text": "Division commander who arrived to settle the Hangzhou clashes of March 1927.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：陈继承",
+        "labelEn": "Wikipedia (ZH): Chen Jicheng",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BB%A7%E6%89%BF",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1893—1971",
+    "lifespanEn": "1893–1971"
+  },
+  {
+    "slug": "li-liejun",
+    "nameZh": "李烈钧",
+    "nameEn": "Li Liejun",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "4月27日杭州各界集会欢迎。",
+    "roleInArchiveEn": "Welcomed at the Hangzhou mass meeting of April 27.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "4月27日杭州各界集会欢迎。",
+        "noteEn": "Welcomed at the Hangzhou mass meeting of April 27."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "李烈钧生卒年为1882—1946。",
+        "origin": "维基百科《李烈钧》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%83%88%E9%92%A7"
+      },
+      {
+        "text": "4月27日杭州各界集会欢迎。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Li Liejun (1882–1946).",
+        "origin": "Chinese Wikipedia article on Li Liejun",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%83%88%E9%92%A7"
+      },
+      {
+        "text": "Welcomed at the Hangzhou mass meeting of April 27.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：李烈钧",
+        "labelEn": "Wikipedia (ZH): Li Liejun",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%83%88%E9%92%A7",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1882—1946",
+    "lifespanEn": "1882–1946"
+  },
+  {
+    "slug": "ge-wuqi",
+    "nameZh": "葛武棨",
+    "nameEn": "Ge Wuqi",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "中央组织部派赴浙江的特派员。",
+    "roleInArchiveEn": "Special envoy sent to Zhejiang by the Central Organization Department.",
+    "archiveMentions": [
+      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "党务特派员，任省党部妇女部长。", "noteEn": "Head of the women’s department."},
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "中央组织部派赴浙江的特派员。",
+        "noteEn": "Special envoy sent to Zhejiang by the Central Organization Department."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "葛武棨生卒年为1901—1981。",
+        "origin": "维基百科《葛武棨》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%91%9B%E6%AD%A6%E6%A3%A8"
+      },
+      {
+        "text": "中央组织部派赴浙江的特派员。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Ge Wuqi (1901–1981).",
+        "origin": "Chinese Wikipedia article on Ge Wuqi",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%91%9B%E6%AD%A6%E6%A3%A8"
+      },
+      {
+        "text": "Special envoy sent to Zhejiang by the Central Organization Department.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：葛武棨",
+        "labelEn": "Wikipedia (ZH): Ge Wuqi",
+        "url": "https://zh.wikipedia.org/zh-hans/%E8%91%9B%E6%AD%A6%E6%A3%A8",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1901—1981",
+    "lifespanEn": "1901–1981"
+  },
+  {
+    "slug": "zheng-yi",
+    "nameZh": "郑异",
+    "nameEn": "Zheng Yi",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "中央组织部派赴浙江的特派员。",
+    "roleInArchiveEn": "Special envoy sent to Zhejiang by the Central Organization Department.",
+    "archiveMentions": [
+      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "党务特派员，任省党部常务委员兼农民部长。", "noteEn": "Standing member and head of the peasant department."},
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "中央组织部派赴浙江的特派员。",
+        "noteEn": "Special envoy sent to Zhejiang by the Central Organization Department."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "郑异生卒年为1904—1984。",
+        "origin": "维基百科《郑亦同》条目（由“郑异”转向）",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%83%91%E5%BC%82"
+      },
+      {
+        "text": "中央组织部派赴浙江的特派员。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Zheng Yi (1904–1984).",
+        "origin": "Chinese Wikipedia article 郑亦同 (redirect from 郑异)",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%83%91%E5%BC%82"
+      },
+      {
+        "text": "Special envoy sent to Zhejiang by the Central Organization Department.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：郑异",
+        "labelEn": "Wikipedia (ZH): Zheng Yi",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%83%91%E5%BC%82",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1904—1984",
+    "lifespanEn": "1904–1984"
+  },
+  {
+    "slug": "an-ticheng",
+    "nameZh": "安体诚",
+    "nameEn": "An Ticheng",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "书中记其后被捕杀。",
+    "roleInArchiveEn": "Recorded as later arrested and killed.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "书中记其后被捕杀。",
+        "noteEn": "Recorded as later arrested and killed."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "安体诚生卒年为1896—1927。",
+        "origin": "维基百科《安体诚》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%AE%89%E4%BD%93%E8%AF%9A"
+      },
+      {
+        "text": "书中记其后被捕杀。",
+        "origin": "李云汉《从容共到清党》第十章第三节（电子书，页码待核）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "An Ticheng (1896–1927).",
+        "origin": "Chinese Wikipedia article on An Ticheng",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%AE%89%E4%BD%93%E8%AF%9A"
+      },
+      {
+        "text": "Recorded as later arrested and killed.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge,” ch. 10, §3 (e-book)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：安体诚",
+        "labelEn": "Wikipedia (ZH): An Ticheng",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%AE%89%E4%BD%93%E8%AF%9A",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1896—1927",
+    "lifespanEn": "1896–1927"
+  },
+  {
+    "slug": "jiang-dongqin",
+    "nameZh": "江董琴",
+    "nameEn": "Jiang Dongqin",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "东路军政治部主任，后被撤换。",
+    "roleInArchiveEn": "Political department director of the Eastern Route Army, later removed.",
+    "archiveMentions":     [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "东路军政治部主任，后被撤换；列名于通缉名单。",
+        "noteEn": "Political department director of the Eastern Route Army, later removed. Named on the wanted list."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "东路军政治部主任，后被撤换。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Political department director of the Eastern Route Army, later removed.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "xuan-zhonghua",
+    "nameZh": "宣中华",
+    "nameEn": "Xuan Zhonghua",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "书中记其与韩宝华把持浙江党务。",
+    "roleInArchiveEn": "The book says Xuan and Han Baohua controlled the party apparatus in Zhejiang.",
+    "archiveMentions":     [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "书中记其与韩宝华把持浙江党务；记其以省党部名义要求解散职工联合会；同节又记其后被捕杀。",
+        "noteEn": "The book says Xuan and Han Baohua controlled the party apparatus in Zhejiang. Asked in the provincial party’s name for the Workers’ Federation to be dissolved; later killed."
+      }
+    ],
+    "summaryZh": [
+      {"text": "《邵元冲日记》注释记其原名钟华，字广文，生于1898年，浙江诸暨人；1924年加入中国共产党，1927年4月在龙华车站被捕，同月就义。", "origin": "《邵元冲日记》（上海人民出版社1990年版），第318页注"},
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "书中记其与韩宝华把持浙江党务。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {"text": "A footnote in the Shao Yuanchong Diary says Xuan was born in 1898 in Zhuji, joined the Communist Party in 1924, was arrested at Longhua station in April 1927 and was killed that month.", "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318, footnote"},
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "The book says Xuan and Han Baohua controlled the party apparatus in Zhejiang.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "wang-jun",
+    "nameZh": "王俊",
+    "nameEn": "Wang Jun",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "宁温台防守司令，下令解散宁波总工会。",
+    "roleInArchiveEn": "Ningbo–Wenzhou–Taizhou defense commander who ordered the Ningbo General Union dissolved.",
+    "archiveMentions": [
+      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "4月14日记从其箱中检出电稿。", "noteEn": "Telegram drafts were reported found in Xuan’s trunk (April 14)."},
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "宁温台防守司令，下令解散宁波总工会。",
+        "noteEn": "Ningbo–Wenzhou–Taizhou defense commander who ordered the Ningbo General Union dissolved."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "宁温台防守司令，下令解散宁波总工会。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Ningbo–Wenzhou–Taizhou defense commander who ordered the Ningbo General Union dissolved.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "du-zhenqing",
+    "nameZh": "杜震卿",
+    "nameEn": "Du Zhenqing",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "反共工人领袖，组织职工联合会。",
+    "roleInArchiveEn": "Anti-Communist labor leader who organized the Workers’ Federation.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "反共工人领袖，组织职工联合会。",
+        "noteEn": "Anti-Communist labor leader who organized the Workers’ Federation."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "反共工人领袖，组织职工联合会。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Anti-Communist labor leader who organized the Workers’ Federation.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "wang-yuchun",
+    "nameZh": "王宇春",
+    "nameEn": "Wang Yuchun",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "宣中华一方报告中所引的告知者。",
+    "roleInArchiveEn": "Cited as an informant in the report from Xuan Zhonghua’s side.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "宣中华一方报告中所引的告知者。",
+        "noteEn": "Cited as an informant in the report from Xuan Zhonghua’s side."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "宣中华一方报告中所引的告知者。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Cited as an informant in the report from Xuan Zhonghua’s side.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "li-yunhan",
+    "nameZh": "李云汉",
+    "nameEn": "Li Yunhan",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "本条史料所据著作的作者。",
+    "roleInArchiveEn": "Author of the study this record draws on.",
+    "archiveMentions":     [
+      {
+        "archiveId": "MDL-HZ-001",
+        "slugKey": "li-yunhan-qingdang-hangzhou",
+        "noteZh": "本条史料所据著作的作者。",
+        "noteEn": "Author of the study this record draws on."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "本条史料所据著作的作者。",
+        "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Author of the study this record draws on.",
+        "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "shao-yuanchong",
+    "nameZh": "邵元冲",
+    "nameEn": "Shao Yuanchong",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "日记作者；浙江省党部常务委员兼宣传部长，被推为杭州市长。",
+    "roleInArchiveEn": "Author of the diary; standing member and propaganda head of the provincial party, put forward as mayor of Hangzhou.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "日记作者；浙江省党部常务委员兼宣传部长，被推为杭州市长。",
+        "noteEn": "Author of the diary; standing member and propaganda head of the provincial party, put forward as mayor of Hangzhou."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "邵元冲（1890—1936），浙江山阴人，1927年任杭州市长。",
+        "origin": "维基百科《邵元冲》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%85%83%E5%86%B2"
+      },
+      {
+        "text": "标注说明记其生于1888年，字翼如，浙江山阴（今绍兴）人；与维基百科所记生年不同。",
+        "origin": "《邵元冲日记》标注说明"
+      },
+      {
+        "text": "日记作者；浙江省党部常务委员兼宣传部长，被推为杭州市长。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第317–321页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Shao Yuanchong (1890–1936). A native of Shanyin, Zhejiang; mayor of Hangzhou in 1927.",
+        "origin": "Chinese Wikipedia article on Shao Yuanchong",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%85%83%E5%86%B2"
+      },
+      {
+        "text": "The annotators give Shao’s birth year as 1888, which differs from Wikipedia.",
+        "origin": "Annotators’ preface to the diary"
+      },
+      {
+        "text": "Author of the diary; standing member and propaganda head of the provincial party, put forward as mayor of Hangzhou.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), pp. 317–321"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：邵元冲",
+        "labelEn": "Wikipedia (ZH): Shao Yuanchong",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%85%83%E5%86%B2",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1890—1936",
+    "lifespanEn": "1890–1936"
+  },
+  {
+    "slug": "jiang-menglin",
+    "nameZh": "蒋梦麟",
+    "nameEn": "Jiang Menglin",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "与邵元冲同赴杭州，任省政委员兼教育。",
+    "roleInArchiveEn": "Went to Hangzhou with Shao; took the education portfolio.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "与邵元冲同赴杭州，任省政委员兼教育。",
+        "noteEn": "Went to Hangzhou with Shao; took the education portfolio."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "蒋梦麟（1886—1964），浙江余姚人，教育家、政治人物。",
+        "origin": "维基百科《蒋梦麟》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%92%8B%E6%A2%A6%E9%BA%9F"
+      },
+      {
+        "text": "与邵元冲同赴杭州，任省政委员兼教育。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第317–321页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Jiang Menglin (1886–1964). A native of Yuyao, Zhejiang; educator and politician.",
+        "origin": "Chinese Wikipedia article on Jiang Menglin",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%92%8B%E6%A2%A6%E9%BA%9F"
+      },
+      {
+        "text": "Went to Hangzhou with Shao; took the education portfolio.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), pp. 317–321"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：蒋梦麟",
+        "labelEn": "Wikipedia (ZH): Jiang Menglin",
+        "url": "https://zh.wikipedia.org/zh-hans/%E8%92%8B%E6%A2%A6%E9%BA%9F",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1886—1964",
+    "lifespanEn": "1886–1964"
+  },
+  {
+    "slug": "jiang-bocheng",
+    "nameZh": "蒋伯诚",
+    "nameEn": "Jiang Bocheng",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "与邵元冲同赴杭州，任省政常务委员兼军事。",
+    "roleInArchiveEn": "Went to Hangzhou with Shao; standing committee member with military affairs.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "与邵元冲同赴杭州，任省政常务委员兼军事。",
+        "noteEn": "Went to Hangzhou with Shao; standing committee member with military affairs."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "与邵元冲同赴杭州，任省政常务委员兼军事。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第317–321页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Went to Hangzhou with Shao; standing committee member with military affairs.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), pp. 317–321"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "chen-qicai",
+    "nameZh": "陈其采",
+    "nameEn": "Chen Qicai",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "省政委员兼财政。",
+    "roleInArchiveEn": "Provincial committee member for finance.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "省政委员兼财政。",
+        "noteEn": "Provincial committee member for finance."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "陈其采（1880—1954），浙江湖州人，军人、政治人物、银行家。",
+        "origin": "维基百科《陈其采》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%85%B6%E9%87%87"
+      },
+      {
+        "text": "省政委员兼财政。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第317、319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Chen Qicai (1880–1954). A native of Huzhou; soldier, politician and banker.",
+        "origin": "Chinese Wikipedia article on Chen Qicai",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%85%B6%E9%87%87"
+      },
+      {
+        "text": "Provincial committee member for finance.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 317, 319"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：陈其采",
+        "labelEn": "Wikipedia (ZH): Chen Qicai",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%85%B6%E9%87%87",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1880—1954",
+    "lifespanEn": "1880–1954"
+  },
+  {
+    "slug": "shen-junru",
+    "nameZh": "沈钧儒",
+    "nameEn": "Shen Junru",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "4月14日记其与褚辅成被看守于行营。",
+    "roleInArchiveEn": "Recorded on April 14 as held at the field headquarters with Chu Fucheng.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "4月14日记其与褚辅成被看守于行营。",
+        "noteEn": "Recorded on April 14 as held at the field headquarters with Chu Fucheng."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "沈钧儒（1875—1963），浙江嘉兴人，律师、社会活动家，后为中国民主同盟创始人之一。",
+        "origin": "维基百科《沈钧儒》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B2%88%E9%92%A7%E5%84%92"
+      },
+      {
+        "text": "注释记沈衡山即沈钧儒，时任浙江省临时政府政务委员兼秘书长。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第318页注"
+      },
+      {
+        "text": "4月14日记其与褚辅成被看守于行营。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第318页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Shen Junru (1875–1963). Of Jiaxing, Zhejiang; lawyer and activist, later a founder of the China Democratic League.",
+        "origin": "Chinese Wikipedia article on Shen Junru",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B2%88%E9%92%A7%E5%84%92"
+      },
+      {
+        "text": "A footnote identifies Shen Hengshan as Shen Junru, then a committee member and secretary-general of the provisional provincial government.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318, footnote"
+      },
+      {
+        "text": "Recorded on April 14 as held at the field headquarters with Chu Fucheng.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：沈钧儒",
+        "labelEn": "Wikipedia (ZH): Shen Junru",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%B2%88%E9%92%A7%E5%84%92",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1875—1963",
+    "lifespanEn": "1875–1963"
+  },
+  {
+    "slug": "jiang-cilie",
+    "nameZh": "姜次裂",
+    "nameEn": "Jiang Cilie",
+    "group": "northern-expedition",
+    "wikiStatus": "reference",
+    "roleInArchiveZh": "党务特派员，任省党部青年部长。",
+    "roleInArchiveEn": "Party commissioner; head of the youth department.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "党务特派员，任省党部青年部长。",
+        "noteEn": "Party commissioner; head of the youth department."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "注释记其字绍谟，生于1894年，浙江江山人，时任浙江“清党”特派员。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第317页注"
+      },
+      {
+        "text": "党务特派员，任省党部青年部长。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第317–318页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "A footnote says Jiang was born in 1894 in Jiangshan, Zhejiang, and was then a purge commissioner.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 317, footnote"
+      },
+      {
+        "text": "Party commissioner; head of the youth department.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), pp. 317–318"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "xiao-zheng",
+    "nameZh": "萧铮",
+    "nameEn": "Xiao Zheng",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "党务特派员，任省党部常务委员兼组织部长。日记作“肖铮”。",
+    "roleInArchiveEn": "Party commissioner; standing member and organization head (printed as 肖铮).",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "党务特派员，任省党部常务委员兼组织部长。日记作“肖铮”。",
+        "noteEn": "Party commissioner; standing member and organization head (printed as 肖铮)."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "萧铮（1905—2002），浙江永嘉人，土地改革研究者、国民党政治人物。",
+        "origin": "维基百科《萧铮》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%90%A7%E9%93%AE"
+      },
+      {
+        "text": "注释记其字青萍，时任“清党”特派员。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第318页注"
+      },
+      {
+        "text": "党务特派员，任省党部常务委员兼组织部长。日记作“肖铮”。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第318页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Xiao Zheng (1905–2002). A native of Yongjia, Zhejiang; land-reform researcher and Kuomintang politician.",
+        "origin": "Chinese Wikipedia article on Xiao Zheng",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%90%A7%E9%93%AE"
+      },
+      {
+        "text": "A footnote says Xiao was then a purge commissioner.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318, footnote"
+      },
+      {
+        "text": "Party commissioner; standing member and organization head (printed as 肖铮).",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：萧铮",
+        "labelEn": "Wikipedia (ZH): Xiao Zheng",
+        "url": "https://zh.wikipedia.org/zh-hans/%E8%90%A7%E9%93%AE",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1905—2002",
+    "lifespanEn": "1905–2002"
+  },
+  {
+    "slug": "chen-xihao",
+    "nameZh": "陈希豪",
+    "nameEn": "Chen Xihao",
+    "group": "northern-expedition",
+    "wikiStatus": "reference",
+    "roleInArchiveZh": "党务特派员，任省党部工人部长。",
+    "roleInArchiveEn": "Party commissioner; head of the workers’ department.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "党务特派员，任省党部工人部长。",
+        "noteEn": "Party commissioner; head of the workers’ department."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "注释记其浙江东阳人，时兼“清党”特派员。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第318页注"
+      },
+      {
+        "text": "党务特派员，任省党部工人部长。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第318–319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "A footnote says Chen came from Dongyang, Zhejiang, and was also a purge commissioner.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318, footnote"
+      },
+      {
+        "text": "Party commissioner; head of the workers’ department.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), pp. 318–319"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhuang-songfu",
+    "nameZh": "庄崧甫",
+    "nameEn": "Zhuang Songfu",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "浙江政治分会委员。",
+    "roleInArchiveEn": "Member of the Zhejiang political sub-council.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "浙江政治分会委员。",
+        "noteEn": "Member of the Zhejiang political sub-council."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "庄崧甫（1860—1940），浙江奉化人，革命者、政治人物、实业家。",
+        "origin": "维基百科《庄崧甫》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%BA%84%E5%B4%A7%E7%94%AB"
+      },
+      {
+        "text": "浙江政治分会委员。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Zhuang Songfu (1860–1940). A native of Fenghua; revolutionary, politician and industrialist.",
+        "origin": "Chinese Wikipedia article on Zhuang Songfu",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%BA%84%E5%B4%A7%E7%94%AB"
+      },
+      {
+        "text": "Member of the Zhejiang political sub-council.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：庄崧甫",
+        "labelEn": "Wikipedia (ZH): Zhuang Songfu",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%BA%84%E5%B4%A7%E7%94%AB",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1860—1940",
+    "lifespanEn": "1860–1940"
+  },
+  {
+    "slug": "cheng-zhenjun",
+    "nameZh": "程振钧",
+    "nameEn": "Cheng Zhenjun",
+    "group": "northern-expedition",
+    "wikiStatus": "reference",
+    "roleInArchiveZh": "省政委员兼建设。",
+    "roleInArchiveEn": "Provincial committee member for construction.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "省政委员兼建设。",
+        "noteEn": "Provincial committee member for construction."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "注释记其生于1886年，婺源人，留英，时任省政府委员兼建设厅长。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页注"
+      },
+      {
+        "text": "省政委员兼建设。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "A footnote says Cheng was born in 1886 in Wuyuan, studied in Britain, and headed the construction department.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319, footnote"
+      },
+      {
+        "text": "Provincial committee member for construction.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "ruan-xingcun",
+    "nameZh": "阮性存",
+    "nameEn": "Ruan Xingcun",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "省政委员兼司法。",
+    "roleInArchiveEn": "Provincial committee member for justice.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "省政委员兼司法。",
+        "noteEn": "Provincial committee member for justice."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "阮性存（1874—1928），浙江余姚人，律师、法学家。",
+        "origin": "维基百科《阮性存》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%98%AE%E6%80%A7%E5%AD%98"
+      },
+      {
+        "text": "省政委员兼司法。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Ruan Xingcun (1874–1928). Of Yuyao, Zhejiang; lawyer and jurist.",
+        "origin": "Chinese Wikipedia article on Ruan Xingcun",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%98%AE%E6%80%A7%E5%AD%98"
+      },
+      {
+        "text": "Provincial committee member for justice.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：阮性存",
+        "labelEn": "Wikipedia (ZH): Ruan Xingcun",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%98%AE%E6%80%A7%E5%AD%98",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1874—1928",
+    "lifespanEn": "1874–1928"
+  },
+  {
+    "slug": "zhu-jiahua",
+    "nameZh": "朱家骅",
+    "nameEn": "Zhu Jiahua",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "省政委员兼农工。",
+    "roleInArchiveEn": "Provincial committee member for agriculture and labor.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "省政委员兼农工。",
+        "noteEn": "Provincial committee member for agriculture and labor."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "朱家骅（1893—1963），浙江吴兴人，地质学家、政治人物。",
+        "origin": "维基百科《朱家骅》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9C%B1%E5%AE%B6%E9%AA%85"
+      },
+      {
+        "text": "省政委员兼农工。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Zhu Jiahua (1893–1963). A native of Wuxing; geologist and politician.",
+        "origin": "Chinese Wikipedia article on Zhu Jiahua",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9C%B1%E5%AE%B6%E9%AA%85"
+      },
+      {
+        "text": "Provincial committee member for agriculture and labor.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：朱家骅",
+        "labelEn": "Wikipedia (ZH): Zhu Jiahua",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%9C%B1%E5%AE%B6%E9%AA%85",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1893—1963",
+    "lifespanEn": "1893–1963"
+  },
+  {
+    "slug": "zhou-jue",
+    "nameZh": "周觉",
+    "nameEn": "Zhou Jue",
+    "group": "northern-expedition",
+    "wikiStatus": "reference",
+    "roleInArchiveZh": "省政府委员。",
+    "roleInArchiveEn": "Member of the provincial government.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "省政府委员。",
+        "noteEn": "Member of the provincial government."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "注释记其曾任国民党浙江省党部监察委员。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页注"
+      },
+      {
+        "text": "省政府委员。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "A footnote says Zhou had been a supervisory member of the provincial party.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319, footnote"
+      },
+      {
+        "text": "Member of the provincial government.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "chen-qihuai",
+    "nameZh": "陈屺怀",
+    "nameEn": "Chen Qihuai",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "省政府委员。",
+    "roleInArchiveEn": "Member of the provincial government.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "省政府委员。",
+        "noteEn": "Member of the provincial government."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "陈屺怀（1872—1943），原名陈训正，浙江慈溪人。",
+        "origin": "维基百科《陈屺怀》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B1%BA%E6%80%80"
+      },
+      {
+        "text": "注释记其后任杭州市长。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页注"
+      },
+      {
+        "text": "省政府委员。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Chen Qihuai (1872–1943). Originally named Chen Xunzheng; a native of Cixi.",
+        "origin": "Chinese Wikipedia article on Chen Qihuai",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B1%BA%E6%80%80"
+      },
+      {
+        "text": "A footnote says Chen later became mayor of Hangzhou.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319, footnote"
+      },
+      {
+        "text": "Member of the provincial government.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：陈屺怀",
+        "labelEn": "Wikipedia (ZH): Chen Qihuai",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B1%BA%E6%80%80",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1872—1943",
+    "lifespanEn": "1872–1943"
+  },
+  {
+    "slug": "sun-hegao",
+    "nameZh": "孙鹤皋",
+    "nameEn": "Sun Hegao",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "省政府委员。",
+    "roleInArchiveEn": "Member of the provincial government.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "省政府委员。",
+        "noteEn": "Member of the provincial government."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "孙鹤皋（1888—1970），浙江奉化人，政治人物、银行家、实业家。",
+        "origin": "维基百科《孙鹤皋》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%AD%99%E9%B9%A4%E7%9A%8B"
+      },
+      {
+        "text": "注释记其生于1889年；与维基百科所记生年不同。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页注"
+      },
+      {
+        "text": "省政府委员。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Sun Hegao (1888–1970). A native of Fenghua; politician, banker and industrialist.",
+        "origin": "Chinese Wikipedia article on Sun Hegao",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%AD%99%E9%B9%A4%E7%9A%8B"
+      },
+      {
+        "text": "A footnote gives Sun’s birth year as 1889, which differs from Wikipedia.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320, footnote"
+      },
+      {
+        "text": "Member of the provincial government.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：孙鹤皋",
+        "labelEn": "Wikipedia (ZH): Sun Hegao",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%AD%99%E9%B9%A4%E7%9A%8B",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1888—1970",
+    "lifespanEn": "1888–1970"
+  },
+  {
+    "slug": "zhou-fengqi",
+    "nameZh": "周凤岐",
+    "nameEn": "Zhou Fengqi",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "浙江政治分会委员。",
+    "roleInArchiveEn": "Member of the Zhejiang political sub-council.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "浙江政治分会委员。",
+        "noteEn": "Member of the Zhejiang political sub-council."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "浙江政治分会委员。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Member of the Zhejiang political sub-council.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhou-peizhen",
+    "nameZh": "周佩箴",
+    "nameEn": "Zhou Peizhen",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "省政委员兼土地。",
+    "roleInArchiveEn": "Provincial committee member for land.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "省政委员兼土地。",
+        "noteEn": "Provincial committee member for land."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "省政委员兼土地。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Provincial committee member for land.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "qiu-jisheng",
+    "nameZh": "裘吉生",
+    "nameEn": "Qiu Jisheng",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "4月18日与邵元冲会面。",
+    "roleInArchiveEn": "Met Shao on April 18.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "4月18日与邵元冲会面。",
+        "noteEn": "Met Shao on April 18."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "4月18日与邵元冲会面。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Met Shao on April 18.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "luo-mingbai",
+    "nameZh": "罗鸣白",
+    "nameEn": "Luo Mingbai",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "在杭州总指挥部与邵元冲开军事会议，通报逮捕事。本馆尚未确认其是否即罗为雄。",
+    "roleInArchiveEn": "Held a military meeting with Shao in Hangzhou and reported on arrests. It is not yet confirmed whether this is Luo Weixiong.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "在杭州总指挥部与邵元冲开军事会议，通报逮捕事。本馆尚未确认其是否即罗为雄。",
+        "noteEn": "Held a military meeting with Shao in Hangzhou and reported on arrests. It is not yet confirmed whether this is Luo Weixiong."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "在杭州总指挥部与邵元冲开军事会议，通报逮捕事。本馆尚未确认其是否即罗为雄。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第317–318、321页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Held a military meeting with Shao in Hangzhou and reported on arrests. It is not yet confirmed whether this is Luo Weixiong.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), pp. 317–318, 321"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "chen-xifu",
+    "nameZh": "陈熙甫",
+    "nameEn": "Chen Xifu",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "4月14日军事会议与会者。",
+    "roleInArchiveEn": "Attended the military meeting of April 14.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "4月14日军事会议与会者。",
+        "noteEn": "Attended the military meeting of April 14."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "4月14日军事会议与会者。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第317页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Attended the military meeting of April 14.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 317"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhou-chiming",
+    "nameZh": "周迟明",
+    "nameEn": "Zhou Chiming",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "党务特派员，任省党部商民部长。",
+    "roleInArchiveEn": "Party commissioner; head of the merchants’ department.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "党务特派员，任省党部商民部长。",
+        "noteEn": "Party commissioner; head of the merchants’ department."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "党务特派员，任省党部商民部长。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第318页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Party commissioner; head of the merchants’ department.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhou-gongxian",
+    "nameZh": "周恭先",
+    "nameEn": "Zhou Gongxian",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "省政常务委员。",
+    "roleInArchiveEn": "Standing member of the provincial committee.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "省政常务委员。",
+        "noteEn": "Standing member of the provincial committee."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "省政常务委员。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第321页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Standing member of the provincial committee.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 321"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "liu-yingshi",
+    "nameZh": "刘英士",
+    "nameEn": "Liu Yingshi",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "应邵元冲之约任省党部宣传部秘书。",
+    "roleInArchiveEn": "Invited by Shao to be secretary of the propaganda department.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "应邵元冲之约任省党部宣传部秘书。",
+        "noteEn": "Invited by Shao to be secretary of the propaganda department."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "应邵元冲之约任省党部宣传部秘书。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Invited by Shao to be secretary of the propaganda department.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zheng-binggeng",
+    "nameZh": "郑炳庚",
+    "nameEn": "Zheng Binggeng",
+    "group": "publishers",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "被派为杭州《民国日报》总经理。",
+    "roleInArchiveEn": "Named general manager of the Hangzhou Minguo Ribao.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "被派为杭州《民国日报》总经理。",
+        "noteEn": "Named general manager of the Hangzhou Minguo Ribao."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "被派为杭州《民国日报》总经理。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Named general manager of the Hangzhou Minguo Ribao.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "chen-bojun",
+    "nameZh": "陈伯君",
+    "nameEn": "Chen Bojun",
+    "group": "publishers",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "被派为杭州《民国日报》总编辑。",
+    "roleInArchiveEn": "Named chief editor of the Hangzhou Minguo Ribao.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "被派为杭州《民国日报》总编辑。",
+        "noteEn": "Named chief editor of the Hangzhou Minguo Ribao."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "被派为杭州《民国日报》总编辑。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Named chief editor of the Hangzhou Minguo Ribao.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "wang-yangqing",
+    "nameZh": "王仰清",
+    "nameEn": "Wang Yangqing",
+    "group": "publishers",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "《邵元冲日记》标注者之一。",
+    "roleInArchiveEn": "Co-annotator of the published diary.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "《邵元冲日记》标注者之一。",
+        "noteEn": "Co-annotator of the published diary."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "《邵元冲日记》标注者之一。",
+        "origin": "《邵元冲日记》标注说明（上海人民出版社1990年版）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Co-annotator of the published diary.",
+        "origin": "Shao Yuanchong Diary, annotators’ preface (1990)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "xu-yinghu",
+    "nameZh": "许映湖",
+    "nameEn": "Xu Yinghu",
+    "group": "publishers",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "《邵元冲日记》标注者之一。",
+    "roleInArchiveEn": "Co-annotator of the published diary.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "《邵元冲日记》标注者之一。",
+        "noteEn": "Co-annotator of the published diary."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "《邵元冲日记》标注者之一。",
+        "origin": "《邵元冲日记》标注说明（上海人民出版社1990年版）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Co-annotator of the published diary.",
+        "origin": "Shao Yuanchong Diary, annotators’ preface (1990)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "wang-datian",
+    "nameZh": "王达天",
+    "nameEn": "Wang Datian",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "与邵元冲谈宁波党务。",
+    "roleInArchiveEn": "Discussed Ningbo party affairs with Shao.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "与邵元冲谈宁波党务。",
+        "noteEn": "Discussed Ningbo party affairs with Shao."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "与邵元冲谈宁波党务。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Discussed Ningbo party affairs with Shao.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "ge-xiaodong",
+    "nameZh": "葛晓东",
+    "nameEn": "Ge Xiaodong",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "自日本来述党务，并转交来信。",
+    "roleInArchiveEn": "Reported on party affairs from Japan and brought a letter.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "自日本来述党务，并转交来信。",
+        "noteEn": "Reported on party affairs from Japan and brought a letter."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "自日本来述党务，并转交来信。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Reported on party affairs from Japan and brought a letter.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "miyazaki-ryusuke",
+    "nameZh": "宫崎龙介",
+    "nameEn": "Miyazaki Ryusuke",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "致书邵元冲，言日本社会民众党愿与国民党携手。",
+    "roleInArchiveEn": "Wrote to Shao that Japan’s Social Mass Party wished to work with the Kuomintang.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "致书邵元冲，言日本社会民众党愿与国民党携手。",
+        "noteEn": "Wrote to Shao that Japan’s Social Mass Party wished to work with the Kuomintang."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "致书邵元冲，言日本社会民众党愿与国民党携手。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "Wrote to Shao that Japan’s Social Mass Party wished to work with the Kuomintang.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "shi-jingci",
+    "nameZh": "释净慈",
+    "nameEn": "Shi Jingci",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "4月23日邵元冲在木衲庵所晤僧人。",
+    "roleInArchiveEn": "A monk Shao met on April 23.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "4月23日邵元冲在木衲庵所晤僧人。",
+        "noteEn": "A monk Shao met on April 23."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "本馆尚未找到可核实的独立传记页面。",
+        "origin": "本馆编者说明"
+      },
+      {
+        "text": "4月23日邵元冲在木衲庵所晤僧人。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The archive has not yet found a verifiable biography page.",
+        "origin": "Archive editorial note"
+      },
+      {
+        "text": "A monk Shao met on April 23.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "li-xiucheng",
+    "nameZh": "李秀成",
+    "nameEn": "Li Xiucheng",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "日记提及：释净慈自称系其义子。",
+    "roleInArchiveEn": "Mentioned because the monk Jingci was said to be his adopted son.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-HZ-002",
+        "slugKey": "shao-yuanchong-diary-hangzhou-1927",
+        "noteZh": "日记提及：释净慈自称系其义子。",
+        "noteEn": "Mentioned because the monk Jingci was said to be his adopted son."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "李秀成（1823—1864），太平天国将领，封忠王。",
+        "origin": "维基百科《李秀成》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%A7%80%E6%88%90"
+      },
+      {
+        "text": "日记提及：释净慈自称系其义子。",
+        "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Li Xiucheng (1823–1864). A Taiping general, titled the Loyal Prince.",
+        "origin": "Chinese Wikipedia article on Li Xiucheng",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%A7%80%E6%88%90"
+      },
+      {
+        "text": "Mentioned because the monk Jingci was said to be his adopted son.",
+        "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：李秀成",
+        "labelEn": "Wikipedia (ZH): Li Xiucheng",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%A7%80%E6%88%90",
+        "kind": "wikipedia-zh"
+      }
+    ],
+    "lifespanZh": "1823—1864",
+    "lifespanEn": "1823–1864"
+  },
+  {
+    "slug": "li-dazhao",
+    "nameZh": "李大钊",
+    "nameEn": "Li Dazhao",
+    "lifespanZh": "1889—1927",
+    "lifespanEn": "1889–1927",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "呈文引其关于共产党员以个人资格加入国民党的声明。",
+    "roleInArchiveEn": "The petition cites Li’s statement that Communists joined the Kuomintang as individuals.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "呈文引其关于共产党员以个人资格加入国民党的声明。",
+        "noteEn": "The petition cites Li’s statement that Communists joined the Kuomintang as individuals."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "李大钊（1889—1927）。",
+        "origin": "维基百科《李大钊》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E5%A4%A7%E9%92%8A"
+      },
+      {
+        "text": "呈文引其关于共产党员以个人资格加入国民党的声明。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第1页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Li Dazhao (1889–1927).",
+        "origin": "Chinese Wikipedia article on Li Dazhao",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E5%A4%A7%E9%92%8A"
+      },
+      {
+        "text": "The petition cites Li’s statement that Communists joined the Kuomintang as individuals.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 1"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：李大钊",
+        "labelEn": "Wikipedia (ZH): Li Dazhao",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E5%A4%A7%E9%92%8A",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "chen-duxiu",
+    "nameZh": "陈独秀",
+    "nameEn": "Chen Duxiu",
+    "lifespanZh": "1879—1942",
+    "lifespanEn": "1879–1942",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "呈文记其3月6日与吴稚晖的谈话。",
+    "roleInArchiveEn": "The petition reports his talk with Wu on March 6.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "呈文记其3月6日与吴稚晖的谈话。",
+        "noteEn": "The petition reports his talk with Wu on March 6."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "陈独秀（1879—1942）。",
+        "origin": "维基百科《陈独秀》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%8B%AC%E7%A7%80"
+      },
+      {
+        "text": "呈文记其3月6日与吴稚晖的谈话。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3–5、12页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Chen Duxiu (1879–1942).",
+        "origin": "Chinese Wikipedia article on Chen Duxiu",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%8B%AC%E7%A7%80"
+      },
+      {
+        "text": "The petition reports his talk with Wu on March 6.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 3–5, 12"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：陈独秀",
+        "labelEn": "Wikipedia (ZH): Chen Duxiu",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%8B%AC%E7%A7%80",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "borodin",
+    "nameZh": "鲍罗廷",
+    "nameEn": "Mikhail Borodin",
+    "lifespanZh": "1884—1951",
+    "lifespanEn": "1884–1951",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "呈文指控的主要对象之一。",
+    "roleInArchiveEn": "A principal target of the petition.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "呈文指控的主要对象之一。",
+        "noteEn": "A principal target of the petition."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "鲍罗廷（1884—1951）。",
+        "origin": "维基百科《鲍罗廷》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%B2%8D%E7%BD%97%E5%BB%B7"
+      },
+      {
+        "text": "呈文指控的主要对象之一。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3、9–12页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Mikhail Borodin (1884–1951).",
+        "origin": "Chinese Wikipedia article on Mikhail Borodin",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%B2%8D%E7%BD%97%E5%BB%B7"
+      },
+      {
+        "text": "A principal target of the petition.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 3, 9–12"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：鲍罗廷",
+        "labelEn": "Wikipedia (ZH): Mikhail Borodin",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%B2%8D%E7%BD%97%E5%BB%B7",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "joffe",
+    "nameZh": "越飞",
+    "nameEn": "Adolph Joffe",
+    "lifespanZh": "1883—1927",
+    "lifespanEn": "1883–1927",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "呈文提及其与孙中山的谈话。",
+    "roleInArchiveEn": "The petition refers to Joffe’s talks with Sun Yat-sen.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "呈文提及其与孙中山的谈话。",
+        "noteEn": "The petition refers to Joffe’s talks with Sun Yat-sen."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "越飞（1883—1927）。",
+        "origin": "维基百科《阿道夫·越飞》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%B6%8A%E9%A3%9E"
+      },
+      {
+        "text": "呈文提及其与孙中山的谈话。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3–4页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Adolph Joffe (1883–1927).",
+        "origin": "Chinese Wikipedia article on Adolph Joffe",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%B6%8A%E9%A3%9E"
+      },
+      {
+        "text": "The petition refers to Joffe’s talks with Sun Yat-sen.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 3–4"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：阿道夫·越飞",
+        "labelEn": "Wikipedia (ZH): Adolph Joffe",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%B6%8A%E9%A3%9E",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "luo-yinong",
+    "nameZh": "罗亦农",
+    "nameEn": "Luo Yinong",
+    "lifespanZh": "1902—1928",
+    "lifespanEn": "1902–1928",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "3月6日谈话在场的中共上海负责人。",
+    "roleInArchiveEn": "The Communist leader in Shanghai present on March 6.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "3月6日谈话在场的中共上海负责人。",
+        "noteEn": "The Communist leader in Shanghai present on March 6."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "罗亦农（1902—1928）。",
+        "origin": "维基百科《罗亦农》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E7%BD%97%E4%BA%A6%E5%86%9C"
+      },
+      {
+        "text": "3月6日谈话在场的中共上海负责人。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3–4页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Luo Yinong (1902–1928).",
+        "origin": "Chinese Wikipedia article on Luo Yinong",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E7%BD%97%E4%BA%A6%E5%86%9C"
+      },
+      {
+        "text": "The Communist leader in Shanghai present on March 6.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 3–4"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：罗亦农",
+        "labelEn": "Wikipedia (ZH): Luo Yinong",
+        "url": "https://zh.wikipedia.org/zh-hans/%E7%BD%97%E4%BA%A6%E5%86%9C",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "yang-xingfo",
+    "nameZh": "杨铨",
+    "nameEn": "Yang Quan (Yang Xingfo)",
+    "lifespanZh": "1893—1933",
+    "lifespanEn": "1893–1933",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "3月6日谈话在场者。",
+    "roleInArchiveEn": "Present at the March 6 talk.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "3月6日谈话在场者。",
+        "noteEn": "Present at the March 6 talk."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "杨铨（1893—1933）。",
+        "origin": "维基百科《杨杏佛》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%A8%E6%9D%8F%E4%BD%9B"
+      },
+      {
+        "text": "3月6日谈话在场者。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3–4页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Yang Quan (Yang Xingfo) (1893–1933).",
+        "origin": "Chinese Wikipedia article on Yang Quan (Yang Xingfo)",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%A8%E6%9D%8F%E4%BD%9B"
+      },
+      {
+        "text": "Present at the March 6 talk.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 3–4"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：杨杏佛",
+        "labelEn": "Wikipedia (ZH): Yang Quan (Yang Xingfo)",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%9D%A8%E6%9D%8F%E4%BD%9B",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "niu-yongjian",
+    "nameZh": "钮永建",
+    "nameEn": "Niu Yongjian",
+    "lifespanZh": "1870—1965",
+    "lifespanEn": "1870–1965",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "吴稚晖随其在上海注意时局；3月6日谈话在其办公处。",
+    "roleInArchiveEn": "Wu worked alongside Niu in Shanghai; the March 6 talk was held in Niu’s office.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "吴稚晖随其在上海注意时局；3月6日谈话在其办公处。",
+        "noteEn": "Wu worked alongside Niu in Shanghai; the March 6 talk was held in Niu’s office."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "钮永建（1870—1965）。",
+        "origin": "维基百科《钮永建》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%92%AE%E6%B0%B8%E5%BB%BA"
+      },
+      {
+        "text": "吴稚晖随其在上海注意时局；3月6日谈话在其办公处。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Niu Yongjian (1870–1965).",
+        "origin": "Chinese Wikipedia article on Niu Yongjian",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%92%AE%E6%B0%B8%E5%BB%BA"
+      },
+      {
+        "text": "Wu worked alongside Niu in Shanghai; the March 6 talk was held in Niu’s office.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 3"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：钮永建",
+        "labelEn": "Wikipedia (ZH): Niu Yongjian",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%92%AE%E6%B0%B8%E5%BB%BA",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "feng-yuxiang",
+    "nameZh": "冯玉祥",
+    "nameEn": "Feng Yuxiang",
+    "lifespanZh": "1882—1948",
+    "lifespanEn": "1882–1948",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "呈文称共产党视其为可利用的军人。",
+    "roleInArchiveEn": "The petition says the Communists meant to use him.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "呈文称共产党视其为可利用的军人。",
+        "noteEn": "The petition says the Communists meant to use him."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "冯玉祥（1882—1948）。",
+        "origin": "维基百科《冯玉祥》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%86%AF%E7%8E%89%E7%A5%A5"
+      },
+      {
+        "text": "呈文称共产党视其为可利用的军人。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第6页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Feng Yuxiang (1882–1948).",
+        "origin": "Chinese Wikipedia article on Feng Yuxiang",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%86%AF%E7%8E%89%E7%A5%A5"
+      },
+      {
+        "text": "The petition says the Communists meant to use him.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 6"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：冯玉祥",
+        "labelEn": "Wikipedia (ZH): Feng Yuxiang",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%86%AF%E7%8E%89%E7%A5%A5",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "tang-shengzhi",
+    "nameZh": "唐生智",
+    "nameEn": "Tang Shengzhi",
+    "lifespanZh": "1889—1970",
+    "lifespanEn": "1889–1970",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "呈文称共产党视其为可利用的军人。",
+    "roleInArchiveEn": "The petition says the Communists meant to use him.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "呈文称共产党视其为可利用的军人。",
+        "noteEn": "The petition says the Communists meant to use him."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "唐生智（1889—1970）。",
+        "origin": "维基百科《唐生智》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%94%90%E7%94%9F%E6%99%BA"
+      },
+      {
+        "text": "呈文称共产党视其为可利用的军人。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第6页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Tang Shengzhi (1889–1970).",
+        "origin": "Chinese Wikipedia article on Tang Shengzhi",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%94%90%E7%94%9F%E6%99%BA"
+      },
+      {
+        "text": "The petition says the Communists meant to use him.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 6"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：唐生智",
+        "labelEn": "Wikipedia (ZH): Tang Shengzhi",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%94%90%E7%94%9F%E6%99%BA",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "wang-jingwei",
+    "nameZh": "汪精卫",
+    "nameEn": "Wang Jingwei",
+    "lifespanZh": "1883—1944",
+    "lifespanEn": "1883–1944",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "呈文附件存于其处。",
+    "roleInArchiveEn": "The petition’s enclosure was lodged with Wang.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "呈文附件存于其处。",
+        "noteEn": "The petition’s enclosure was lodged with Wang."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "汪精卫（1883—1944）。",
+        "origin": "维基百科《汪精卫》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B1%AA%E7%B2%BE%E5%8D%AB"
+      },
+      {
+        "text": "呈文附件存于其处。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第7、13页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Wang Jingwei (1883–1944).",
+        "origin": "Chinese Wikipedia article on Wang Jingwei",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B1%AA%E7%B2%BE%E5%8D%AB"
+      },
+      {
+        "text": "The petition’s enclosure was lodged with Wang.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 7, 13"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：汪精卫",
+        "labelEn": "Wikipedia (ZH): Wang Jingwei",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%B1%AA%E7%B2%BE%E5%8D%AB",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "sun-yat-sen",
+    "nameZh": "孙中山",
+    "nameEn": "Sun Yat-sen",
+    "lifespanZh": "1866—1925",
+    "lifespanEn": "1866–1925",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "呈文以其容共本意立论。",
+    "roleInArchiveEn": "The petition argues from his purpose in admitting Communists.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "呈文以其容共本意立论。",
+        "noteEn": "The petition argues from his purpose in admitting Communists."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "孙中山（1866—1925）。",
+        "origin": "维基百科《孙中山》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%AD%99%E4%B8%AD%E5%B1%B1"
+      },
+      {
+        "text": "呈文以其容共本意立论。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第1–2、7页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Sun Yat-sen (1866–1925).",
+        "origin": "Chinese Wikipedia article on Sun Yat-sen",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%AD%99%E4%B8%AD%E5%B1%B1"
+      },
+      {
+        "text": "The petition argues from his purpose in admitting Communists.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 1–2, 7"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：孙中山",
+        "labelEn": "Wikipedia (ZH): Sun Yat-sen",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%AD%99%E4%B8%AD%E5%B1%B1",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "lenin",
+    "nameZh": "列宁",
+    "nameEn": "Vladimir Lenin",
+    "lifespanZh": "1870—1924",
+    "lifespanEn": "1870–1924",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "呈文提及列宁式共产主义。",
+    "roleInArchiveEn": "The petition refers to Leninist communism.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "呈文提及列宁式共产主义。",
+        "noteEn": "The petition refers to Leninist communism."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "列宁（1870—1924）。",
+        "origin": "维基百科《列宁》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%88%97%E5%AE%81"
+      },
+      {
+        "text": "呈文提及列宁式共产主义。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第4–5、7页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Vladimir Lenin (1870–1924).",
+        "origin": "Chinese Wikipedia article on Vladimir Lenin",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%88%97%E5%AE%81"
+      },
+      {
+        "text": "The petition refers to Leninist communism.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 4–5, 7"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：列宁",
+        "labelEn": "Wikipedia (ZH): Vladimir Lenin",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%88%97%E5%AE%81",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "ye-ting",
+    "nameZh": "叶挺",
+    "nameEn": "Ye Ting",
+    "lifespanZh": "1896—1946",
+    "lifespanEn": "1896–1946",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "第94页以“叶贺”并称。",
+    "roleInArchiveEn": "Named with He Long on p. 94.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "第94页以“叶贺”并称。",
+        "noteEn": "Named with He Long on p. 94."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "叶挺（1896—1946）。",
+        "origin": "维基百科《叶挺》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8F%B6%E6%8C%BA"
+      },
+      {
+        "text": "第94页以“叶贺”并称。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第94页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Ye Ting (1896–1946).",
+        "origin": "Chinese Wikipedia article on Ye Ting",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8F%B6%E6%8C%BA"
+      },
+      {
+        "text": "Named with He Long on p. 94.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 94"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：叶挺",
+        "labelEn": "Wikipedia (ZH): Ye Ting",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%8F%B6%E6%8C%BA",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "he-long",
+    "nameZh": "贺龙",
+    "nameEn": "He Long",
+    "lifespanZh": "1896—1969",
+    "lifespanEn": "1896–1969",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "第94页以“叶贺”并称。",
+    "roleInArchiveEn": "Named with Ye Ting on p. 94.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "第94页以“叶贺”并称。",
+        "noteEn": "Named with Ye Ting on p. 94."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "贺龙（1896—1969）。",
+        "origin": "维基百科《贺龙》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%B4%BA%E9%BE%99"
+      },
+      {
+        "text": "第94页以“叶贺”并称。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第94页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "He Long (1896–1969).",
+        "origin": "Chinese Wikipedia article on He Long",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E8%B4%BA%E9%BE%99"
+      },
+      {
+        "text": "Named with Ye Ting on p. 94.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 94"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：贺龙",
+        "labelEn": "Wikipedia (ZH): He Long",
+        "url": "https://zh.wikipedia.org/zh-hans/%E8%B4%BA%E9%BE%99",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "li-jishen",
+    "nameZh": "李济深",
+    "nameEn": "Li Jishen",
+    "lifespanZh": "1885—1959",
+    "lifespanEn": "1885–1959",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "第94页提及。",
+    "roleInArchiveEn": "Mentioned on p. 94.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "第94页提及。",
+        "noteEn": "Mentioned on p. 94."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "李济深（1885—1959）。",
+        "origin": "维基百科《李济深》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E6%B5%8E%E6%B7%B1"
+      },
+      {
+        "text": "第94页提及。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第94页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Li Jishen (1885–1959).",
+        "origin": "Chinese Wikipedia article on Li Jishen",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E6%B5%8E%E6%B7%B1"
+      },
+      {
+        "text": "Mentioned on p. 94.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 94"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：李济深",
+        "labelEn": "Wikipedia (ZH): Li Jishen",
+        "url": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E6%B5%8E%E6%B7%B1",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "zhang-fakui",
+    "nameZh": "张发奎",
+    "nameEn": "Zhang Fakui",
+    "lifespanZh": "1896—1980",
+    "lifespanEn": "1896–1980",
+    "group": "officials-opponents",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "第94页以“黄张”提及。",
+    "roleInArchiveEn": "Referred to as “Zhang” on p. 94.",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-005",
+        "slugKey": "wu-zhihui-1927-petition",
+        "noteZh": "第94页以“黄张”提及。",
+        "noteEn": "Referred to as “Zhang” on p. 94."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "张发奎（1896—1980）。",
+        "origin": "维基百科《张发奎》条目",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%BC%A0%E5%8F%91%E5%A5%8E"
+      },
+      {
+        "text": "第94页以“黄张”提及。",
+        "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第94页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Zhang Fakui (1896–1980).",
+        "origin": "Chinese Wikipedia article on Zhang Fakui",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%BC%A0%E5%8F%91%E5%A5%8E"
+      },
+      {
+        "text": "Referred to as “Zhang” on p. 94.",
+        "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 94"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：张发奎",
+        "labelEn": "Wikipedia (ZH): Zhang Fakui",
+        "url": "https://zh.wikipedia.org/zh-hans/%E5%BC%A0%E5%8F%91%E5%A5%8E",
+        "kind": "wikipedia-zh"
+      }
+    ]
   },
 ];
 

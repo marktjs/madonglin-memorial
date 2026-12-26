@@ -16,6 +16,7 @@ image: /images/materials/minguo-ribao-1928-01-28-full.jpg
 imageCaption: 《民国日报》1928年1月28日第二张第三版全版扫描图
 isPlaceholder: false
 featured: true
+addedOrder: 5
 ---
 
 ## 原件下载与局部影印

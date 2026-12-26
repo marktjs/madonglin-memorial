@@ -16,6 +16,7 @@ image: /images/materials/huabei-ribao-1929-04-12-full.jpg
 imageCaption: Full-page scan of Huabei Ribao, April 12, 1929, Page 7 (Party Affairs) (archival PDF scan)
 isPlaceholder: false
 featured: true
+addedOrder: 2
 ---
 
 ## Original PDF & Cropped Entry Scan

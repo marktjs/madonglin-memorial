@@ -16,6 +16,7 @@ image: /images/materials/lanfang-1928-ma-donglin-full.jpg
 imageCaption: 〈悼马东林同志〉复制件翻拍照片，右为第29页，左为第30页
 isPlaceholder: false
 featured: true
+addedOrder: 4
 ---
 
 ## 原件影印

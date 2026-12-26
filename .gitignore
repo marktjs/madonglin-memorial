@@ -8,3 +8,4 @@ dist/
 
 # Copyrighted e-books are kept locally, not published
 *.epub
+*z-library*

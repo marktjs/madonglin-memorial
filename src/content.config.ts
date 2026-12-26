@@ -8,7 +8,7 @@ const materials = defineCollection({
     subtitle: z.string().optional(),
     locale: z.enum(['zh', 'en']),
     slugKey: z.string(),
-    category: z.enum(['biography', 'documents', 'photographs', 'hangzhou', 'memoirs']),
+    category: z.enum(['biography', 'documents', 'secondary', 'hangzhou', 'photographs', 'memoirs']),
     date: z.string(),
     year: z.number().optional(),
     location: z.string().optional(),
@@ -21,6 +21,7 @@ const materials = defineCollection({
     imageCaption: z.string().optional(),
     isPlaceholder: z.boolean().default(true),
     featured: z.boolean().default(false),
+    addedOrder: z.number().optional(),
   }),
 });
 

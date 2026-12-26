@@ -16,6 +16,7 @@ image: /images/materials/lanfang-1928-ma-donglin-full.jpg
 imageCaption: Photograph of a reproduction of the essay; page 29 at right, page 30 at left
 isPlaceholder: false
 featured: true
+addedOrder: 4
 ---
 
 ## Scans

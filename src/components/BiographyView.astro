@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import OriginTag from './OriginTag.astro';
+import { BIOGRAPHY_SECTIONS } from '../data/biography';
+import { UI_TEXT, localePath, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_TEXT[locale];
+---
+
+<BaseLayout
+  locale={locale}
+  title={t.biography.title}
+  description={t.biography.subtitle.text}
+  activeNav="biography"
+>
+  <header class="page-header">
+    <div class="container reading-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={localePath(locale, '/')}>{t.nav.home}</a>
+        <span>/</span>
+        <span>{t.biography.title}</span>
+      </nav>
+      <p class="eyebrow">{t.biography.eyebrow}</p>
+      <h1 class="page-title">{t.biography.title}</h1>
+      <p class="page-subtitle">
+        {t.biography.subtitle.text}
+        <OriginTag locale={locale} origin={t.biography.subtitle.origin} />
+      </p>
+      <div class="notice-banner">
+        {t.biography.note.text}
+        <OriginTag locale={locale} origin={t.biography.note.origin} />
+      </div>
+
+      <nav class="biography-toc" aria-label={t.biography.tocLabel}>
+        <span class="biography-toc-label">{t.biography.tocLabel}{locale === 'zh' ? '：' : ':'}</span>
+        <div class="biography-toc-links">
+          {BIOGRAPHY_SECTIONS.map((sec) => (
+            <a class="chip-link" href={`#${sec.id}`}>
+              {locale === 'zh' ? sec.numeralZh : sec.numeralEn} · {locale === 'zh' ? sec.headingZh : sec.headingEn}
+            </a>
+          ))}
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-section">
+    <article class="container reading-container prose biography-article">
+      {BIOGRAPHY_SECTIONS.map((sec) => {
+        const paragraphs = locale === 'zh' ? sec.paragraphsZh : sec.paragraphsEn;
+        return (
+          <section class="biography-chapter" id={sec.id}>
+            <h2 class="biography-chapter-heading">
+              <span class="biography-chapter-num">
+                {locale === 'zh' ? `${sec.numeralZh}、` : `${sec.numeralEn}. `}
+              </span>
+              {locale === 'zh' ? sec.headingZh : sec.headingEn}
+            </h2>
+
+            {paragraphs.map((sentences) => (
+              <p>
+                {sentences.map((s) => (
+                  <span class="cited-sentence">
+                    {s.text}
+                    <OriginTag locale={locale} origin={s.origin} href={s.originUrl} />
+                  </span>
+                ))}
+              </p>
+            ))}
+
+            {sec.relatedMaterials.length > 0 && (
+              <div class="biography-sources">
+                <span class="timeline-links-label">
+                  {t.biography.sourcesLabel}{locale === 'zh' ? '：' : ':'}
+                </span>
+                {sec.relatedMaterials.map((ref) => (
+                  <a
+                    class="archive-ref-chip"
+                    href={localePath(locale, `/archive/${ref.slugKey}/`)}
+                  >
+                    {ref.archiveId}
+                  </a>
+                ))}
+              </div>
+            )}
+          </section>
+        );
+      })}
+
+      <div class="biography-footer-nav">
+        <a class="btn btn-primary" href={localePath(locale, '/timeline/')}>
+          {t.biography.toTimeline} →
+        </a>
+        <a class="btn btn-secondary" href={localePath(locale, '/archive/')}>
+          {t.biography.toArchive}
+        </a>
+        <a class="btn btn-secondary" href={localePath(locale, '/people/ma-donglin/')}>
+          {t.biography.toPersonProfile}
+        </a>
+      </div>
+    </article>
+  </section>
+</BaseLayout>

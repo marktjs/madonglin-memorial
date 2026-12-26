@@ -16,6 +16,7 @@ image: /images/materials/shishi-xinbao-1927-04-02-full.jpg
 imageCaption: 《时事新报》民国十六年（1927年）四月二日第二张第一版全版扫描图（馆藏原件PDF）
 isPlaceholder: false
 featured: true
+addedOrder: 3
 ---
 
 ## 原件下载与局部影印

@@ -10,6 +10,9 @@ interface Props {
 
 const { locale } = Astro.props;
 const t = UI_TEXT[locale];
+const totalCount = TIMELINE_ENTRIES.length;
+const maCount = TIMELINE_ENTRIES.filter((e) => e.track === 'ma').length;
+const hzCount = TIMELINE_ENTRIES.filter((e) => e.track === 'hangzhou').length;
 ---
 
 <BaseLayout
@@ -39,29 +42,70 @@ const t = UI_TEXT[locale];
   </header>
 
   <section class="page-section">
-    <div class="container reading-container">
-      <ol class="timeline">
+    <div class="container">
+      <div class="timeline-filter-bar" role="group" aria-label={t.timeline.title}>
+        <button
+          type="button"
+          class="timeline-filter-btn is-active"
+          data-filter="all"
+          aria-pressed="true"
+        >
+          <span>{t.timeline.trackAll}</span>
+          <span class="timeline-filter-count">({totalCount})</span>
+        </button>
+        <button
+          type="button"
+          class="timeline-filter-btn is-ma"
+          data-filter="ma"
+          aria-pressed="false"
+        >
+          <span class="timeline-filter-dot dot-ma" aria-hidden="true"></span>
+          <span>{t.timeline.trackMa}</span>
+          <span class="timeline-filter-count">({maCount})</span>
+        </button>
+        <button
+          type="button"
+          class="timeline-filter-btn is-hangzhou"
+          data-filter="hangzhou"
+          aria-pressed="false"
+        >
+          <span class="timeline-filter-dot dot-hangzhou" aria-hidden="true"></span>
+          <span>{t.timeline.trackHangzhou}</span>
+          <span class="timeline-filter-count">({hzCount})</span>
+        </button>
+      </div>
+
+      <div class="timeline-dual-header">
+        <div class="timeline-dual-col-label label-ma">
+          <span class="timeline-filter-dot dot-ma"></span>
+          <span>{t.timeline.trackMa}</span>
+        </div>
+        <div class="timeline-dual-col-spacer"></div>
+        <div class="timeline-dual-col-label label-hangzhou">
+          <span class="timeline-filter-dot dot-hangzhou"></span>
+          <span>{t.timeline.trackHangzhou}</span>
+        </div>
+      </div>
+
+      <ol class="timeline-dual" id="timeline-dual-list">
         {TIMELINE_ENTRIES.map((event) => {
           const sentences = locale === 'zh' ? event.sentencesZh : event.sentencesEn;
+          const isMa = event.track === 'ma';
+          const badgeLabel = isMa ? t.timeline.trackMaBadge : t.timeline.trackHangzhouBadge;
           return (
-            <li class="timeline-item">
-              <div class="timeline-date-col">
-                <span class="timeline-year">
-                  {locale === 'zh' ? event.yearLabelZh : event.yearLabelEn}
-                </span>
-                <span class="timeline-date-detail">
-                  {locale === 'zh' ? event.dateZh : event.dateEn}
-                </span>
-              </div>
-
-              <div class="timeline-marker-col" aria-hidden="true">
-                <span class="timeline-dot"></span>
-              </div>
-
+            <li
+              class:list={['timeline-dual-item', `track-${event.track}`]}
+              data-track={event.track}
+            >
               <div class="timeline-card">
-                <p class="timeline-location">
-                  {locale === 'zh' ? event.locationZh : event.locationEn}
-                </p>
+                <div class="timeline-card-meta">
+                  <span class:list={['timeline-track-badge', `badge-${event.track}`]}>
+                    {badgeLabel}
+                  </span>
+                  <p class="timeline-location">
+                    {locale === 'zh' ? event.locationZh : event.locationEn}
+                  </p>
+                </div>
                 <h2 class="timeline-title">
                   {locale === 'zh' ? event.titleZh : event.titleEn}
                 </h2>
@@ -73,14 +117,34 @@ const t = UI_TEXT[locale];
                     </span>
                   ))}
                 </p>
-                {event.relatedSlugKey && (
-                  <a
-                    class="timeline-card-link"
-                    href={localePath(locale, `/archive/${event.relatedSlugKey}/`)}
-                  >
-                    {t.timeline.viewMaterial} →
-                  </a>
+                {event.relatedMaterials.length > 0 && (
+                  <div class="timeline-card-links">
+                    <span class="timeline-links-label">
+                      {t.timeline.viewMaterial}{locale === 'zh' ? '：' : ':'}
+                    </span>
+                    {event.relatedMaterials.map((ref) => (
+                      <a
+                        class="archive-ref-chip"
+                        href={localePath(locale, `/archive/${ref.slugKey}/`)}
+                      >
+                        {ref.archiveId}
+                      </a>
+                    ))}
+                  </div>
                 )}
+              </div>
+
+              <div class="timeline-marker-col" aria-hidden="true">
+                <span class="timeline-dot"></span>
+              </div>
+
+              <div class="timeline-date-side">
+                <span class="timeline-year">
+                  {locale === 'zh' ? event.yearLabelZh : event.yearLabelEn}
+                </span>
+                <span class="timeline-date-detail">
+                  {locale === 'zh' ? event.dateZh : event.dateEn}
+                </span>
               </div>
             </li>
           );
@@ -88,4 +152,28 @@ const t = UI_TEXT[locale];
       </ol>
     </div>
   </section>
+
+  <script is:inline>
+    (() => {
+      const buttons = document.querySelectorAll('.timeline-filter-btn');
+      const items = document.querySelectorAll('#timeline-dual-list .timeline-dual-item');
+      if (!buttons.length || !items.length) return;
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter') || 'all';
+          buttons.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          items.forEach((item) => {
+            const track = item.getAttribute('data-track');
+            const show = filter === 'all' || track === filter;
+            item.hidden = !show;
+          });
+        });
+      });
+    })();
+  </script>
 </BaseLayout>

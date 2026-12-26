@@ -18,7 +18,10 @@ const allActive = await getCollection('materials', ({ data }) => data.locale ===
 const items = allActive
   .filter((e) => e.data.category === categoryId)
   .sort(
-    (a, b) => (a.data.year ?? 9999) - (b.data.year ?? 9999) || a.data.archiveId.localeCompare(b.data.archiveId)
+    (a, b) =>
+      (b.data.addedOrder ?? 0) - (a.data.addedOrder ?? 0) ||
+      (b.data.year ?? 0) - (a.data.year ?? 0) ||
+      b.data.archiveId.localeCompare(a.data.archiveId)
   );
 
 const activeCategoryIds = new Set(allActive.map((e) => e.data.category));

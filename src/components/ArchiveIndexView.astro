@@ -13,7 +13,10 @@ const t = UI_TEXT[locale];
 
 const allMaterials = await getCollection('materials', ({ data }) => data.locale === locale && !data.isPlaceholder);
 const sortedMaterials = [...allMaterials].sort(
-  (a, b) => (a.data.year ?? 9999) - (b.data.year ?? 9999) || a.data.archiveId.localeCompare(b.data.archiveId)
+  (a, b) =>
+    (b.data.addedOrder ?? 0) - (a.data.addedOrder ?? 0) ||
+    (b.data.year ?? 0) - (a.data.year ?? 0) ||
+    b.data.archiveId.localeCompare(a.data.archiveId)
 );
 const activeCategories = CATEGORIES.filter((c) => sortedMaterials.some((m) => m.data.category === c.id));
 ---

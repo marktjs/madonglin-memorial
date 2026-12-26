@@ -16,6 +16,7 @@ image: /images/materials/shishi-xinbao-1927-04-03-full.jpg
 imageCaption: Full-page scan of Shishi Xinbao, April 3, 1927, Sheet 1, Page 4 (archival PDF scan)
 isPlaceholder: false
 featured: true
+addedOrder: 1
 ---
 
 ## Original PDF & Cropped Scans
