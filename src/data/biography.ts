@@ -22,12 +22,16 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
     paragraphsZh: [
       [
         {
-          text: '马东林（生年待考—1928年2月8日），据目前本馆所收史料可知，其家庭为破产的小资产阶级，父亲早死，少时未受完全的小学教育，在家中自己种田。',
+          text: '马东林（1906—1928年2月8日），浙江嵊县人。',
+          origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
+        },
+        {
+          text: '其家庭为破产的小资产阶级，父亲早死，少时未受完全的小学教育，在家中自己种田。',
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
         },
         {
-          text: '本馆现藏八件史料均未记载其出生年份，故本传暂缺生年。',
-          origin: '本馆据 MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-005、MDL-HZ-001 及 MDL-HZ-002 核对',
+          text: '生年与籍贯出自1983年墓碑碑文；卓兰芳悼文等本馆所收1920年代史料未记这两项，碑文也未注明依据。',
+          origin: '本馆据 MDL-BIO-001 与 MDL-SITE-002 比勘',
         },
       ],
       [
@@ -44,12 +48,16 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
     paragraphsEn: [
       [
         {
-          text: 'Ma Donglin (birth year unrecorded – February 8, 1928) came from a bankrupt petty-bourgeois family; his father died early, he did not complete primary school, and he worked the land at home.',
+          text: 'Ma Donglin (1906 – February 8, 1928) was a native of Sheng County, Zhejiang.',
+          origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002)',
+        },
+        {
+          text: 'He came from a bankrupt petty-bourgeois family; his father died early, he did not complete primary school, and he worked the land at home.',
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
         {
-          text: 'None of the eight records currently held in this archive records his birth year, which remains an open gap.',
-          origin: 'Cross-check of MDL-BIO-001, MDL-DOC-001 to MDL-DOC-005, MDL-HZ-001, and MDL-HZ-002',
+          text: 'The birth year and native place come from the 1983 stele; the 1920s sources held here, including the memorial essay, record neither, and the stele names no source.',
+          origin: 'MDL-BIO-001 compared with MDL-SITE-002',
         },
       ],
       [
@@ -64,6 +72,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
     ],
   },
@@ -256,6 +265,10 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           text: '同年10月以后省委改组，他担任候补委员，曾一度派往湖州负责工作。',
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
         },
+        {
+          text: '另据1983年墓碑碑文，他1926年加入中国共产党，历任中共杭县县委委员、组织部长、武装部长、西湖区区委书记、中共浙江省委委员和省委特派员，在杭州、湖州、衢州、金华一带从事农运工作。',
+          origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
+        },
       ],
     ],
     paragraphsEn: [
@@ -294,9 +307,14 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           text: 'After the Provincial Committee was reorganized in October, he became an alternate member and was sent for a time to lead work in Huzhou.',
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
+        {
+          text: 'The 1983 stele further states that he joined the Communist Party in 1926 and served as member of the CCP Hang County Committee, head of organization, head of armed affairs, West Lake District secretary, member of the Zhejiang Provincial Committee and its special commissioner, doing peasant work around Hangzhou, Huzhou, Quzhou and Jinhua.',
+          origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002)',
+        },
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-DOC-002', slugKey: '1929-04-12-huabei-ribao-qingdang-list' },
       { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
       { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
@@ -338,8 +356,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
         },
         {
-          text: '悼文未记载具体刑场地点，本传不作臆补。',
-          origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+          text: '悼文未记刑场；1983年墓碑碑文记他被捕于岳坟东山弄家中，1928年2月8日在杭州浙江陆军监狱遇害。',
+          origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
         },
       ],
     ],
@@ -372,12 +390,13 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
         {
-          text: 'The essay does not state the execution site, so none is supplied here.',
-          origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+          text: 'The essay does not state the execution site; the 1983 stele records that he was arrested at home in Dongshan Lane, Yuefen, and killed at the Zhejiang Army Prison in Hangzhou on February 8, 1928.',
+          origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002)',
         },
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
       { archiveId: 'MDL-DOC-004', slugKey: '1928-01-28-minguo-ribao-arrest-report' },
       { archiveId: 'MDL-DOC-001', slugKey: '1927-04-03-shishi-xinbao-shanghai-trip' },
@@ -402,7 +421,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
       [
         {
-          text: '本传全部记述严格依据六件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004 及同时期杭州日记节录 MDL-HZ-002，其中 MDL-HZ-002 出自清党主持者视角且未提及马东林）与一则二手研究节录（MDL-HZ-001）交叉校勘而成，凡不同立场文献（如大公通信社〈另一方面之报告〉与立于清党一方的李云汉著作）均已注明来源与视角，供读者比读核验。',
+          text: '本传记述依据六件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004 及同时期杭州日记节录 MDL-HZ-002，其中 MDL-HZ-002 出自清党主持者视角且未提及马东林）与一则二手研究节录（MDL-HZ-001）交叉校勘而成，并参照1983年墓碑碑文（MDL-SITE-002，后人纪念文字，未注明依据），凡不同立场文献（如大公通信社〈另一方面之报告〉与立于清党一方的李云汉著作）均已注明来源与视角，供读者比读核验。',
           origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-001、MDL-HZ-002）',
         },
         {
@@ -424,7 +443,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
       [
         {
-          text: 'Every statement in this biography is cross-checked strictly against the six primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, and the contemporary Hangzhou diary excerpt MDL-HZ-002, written from a purge organizer’s perspective and not mentioning Ma Donglin) and one secondary study excerpt (MDL-HZ-001) currently published in this archive; sources written from opposing standpoints—such as the Dagong News Agency report and Li Yunhan’s pro-purge study—are explicitly identified so readers may compare perspectives.',
+          text: 'This biography is cross-checked against the six primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, and the contemporary Hangzhou diary excerpt MDL-HZ-002, written from a purge organizer’s perspective and not mentioning Ma Donglin) and one secondary study excerpt (MDL-HZ-001) currently published in this archive, with reference to the 1983 tomb stele (MDL-SITE-002, a later commemoration that names no sources); sources written from opposing standpoints—such as the Dagong News Agency report and Li Yunhan’s pro-purge study—are explicitly identified so readers may compare perspectives.',
           origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 to MDL-DOC-005, MDL-HZ-001, MDL-HZ-002)',
         },
         {
@@ -441,6 +460,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       { archiveId: 'MDL-DOC-004', slugKey: '1928-01-28-minguo-ribao-arrest-report' },
       { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
       { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
+      { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
     ],
   },
 ];
@@ -453,4 +473,5 @@ export const ALL_BIOGRAPHY_REFS: TimelineMaterialRef[] = [
   { archiveId: 'MDL-DOC-004', slugKey: '1928-01-28-minguo-ribao-arrest-report' },
   { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
   { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
+  { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
 ];

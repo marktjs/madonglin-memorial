@@ -301,8 +301,8 @@ export const UI_TEXT = {
       } as CitedText,
       leadSentences: [
         {
-          text: '马东林（生年待考—1928年2月8日），浙江杭县人，中国近代农民运动领导人物之一，曾任国民党杭县县党部农运主任、中共浙江省委农民部秘书及省委候补委员。',
-          origin: '建站计划书（plan.md）；卓兰芳〈悼马东林同志〉（MDL-BIO-001）',
+          text: '马东林（1906—1928年2月8日），浙江嵊县人，中国近代农民运动领导人物之一，曾任国民党杭县县党部农运主任、中共浙江省委农民部秘书及省委候补委员。',
+          origin: '建站计划书（plan.md）；卓兰芳〈悼马东林同志〉（MDL-BIO-001）；生年与籍贯据1983年墓碑碑文（MDL-SITE-002）',
         },
         {
           text: '1927年初，他在北伐军入杭前组织西湖农民别动队，3月底随杭州各界代表赴沪请愿并遭清党通缉，此后转入地下组织杭县农运并赴湖州工作；1928年1月在杭州西湖岳坟被捕，2月8日与张秋人等四位同志一同就义。',
@@ -335,11 +335,11 @@ export const UI_TEXT = {
       title: '《马东林传》',
       summary: [
         {
-          text: '基于六件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004 及杭州日记节录 MDL-HZ-002）与一则二手研究节录（MDL-HZ-001），分六章记述马东林从辍耕自学、西湖农民别动队、杭州工潮赴沪请愿、列名清党转入地下，直至1928年1月被捕与2月8日就义的生平始末。',
+          text: '基于六件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004 及杭州日记节录 MDL-HZ-002）与一则二手研究节录（MDL-HZ-001），并参照1983年墓碑碑文（MDL-SITE-002），分六章记述马东林从辍耕自学、西湖农民别动队、杭州工潮赴沪请愿、列名清党转入地下，直至1928年1月被捕与2月8日就义的生平始末。',
           origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-001、MDL-HZ-002）',
         },
         {
-          text: '全篇逐句标明信息来源，对生年阙如、刑场未载、原文异文及「去年二月八日」等考订之处均如实注明，不作臆补。',
+          text: '全篇逐句标明信息来源，对后人纪念文字所记内容、原文异文及「去年二月八日」等考订之处均如实注明，不作臆补。',
           origin: '本站编纂体例',
         },
       ] as CitedText[],
@@ -350,11 +350,11 @@ export const UI_TEXT = {
       eyebrow: '人物传记 · 逐句溯源',
       title: '马东林传',
       subtitle: {
-        text: '严格依据六件一手史料与一则二手研究节录编撰，分六章串联马东林生平与同时期杭州时局。',
+        text: '依据六件一手史料与一则二手研究节录编撰，并参照1983年墓碑碑文，分六章串联马东林生平与同时期杭州时局。',
         origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-001、MDL-HZ-002）',
       } as CitedText,
       note: {
-        text: '凡本馆史料尚未记载之细节（如出生年份、具体刑场地点）均据实留白；不同立场之报道、清党当事者日记及后人研究著作均注明来源与视角，便于读者交叉核验。',
+        text: '生年、籍贯、刑场等仅见于1983年墓碑的内容均注明出处；不同立场之报道、清党当事者日记及后人研究著作均注明来源与视角，便于读者交叉核验。',
         origin: '本站编纂体例',
       } as CitedText,
       tocLabel: '章节目录',
@@ -597,8 +597,8 @@ export const UI_TEXT = {
       } as CitedText,
       leadSentences: [
         {
-          text: 'Ma Donglin (birth year unrecorded – February 8, 1928), of Hang County, Zhejiang, was one of the leaders of the modern Chinese peasant movement, serving as KMT Hang County peasant-movement director, secretary of the CCP Zhejiang Provincial Committee Peasant Department, and alternate provincial committee member.',
-          origin: 'Project brief (plan.md); Zhuo Lanfang, “Mourning Comrade Ma Donglin” (MDL-BIO-001)',
+          text: 'Ma Donglin (1906 – February 8, 1928), a native of Sheng County, Zhejiang, was one of the leaders of the modern Chinese peasant movement, serving as KMT Hang County peasant-movement director, secretary of the CCP Zhejiang Provincial Committee Peasant Department, and alternate provincial committee member.',
+          origin: 'Project brief (plan.md); Zhuo Lanfang, “Mourning Comrade Ma Donglin” (MDL-BIO-001); birth year and native place from the 1983 tomb stele (MDL-SITE-002)',
         },
         {
           text: 'In early 1927 he organized the West Lake Peasant Action Corps before the Northern Expedition entered Hangzhou, traveled to Shanghai in late March with civic delegates to petition over the Hangzhou labor crisis, went underground after being denounced in the April purge, and was arrested at Yuefen in January 1928 and executed on February 8 alongside Zhang Qiuren and three comrades.',
@@ -631,11 +631,11 @@ export const UI_TEXT = {
       title: 'Biography of Ma Donglin',
       summary: [
         {
-          text: 'Synthesized strictly from the six published primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, and the Hangzhou diary excerpt MDL-HZ-002) and one secondary study excerpt (MDL-HZ-001), tracing six chapters from self-education and the West Lake action corps through the Shanghai petition, the April purge, underground peasant organizing, arrest, and execution on February 8, 1928.',
+          text: 'Synthesized strictly from the six published primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, and the Hangzhou diary excerpt MDL-HZ-002) and one secondary study excerpt (MDL-HZ-001), with reference to the 1983 tomb stele (MDL-SITE-002), tracing six chapters from self-education and the West Lake action corps through the Shanghai petition, the April purge, underground peasant organizing, arrest, and execution on February 8, 1928.',
           origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, MDL-HZ-001 and MDL-HZ-002)',
         },
         {
-          text: 'Every sentence carries an inline origin tag, and open gaps—such as his unrecorded birth year, unstated execution site, textual variants, and the “last year, February 8” correction—are explicitly noted.',
+          text: 'Every sentence carries an inline origin tag, and details known only from later commemoration, textual variants, and the “last year, February 8” correction—are explicitly noted.',
           origin: 'Archive editorial policy',
         },
       ] as CitedText[],
@@ -646,11 +646,11 @@ export const UI_TEXT = {
       eyebrow: 'Editorial Monograph · Sentence-Cited',
       title: 'Biography of Ma Donglin',
       subtitle: {
-        text: 'A six-chapter biography grounded strictly in six published primary sources and one secondary study excerpt, situating Ma Donglin’s life within Hangzhou’s turbulent 1926–1928 history.',
+        text: 'A six-chapter biography grounded strictly in six published primary sources and one secondary study excerpt, with reference to the 1983 tomb stele, situating Ma Donglin’s life within Hangzhou’s turbulent 1926–1928 history.',
         origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-005, MDL-HZ-001 and MDL-HZ-002)',
       } as CitedText,
       note: {
-        text: 'Unrecorded details (such as birth year and execution site) are left open rather than inferred; opposing newspaper accounts, a purge organizer’s diary, and secondary scholarship are labeled clearly by perspective for cross-checking.',
+        text: 'Details known only from the 1983 tomb stele (birth year, native place, execution site) are cited as such; opposing newspaper accounts, a purge organizer’s diary, and secondary scholarship are labeled clearly by perspective for cross-checking.',
         origin: 'Archive editorial policy',
       } as CitedText,
       tocLabel: 'Chapters',

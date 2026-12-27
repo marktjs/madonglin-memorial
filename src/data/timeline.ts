@@ -515,21 +515,30 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     dateEn: 'Feb. 8, 1928',
     titleZh: '慷慨就义',
     titleEn: 'Execution',
-    locationZh: '浙江（原文未记刑场）',
-    locationEn: 'Zhejiang (place not stated)',
+    locationZh: '杭州 · 浙江陆军监狱',
+    locationEn: 'Zhejiang Army Prison, Hangzhou',
     sentencesZh: [
       {
         text: '1928年2月8日（悼文误作“去年二月八日”，本馆据署期考订），与张秋人、门启冲（即赵晋先）、沈芝田（即沈士莲）、叶天底同被国民党政府枪决，就刑时高呼“共产党万岁”。',
         origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+      },      {
+        text: '刑场据1983年墓碑碑文，悼文未记。',
+        origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
       },
+
     ],
     sentencesEn: [
       {
         text: 'On February 8, 1928 (the essay reads “last year, February 8,” corrected from its February 25, 1928 date), the Kuomintang government executed Ma Donglin alongside Zhang Qiuren, Men Qichong (Zhao Jinxian), Shen Zhitian (Shen Shilian), and Ye Tiandi.',
         origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+      },      {
+        text: 'The execution site comes from the 1983 stele; the essay does not give it.',
+        origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002)',
       },
+
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
     ],
   },

@@ -80,6 +80,8 @@ export const PEOPLE: PersonRecord[] = [
     slug: 'ma-donglin',
     nameZh: '马东林',
     nameEn: 'Ma Donglin',
+    lifespanZh: '1906年—1928年2月8日',
+    lifespanEn: '1906 – Feb. 8, 1928',
     aliasesZh: '原报繁体：馬東林；网传党史资料作字旭初、曾用名施仁',
     aliasesEn: 'Traditional: 馬東林; secondary sources note courtesy name Xuchu, alias Shi Ren',
     group: 'subject-martyrs',
@@ -140,7 +142,11 @@ export const PEOPLE: PersonRecord[] = [
         origin: '卓兰芳〈悼马东林同志〉（MDL-BIO-001）',
       },
       {
-        text: '公开网络党史文章另记其为浙江嵊州人、字旭初、曾用名施仁（生于1906年，就义日期另说1928年2月28日），与馆藏悼文记为“去年二月八日”（本馆据署期考订1928年2月8日）存在异说，留待后续原件核实。',
+        text: '1983年墓碑碑文记他生于1906年，浙江嵊县人，1928年2月8日在浙江陆军监狱遇害。',
+        origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
+      },
+      {
+        text: '公开网络党史文章另记其为浙江嵊州人、字旭初、曾用名施仁（生于1906年，就义日期另说1928年2月28日）；2月28日一说与悼文、墓碑所记2月8日不合。',
         origin: '公开网络文章（搜狐“青年话党史”，2021-07-10）与 MDL-BIO-001 比勘',
         originUrl: 'https://www.sohu.com/a/476615203_121123831',
       },
@@ -155,7 +161,11 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (MDL-BIO-001)',
       },
       {
-        text: 'Public online party-history articles additionally cite Zhejiang Shengzhou ancestry, courtesy name Xuchu, alias Shi Ren, birth year 1906, and an alternative execution date of February 28, 1928; because this differs from the February 8 date inferred from MDL-BIO-001, further primary verification is pending.',
+        text: 'The 1983 tomb stele records that he was born in 1906, a native of Sheng County, Zhejiang, and was killed at the Zhejiang Army Prison on February 8, 1928.',
+        origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002)',
+      },
+      {
+        text: 'Public online party-history articles additionally cite Zhejiang Shengzhou ancestry, courtesy name Xuchu, alias Shi Ren, birth year 1906, and an alternative execution date of February 28, 1928; the February 28 date conflicts with the February 8 given by both the 1928 essay and the stele.',
         origin: 'Public Sohu party-history article (2021-07-10) compared with MDL-BIO-001',
         originUrl: 'https://www.sohu.com/a/476615203_121123831',
       },
