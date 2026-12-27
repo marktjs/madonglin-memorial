@@ -288,11 +288,11 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
         },
         {
-          text: '据展板记述，他到鸭兰村与马国华一起发展党员，6月在马九成家主持成立中共鸭兰村支部，马国华任书记；展板称这是杭州市第一个村支部。',
+          text: '据展板记述，1927年“四一二”政变后，他到鸭兰村与马国华一起发展党员，同年6月在马九成家主持成立中共鸭兰村支部，马国华任书记；展板称这是杭州市第一个村支部。',
           origin: '展板“中共鸭兰村支部成立”（照片见 MDL-MEM-001；展陈单位未显示）',
         },
         {
-          text: '另一展板记，9月中共杭县县委建立，他任县委委员，与马国华建立王家庄、林家兜、行宫塘党支部；10月又与王家谟主持成立中共西镇区委。',
+          text: '另一展板记，1927年9月中共杭县县委建立，他任县委委员，与马国华建立王家庄、林家兜、行宫塘党支部；10月又与王家谟主持成立中共西镇区委。',
           origin: '展板“杭县党组织的发展壮大”（照片见 MDL-MEM-001；展陈单位未显示）',
         },
         {
@@ -346,11 +346,11 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
         {
-          text: 'An exhibition panel records that he and Ma Guohua recruited members at Yalan village and that in June he chaired the founding of the branch there, the first village branch in Hangzhou according to the panel.',
+          text: 'An exhibition panel records that after the April 1927 purge he and Ma Guohua recruited members at Yalan village and that in June 1927 he chaired the founding of the branch there, the first village branch in Hangzhou according to the panel.',
           origin: 'Exhibition panel on the Yalan village branch (photograph in MDL-MEM-001; venue not shown)',
         },
         {
-          text: 'A second panel records that as a member of the Hang County Committee formed in September he and Ma Guohua set up branches at Wangjiazhuang, Linjiadou and Xinggongtang, and in October helped Wang Jiamo found the Xizhen District Committee.',
+          text: 'A second panel records that as a member of the Hang County Committee formed in September 1927 he and Ma Guohua set up branches at Wangjiazhuang, Linjiadou and Xinggongtang, and in October helped Wang Jiamo found the Xizhen District Committee.',
           origin: 'Exhibition panel on the Hang County Party organization (photograph in MDL-MEM-001; venue not shown)',
         },
         {

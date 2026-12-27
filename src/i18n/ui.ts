@@ -305,7 +305,7 @@ export const UI_TEXT = {
           origin: '建站计划书（plan.md）；卓兰芳〈悼马东林同志〉（MDL-BIO-001）；生年据1983年墓碑碑文（MDL-SITE-002）；籍贯据墓碑碑文及马氏家族成员口述（本馆资料提供者转述）；身世与入党据家族资料（MDL-MEM-001）',
         },
         {
-          text: '1927年初，他在北伐军入杭前组织西湖农民别动队，3月底随杭州各界代表赴沪请愿并遭清党通缉，此后转入地下，在鸭兰村建立党支部、组织杭县农运并赴湖州工作；1928年1月在杭州西湖岳坟被捕，2月8日与张秋人等四位同志一同就义。',
+          text: '1927年初，他在北伐军入杭前组织西湖农民别动队，3月底随杭州各界代表赴沪请愿并遭清党通缉，此后转入地下，1927年6月在鸭兰村建立党支部、组织杭县农运并赴湖州工作；1928年1月在杭州西湖岳坟被捕，2月8日与张秋人等四位同志一同就义。',
           origin: '卓兰芳〈悼马东林同志〉（MDL-BIO-001）；《时事新报》《华北日报》《民国日报》（MDL-DOC-001 至 MDL-DOC-004）；鸭兰村支部据展板照片（MDL-MEM-001）',
         },
         {
@@ -603,7 +603,7 @@ export const UI_TEXT = {
           origin: 'Project brief (plan.md); Zhuo Lanfang, “Mourning Comrade Ma Donglin” (MDL-BIO-001); birth year from the 1983 tomb stele (MDL-SITE-002); native place from the stele and the Ma family members’ account, relayed by the archive’s contributor; adoption and Party entry from family material (MDL-MEM-001)',
         },
         {
-          text: 'In early 1927 he organized the West Lake Peasant Action Corps before the Northern Expedition entered Hangzhou, traveled to Shanghai in late March with civic delegates to petition over the Hangzhou labor crisis, went underground after being denounced in the April purge, founded a Party branch at Yalan village, and was arrested at Yuefen in January 1928 and executed on February 8 alongside Zhang Qiuren and three comrades.',
+          text: 'In early 1927 he organized the West Lake Peasant Action Corps before the Northern Expedition entered Hangzhou, traveled to Shanghai in late March with civic delegates to petition over the Hangzhou labor crisis, went underground after being denounced in the April purge, founded a Party branch at Yalan village in June 1927, and was arrested at Yuefen in January 1928 and executed on February 8 alongside Zhang Qiuren and three comrades.',
           origin: 'Zhuo Lanfang (MDL-BIO-001); Shishi Xinbao, Huabei Ribao & Minguo Ribao (MDL-DOC-001 to MDL-DOC-005); Yalan branch from a panel photograph (MDL-MEM-001)',
         },
         {

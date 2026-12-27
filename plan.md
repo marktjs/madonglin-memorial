@@ -215,3 +215,4 @@ src/
 | 2026-12-26 | Added Ma Ping’s full speech text to **`MDL-MEM-001`** with cross-checks; 12 people pages and 7 publication pages. | `src/content/materials/{zh,en}/family-memory-ma-ping.md`, `src/data/{people,publications}.ts` |
 | 2026-12-26 | Added the armed squad, those arrested with Ma and the 1982 grave relocation (family speech) to the biography and timeline. | `src/data/{biography,timeline}.ts` |
 | 2026-12-26 | Extended the Hangzhou track of the timeline to 1920–1928 (13 entries) from the Hangzhou party chronology, Shao Yuanchong’s diary (pp. 326, 341, 351) and party-history pages; added people pages for new names. | `src/data/{timeline,people}.ts` |
+| 2026-12-27 | Made the 1927 date of the Yalan village branch explicit in the biography, timeline and homepage; the 1926 timeline entry now names only the recruitment of Ma Guohua. | `src/i18n/ui.ts`, `src/data/{biography,timeline}.ts` |

@@ -259,8 +259,8 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     yearLabelEn: '1926',
     dateZh: '年内—冬',
     dateEn: '1926, into Winter',
-    titleZh: '加入中国共产党，在鸭兰村发展党员',
-    titleEn: 'Joining the Communist Party; Recruiting at Yalan',
+    titleZh: '加入中国共产党，介绍马国华入党',
+    titleEn: 'Joining the Communist Party; Recruiting Ma Guohua',
     locationZh: '杭县',
     locationEn: 'Hang County',
     sentencesZh: [
@@ -767,21 +767,21 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     locationEn: 'Yalan village, Chongxian',
     sentencesZh: [
       {
-        text: '到鸭兰村与马国华一起发展党员，先后介绍马九成等10人入党。',
+        text: '1927年“四一二”政变后，到鸭兰村与马国华一起发展党员，先后介绍马九成等10人入党。',
         origin: '展板“中共鸭兰村支部成立”（照片见 MDL-MEM-001；展陈单位未显示）',
       },
       {
-        text: '6月在马九成家主持召开党员会议，宣布成立中共鸭兰村支部，马国华任书记；展板称这是杭州市第一个村支部。',
+        text: '1927年6月在马九成家主持召开党员会议，宣布成立中共鸭兰村支部，马国华任书记；展板称这是杭州市第一个村支部。',
         origin: '展板“中共鸭兰村支部成立”（照片见 MDL-MEM-001；展陈单位未显示）',
       },
     ],
     sentencesEn: [
       {
-        text: 'At Yalan he and Ma Guohua recruited members, bringing Ma Jiucheng and others, ten in all, into the Party.',
+        text: 'After the April 1927 purge, at Yalan he and Ma Guohua recruited members, bringing Ma Jiucheng and others, ten in all, into the Party.',
         origin: 'Exhibition panel on the Yalan village branch (photograph in MDL-MEM-001; venue not shown)',
       },
       {
-        text: 'In June he chaired a members’ meeting at Ma Jiucheng’s home that founded the Yalan village branch, with Ma Guohua as secretary; the panel calls it Hangzhou’s first village branch.',
+        text: 'In June 1927 he chaired a members’ meeting at Ma Jiucheng’s home that founded the Yalan village branch, with Ma Guohua as secretary; the panel calls it Hangzhou’s first village branch.',
         origin: 'Exhibition panel on the Yalan village branch (photograph in MDL-MEM-001; venue not shown)',
       },
     ],
