@@ -117,6 +117,18 @@ export const PEOPLE: PersonRecord[] = [
         noteZh: '列于1927年4月9日国民党中央监察委员会〈举发之共党名单〉右下第3列末。',
         noteEn: 'Listed at the foot of column 3 (lower right) in the April 9, 1927 KMT Central Supervisory Committee denounced list.',
       },
+      {
+        archiveId: 'MDL-SITE-001',
+        slugKey: 'qingzhi-road-corridor-plaque',
+        noteZh: '杭州青芝路长廊纪念展板的主人公；展板所记数处与1928年悼文不同。',
+        noteEn: 'Subject of the memorial plaque in the Qingzhi Road corridor, Hangzhou; several of its details differ from the 1928 essay.',
+      },
+      {
+        archiveId: 'MDL-SITE-002',
+        slugKey: 'nanshan-martyrs-cemetery-stele',
+        noteZh: '南山烈士陵园墓碑背面〈马东林烈士简历〉（1983年6月）：记生于1906年、嵊县人，1928年2月8日遇害。',
+        noteEn: 'Official life on the back of the tomb stele at Nanshan Martyrs’ Cemetery (June 1983): born 1906 in Sheng County, killed February 8, 1928.',
+      },
     ],
     summaryZh: [
       {

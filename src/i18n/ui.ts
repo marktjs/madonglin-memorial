@@ -6,7 +6,8 @@ export type CategoryId =
   | 'secondary'
   | 'hangzhou'
   | 'photographs'
-  | 'memoirs';
+  | 'memoirs'
+  | 'sites';
 
 export interface CitedText {
   text: string;
@@ -225,6 +226,39 @@ export const CATEGORIES: CategoryMeta[] = [
       },
     },
   },
+  {
+    id: 'sites',
+    numeralZh: '柒',
+    numeralEn: 'VII',
+    name: {
+      zh: '纪念名胜',
+      en: 'Memorial Sites',
+    },
+    shortName: {
+      zh: '名胜',
+      en: 'Sites',
+    },
+    description: {
+      zh: {
+        text: '收录今日各地纪念马东林的场所、展陈与铭刻的实景照片和文字转录（现已录入 MDL-SITE-001、MDL-SITE-002）。',
+        origin: '本站馆藏目录状态',
+      },
+      en: {
+        text: 'Photographs and transcriptions of places, displays, and inscriptions that commemorate Ma Donglin today (now holding MDL-SITE-001 and MDL-SITE-002).',
+        origin: 'Archive catalog status',
+      },
+    },
+    placeholderHint: {
+      zh: {
+        text: '新增纪念场所时，请注明地点、拍摄者与展陈所据资料。',
+        origin: '本站编纂体例',
+      },
+      en: {
+        text: 'For new memorial sites, record the location, photographer, and the sources behind the display.',
+        origin: 'Archive editorial policy',
+      },
+    },
+  },
 ];
 
 export const CATEGORY_MAP: Record<CategoryId, CategoryMeta> = Object.fromEntries(
@@ -275,7 +309,7 @@ export const UI_TEXT = {
           origin: '卓兰芳〈悼马东林同志〉（MDL-BIO-001）；《时事新报》《华北日报》《民国日报》（MDL-DOC-001 至 MDL-DOC-004）',
         },
         {
-          text: '本馆汇集关于马东林与同时期杭州的一手及二手历史资料（现藏 7 件），提供原件影印校录、人物与报刊索引、双侧对照年表及逐句溯源的《马东林传》。',
+          text: '本馆汇集关于马东林与同时期杭州的一手及二手历史资料（现藏 8 件），提供原件影印校录、人物与报刊索引、双侧对照年表及逐句溯源的《马东林传》。',
           origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-005、MDL-HZ-001、MDL-HZ-002）',
         },
       ] as CitedText[],
@@ -629,7 +663,7 @@ export const UI_TEXT = {
       eyebrow: 'Collections',
       title: 'Historical Materials',
       subtitle: {
-        text: 'Currently displaying four active archival series—Biography & Chronology, Primary Documents, Secondary Sources, and Hangzhou in His Era; additional series appear automatically once verified records are added.',
+        text: 'Currently displaying five active archival series—Biography & Chronology, Primary Documents, Secondary Sources, Hangzhou in His Era, and Memorial Sites; additional series appear automatically once verified records are added.',
         origin: 'Archive catalog status',
       } as CitedText,
       itemCount: (n: number) => `${n} ${n === 1 ? 'record' : 'records'}`,

@@ -8,7 +8,7 @@ const materials = defineCollection({
     subtitle: z.string().optional(),
     locale: z.enum(['zh', 'en']),
     slugKey: z.string(),
-    category: z.enum(['biography', 'documents', 'secondary', 'hangzhou', 'photographs', 'memoirs']),
+    category: z.enum(['biography', 'documents', 'secondary', 'hangzhou', 'photographs', 'memoirs', 'sites']),
     date: z.string(),
     year: z.number().optional(),
     location: z.string().optional(),
