@@ -9,3 +9,7 @@ dist/
 # Copyrighted e-books are kept locally, not published
 *.epub
 *z-library*
+
+# family originals (contain home addresses) stay local
+*.pptx
+hisotry_materials/历史文件/革命烈士证明书.jpg

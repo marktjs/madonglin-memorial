@@ -46,8 +46,8 @@ summaryOrigin: "墓碑背面碑文照片"
 | 籍贯 | 浙江嵊县 | 嵊州 | 未记 |
 | 被捕日期 | 1月20日 | 1月20日 | 旧历腊月廿八（即1月20日） |
 
-上表各项分别录自墓碑、展板与悼文。 <cite class="origin-tag">〔来源：墓碑碑文与<a href="/archive/1928-02-25-lanfang-mourning-ma-donglin/">MDL-BIO-001</a>、<a href="/archive/qingzhi-road-corridor-plaque/">MDL-SITE-001</a>比勘〕</cite>
+上表各项分别录自墓碑、展板与悼文。 <cite class="origin-tag">〔来源：墓碑碑文与<a href="/archive/1928-02-25-lanfang-mourning-ma-donglin/">MDL-BIO-001</a>、<a href="/archive/qingzhiwu-corridor-plaque/">MDL-SITE-001</a>比勘〕</cite>
 
-墓碑所记就义日期2月8日与悼文一致，展板的“2月28日”当属有误。 <cite class="origin-tag">〔来源：墓碑碑文与<a href="/archive/1928-02-25-lanfang-mourning-ma-donglin/">MDL-BIO-001</a>、<a href="/archive/qingzhi-road-corridor-plaque/">MDL-SITE-001</a>比勘〕</cite>
+墓碑所记就义日期2月8日与悼文一致，展板的“2月28日”当属有误。 <cite class="origin-tag">〔来源：墓碑碑文与<a href="/archive/1928-02-25-lanfang-mourning-ma-donglin/">MDL-BIO-001</a>、<a href="/archive/qingzhiwu-corridor-plaque/">MDL-SITE-001</a>比勘〕</cite>
 
 墓碑为1983年官方纪念文字，未注明资料依据；其所记生年与籍贯，本馆尚未找到1920年代原始史料印证。 <cite class="origin-tag">〔来源：本馆编者说明〕</cite>

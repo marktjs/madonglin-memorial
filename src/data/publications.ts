@@ -588,5 +588,251 @@ export const PUBLICATIONS: Publication[] = [
       }
     ],
     "links": []
-  }
+  },
+  {
+    "slug": "buersaiweike",
+    "name": {
+      "zh": "《布尔塞维克》",
+      "en": "Bolshevik"
+    },
+    "aliases": [
+      "《布尔塞维克》",
+      "《布尔什维克》"
+    ],
+    "records": [
+      "family-memory-ma-ping"
+    ],
+    "people": [
+      "ma-donglin",
+      "ma-ping"
+    ],
+    "zh": [
+      {
+        "text": "中共中央机关刊物，1927年10月创刊，设有“我们的死者”专栏。",
+        "origin": "人民网〈《布尔塞维克》编辑部故事〉（搜索摘要）",
+        "originUrl": "http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"
+      }
+    ],
+    "en": [
+      {
+        "text": "CCP Central Committee journal founded in October 1927, with a column titled “Our Dead.”",
+        "origin": "People’s Daily Online on the Bolshevik editorial office (search summary)",
+        "originUrl": "http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"
+      }
+    ],
+    "links": [
+      {
+        "label": "人民网",
+        "url": "http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"
+      }
+    ]
+  },
+  {
+    "slug": "hongqi-zhoukan",
+    "name": {
+      "zh": "《红旗》周刊",
+      "en": "Hongqi (Red Flag) weekly"
+    },
+    "aliases": [
+      "《红旗》"
+    ],
+    "records": [
+      "family-memory-ma-ping"
+    ],
+    "people": [
+      "ma-donglin",
+      "ma-ping"
+    ],
+    "zh": [
+      {
+        "text": "中共中央在上海出版的周刊，1928年11月创刊，晚于1928年2月的马东林悼文。",
+        "origin": "本馆编者说明（通行史料记载，本馆尚未核对原刊）"
+      }
+    ],
+    "en": [
+      {
+        "text": "CCP weekly published in Shanghai from November 1928, after the February 1928 essay on Ma Donglin.",
+        "origin": "Archive editorial note (standard accounts; originals not checked)"
+      }
+    ],
+    "links": []
+  },
+  {
+    "slug": "xin-qingnian",
+    "name": {
+      "zh": "《新青年》",
+      "en": "New Youth"
+    },
+    "aliases": [
+      "《新青年》"
+    ],
+    "records": [
+      "family-memory-ma-ping"
+    ],
+    "people": [
+      "ma-donglin",
+      "ma-ping"
+    ],
+    "zh": [
+      {
+        "text": "1915年9月陈独秀在上海创办，后成为中国共产党机关刊物。",
+        "origin": "维基百科《新青年》条目",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9D%92%E5%B9%B4"
+      }
+    ],
+    "en": [
+      {
+        "text": "Founded by Chen Duxiu in Shanghai in September 1915; later an organ of the Communist Party.",
+        "origin": "Chinese Wikipedia",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9D%92%E5%B9%B4"
+      }
+    ],
+    "links": [
+      {
+        "label": "维基百科：《新青年》",
+        "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9D%92%E5%B9%B4"
+      }
+    ]
+  },
+  {
+    "slug": "shibao",
+    "name": {
+      "zh": "《时报》",
+      "en": "Eastern Times (Shibao)"
+    },
+    "aliases": [
+      "《时报》"
+    ],
+    "records": [
+      "family-memory-ma-ping"
+    ],
+    "people": [
+      "ma-donglin",
+      "ma-ping"
+    ],
+    "zh": [
+      {
+        "text": "1904年6月12日创刊于上海的中文日报。",
+        "origin": "维基百科《时报》条目",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E6%97%B6%E6%8A%A5%20%28%E4%B8%8A%E6%B5%B7%29"
+      }
+    ],
+    "en": [
+      {
+        "text": "A Chinese daily founded in Shanghai on June 12, 1904.",
+        "origin": "Chinese Wikipedia",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E6%97%B6%E6%8A%A5%20%28%E4%B8%8A%E6%B5%B7%29"
+      }
+    ],
+    "links": [
+      {
+        "label": "维基百科：《时报》",
+        "url": "https://zh.wikipedia.org/wiki/%E6%97%B6%E6%8A%A5%20%28%E4%B8%8A%E6%B5%B7%29"
+      }
+    ]
+  },
+  {
+    "slug": "hangzhou-ribao",
+    "name": {
+      "zh": "《杭州日报》",
+      "en": "Hangzhou Daily"
+    },
+    "aliases": [
+      "《杭州日报》"
+    ],
+    "records": [
+      "family-memory-ma-ping"
+    ],
+    "people": [
+      "ma-donglin",
+      "ma-ping"
+    ],
+    "zh": [
+      {
+        "text": "1955年11月1日创刊，中共杭州市委机关报。",
+        "origin": "维基百科《杭州日报》条目",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E6%97%A5%E6%8A%A5"
+      }
+    ],
+    "en": [
+      {
+        "text": "Founded November 1, 1955; organ of the CCP Hangzhou Municipal Committee.",
+        "origin": "Chinese Wikipedia",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E6%97%A5%E6%8A%A5"
+      }
+    ],
+    "links": [
+      {
+        "label": "维基百科：《杭州日报》",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E6%97%A5%E6%8A%A5"
+      }
+    ]
+  },
+  {
+    "slug": "qianjiang-wanbao",
+    "name": {
+      "zh": "《钱江晚报》",
+      "en": "Qianjiang Evening News"
+    },
+    "aliases": [
+      "《钱江晚报》"
+    ],
+    "records": [
+      "family-memory-ma-ping"
+    ],
+    "people": [
+      "ma-donglin",
+      "ma-ping"
+    ],
+    "zh": [
+      {
+        "text": "1987年元旦在杭州创刊，现由浙江日报报业集团主办。",
+        "origin": "维基百科《钱江晚报》条目",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E9%92%B1%E6%B1%9F%E6%99%9A%E6%8A%A5"
+      }
+    ],
+    "en": [
+      {
+        "text": "Founded in Hangzhou on January 1, 1987; run by the Zhejiang Daily Press Group.",
+        "origin": "Chinese Wikipedia",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E9%92%B1%E6%B1%9F%E6%99%9A%E6%8A%A5"
+      }
+    ],
+    "links": [
+      {
+        "label": "维基百科：《钱江晚报》",
+        "url": "https://zh.wikipedia.org/wiki/%E9%92%B1%E6%B1%9F%E6%99%9A%E6%8A%A5"
+      }
+    ]
+  },
+  {
+    "slug": "zhejiang-pinglun",
+    "name": {
+      "zh": "《浙江评论》",
+      "en": "Zhejiang Review"
+    },
+    "aliases": [
+      "《浙江评论》"
+    ],
+    "records": [
+      "family-memory-ma-ping"
+    ],
+    "people": [
+      "ma-donglin",
+      "ma-ping"
+    ],
+    "zh": [
+      {
+        "text": "演讲稿记马东林青年时期阅读的进步刊物之一；本馆尚未查得其创办情况。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "en": [
+      {
+        "text": "Named in the speech among the progressive journals Ma read; the archive has not traced its publication details.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "links": []
+  },
 ];

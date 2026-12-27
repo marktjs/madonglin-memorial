@@ -75,11 +75,11 @@ export const CATEGORIES: CategoryMeta[] = [
     },
     description: {
       zh: {
-        text: '存放书信、手稿、民国报刊影印及原始档案的扫描件与释文（现已录入 MDL-DOC-001 至 MDL-DOC-005）。',
+        text: '存放书信、手稿、民国报刊影印及原始档案的扫描件与释文（现已录入 MDL-DOC-001 至 MDL-DOC-007）。',
         origin: '本站馆藏目录状态',
       },
       en: {
-        text: 'Scans and transcriptions of letters, manuscripts, Republican-era newspapers, and archival records (now holding MDL-DOC-001 through MDL-DOC-005).',
+        text: 'Scans and transcriptions of letters, manuscripts, Republican-era newspapers, and archival records (now holding MDL-DOC-001 through MDL-DOC-007).',
         origin: 'Archive catalog status',
       },
     },
@@ -207,11 +207,11 @@ export const CATEGORIES: CategoryMeta[] = [
     },
     description: {
       zh: {
-        text: '预留用于存放战友追忆、亲属记录、口述访谈文字稿及相关纪念文章。',
+        text: '收录战友追忆、亲属记录、口述访谈文字稿及家族整理资料（现已录入 MDL-MEM-001）。',
         origin: '本站分卷占位结构',
       },
       en: {
-        text: 'Reserved for recollections, family notes, oral history transcripts, and commemorative writings.',
+        text: 'Recollections, family notes, oral history transcripts, and family compilations (now holding MDL-MEM-001).',
         origin: 'Archive series structure',
       },
     },
@@ -269,7 +269,7 @@ export const UI_TEXT = {
   zh: {
     siteTitle: '马东林纪念史料馆',
     siteSubtitle: 'Ma Donglin Historical Archive',
-    siteDescription: '用于保存马东林生平与同时期杭州一手与二手历史资料的双语数字史料馆，附据实编撰的《马东林传》、双侧对照生平年表与 1926–1929 年史料档案。',
+    siteDescription: '用于保存马东林生平与同时期杭州一手与二手历史资料的双语数字史料馆，附据实编撰的《马东林传》、双侧对照生平年表与 1926–1983 年史料档案。',
     nav: {
       home: '首页',
       biography: '马东林传',
@@ -296,21 +296,21 @@ export const UI_TEXT = {
       name: '马东林',
       courtesy: 'Ma Donglin',
       metaPrimary: {
-        text: '现藏 1926–1929 年一手与二手史料 8 件 · 附《马东林传》与双侧年表',
-        origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-005、MDL-HZ-001、MDL-HZ-002）',
+        text: '现藏 1926–1983 年一手与二手史料 10 件 · 附《马东林传》与双侧年表',
+        origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-007、MDL-HZ-001、MDL-HZ-002）',
       } as CitedText,
       leadSentences: [
         {
-          text: '马东林（1906—1928年2月8日），浙江嵊县人，中国近代农民运动领导人物之一，曾任国民党杭县县党部农运主任、中共浙江省委农民部秘书及省委候补委员。',
-          origin: '建站计划书（plan.md）；卓兰芳〈悼马东林同志〉（MDL-BIO-001）；生年与籍贯据1983年墓碑碑文（MDL-SITE-002）',
+          text: '马东林（1906—1928年2月8日），浙江嵊县人，原姓施，幼年由杭州亲戚收养；中国近代农民运动领导人物之一，1926年加入中国共产党，曾任国民党杭县县党部农运主任、中共浙江省委农民部秘书及省委候补委员。',
+          origin: '建站计划书（plan.md）；卓兰芳〈悼马东林同志〉（MDL-BIO-001）；生年据1983年墓碑碑文（MDL-SITE-002）；籍贯据墓碑碑文及马氏家族成员口述（本馆资料提供者转述）；身世与入党据家族资料（MDL-MEM-001）',
         },
         {
-          text: '1927年初，他在北伐军入杭前组织西湖农民别动队，3月底随杭州各界代表赴沪请愿并遭清党通缉，此后转入地下组织杭县农运并赴湖州工作；1928年1月在杭州西湖岳坟被捕，2月8日与张秋人等四位同志一同就义。',
-          origin: '卓兰芳〈悼马东林同志〉（MDL-BIO-001）；《时事新报》《华北日报》《民国日报》（MDL-DOC-001 至 MDL-DOC-004）',
+          text: '1927年初，他在北伐军入杭前组织西湖农民别动队，3月底随杭州各界代表赴沪请愿并遭清党通缉，此后转入地下，在鸭兰村建立党支部、组织杭县农运并赴湖州工作；1928年1月在杭州西湖岳坟被捕，2月8日与张秋人等四位同志一同就义。',
+          origin: '卓兰芳〈悼马东林同志〉（MDL-BIO-001）；《时事新报》《华北日报》《民国日报》（MDL-DOC-001 至 MDL-DOC-004）；鸭兰村支部据展板照片（MDL-MEM-001）',
         },
         {
-          text: '本馆汇集关于马东林与同时期杭州的一手及二手历史资料（现藏 8 件），提供原件影印校录、人物与报刊索引、双侧对照年表及逐句溯源的《马东林传》。',
-          origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-005、MDL-HZ-001、MDL-HZ-002）',
+          text: '本馆汇集关于马东林与同时期杭州的一手及二手历史资料（现藏 10 件），提供原件影印校录、人物与报刊索引、双侧对照年表及逐句溯源的《马东林传》。',
+          origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-007、MDL-HZ-001、MDL-HZ-002）',
         },
       ] as CitedText[],
       biographyBtn: '阅读《马东林传》',
@@ -335,7 +335,7 @@ export const UI_TEXT = {
       title: '《马东林传》',
       summary: [
         {
-          text: '基于六件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004 及杭州日记节录 MDL-HZ-002）与一则二手研究节录（MDL-HZ-001），并参照1983年墓碑碑文（MDL-SITE-002），分六章记述马东林从辍耕自学、西湖农民别动队、杭州工潮赴沪请愿、列名清党转入地下，直至1928年1月被捕与2月8日就义的生平始末。',
+          text: '基于六件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004 及杭州日记节录 MDL-HZ-002）与一则二手研究节录（MDL-HZ-001），并参照墓碑碑文、烈士证明书与家族资料（MDL-SITE-002、MDL-DOC-006、MDL-DOC-007、MDL-MEM-001），分六章记述马东林从身世与辍耕自学、入党、西湖农民别动队、杭州工潮赴沪请愿、列名清党转入地下，直至1928年1月被捕、2月8日就义及身后褒扬的生平始末。',
           origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-001、MDL-HZ-002）',
         },
         {
@@ -350,7 +350,7 @@ export const UI_TEXT = {
       eyebrow: '人物传记 · 逐句溯源',
       title: '马东林传',
       subtitle: {
-        text: '依据六件一手史料与一则二手研究节录编撰，并参照1983年墓碑碑文，分六章串联马东林生平与同时期杭州时局。',
+        text: '依据六件一手史料与一则二手研究节录编撰，并参照后人纪念文字与家族资料，分六章串联马东林生平与同时期杭州时局。',
         origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-001、MDL-HZ-002）',
       } as CitedText,
       note: {
@@ -367,7 +367,7 @@ export const UI_TEXT = {
       eyebrow: '馆藏目录',
       title: '史料分类',
       subtitle: {
-        text: '按文献性质分为生平与年表、一手文献、二手史料、同时期杭州四类公开展示；其余待录入分卷将在新增正式史料后自动显示。',
+        text: '按文献性质分为生平与年表、一手文献、二手史料、同时期杭州、回忆与口述、纪念名胜六类公开展示；其余待录入分卷将在新增正式史料后自动显示。',
         origin: '本站馆藏目录状态',
       } as CitedText,
       itemCount: (n: number) => `${n} 件录存`,
@@ -377,8 +377,8 @@ export const UI_TEXT = {
       eyebrow: '馆藏总目',
       title: '已录入史料总目',
       subtitle: {
-        text: '目前已公开展示四件民国报纸原件档案、一篇悼念文章、一篇清党呈文、一则二手研究著作节录与一则日记节录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-005、MDL-HZ-001、MDL-HZ-002），全部提供影印扫描或段落截图及逐句来源校录。',
-        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-005、MDL-HZ-001、MDL-HZ-002）',
+        text: '目前已公开展示四件民国报纸原件档案、一篇悼念文章、一篇清党呈文、两件烈士证明书、一则二手研究著作节录与一则日记节录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-007、MDL-HZ-001、MDL-HZ-002），全部提供影印扫描或段落截图及逐句来源校录。',
+        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-007、MDL-HZ-001、MDL-HZ-002）',
       } as CitedText,
       viewAll: '查看全部条目',
       placeholderTag: '占位模板',
@@ -441,8 +441,8 @@ export const UI_TEXT = {
       eyebrow: '人物生平脉络',
       title: '生平年表',
       subtitle: {
-        text: '采用双侧对照时间轴编排：左侧为马东林个人生平大事（早年至 1928 年就义），右侧为同时期杭州与浙江时局背景，全部事件均截取自本馆已录入史料并逐句标注来源。',
-        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-005、MDL-HZ-001、MDL-HZ-002）',
+        text: '采用双侧对照时间轴编排：左侧为马东林生平大事与身后纪念（1906—2014年），右侧为同时期杭州与浙江时局背景，全部事件均截取自本馆已录入史料并逐句标注来源。',
+        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-007、MDL-HZ-001、MDL-HZ-002）',
       } as CitedText,
       note: {
         text: '本页为生平年表，不同于按报刊出版年排列的史料目录：如 1929 年《华北日报》重刊的 1927 年 4 月 9 日通缉名单，已按事发时间归入 1927 年条目。',
@@ -459,7 +459,7 @@ export const UI_TEXT = {
       eyebrow: '关联人物',
       title: '人物志',
       subtitle: {
-        text: '汇集本馆已录入史料及报刊页面中提及的 124 位历史人物，并以不同颜色标示其维基百科词条与外部史料考证的收录状态。',
+        text: '汇集本馆已录入史料及报刊页面中提及的 159 位历史人物，并以不同颜色标示其维基百科词条与外部史料考证的收录状态。',
         origin: '本站人物志目录与维基百科API检索',
       } as CitedText,
       cta: '浏览全部人物',
@@ -468,7 +468,7 @@ export const UI_TEXT = {
       eyebrow: '史料关联人物索引',
       title: '人物志',
       subtitle: {
-        text: '收录本馆已公布史料及报刊页面中提及的 124 位人物，逐人摘要可信公开信息并附来源链接。',
+        text: '收录本馆已公布史料及报刊页面中提及的 159 位人物，逐人摘要可信公开信息并附来源链接。',
         origin: '本馆四件已公布一手史料及维基百科/权威网站检索',
       } as CitedText,
       legendTitle: '词条颜色图例（点击可筛选）',
@@ -492,6 +492,8 @@ export const UI_TEXT = {
         'qingdang-list': '清党名单邻列人物',
         publishers: '报刊与出版相关人物',
         'northern-expedition': '东路军与浙江时局人物',
+        'martyr-certificate': '烈士证明书相关人物',
+        'family-record': '家族记忆相关人物',
       },
       searchPlaceholder: '搜索姓名、异写、身份或档号…',
       resultsCount: (shown: number, total: number) => `显示 ${shown} / ${total} 位人物`,
@@ -549,7 +551,7 @@ export const UI_TEXT = {
         origin: '本站编纂体例',
       } as CitedText,
       note: {
-        text: '已公开展示 1926–1929 年四件民国报纸原件档案、一篇悼念文章、一篇清党呈文、一则研究著作节录与一则日记节录，并附《马东林传》，托管于 GitHub Pages。',
+        text: '已公开展示 1926–1929 年四件民国报纸原件档案、一篇悼念文章、一篇清党呈文、两件烈士证明书、一则研究著作节录与一则日记节录，并附《马东林传》，托管于 GitHub Pages。',
         origin: '本站馆藏目录与部署说明',
       } as CitedText,
       domain: 'madonglin.syson.top',
@@ -565,7 +567,7 @@ export const UI_TEXT = {
   en: {
     siteTitle: 'Ma Donglin Historical Archive',
     siteSubtitle: '马东林纪念史料馆',
-    siteDescription: 'A bilingual digital archive preserving first-hand and secondary historical materials on Ma Donglin and Hangzhou in his era, with a sourced biography, dual-track chronology, and 1926–1929 records.',
+    siteDescription: 'A bilingual digital archive preserving first-hand and secondary historical materials on Ma Donglin and Hangzhou in his era, with a sourced biography, dual-track chronology, and 1926–1983 records.',
     nav: {
       home: 'Home',
       biography: 'Biography',
@@ -592,21 +594,21 @@ export const UI_TEXT = {
       name: 'Ma Donglin',
       courtesy: '马东林',
       metaPrimary: {
-        text: '8 cataloged primary & secondary records (1926–1929) · Editorial biography & dual-track chronology',
-        origin: 'Archive catalog & editorial scope (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-005, MDL-HZ-001 and MDL-HZ-002)',
+        text: '10 cataloged primary & secondary records (1926–1983) · Editorial biography & dual-track chronology',
+        origin: 'Archive catalog & editorial scope (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-007, MDL-HZ-001 and MDL-HZ-002)',
       } as CitedText,
       leadSentences: [
         {
-          text: 'Ma Donglin (1906 – February 8, 1928), a native of Sheng County, Zhejiang, was one of the leaders of the modern Chinese peasant movement, serving as KMT Hang County peasant-movement director, secretary of the CCP Zhejiang Provincial Committee Peasant Department, and alternate provincial committee member.',
-          origin: 'Project brief (plan.md); Zhuo Lanfang, “Mourning Comrade Ma Donglin” (MDL-BIO-001); birth year and native place from the 1983 tomb stele (MDL-SITE-002)',
+          text: 'Ma Donglin (1906 – February 8, 1928), a native of Sheng County, Zhejiang, born with the surname Shi and adopted in childhood by a Hangzhou relative, was one of the leaders of the modern Chinese peasant movement; he joined the Communist Party in 1926 and served as KMT Hang County peasant-movement director, secretary of the CCP Zhejiang Provincial Committee Peasant Department, and alternate provincial committee member.',
+          origin: 'Project brief (plan.md); Zhuo Lanfang, “Mourning Comrade Ma Donglin” (MDL-BIO-001); birth year from the 1983 tomb stele (MDL-SITE-002); native place from the stele and the Ma family members’ account, relayed by the archive’s contributor; adoption and Party entry from family material (MDL-MEM-001)',
         },
         {
-          text: 'In early 1927 he organized the West Lake Peasant Action Corps before the Northern Expedition entered Hangzhou, traveled to Shanghai in late March with civic delegates to petition over the Hangzhou labor crisis, went underground after being denounced in the April purge, and was arrested at Yuefen in January 1928 and executed on February 8 alongside Zhang Qiuren and three comrades.',
-          origin: 'Zhuo Lanfang (MDL-BIO-001); Shishi Xinbao, Huabei Ribao & Minguo Ribao (MDL-DOC-001 to MDL-DOC-005)',
+          text: 'In early 1927 he organized the West Lake Peasant Action Corps before the Northern Expedition entered Hangzhou, traveled to Shanghai in late March with civic delegates to petition over the Hangzhou labor crisis, went underground after being denounced in the April purge, founded a Party branch at Yalan village, and was arrested at Yuefen in January 1928 and executed on February 8 alongside Zhang Qiuren and three comrades.',
+          origin: 'Zhuo Lanfang (MDL-BIO-001); Shishi Xinbao, Huabei Ribao & Minguo Ribao (MDL-DOC-001 to MDL-DOC-005); Yalan branch from a panel photograph (MDL-MEM-001)',
         },
         {
-          text: 'This archive preserves eight first-hand and secondary historical records on Ma Donglin and Hangzhou in his era—with scans, transcriptions, people and publication indexes, a dual-track chronology, and a sentence-cited biography.',
-          origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-005, MDL-HZ-001 and MDL-HZ-002)',
+          text: 'This archive preserves ten first-hand and secondary historical records on Ma Donglin and Hangzhou in his era—with scans, transcriptions, people and publication indexes, a dual-track chronology, and a sentence-cited biography.',
+          origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-007, MDL-HZ-001 and MDL-HZ-002)',
         },
       ] as CitedText[],
       biographyBtn: 'Read Biography',
@@ -631,7 +633,7 @@ export const UI_TEXT = {
       title: 'Biography of Ma Donglin',
       summary: [
         {
-          text: 'Synthesized strictly from the six published primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, and the Hangzhou diary excerpt MDL-HZ-002) and one secondary study excerpt (MDL-HZ-001), with reference to the 1983 tomb stele (MDL-SITE-002), tracing six chapters from self-education and the West Lake action corps through the Shanghai petition, the April purge, underground peasant organizing, arrest, and execution on February 8, 1928.',
+          text: 'Synthesized strictly from the six published primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, and the Hangzhou diary excerpt MDL-HZ-002) and one secondary study excerpt (MDL-HZ-001), with reference to the tomb stele, martyr certificates and family material (MDL-SITE-002, MDL-DOC-006, MDL-DOC-007, MDL-MEM-001), tracing six chapters from childhood, self-education, Party entry and the West Lake action corps through the Shanghai petition, the April purge, underground peasant organizing, arrest, execution on February 8, 1928, and later recognition.',
           origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, MDL-HZ-001 and MDL-HZ-002)',
         },
         {
@@ -646,8 +648,8 @@ export const UI_TEXT = {
       eyebrow: 'Editorial Monograph · Sentence-Cited',
       title: 'Biography of Ma Donglin',
       subtitle: {
-        text: 'A six-chapter biography grounded strictly in six published primary sources and one secondary study excerpt, with reference to the 1983 tomb stele, situating Ma Donglin’s life within Hangzhou’s turbulent 1926–1928 history.',
-        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-005, MDL-HZ-001 and MDL-HZ-002)',
+        text: 'A six-chapter biography grounded strictly in six published primary sources and one secondary study excerpt, with reference to later commemorations and family material, situating Ma Donglin’s life within Hangzhou’s turbulent 1926–1928 history.',
+        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-007, MDL-HZ-001 and MDL-HZ-002)',
       } as CitedText,
       note: {
         text: 'Details known only from the 1983 tomb stele (birth year, native place, execution site) are cited as such; opposing newspaper accounts, a purge organizer’s diary, and secondary scholarship are labeled clearly by perspective for cross-checking.',
@@ -663,7 +665,7 @@ export const UI_TEXT = {
       eyebrow: 'Collections',
       title: 'Historical Materials',
       subtitle: {
-        text: 'Currently displaying five active archival series—Biography & Chronology, Primary Documents, Secondary Sources, Hangzhou in His Era, and Memorial Sites; additional series appear automatically once verified records are added.',
+        text: 'Currently displaying six active archival series—Biography & Chronology, Primary Documents, Secondary Sources, Hangzhou in His Era, Memoirs & Oral Histories, and Memorial Sites; additional series appear automatically once verified records are added.',
         origin: 'Archive catalog status',
       } as CitedText,
       itemCount: (n: number) => `${n} ${n === 1 ? 'record' : 'records'}`,
@@ -673,8 +675,8 @@ export const UI_TEXT = {
       eyebrow: 'Catalog Index',
       title: 'Published Archive Records',
       subtitle: {
-        text: 'Features four Republican-era newspaper records, one memorial essay, one 1927 petition, excerpts from one secondary study, and excerpts from one diary (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-005, MDL-HZ-001, and MDL-HZ-002) with scans or passage images and per-sentence origin citations.',
-        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-005, MDL-HZ-001 and MDL-HZ-002)',
+        text: 'Features four Republican-era newspaper records, one memorial essay, one 1927 petition, two martyr certificates (1951 and 1983), excerpts from one secondary study, and excerpts from one diary (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-007, MDL-HZ-001, and MDL-HZ-002) with scans or passage images and per-sentence origin citations.',
+        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-007, MDL-HZ-001 and MDL-HZ-002)',
       } as CitedText,
       viewAll: 'View full catalog',
       placeholderTag: 'Placeholder',
@@ -737,8 +739,8 @@ export const UI_TEXT = {
       eyebrow: 'Biographical Chronology',
       title: 'Life Chronology',
       subtitle: {
-        text: 'A dual-sided chronological view placing Ma Donglin’s life milestones on the left (early years through February 1928) opposite contemporary Hangzhou and Zhejiang background events on the right, each drawn from our published archive records.',
-        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-005, MDL-HZ-001 and MDL-HZ-002)',
+        text: 'A dual-sided chronological view placing Ma Donglin’s life and later commemoration on the left (1906–2014) opposite contemporary Hangzhou and Zhejiang background events on the right, each drawn from our published archive records.',
+        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-007, MDL-HZ-001 and MDL-HZ-002)',
       } as CitedText,
       note: {
         text: 'Unlike a source-publication list, events are placed by event date—for example, the April 9, 1927 denounced list reprinted in 1929 by Huabei Ribao appears under 1927.',
@@ -755,7 +757,7 @@ export const UI_TEXT = {
       eyebrow: 'Historical Figures',
       title: 'People Index',
       subtitle: {
-        text: 'Catalogs 124 individuals named in the published primary sources and publication pages, color-coded by whether an independent Wikipedia article or external biographical reference exists.',
+        text: 'Catalogs 159 individuals named in the published primary sources and publication pages, color-coded by whether an independent Wikipedia article or external biographical reference exists.',
         origin: 'Archive People Index & Wikipedia API check',
       } as CitedText,
       cta: 'Explore all people',
@@ -764,7 +766,7 @@ export const UI_TEXT = {
       eyebrow: 'Cross-Referenced Directory',
       title: 'Historical Figures',
       subtitle: {
-        text: '124 individuals named in our published records and publication pages, with sourced summaries and verified external links.',
+        text: '159 individuals named in our published records and publication pages, with sourced summaries and verified external links.',
         origin: 'Published archive records & Wikipedia / authoritative web search',
       } as CitedText,
       legendTitle: 'Wiki Coverage Color Legend (click to filter)',
@@ -788,6 +790,8 @@ export const UI_TEXT = {
         'qingdang-list': 'Adjacent Qingdang List Names',
         publishers: 'Press & Publishing Figures',
         'northern-expedition': 'Eastern Route Army & Zhejiang Figures',
+        'martyr-certificate': 'Named on the Martyr’s Certificate',
+        'family-record': 'Named in the Family Record',
       },
       searchPlaceholder: 'Search by name, alias, role, or archive ID…',
       resultsCount: (shown: number, total: number) => `Showing ${shown} of ${total} figures`,
@@ -845,7 +849,7 @@ export const UI_TEXT = {
         origin: 'Archive editorial policy',
       } as CitedText,
       note: {
-        text: 'Four Republican-era newspaper records, one memorial essay, one 1927 petition, excerpts from one study, excerpts from one diary (1926–1929), and an editorial biography, hosted on GitHub Pages.',
+        text: 'Four Republican-era newspaper records, one memorial essay, one 1927 petition, two martyr certificates (1951 and 1983), excerpts from one study, excerpts from one diary, two martyr certificates (1951 and 1983), and an editorial biography, hosted on GitHub Pages.',
         origin: 'Archive catalog & deployment documentation',
       } as CitedText,
       domain: 'madonglin.syson.top',

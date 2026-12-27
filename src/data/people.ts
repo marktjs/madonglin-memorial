@@ -9,7 +9,9 @@ export type PersonGroup =
   | 'kmt-committee'
   | 'qingdang-list'
   | 'publishers'
-  | 'northern-expedition';
+  | 'northern-expedition'
+  | 'martyr-certificate'
+  | 'family-record';
 
 export interface PersonArchiveMention {
   archiveId: string;
@@ -51,6 +53,8 @@ export const PERSON_GROUPS: PersonGroup[] = [
   'qingdang-list',
   'publishers',
   'northern-expedition',
+  'martyr-certificate',
+  'family-record',
 ];
 
 const QINGDANG_WIKI_URL =
@@ -120,10 +124,28 @@ export const PEOPLE: PersonRecord[] = [
         noteEn: 'Listed at the foot of column 3 (lower right) in the April 9, 1927 KMT Central Supervisory Committee denounced list.',
       },
       {
+        archiveId: 'MDL-MEM-001',
+        slugKey: 'family-memory-ma-ping',
+        noteZh: '家族资料记其原姓施，幼年由杭州亲戚马阿兴收养；并收党组织展板、狱中诗与烈士证明书。',
+        noteEn: 'Family compilation: born with the surname Shi, adopted in infancy by a Hangzhou relative; with panels, a prison poem and martyr certificates.',
+      },
+      {
+        archiveId: 'MDL-DOC-007',
+        slugKey: '1983-martyr-certificate',
+        noteZh: '1983年民政部《革命烈士证明书》。',
+        noteEn: '1983 Ministry of Civil Affairs certificate of revolutionary martyr.',
+      },
+      {
+        archiveId: 'MDL-DOC-006',
+        slugKey: '1951-04-19-martyr-family-certificate',
+        noteZh: '1951年烈士家属证明书：记为杭州西湖区岳坟街人，任农委职务，因被捕受刑殉职。',
+        noteEn: '1951 martyr’s family certificate: of Yuefen Street, West Lake, Hangzhou; died after arrest and punishment.',
+      },
+      {
         archiveId: 'MDL-SITE-001',
-        slugKey: 'qingzhi-road-corridor-plaque',
-        noteZh: '杭州青芝路长廊纪念展板的主人公；展板所记数处与1928年悼文不同。',
-        noteEn: 'Subject of the memorial plaque in the Qingzhi Road corridor, Hangzhou; several of its details differ from the 1928 essay.',
+        slugKey: 'qingzhiwu-corridor-plaque',
+        noteZh: '杭州青芝坞长廊纪念展板的主人公；展板所记数处与1928年悼文不同。',
+        noteEn: 'Subject of the memorial plaque in the Qingzhiwu corridor, Hangzhou; several of its details differ from the 1928 essay.',
       },
       {
         archiveId: 'MDL-SITE-002',
@@ -143,7 +165,7 @@ export const PEOPLE: PersonRecord[] = [
       },
       {
         text: '1983年墓碑碑文记他生于1906年，浙江嵊县人，1928年2月8日在浙江陆军监狱遇害。',
-        origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
+        origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）；籍贯另据马氏家族成员口述（本馆资料提供者转述）',
       },
       {
         text: '公开网络党史文章另记其为浙江嵊州人、字旭初、曾用名施仁（生于1906年，就义日期另说1928年2月28日）；2月28日一说与悼文、墓碑所记2月8日不合。',
@@ -419,6 +441,12 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '与马东林同日就义的中共杭州县委书记',
     roleInArchiveEn: 'CCP Hangzhou County Committee secretary executed alongside Ma Donglin',
     archiveMentions: [
+      {
+        archiveId: 'MDL-MEM-001',
+        slugKey: 'family-memory-ma-ping',
+        noteZh: '展板记其1927年11月任中共杭县县委书记（署名沈资田）。',
+        noteEn: 'A panel records Shen Zitian as secretary of the CCP Hang County Committee from November 1927.',
+      },
       {
         archiveId: 'MDL-BIO-001',
         slugKey: M_BIO_001,
@@ -5898,6 +5926,1263 @@ export const PEOPLE: PersonRecord[] = [
         "labelZh": "维基百科：张发奎",
         "labelEn": "Wikipedia (ZH): Zhang Fakui",
         "url": "https://zh.wikipedia.org/zh-hans/%E5%BC%A0%E5%8F%91%E5%A5%8E",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "ma-liecheng",
+    "nameZh": "马烈诚",
+    "nameEn": "Ma Liecheng",
+    "group": "martyr-certificate",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "马东林之子 · 烈士家属证明书领受人",
+    "roleInArchiveEn": "Ma Donglin’s son · recipient of the martyr’s family certificate",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-007",
+        "slugKey": "1983-martyr-certificate",
+        "noteZh": "1983年《革命烈士证明书》存根所记执证人（姓名字迹不清，据家族说明认定）。",
+        "noteEn": "Holder recorded on the stub of the 1983 certificate (name illegible; identified from the family’s account)."
+      },
+      {
+        "archiveId": "MDL-DOC-006",
+        "slugKey": "1951-04-19-martyr-family-certificate",
+        "noteZh": "证明书领受人。",
+        "noteEn": "Recipient of the certificate."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "1951年4月19日马东林烈士家属证明书载其名（证明书领受人）。",
+        "origin": "《中国人民解放军华东军区革命烈士家属证明书》烈字第107号（1951年4月19日）"
+      },
+      {
+        "text": "马烈诚是马东林的儿子；证明书本身未写明二人关系。",
+        "origin": "马氏家族成员口述（本馆资料提供者转述）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named on the 1951 certificate for Ma Donglin’s family (recipient of the certificate).",
+        "origin": "PLA East China Military Region certificate for the family of a revolutionary martyr, Lie no. 107 (April 19, 1951)"
+      },
+      {
+        "text": "Ma Liecheng was Ma Donglin’s son; the certificate itself does not state the relationship.",
+        "origin": "Ma family members’ account, relayed by the archive’s contributor"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "chen-yi",
+    "nameZh": "陈毅",
+    "nameEn": "Chen Yi",
+    "lifespanZh": "1901—1972",
+    "lifespanEn": "1901–1972",
+    "group": "martyr-certificate",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "署名：司令员",
+    "roleInArchiveEn": "Signatory: commander",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-006",
+        "slugKey": "1951-04-19-martyr-family-certificate",
+        "noteZh": "署名：司令员。",
+        "noteEn": "Signatory: commander."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "1951年4月19日马东林烈士家属证明书载其名（署名：司令员）。",
+        "origin": "《中国人民解放军华东军区革命烈士家属证明书》烈字第107号（1951年4月19日）"
+      },
+      {
+        "text": "陈毅（1901—1972），生平详见维基百科。",
+        "origin": "维基百科《陈毅》条目",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%AF%85"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named on the 1951 certificate for Ma Donglin’s family (signatory: commander).",
+        "origin": "PLA East China Military Region certificate for the family of a revolutionary martyr, Lie no. 107 (April 19, 1951)"
+      },
+      {
+        "text": "Chen Yi (1901–1972); see Wikipedia for a full biography.",
+        "origin": "Chinese Wikipedia article on Chen Yi",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%AF%85"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：陈毅",
+        "labelEn": "Wikipedia (ZH): Chen Yi",
+        "url": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%AF%85",
+        "kind": "wikipedia-zh"
+      },
+      {
+        "labelZh": "英文维基百科：陈毅",
+        "labelEn": "Wikipedia (EN): Chen Yi",
+        "url": "https://en.wikipedia.org/wiki/Chen_Yi_(marshal)",
+        "kind": "wikipedia-en"
+      }
+    ]
+  },
+  {
+    "slug": "rao-shushi",
+    "nameZh": "饶漱石",
+    "nameEn": "Rao Shushi",
+    "lifespanZh": "1903—1975",
+    "lifespanEn": "1903–1975",
+    "group": "martyr-certificate",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "署名：政治委员",
+    "roleInArchiveEn": "Signatory: political commissar",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-006",
+        "slugKey": "1951-04-19-martyr-family-certificate",
+        "noteZh": "署名：政治委员。",
+        "noteEn": "Signatory: political commissar."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "1951年4月19日马东林烈士家属证明书载其名（署名：政治委员）。",
+        "origin": "《中国人民解放军华东军区革命烈士家属证明书》烈字第107号（1951年4月19日）"
+      },
+      {
+        "text": "饶漱石（1903—1975），生平详见维基百科。",
+        "origin": "维基百科《饶漱石》条目",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E9%A5%B6%E6%BC%B1%E7%9F%B3"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named on the 1951 certificate for Ma Donglin’s family (signatory: political commissar).",
+        "origin": "PLA East China Military Region certificate for the family of a revolutionary martyr, Lie no. 107 (April 19, 1951)"
+      },
+      {
+        "text": "Rao Shushi (1903–1975); see Wikipedia for a full biography.",
+        "origin": "Chinese Wikipedia article on Rao Shushi",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E9%A5%B6%E6%BC%B1%E7%9F%B3"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：饶漱石",
+        "labelEn": "Wikipedia (ZH): Rao Shushi",
+        "url": "https://zh.wikipedia.org/wiki/%E9%A5%B6%E6%BC%B1%E7%9F%B3",
+        "kind": "wikipedia-zh"
+      },
+      {
+        "labelZh": "英文维基百科：饶漱石",
+        "labelEn": "Wikipedia (EN): Rao Shushi",
+        "url": "https://en.wikipedia.org/wiki/Rao_Shushi",
+        "kind": "wikipedia-en"
+      }
+    ]
+  },
+  {
+    "slug": "zhang-yunyi",
+    "nameZh": "张云逸",
+    "nameEn": "Zhang Yunyi",
+    "lifespanZh": "1892—1974",
+    "lifespanEn": "1892–1974",
+    "group": "martyr-certificate",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "署名：副司令员",
+    "roleInArchiveEn": "Signatory: deputy commander",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-006",
+        "slugKey": "1951-04-19-martyr-family-certificate",
+        "noteZh": "署名：副司令员。",
+        "noteEn": "Signatory: deputy commander."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "1951年4月19日马东林烈士家属证明书载其名（署名：副司令员）。",
+        "origin": "《中国人民解放军华东军区革命烈士家属证明书》烈字第107号（1951年4月19日）"
+      },
+      {
+        "text": "张云逸（1892—1974），生平详见维基百科。",
+        "origin": "维基百科《张云逸》条目",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E4%BA%91%E9%80%B8"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named on the 1951 certificate for Ma Donglin’s family (signatory: deputy commander).",
+        "origin": "PLA East China Military Region certificate for the family of a revolutionary martyr, Lie no. 107 (April 19, 1951)"
+      },
+      {
+        "text": "Zhang Yunyi (1892–1974); see Wikipedia for a full biography.",
+        "origin": "Chinese Wikipedia article on Zhang Yunyi",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E4%BA%91%E9%80%B8"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：张云逸",
+        "labelEn": "Wikipedia (ZH): Zhang Yunyi",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E4%BA%91%E9%80%B8",
+        "kind": "wikipedia-zh"
+      },
+      {
+        "labelZh": "英文维基百科：张云逸",
+        "labelEn": "Wikipedia (EN): Zhang Yunyi",
+        "url": "https://en.wikipedia.org/wiki/Zhang_Yunyi",
+        "kind": "wikipedia-en"
+      }
+    ]
+  },
+  {
+    "slug": "su-yu",
+    "nameZh": "粟裕",
+    "nameEn": "Su Yu",
+    "lifespanZh": "1907—1984",
+    "lifespanEn": "1907–1984",
+    "group": "martyr-certificate",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "署名：副司令员",
+    "roleInArchiveEn": "Signatory: deputy commander",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-006",
+        "slugKey": "1951-04-19-martyr-family-certificate",
+        "noteZh": "署名：副司令员。",
+        "noteEn": "Signatory: deputy commander."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "1951年4月19日马东林烈士家属证明书载其名（署名：副司令员）。",
+        "origin": "《中国人民解放军华东军区革命烈士家属证明书》烈字第107号（1951年4月19日）"
+      },
+      {
+        "text": "粟裕（1907—1984），生平详见维基百科。",
+        "origin": "维基百科《粟裕》条目",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E7%B2%9F%E8%A3%95"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named on the 1951 certificate for Ma Donglin’s family (signatory: deputy commander).",
+        "origin": "PLA East China Military Region certificate for the family of a revolutionary martyr, Lie no. 107 (April 19, 1951)"
+      },
+      {
+        "text": "Su Yu (1907–1984); see Wikipedia for a full biography.",
+        "origin": "Chinese Wikipedia article on Su Yu",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E7%B2%9F%E8%A3%95"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：粟裕",
+        "labelEn": "Wikipedia (ZH): Su Yu",
+        "url": "https://zh.wikipedia.org/wiki/%E7%B2%9F%E8%A3%95",
+        "kind": "wikipedia-zh"
+      },
+      {
+        "labelZh": "英文维基百科：粟裕",
+        "labelEn": "Wikipedia (EN): Su Yu",
+        "url": "https://en.wikipedia.org/wiki/Su_Yu",
+        "kind": "wikipedia-en"
+      }
+    ]
+  },
+  {
+    "slug": "tan-zhenlin",
+    "nameZh": "谭震林",
+    "nameEn": "Tan Zhenlin",
+    "lifespanZh": "1902—1983",
+    "lifespanEn": "1902–1983",
+    "group": "martyr-certificate",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "署名：副政治委员",
+    "roleInArchiveEn": "Signatory: deputy political commissar",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-006",
+        "slugKey": "1951-04-19-martyr-family-certificate",
+        "noteZh": "署名：副政治委员。",
+        "noteEn": "Signatory: deputy political commissar."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "1951年4月19日马东林烈士家属证明书载其名（署名：副政治委员）。",
+        "origin": "《中国人民解放军华东军区革命烈士家属证明书》烈字第107号（1951年4月19日）"
+      },
+      {
+        "text": "谭震林（1902—1983），生平详见维基百科。",
+        "origin": "维基百科《谭震林》条目",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E8%B0%AD%E9%9C%87%E6%9E%97"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named on the 1951 certificate for Ma Donglin’s family (signatory: deputy political commissar).",
+        "origin": "PLA East China Military Region certificate for the family of a revolutionary martyr, Lie no. 107 (April 19, 1951)"
+      },
+      {
+        "text": "Tan Zhenlin (1902–1983); see Wikipedia for a full biography.",
+        "origin": "Chinese Wikipedia article on Tan Zhenlin",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E8%B0%AD%E9%9C%87%E6%9E%97"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：谭震林",
+        "labelEn": "Wikipedia (ZH): Tan Zhenlin",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B0%AD%E9%9C%87%E6%9E%97",
+        "kind": "wikipedia-zh"
+      },
+      {
+        "labelZh": "英文维基百科：谭震林",
+        "labelEn": "Wikipedia (EN): Tan Zhenlin",
+        "url": "https://en.wikipedia.org/wiki/Tan_Zhenlin",
+        "kind": "wikipedia-en"
+      }
+    ]
+  },
+  {
+    "slug": "shu-tong",
+    "nameZh": "舒同",
+    "nameEn": "Shu Tong",
+    "lifespanZh": "1905—1998",
+    "lifespanEn": "1905–1998",
+    "group": "martyr-certificate",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "署名：政治部主任",
+    "roleInArchiveEn": "Signatory: director of the political department",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-006",
+        "slugKey": "1951-04-19-martyr-family-certificate",
+        "noteZh": "署名：政治部主任。",
+        "noteEn": "Signatory: director of the political department."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "1951年4月19日马东林烈士家属证明书载其名（署名：政治部主任）。",
+        "origin": "《中国人民解放军华东军区革命烈士家属证明书》烈字第107号（1951年4月19日）"
+      },
+      {
+        "text": "舒同（1905—1998），生平详见维基百科。",
+        "origin": "维基百科《舒同》条目",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E8%88%92%E5%90%8C"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named on the 1951 certificate for Ma Donglin’s family (signatory: director of the political department).",
+        "origin": "PLA East China Military Region certificate for the family of a revolutionary martyr, Lie no. 107 (April 19, 1951)"
+      },
+      {
+        "text": "Shu Tong (1905–1998); see Wikipedia for a full biography.",
+        "origin": "Chinese Wikipedia article on Shu Tong",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E8%88%92%E5%90%8C"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：舒同",
+        "labelEn": "Wikipedia (ZH): Shu Tong",
+        "url": "https://zh.wikipedia.org/wiki/%E8%88%92%E5%90%8C",
+        "kind": "wikipedia-zh"
+      },
+      {
+        "labelZh": "英文维基百科：舒同",
+        "labelEn": "Wikipedia (EN): Shu Tong",
+        "url": "https://en.wikipedia.org/wiki/Shu_Tong",
+        "kind": "wikipedia-en"
+      }
+    ]
+  },
+  {
+    "slug": "tang-liang",
+    "nameZh": "唐亮",
+    "nameEn": "Tang Liang",
+    "group": "martyr-certificate",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "署名：政治部副主任",
+    "roleInArchiveEn": "Signatory: deputy director of the political department",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-006",
+        "slugKey": "1951-04-19-martyr-family-certificate",
+        "noteZh": "署名：政治部副主任。",
+        "noteEn": "Signatory: deputy director of the political department."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "1951年4月19日马东林烈士家属证明书载其名（署名：政治部副主任）。",
+        "origin": "《中国人民解放军华东军区革命烈士家属证明书》烈字第107号（1951年4月19日）"
+      },
+      {
+        "text": "本馆尚未核实到其独立传记条目。",
+        "origin": "本馆编者说明"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named on the 1951 certificate for Ma Donglin’s family (signatory: deputy director of the political department).",
+        "origin": "PLA East China Military Region certificate for the family of a revolutionary martyr, Lie no. 107 (April 19, 1951)"
+      },
+      {
+        "text": "The archive has not yet verified a standalone biography entry.",
+        "origin": "Archive editorial note"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhong-qiguang",
+    "nameZh": "钟期光",
+    "nameEn": "Zhong Qiguang",
+    "lifespanZh": "1909—1991",
+    "lifespanEn": "1909–1991",
+    "group": "martyr-certificate",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "署名：政治部副主任",
+    "roleInArchiveEn": "Signatory: deputy director of the political department",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-DOC-006",
+        "slugKey": "1951-04-19-martyr-family-certificate",
+        "noteZh": "署名：政治部副主任。",
+        "noteEn": "Signatory: deputy director of the political department."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "1951年4月19日马东林烈士家属证明书载其名（署名：政治部副主任）。",
+        "origin": "《中国人民解放军华东军区革命烈士家属证明书》烈字第107号（1951年4月19日）"
+      },
+      {
+        "text": "钟期光（1909—1991），生平详见维基百科。",
+        "origin": "维基百科《钟期光》条目",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E9%92%9F%E6%9C%9F%E5%85%89"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named on the 1951 certificate for Ma Donglin’s family (signatory: deputy director of the political department).",
+        "origin": "PLA East China Military Region certificate for the family of a revolutionary martyr, Lie no. 107 (April 19, 1951)"
+      },
+      {
+        "text": "Zhong Qiguang (1909–1991); see Wikipedia for a full biography.",
+        "origin": "Chinese Wikipedia article on Zhong Qiguang",
+        "originUrl": "https://zh.wikipedia.org/wiki/%E9%92%9F%E6%9C%9F%E5%85%89"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：钟期光",
+        "labelEn": "Wikipedia (ZH): Zhong Qiguang",
+        "url": "https://zh.wikipedia.org/wiki/%E9%92%9F%E6%9C%9F%E5%85%89",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "ma-ping",
+    "nameZh": "马平",
+    "nameEn": "Ma Ping",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "马东林孙女 · 家族资料整理者",
+    "roleInArchiveEn": "Granddaughter of Ma Donglin · compiler of family material",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "马东林孙女 · 家族资料整理者。",
+        "noteEn": "Granddaughter of Ma Donglin · compiler of family material."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：马东林孙女 · 家族资料整理者。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Granddaughter of Ma Donglin · compiler of family material.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "ma-axing",
+    "nameZh": "马阿兴",
+    "nameEn": "Ma Axing",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "马东林的杭州亲戚、养亲",
+    "roleInArchiveEn": "Hangzhou relative who adopted Ma Donglin",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "马东林的杭州亲戚、养亲。",
+        "noteEn": "Hangzhou relative who adopted Ma Donglin."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：马东林的杭州亲戚、养亲。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Hangzhou relative who adopted Ma Donglin.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "li-xianming",
+    "nameZh": "郦咸明",
+    "nameEn": "Li Xianming",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "马东林入党介绍人之一",
+    "roleInArchiveEn": "One of Ma Donglin’s two Party sponsors",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "马东林入党介绍人之一。",
+        "noteEn": "One of Ma Donglin’s two Party sponsors."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：马东林入党介绍人之一。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: One of Ma Donglin’s two Party sponsors.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "ma-guohua",
+    "nameZh": "马国华",
+    "nameEn": "Ma Guohua",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "鸭兰村党支部书记、西镇区委书记",
+    "roleInArchiveEn": "Secretary of the Yalan village branch and Xizhen district committee",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "鸭兰村党支部书记、西镇区委书记。",
+        "noteEn": "Secretary of the Yalan village branch and Xizhen district committee."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：鸭兰村党支部书记、西镇区委书记。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Secretary of the Yalan village branch and Xizhen district committee.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "lin-qingzeng",
+    "nameZh": "林庆增",
+    "nameEn": "Lin Qingzeng",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "马国华入党介绍人之一",
+    "roleInArchiveEn": "Co-sponsor of Ma Guohua’s Party entry",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "马国华入党介绍人之一。",
+        "noteEn": "Co-sponsor of Ma Guohua’s Party entry."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：马国华入党介绍人之一。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Co-sponsor of Ma Guohua’s Party entry.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "ma-jiucheng",
+    "nameZh": "马九成",
+    "nameEn": "Ma Jiucheng",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "鸭兰村党员，支部成立会议在其家召开",
+    "roleInArchiveEn": "Yalan villager in whose home the branch was founded",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "鸭兰村党员，支部成立会议在其家召开。",
+        "noteEn": "Yalan villager in whose home the branch was founded."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：鸭兰村党员，支部成立会议在其家召开。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Yalan villager in whose home the branch was founded.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "wang-jiamo",
+    "nameZh": "王家谟",
+    "nameEn": "Wang Jiamo",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "中共浙江省委组织部主任（又名王小曼）",
+    "roleInArchiveEn": "Head of organization of the CCP Zhejiang committee (also Wang Xiaoman)",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "中共浙江省委组织部主任（又名王小曼）。",
+        "noteEn": "Head of organization of the CCP Zhejiang committee (also Wang Xiaoman)."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：中共浙江省委组织部主任（又名王小曼）。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Head of organization of the CCP Zhejiang committee (also Wang Xiaoman).",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": [],
+    "aliasesZh": "王小曼",
+    "aliasesEn": "Wang Xiaoman"
+  },
+  {
+    "slug": "zhao-gang",
+    "nameZh": "赵刚",
+    "nameEn": "Zhao Gang",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "中共杭县县委书记（1927年9月）",
+    "roleInArchiveEn": "Secretary of the CCP Hang County Committee (September 1927)",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "中共杭县县委书记（1927年9月）。",
+        "noteEn": "Secretary of the CCP Hang County Committee (September 1927)."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：中共杭县县委书记（1927年9月）。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Secretary of the CCP Hang County Committee (September 1927).",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "cao-sumin",
+    "nameZh": "曹素民",
+    "nameEn": "Cao Sumin",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "中共杭县县委书记（1928年4月）",
+    "roleInArchiveEn": "Secretary of the CCP Hang County Committee (April 1928)",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "中共杭县县委书记（1928年4月）。",
+        "noteEn": "Secretary of the CCP Hang County Committee (April 1928)."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：中共杭县县委书记（1928年4月）。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Secretary of the CCP Hang County Committee (April 1928).",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "long-dadao",
+    "nameZh": "龙大道",
+    "nameEn": "Long Dadao",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "中共浙江省委领导人",
+    "roleInArchiveEn": "CCP Zhejiang committee leader",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "中共浙江省委领导人。",
+        "noteEn": "CCP Zhejiang committee leader."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：中共浙江省委领导人。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: CCP Zhejiang committee leader.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zheng-qiulin",
+    "nameZh": "郑秋林",
+    "nameEn": "Zheng Qiulin",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "西镇区农民协会主任",
+    "roleInArchiveEn": "Chair of the Xizhen district peasant association",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "西镇区农民协会主任。",
+        "noteEn": "Chair of the Xizhen district peasant association."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：西镇区农民协会主任。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Chair of the Xizhen district peasant association.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "ding-yangmei",
+    "nameZh": "丁扬美",
+    "nameEn": "Ding Yangmei",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "西镇区农民协会委员",
+    "roleInArchiveEn": "Member, Xizhen district peasant association",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "西镇区农民协会委员。",
+        "noteEn": "Member, Xizhen district peasant association."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：西镇区农民协会委员。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Member, Xizhen district peasant association.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "shen-baoyu",
+    "nameZh": "沈宝玉",
+    "nameEn": "Shen Baoyu",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "西镇区农民协会委员",
+    "roleInArchiveEn": "Member, Xizhen district peasant association",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "西镇区农民协会委员。",
+        "noteEn": "Member, Xizhen district peasant association."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：西镇区农民协会委员。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Member, Xizhen district peasant association.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "bu-tukang",
+    "nameZh": "卜土康",
+    "nameEn": "Bu Tukang",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "西镇区农民协会委员",
+    "roleInArchiveEn": "Member, Xizhen district peasant association",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "西镇区农民协会委员。",
+        "noteEn": "Member, Xizhen district peasant association."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "家族资料《我的爷爷马东林》或其所收展板记其名：西镇区农民协会委员。",
+        "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the family compilation or a panel it reproduces: Member, Xizhen district peasant association.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "qian-duhan",
+    "nameZh": "钱独罕",
+    "nameEn": "Qian Duhan",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "曾任桐乡县长、中共杭县县委军事负责人（家族演讲稿记述）",
+    "roleInArchiveEn": "County head of Tongxiang and later military officer of the CCP Hang County Committee (per the family speech)",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "曾任桐乡县长、中共杭县县委军事负责人（家族演讲稿记述）。",
+        "noteEn": "County head of Tongxiang and later military officer of the CCP Hang County Committee (per the family speech)."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：曾任桐乡县长、中共杭县县委军事负责人（家族演讲稿记述）。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: County head of Tongxiang and later military officer of the CCP Hang County Committee (per the family speech).",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "bei-jiefu",
+    "nameZh": "贝介夫",
+    "nameEn": "Bei Jiefu",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "“红色恐怖团”组织者",
+    "roleInArchiveEn": "Organizer of the “Red Terror Corps”",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "“红色恐怖团”组织者。",
+        "noteEn": "Organizer of the “Red Terror Corps”."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：“红色恐怖团”组织者。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: Organizer of the “Red Terror Corps”.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "shen-leshan",
+    "nameZh": "沈乐山",
+    "nameEn": "Shen Leshan",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "《布尔什维克》悼文所列浙江死难者",
+    "roleInArchiveEn": "Named among the Zhejiang dead mourned in Bolshevik",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "《布尔什维克》悼文所列浙江死难者。",
+        "noteEn": "Named among the Zhejiang dead mourned in Bolshevik."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：《布尔什维克》悼文所列浙江死难者。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: Named among the Zhejiang dead mourned in Bolshevik.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhao-jimeng",
+    "nameZh": "赵济猛",
+    "nameEn": "Zhao Jimeng",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "《布尔什维克》悼文所列浙江死难者",
+    "roleInArchiveEn": "Named among the Zhejiang dead mourned in Bolshevik",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "《布尔什维克》悼文所列浙江死难者。",
+        "noteEn": "Named among the Zhejiang dead mourned in Bolshevik."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：《布尔什维克》悼文所列浙江死难者。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: Named among the Zhejiang dead mourned in Bolshevik.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "qian-xiqiao",
+    "nameZh": "钱西樵",
+    "nameEn": "Qian Xiqiao",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "浙江省特种刑庭庭长",
+    "roleInArchiveEn": "Head of the Zhejiang Special Criminal Court",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "浙江省特种刑庭庭长。",
+        "noteEn": "Head of the Zhejiang Special Criminal Court."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：浙江省特种刑庭庭长。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: Head of the Zhejiang Special Criminal Court.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "tang-yuanbing",
+    "nameZh": "汤元炳",
+    "nameEn": "Tang Yuanbing",
+    "group": "family-record",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "马东林的警卫员，同时被捕；后任浙江省副省长",
+    "roleInArchiveEn": "Ma Donglin’s guard, arrested with him; later vice-governor of Zhejiang",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "马东林的警卫员，同时被捕；后任浙江省副省长。",
+        "noteEn": "Ma Donglin’s guard, arrested with him; later vice-governor of Zhejiang."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：马东林的警卫员，同时被捕；后任浙江省副省长。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: Ma Donglin’s guard, arrested with him; later vice-governor of Zhejiang.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：汤元炳",
+        "labelEn": "Wikipedia (ZH): Tang Yuanbing",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B1%A4%E5%85%83%E7%82%B3",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "shen-anbo",
+    "nameZh": "沈安波",
+    "nameEn": "Shen Anbo",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "浙江政法专门学校学生，目睹审讯",
+    "roleInArchiveEn": "Law-school student who witnessed an interrogation",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "浙江政法专门学校学生，目睹审讯。",
+        "noteEn": "Law-school student who witnessed an interrogation."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：浙江政法专门学校学生，目睹审讯。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: Law-school student who witnessed an interrogation.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "ding-yunchuan",
+    "nameZh": "丁云川",
+    "nameEn": "Ding Yunchuan",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "〈有关马东林烈士墓的一些情况〉作者",
+    "roleInArchiveEn": "Author of an article on Ma Donglin’s grave",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "〈有关马东林烈士墓的一些情况〉作者。",
+        "noteEn": "Author of an article on Ma Donglin’s grave."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：〈有关马东林烈士墓的一些情况〉作者。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: Author of an article on Ma Donglin’s grave.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "wang-xingtian",
+    "nameZh": "汪性天",
+    "nameEn": "Wang Xingtian",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "中共杭州地委委员、烈士",
+    "roleInArchiveEn": "Member of the CCP Hangzhou prefectural committee; martyr",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "中共杭州地委委员、烈士。",
+        "noteEn": "Member of the CCP Hangzhou prefectural committee; martyr."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：中共杭州地委委员、烈士。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: Member of the CCP Hangzhou prefectural committee; martyr.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "xiang-zhicheng",
+    "nameZh": "项志成",
+    "nameEn": "Xiang Zhicheng",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "中共浙江省委交通主任、烈士",
+    "roleInArchiveEn": "Head of liaison of the CCP Zhejiang committee; martyr",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "中共浙江省委交通主任、烈士。",
+        "noteEn": "Head of liaison of the CCP Zhejiang committee; martyr."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：中共浙江省委交通主任、烈士。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: Head of liaison of the CCP Zhejiang committee; martyr.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "cao-renbiao",
+    "nameZh": "曹仁标",
+    "nameEn": "Cao Renbiao",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "学生联合会负责人、烈士",
+    "roleInArchiveEn": "Student union leader; martyr",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "学生联合会负责人、烈士。",
+        "noteEn": "Student union leader; martyr."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：学生联合会负责人、烈士。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: Student union leader; martyr.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "chen-yun",
+    "nameZh": "陈云",
+    "nameEn": "Chen Yun",
+    "group": "family-record",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "为浙江陆军监狱死难烈士题词",
+    "roleInArchiveEn": "Wrote the inscription for the dead of the Zhejiang Army Prison",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-MEM-001",
+        "slugKey": "family-memory-ma-ping",
+        "noteZh": "为浙江陆军监狱死难烈士题词。",
+        "noteEn": "Wrote the inscription for the dead of the Zhejiang Army Prison."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "马平演讲稿记其名：为浙江陆军监狱死难烈士题词。",
+        "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in Ma Ping’s speech: Wrote the inscription for the dead of the Zhejiang Army Prison.",
+        "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：陈云",
+        "labelEn": "Wikipedia (ZH): Chen Yun",
+        "url": "https://zh.wikipedia.org/wiki/%E9%99%88%E4%BA%91",
         "kind": "wikipedia-zh"
       }
     ]

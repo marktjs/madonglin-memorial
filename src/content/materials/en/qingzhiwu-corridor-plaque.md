@@ -1,13 +1,13 @@
 ---
-title: "Ma Donglin memorial plaque, Qingzhi Road corridor, Hangzhou"
+title: "Ma Donglin memorial plaque, Qingzhiwu corridor, Hangzhou"
 locale: en
 date: "Modern commemorative plaque (installation date unknown)"
-location: "Roadside corridor, Qingzhi Road, Hangzhou"
+location: "Roadside corridor, Qingzhiwu, Hangzhou"
 materialType: "Memorial site (photographs and plaque transcription)"
-source: "Plaque in the roadside corridor on Qingzhi Road, photographed by the archive’s contributor"
+source: "Plaque in the roadside corridor at Qingzhiwu, photographed by the archive’s contributor"
 summary: "A corridor plaque with a portrait and short life of Ma Donglin; several points, including the execution date, differ from the 1928 memorial essay."
-summaryOrigin: "Qingzhi Road corridor plaque compared with MDL-BIO-001"
-slugKey: qingzhi-road-corridor-plaque
+summaryOrigin: "Qingzhiwu corridor plaque compared with MDL-BIO-001"
+slugKey: qingzhiwu-corridor-plaque
 category: sites
 archiveId: MDL-SITE-001
 isPlaceholder: false
@@ -20,7 +20,7 @@ addedOrder: 9
     <img src="/images/materials/qingzhi-corridor-plaque.jpg" alt="The Ma Donglin plaque" />
   </button>
   <figcaption class="artifact-caption">
-    The Ma Donglin plaque <cite class="origin-tag">〔Qingzhi Road corridor plaque, photographed by the archive’s contributor〕</cite>
+    The Ma Donglin plaque <cite class="origin-tag">〔Qingzhiwu corridor plaque, photographed by the archive’s contributor〕</cite>
   </figcaption>
 </figure>
 
@@ -29,7 +29,7 @@ addedOrder: 9
     <img src="/images/materials/qingzhi-corridor-view.jpg" alt="The plaque inside the corridor" />
   </button>
   <figcaption class="artifact-caption">
-    The plaque inside the corridor <cite class="origin-tag">〔Qingzhi Road corridor plaque, photographed by the archive’s contributor〕</cite>
+    The plaque inside the corridor <cite class="origin-tag">〔Qingzhiwu corridor plaque, photographed by the archive’s contributor〕</cite>
   </figcaption>
 </figure>
 

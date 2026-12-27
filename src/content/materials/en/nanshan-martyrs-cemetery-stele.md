@@ -50,8 +50,8 @@ Life of Martyr Ma Donglin. Ma Donglin was an outstanding member of the Chinese C
 | Native place | Sheng County, Zhejiang | Shengzhou | Not given |
 | Date of arrest | January 20 | January 20 | Lunar 12th month, 28th day (January 20) |
 
-Each column is taken from the stele, the plaque and the essay respectively. <cite class="origin-tag">〔Origin: stele compared with <a href="/en/archive/1928-02-25-lanfang-mourning-ma-donglin/">MDL-BIO-001</a> and <a href="/en/archive/qingzhi-road-corridor-plaque/">MDL-SITE-001</a>〕</cite>
+Each column is taken from the stele, the plaque and the essay respectively. <cite class="origin-tag">〔Origin: stele compared with <a href="/en/archive/1928-02-25-lanfang-mourning-ma-donglin/">MDL-BIO-001</a> and <a href="/en/archive/qingzhiwu-corridor-plaque/">MDL-SITE-001</a>〕</cite>
 
-The stele agrees with the essay on February 8, so the plaque’s “February 28” appears to be an error. <cite class="origin-tag">〔Origin: stele compared with <a href="/en/archive/1928-02-25-lanfang-mourning-ma-donglin/">MDL-BIO-001</a> and <a href="/en/archive/qingzhi-road-corridor-plaque/">MDL-SITE-001</a>〕</cite>
+The stele agrees with the essay on February 8, so the plaque’s “February 28” appears to be an error. <cite class="origin-tag">〔Origin: stele compared with <a href="/en/archive/1928-02-25-lanfang-mourning-ma-donglin/">MDL-BIO-001</a> and <a href="/en/archive/qingzhiwu-corridor-plaque/">MDL-SITE-001</a>〕</cite>
 
 The stele is an official commemoration of 1983 and names no sources; the archive has found no 1920s source for its birth year or native place. <cite class="origin-tag">〔Origin: archive editorial note〕</cite>

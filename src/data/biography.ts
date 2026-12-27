@@ -23,7 +23,11 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       [
         {
           text: '马东林（1906—1928年2月8日），浙江嵊县人。',
-          origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
+          origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）；籍贯另据马氏家族成员口述（本馆资料提供者转述）',
+        },
+        {
+          text: '据家族资料，他原姓施，未满周岁父母双亡，由杭州亲戚马阿兴收为养子，此后生活在杭州。',
+          origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）',
         },
         {
           text: '其家庭为破产的小资产阶级，父亲早死，少时未受完全的小学教育，在家中自己种田。',
@@ -49,7 +53,11 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       [
         {
           text: 'Ma Donglin (1906 – February 8, 1928) was a native of Sheng County, Zhejiang.',
-          origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002)',
+          origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002); native place also from the Ma family members’ account, relayed by the archive’s contributor',
+        },
+        {
+          text: 'According to family material, Ma was born with the surname Shi, lost both parents before the age of one, was adopted by a Hangzhou relative, Ma Axing, and thereafter lived in Hangzhou.',
+          origin: '“My Grandfather Ma Donglin,” compiled by Ma Ping, Ma Donglin’s granddaughter (Jan. 25, 2026; MDL-MEM-001)',
         },
         {
           text: 'He came from a bankrupt petty-bourgeois family; his father died early, he did not complete primary school, and he worked the land at home.',
@@ -72,6 +80,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
     ],
@@ -80,10 +89,18 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
     id: 'sec-2',
     numeralZh: '二',
     numeralEn: 'II',
-    headingZh: '投身革命与西湖农民别动队（1927年初）',
-    headingEn: 'Joining the Revolution & West Lake Action Corps (Early 1927)',
+    headingZh: '入党与西湖农民别动队（1926年—1927年初）',
+    headingEn: 'Joining the Party & the West Lake Action Corps (1926 – Early 1927)',
     paragraphsZh: [
       [
+        {
+          text: '据家族资料，1926年马东林由卓兰芳、郦咸明介绍加入中国共产党，主要在杭县一带领导农民开展革命运动。',
+          origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）',
+        },
+        {
+          text: '同年冬，他发展鸭兰村青年马国华入党。',
+          origin: '展板“中共鸭兰村支部成立”（照片见 MDL-MEM-001；展陈单位未显示）',
+        },
         {
           text: '1927年初，马东林开始参加革命工作，担任国民党杭县县党部农运主任。',
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
@@ -107,6 +124,14 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
     paragraphsEn: [
       [
         {
+          text: 'According to family material, Ma joined the Chinese Communist Party in 1926, sponsored by Zhuo Lanfang and Li Xianming, and led peasant work mainly around Hang County.',
+          origin: '“My Grandfather Ma Donglin,” compiled by Ma Ping, Ma Donglin’s granddaughter (Jan. 25, 2026; MDL-MEM-001)',
+        },
+        {
+          text: 'That winter he recruited Ma Guohua, a young man of Yalan village.',
+          origin: 'Exhibition panel on the Yalan village branch (photograph in MDL-MEM-001; venue not shown)',
+        },
+        {
           text: 'In early 1927, Ma Donglin began revolutionary work as peasant-movement director of the Kuomintang Hang County branch.',
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
@@ -127,6 +152,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
       { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
     ],
@@ -262,8 +288,24 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
         },
         {
+          text: '据展板记述，他到鸭兰村与马国华一起发展党员，6月在马九成家主持成立中共鸭兰村支部，马国华任书记；展板称这是杭州市第一个村支部。',
+          origin: '展板“中共鸭兰村支部成立”（照片见 MDL-MEM-001；展陈单位未显示）',
+        },
+        {
+          text: '另一展板记，9月中共杭县县委建立，他任县委委员，与马国华建立王家庄、林家兜、行宫塘党支部；10月又与王家谟主持成立中共西镇区委。',
+          origin: '展板“杭县党组织的发展壮大”（照片见 MDL-MEM-001；展陈单位未显示）',
+        },
+        {
           text: '同年10月以后省委改组，他担任候补委员，曾一度派往湖州负责工作。',
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+        },
+        {
+          text: '据家族演讲稿，贝介夫组织“红色恐怖团”时，交给马东林组建“打狗队”的任务；贝介夫遇难后，省委军事部指示打狗队消灭浙江省特种刑庭庭长钱西樵，由马东林指挥。',
+          origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）',
+        },
+        {
+          text: '稿中记马东林率队守候，向乘黄包车经过的钱西樵连发数枪，子弹打穿车靠背而未击中，此后他被悬赏缉拿。',
+          origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）',
         },
         {
           text: '另据1983年墓碑碑文，他1926年加入中国共产党，历任中共杭县县委委员、组织部长、武装部长、西湖区区委书记、中共浙江省委委员和省委特派员，在杭州、湖州、衢州、金华一带从事农运工作。',
@@ -304,8 +346,24 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
         {
+          text: 'An exhibition panel records that he and Ma Guohua recruited members at Yalan village and that in June he chaired the founding of the branch there, the first village branch in Hangzhou according to the panel.',
+          origin: 'Exhibition panel on the Yalan village branch (photograph in MDL-MEM-001; venue not shown)',
+        },
+        {
+          text: 'A second panel records that as a member of the Hang County Committee formed in September he and Ma Guohua set up branches at Wangjiazhuang, Linjiadou and Xinggongtang, and in October helped Wang Jiamo found the Xizhen District Committee.',
+          origin: 'Exhibition panel on the Hang County Party organization (photograph in MDL-MEM-001; venue not shown)',
+        },
+        {
           text: 'After the Provincial Committee was reorganized in October, he became an alternate member and was sent for a time to lead work in Huzhou.',
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+        },
+        {
+          text: 'According to the family speech, when Bei Jiefu organized the “Red Terror Corps” he asked Ma Donglin to form an armed squad; after Bei’s death the provincial military department ordered it to kill Qian Xiqiao, head of the Zhejiang Special Criminal Court, under Ma’s command.',
+          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001)',
+        },
+        {
+          text: 'The speech says Ma lay in wait and fired several shots at Qian as he passed in a rickshaw; the bullets pierced the seat back but missed him, and a reward was then offered for Ma’s capture.',
+          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001)',
         },
         {
           text: 'The 1983 stele further states that he joined the Communist Party in 1926 and served as member of the CCP Hang County Committee, head of organization, head of armed affairs, West Lake District secretary, member of the Zhejiang Provincial Committee and its special commissioner, doing peasant work around Hangzhou, Huzhou, Quzhou and Jinhua.',
@@ -314,6 +372,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-DOC-002', slugKey: '1929-04-12-huabei-ribao-qingdang-list' },
       { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
@@ -338,6 +397,14 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）；公历日期据农历换算',
         },
         {
+          text: '家族演讲稿记，马东林与妻子、当时两岁的儿子马烈诚以及警卫员汤元炳一起被捕；汤元炳在陆军监狱关押五年，后曾任浙江省副省长。',
+          origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）',
+        },
+        {
+          text: '卓兰芳悼文记同时被捕者为其妻、两名雇工和一名友人，两说人员不尽相同。',
+          origin: '本馆据 MDL-BIO-001 与 MDL-MEM-001 比勘',
+        },
+        {
           text: '1月28日《民国日报》〈杭州短简〉亦印证此案，称杭州市公安局长章烈（即1927年4月杭州代表团请愿要求撤换者）据报西湖岳坟马东林家设立共党秘密机关，派队缉拿到局，并于「昨」（约1月27日）解送特种刑庭讯办；但该短讯未列被捕者姓名、人数与具体缉拿日期。',
           origin: '《民国日报》1928年1月28日第二张第三版〈杭州短简〉（MDL-DOC-004）；章烈关联见 MDL-DOC-001、MDL-DOC-003',
         },
@@ -350,6 +417,10 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
         {
           text: '入狱后他坚决未供出任何同志姓名与党的机关，使组织与同志未受丝毫牵连。',
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+        },
+        {
+          text: '家族资料称他在狱中书有《狱中咏怀》：“马放东林，摇尾嚼草。人囚西牢，卧薪尝胆。”此诗的早期出处本馆尚未见到。',
+          origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）',
         },
         {
           text: '1928年2月8日（悼文原文误作「去年二月八日」，本馆据署期考订），他与张秋人、门启冲（即赵晋先）、沈芝田（即沈士莲）、叶天底四位同志同被国民党政府枪决；就刑之际高呼「共产党万岁」。',
@@ -372,6 +443,14 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001); lunar-to-Gregorian conversion',
         },
         {
+          text: 'The family speech says Ma was arrested with his wife, his two-year-old son Ma Liecheng and his guard Tang Yuanbing, who was held five years in the Army Prison and later served as vice-governor of Zhejiang.',
+          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001)',
+        },
+        {
+          text: 'The 1928 essay instead names his wife, two hired hands and a friend; the two lists differ.',
+          origin: 'MDL-BIO-001 compared with MDL-MEM-001',
+        },
+        {
           text: 'Minguo Ribao’s January 28 “Hangzhou Briefs” corroborated the raid, reporting that Public Security Director Zhang Lie—the very official the April 1927 delegation had sought to dismiss—raided Ma’s home at Yuefen, West Lake, and transferred the case to the Special Criminal Court “yesterday” (c. January 27), without listing detainees’ names, count, or exact raid date.',
           origin: 'Minguo Ribao, January 28, 1928, Sheet 2, p. 3 (MDL-DOC-004); Zhang Lie cross-ref to MDL-DOC-001 & MDL-DOC-003',
         },
@@ -386,6 +465,10 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
         {
+          text: 'Family material says he wrote a poem in prison: “A horse let loose in the eastern wood wags its tail and chews the grass; a man held in the western cell sleeps on brushwood and tastes gall.” The archive has found no early source for it.',
+          origin: '“My Grandfather Ma Donglin,” compiled by Ma Ping, Ma Donglin’s granddaughter (Jan. 25, 2026; MDL-MEM-001)',
+        },
+        {
           text: 'On February 8, 1928 (the essay reads “last year, February 8,” corrected from its February 25, 1928 dateline), the Kuomintang government executed him alongside Zhang Qiuren, Men Qichong (Zhao Jinxian), Shen Zhitian (Shen Shilian), and Ye Tiandi; at the execution ground they shouted “Long live the Communist Party!”',
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
@@ -396,6 +479,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
+      { archiveId: 'MDL-DOC-006', slugKey: '1951-04-19-martyr-family-certificate' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
       { archiveId: 'MDL-DOC-004', slugKey: '1928-01-28-minguo-ribao-arrest-report' },
@@ -415,13 +500,33 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
         },
         {
-          text: '1928年2月25日卓兰芳（署名「兰芳」）在杭州撰成〈悼马东林同志〉（刊名与期号尚待查明）时，马东林的妻子仍在狱中，家中仅余白发老母与幼儿。',
+          text: '1928年2月25日卓兰芳（署名「兰芳」）在杭州撰成〈悼马东林同志〉（原刊较可能是《布尔塞维克》，卷期尚未核实）时，马东林的妻子仍在狱中，家中仅余白发老母与幼儿。',
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+        },
+        {
+          text: '1951年4月19日，中国人民解放军华东军区向马东林之子马烈诚颁发革命烈士家属证明书。',
+          origin: '《华东军区革命烈士家属证明书》烈字第107号（1951年4月19日，MDL-DOC-006）；父子关系据马氏家族成员口述（本馆资料提供者转述）',
+        },
+        {
+          text: '马东林墓原在东山弄，1982年民政部门通知办理迁墓至杭州南山烈士陵园。',
+          origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）；所引《杭州日报》2009年4月21日丁云川文本馆尚未查阅',
+        },
+        {
+          text: '1983年2月，民政部颁发《革命烈士证明书》。',
+          origin: '民政部《革命烈士证明书》（1983年，MDL-DOC-007）',
+        },
+        {
+          text: '同年6月，杭州市人民政府署款的〈马东林烈士简历〉刻于南山烈士陵园墓碑背面。',
+          origin: '南山烈士陵园墓碑背面〈马东林烈士简历〉（1983年6月，MDL-SITE-002）',
+        },
+        {
+          text: '2014年9月2日，民政部又颁发《烈士证明书》。',
+          origin: '民政部《烈士证明书》（2014年9月2日，照片见 MDL-MEM-001）',
         },
       ],
       [
         {
-          text: '本传记述依据六件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004 及同时期杭州日记节录 MDL-HZ-002，其中 MDL-HZ-002 出自清党主持者视角且未提及马东林）与一则二手研究节录（MDL-HZ-001）交叉校勘而成，并参照1983年墓碑碑文（MDL-SITE-002，后人纪念文字，未注明依据），凡不同立场文献（如大公通信社〈另一方面之报告〉与立于清党一方的李云汉著作）均已注明来源与视角，供读者比读核验。',
+          text: '本传记述依据六件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004 及同时期杭州日记节录 MDL-HZ-002，其中 MDL-HZ-002 出自清党主持者视角且未提及马东林）与一则二手研究节录（MDL-HZ-001）交叉校勘而成，并参照1983年墓碑碑文（MDL-SITE-002）、烈士证明书与家族资料（MDL-DOC-006、MDL-DOC-007、MDL-MEM-001）等后人文字，所据内容均逐句注明，凡不同立场文献（如大公通信社〈另一方面之报告〉与立于清党一方的李云汉著作）均已注明来源与视角，供读者比读核验。',
           origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-001、MDL-HZ-002）',
         },
         {
@@ -437,13 +542,33 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
         {
-          text: 'When Zhuo Lanfang (signing as “Lanfang”) wrote “Mourning Comrade Ma Donglin” in Hangzhou on February 25, 1928 (original periodical title and issue still unidentified), Ma’s wife remained in prison, leaving an aging mother and a young child at home.',
+          text: 'When Zhuo Lanfang (signing as “Lanfang”) wrote “Mourning Comrade Ma Donglin” in Hangzhou on February 25, 1928 (probably in the CCP journal Bolshevik; the issue is unverified), Ma’s wife remained in prison, leaving an aging mother and a young child at home.',
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+        },
+        {
+          text: 'On April 19, 1951, the PLA East China Military Region issued a certificate for the family of a revolutionary martyr to Ma Donglin’s son, Ma Liecheng.',
+          origin: 'PLA East China Military Region martyr’s family certificate, Lie no. 107 (April 19, 1951; MDL-DOC-006); relationship from the Ma family members’ account, relayed by the archive’s contributor',
+        },
+        {
+          text: 'His grave was originally at Dongshan Lane; in 1982 the civil affairs department gave notice for it to be moved to Nanshan Martyrs’ Cemetery in Hangzhou.',
+          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001); the Hangzhou Daily article by Ding Yunchuan (Apr. 21, 2009) it cites has not been consulted',
+        },
+        {
+          text: 'In February 1983 the Ministry of Civil Affairs issued a certificate of revolutionary martyr.',
+          origin: 'Ministry of Civil Affairs certificate of revolutionary martyr (1983; MDL-DOC-007)',
+        },
+        {
+          text: 'In June of that year a short life signed by the Hangzhou Municipal People’s Government was inscribed on his tomb stele at Nanshan Martyrs’ Cemetery.',
+          origin: 'Tomb stele, Nanshan Martyrs’ Cemetery (June 1983; MDL-SITE-002)',
+        },
+        {
+          text: 'On September 2, 2014 the Ministry issued a further martyr certificate.',
+          origin: 'Ministry of Civil Affairs martyr certificate (Sept. 2, 2014; photograph in MDL-MEM-001)',
         },
       ],
       [
         {
-          text: 'This biography is cross-checked against the six primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, and the contemporary Hangzhou diary excerpt MDL-HZ-002, written from a purge organizer’s perspective and not mentioning Ma Donglin) and one secondary study excerpt (MDL-HZ-001) currently published in this archive, with reference to the 1983 tomb stele (MDL-SITE-002, a later commemoration that names no sources); sources written from opposing standpoints—such as the Dagong News Agency report and Li Yunhan’s pro-purge study—are explicitly identified so readers may compare perspectives.',
+          text: 'This biography is cross-checked against the six primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, and the contemporary Hangzhou diary excerpt MDL-HZ-002, written from a purge organizer’s perspective and not mentioning Ma Donglin) and one secondary study excerpt (MDL-HZ-001) currently published in this archive, with reference to the 1983 tomb stele (MDL-SITE-002), the martyr certificates and family material (MDL-DOC-006, MDL-DOC-007, MDL-MEM-001), all later accounts cited sentence by sentence; sources written from opposing standpoints—such as the Dagong News Agency report and Li Yunhan’s pro-purge study—are explicitly identified so readers may compare perspectives.',
           origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 to MDL-DOC-005, MDL-HZ-001, MDL-HZ-002)',
         },
         {
@@ -453,6 +578,9 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-DOC-006', slugKey: '1951-04-19-martyr-family-certificate' },
+      { archiveId: 'MDL-DOC-007', slugKey: '1983-martyr-certificate' },
+      { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
       { archiveId: 'MDL-DOC-001', slugKey: '1927-04-03-shishi-xinbao-shanghai-trip' },
       { archiveId: 'MDL-DOC-002', slugKey: '1929-04-12-huabei-ribao-qingdang-list' },
@@ -474,4 +602,7 @@ export const ALL_BIOGRAPHY_REFS: TimelineMaterialRef[] = [
   { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
   { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
   { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
+  { archiveId: 'MDL-DOC-006', slugKey: '1951-04-19-martyr-family-certificate' },
+  { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
+  { archiveId: 'MDL-DOC-007', slugKey: '1983-martyr-certificate' },
 ];

@@ -1,13 +1,13 @@
 ---
-title: "杭州青芝路长廊马东林纪念展板"
+title: "杭州青芝坞长廊马东林纪念展板"
 locale: zh
 date: "现代纪念展板（设置年代待考）"
-location: "杭州 · 青芝路路边长廊"
+location: "杭州 · 青芝坞路边长廊"
 materialType: "纪念名胜（实景照片与展板文字转录）"
-source: "青芝路路边长廊展板，本馆资料提供者摄"
+source: "青芝坞路边长廊展板，本馆资料提供者摄"
 summary: "长廊展板载马东林肖像与生平简介；其中就义日期等数处与1928年悼文记载不同。"
-summaryOrigin: "青芝路长廊展板及本馆 MDL-BIO-001 比勘"
-slugKey: qingzhi-road-corridor-plaque
+summaryOrigin: "青芝坞长廊展板及本馆 MDL-BIO-001 比勘"
+slugKey: qingzhiwu-corridor-plaque
 category: sites
 archiveId: MDL-SITE-001
 isPlaceholder: false
@@ -20,7 +20,7 @@ addedOrder: 9
     <img src="/images/materials/qingzhi-corridor-plaque.jpg" alt="马东林展板近照" />
   </button>
   <figcaption class="artifact-caption">
-    马东林展板近照 <cite class="origin-tag">〔青芝路长廊展板（本馆资料提供者摄）〕</cite>
+    马东林展板近照 <cite class="origin-tag">〔青芝坞长廊展板（本馆资料提供者摄）〕</cite>
   </figcaption>
 </figure>
 
@@ -29,7 +29,7 @@ addedOrder: 9
     <img src="/images/materials/qingzhi-corridor-view.jpg" alt="长廊内的马东林展板" />
   </button>
   <figcaption class="artifact-caption">
-    长廊内的马东林展板 <cite class="origin-tag">〔青芝路长廊展板（本馆资料提供者摄）〕</cite>
+    长廊内的马东林展板 <cite class="origin-tag">〔青芝坞长廊展板（本馆资料提供者摄）〕</cite>
   </figcaption>
 </figure>
 
@@ -39,7 +39,7 @@ addedOrder: 9
 >
 > 马东林（1906—1928年）
 
-以上照原文转录，“侯补”应作“候补”。展板左上印文本馆释读为“青塢人傑”。 <cite class="origin-tag">〔来源：青芝路长廊展板（本馆资料提供者摄）〕</cite>
+以上照原文转录，“侯补”应作“候补”。展板左上印文本馆释读为“青塢人傑”。 <cite class="origin-tag">〔来源：青芝坞长廊展板（本馆资料提供者摄）〕</cite>
 
 ## 与本馆史料对照
 
