@@ -7187,6 +7187,102 @@ export const PEOPLE: PersonRecord[] = [
       }
     ]
   },
+  {
+    "slug": "shi-tianzhu",
+    "nameZh": "石天柱",
+    "nameEn": "Shi Tianzhu",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "邵元冲称为“共产党驻浙首领”，1927年8月被捕",
+    "roleInArchiveEn": "Called by Shao the Communist leader in Zhejiang; arrested August 1927",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "生平年表记其名：邵元冲称为“共产党驻浙首领”，1927年8月被捕。",
+        "origin": "《邵元冲日记》（1927年8月13日），上海人民出版社1990年版，第351页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the timeline: Called by Shao the Communist leader in Zhejiang; arrested August 1927.",
+        "origin": "Shao Yuanchong Diary (1927年8月13日), Shanghai People’s Press 1990, p. 351"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "hang-yi",
+    "nameZh": "杭毅",
+    "nameEn": "Hang Yi",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "1927年7月接任杭州公安局长",
+    "roleInArchiveEn": "Appointed Hangzhou police chief, July 1927",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "生平年表记其名：1927年7月接任杭州公安局长。",
+        "origin": "《邵元冲日记》（1927年7月6日），上海人民出版社1990年版，第341页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the timeline: Appointed Hangzhou police chief, July 1927.",
+        "origin": "Shao Yuanchong Diary (1927年7月6日), Shanghai People’s Press 1990, p. 341"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhuang-wengong",
+    "nameZh": "庄文恭",
+    "nameEn": "Zhuang Wengong",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "首任中共浙江省委书记（1927年6月）",
+    "roleInArchiveEn": "First secretary of the CCP Zhejiang committee (June 1927)",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "生平年表记其名：首任中共浙江省委书记（1927年6月）。",
+        "origin": "杭州网《中国共产党杭州百年大事记》（2022-07-02）",
+        "originUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the timeline: First secretary of the CCP Zhejiang committee (June 1927).",
+        "origin": "“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)",
+        "originUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "he-weisheng",
+    "nameZh": "贺威圣",
+    "nameEn": "He Weisheng",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "中共杭州地委书记，1926年11月遇害",
+    "roleInArchiveEn": "Secretary of the Hangzhou Local Committee, killed November 1926",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "生平年表记其名：中共杭州地委书记，1926年11月遇害。",
+        "origin": "杭州网《中国共产党杭州百年大事记》（2022-07-02）",
+        "originUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the timeline: Secretary of the Hangzhou Local Committee, killed November 1926.",
+        "origin": "“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)",
+        "originUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm"
+      }
+    ],
+    "externalLinks": []
+  },
 ];
 
 export function getPeopleStats() {

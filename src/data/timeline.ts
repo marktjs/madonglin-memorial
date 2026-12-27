@@ -29,8 +29,8 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     yearLabelEn: '1906',
     dateZh: '年份',
     dateEn: 'Year',
-    titleZh: '出生，原姓施；幼年被杭州亲戚收养',
-    titleEn: 'Birth as Shi; Adopted in Infancy',
+    titleZh: '出生，原姓施；被杭州亲戚收养，在家务农',
+    titleEn: 'Birth as Shi; Adoption & Farm Childhood',
     locationZh: '嵊县 · 杭州',
     locationEn: 'Sheng County · Hangzhou',
     sentencesZh: [
@@ -42,6 +42,10 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         text: '原姓施，未满周岁父母双亡，由杭州亲戚马阿兴收为养子。',
         origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）',
       },
+      {
+        text: '马东林出身破产的小资产阶级家庭，父亲早死，少时未受完全的小学教育，在家中自己种田。',
+        origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+      },
     ],
     sentencesEn: [
       {
@@ -52,29 +56,6 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         text: 'Born with the surname Shi, he lost both parents before the age of one and was adopted by a Hangzhou relative, Ma Axing.',
         origin: '“My Grandfather Ma Donglin,” compiled by Ma Ping, Ma Donglin’s granddaughter (Jan. 25, 2026; MDL-MEM-001)',
       },
-    ],
-    relatedMaterials: [
-      { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
-      { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
-    ],
-  },
-  {
-    track: 'ma',
-    yearLabelZh: '早年',
-    yearLabelEn: 'Early',
-    dateZh: '1926年以前',
-    dateEn: 'Before 1926',
-    titleZh: '出身破产小资产阶级家庭，在家务农',
-    titleEn: 'Family Background & Farming',
-    locationZh: '杭县',
-    locationEn: 'Hang County',
-    sentencesZh: [
-      {
-        text: '马东林出身破产的小资产阶级家庭，父亲早死，少时未受完全的小学教育，在家中自己种田。',
-        origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
-      },
-    ],
-    sentencesEn: [
       {
         text: 'Ma Donglin came from a bankrupt petty-bourgeois family; his father died early, he did not finish primary school, and he farmed at home.',
         origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
@@ -82,7 +63,169 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     ],
     relatedMaterials: [
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
+      { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
+      { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
     ],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1920',
+    yearLabelEn: '1920',
+    dateZh: '年内',
+    dateEn: '1920',
+    titleZh: '一师风潮',
+    titleEn: 'The First Normal School Upheaval',
+    locationZh: '杭州',
+    locationEn: 'Hangzhou',
+    sentencesZh: [
+      {
+        text: '1920年的一师风潮是浙江新旧文化之间的一场重大冲突。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'The 1920 upheaval at the Zhejiang First Normal School was a major clash between old and new culture in Zhejiang.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    relatedMaterials: [],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1922',
+    yearLabelEn: '1922',
+    dateZh: '4月—9月',
+    dateEn: 'Apr.–Sept. 1922',
+    titleZh: '青年团支部与中共杭州小组成立',
+    titleEn: 'Youth League Branch and First Communist Group',
+    locationZh: '杭州皮市巷3号',
+    locationEn: 'No. 3 Pishi Lane, Hangzhou',
+    sentencesZh: [
+      {
+        text: '4月19日中国社会主义青年团杭州支部成立，俞秀松任书记。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+      {
+        text: '8月29日至30日中共中央执行委员会在西湖召开会议（“西湖会议”）。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+      {
+        text: '9月初中共杭州小组在皮市巷3号成立，于树德任组长。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'On April 19 the Hangzhou branch of the Socialist Youth League was founded under Yu Xiusong.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+      {
+        text: 'On August 29–30 the CCP Central Executive Committee met at West Lake.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+      {
+        text: 'In early September the CCP Hangzhou group was formed at No. 3 Pishi Lane, led by Yu Shude.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    relatedMaterials: [],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1924',
+    yearLabelEn: '1924',
+    dateZh: '3月30日',
+    dateEn: 'Mar. 30, 1924',
+    titleZh: '国民党浙江临时省党部成立',
+    titleEn: 'Kuomintang Provisional Provincial Office',
+    locationZh: '杭州',
+    locationEn: 'Hangzhou',
+    sentencesZh: [
+      {
+        text: '国民党浙江临时省党部在杭州成立，国共合作在浙江形成。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'The Kuomintang’s provisional Zhejiang office was set up in Hangzhou, establishing KMT–CCP cooperation in the province.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    relatedMaterials: [],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1925',
+    yearLabelEn: '1925',
+    dateZh: '5月—8月',
+    dateEn: 'May–Aug. 1925',
+    titleZh: '五卅后援与抵制英日货',
+    titleEn: 'May Thirtieth Solidarity and Boycott',
+    locationZh: '杭州',
+    locationEn: 'Hangzhou',
+    sentencesZh: [
+      {
+        text: '6月3日杭州罢工、罢课、罢市声援五卅运动。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+      {
+        text: '6月至8月全城抵制英货、日货。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'On June 3 Hangzhou struck in support of the May Thirtieth Movement.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+      {
+        text: 'From June to August the city boycotted British and Japanese goods.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    relatedMaterials: [],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1926',
+    yearLabelEn: '1926',
+    dateZh: '1月',
+    dateEn: 'Jan. 1926',
+    titleZh: '中共杭州地委成立',
+    titleEn: 'CCP Hangzhou Local Committee',
+    locationZh: '杭州',
+    locationEn: 'Hangzhou',
+    sentencesZh: [
+      {
+        text: '中共杭州地委成立，顾作之任书记，7月起由贺威圣接任。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'The CCP Hangzhou Local Committee was formed under Gu Zuozhi; He Weisheng took over in July.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    relatedMaterials: [],
   },
   {
     track: 'ma',
@@ -178,6 +321,32 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     relatedMaterials: [
       { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
     ],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1926',
+    yearLabelEn: '1926',
+    dateZh: '11月',
+    dateEn: 'Nov. 1926',
+    titleZh: '贺威圣、汪性天遇害',
+    titleEn: 'He Weisheng and Wang Xingtian Killed',
+    locationZh: '杭州',
+    locationEn: 'Hangzhou',
+    sentencesZh: [
+      {
+        text: '贺威圣与地委委员汪性天遇害，是杭州党组织最早牺牲的领导人。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'He Weisheng and committee member Wang Xingtian were killed, the first leaders of the Hangzhou organization to die.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    relatedMaterials: [],
   },
   {
     track: 'hangzhou',
@@ -491,6 +660,76 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     "relatedMaterials": [{ "archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927" }]
   },
   {
+    track: 'hangzhou',
+    yearLabelZh: '1927',
+    yearLabelEn: '1927',
+    dateZh: '5月17日',
+    dateEn: 'May 17, 1927',
+    titleZh: '杭州市政厅成立，清党波及办事人员',
+    titleEn: 'Hangzhou Municipal Office Inaugurated',
+    locationZh: '杭州省署大礼堂',
+    locationEn: 'Provincial hall, Hangzhou',
+    sentencesZh: [
+      {
+        text: '邵元冲在省署大礼堂宣誓就职，蔡元培授印，各界代表约二百人到场。',
+        origin: '《邵元冲日记》（1927年5月17日），上海人民出版社1990年版，第326页',
+      },
+      {
+        text: '同日，葛武棨、郑炳庚因“共产嫌疑”被逮捕，定次日解往南京。',
+        origin: '《邵元冲日记》（1927年5月17日），上海人民出版社1990年版，第326页',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'Shao Yuanchong was sworn in at the provincial hall; Cai Yuanpei handed over the seal before some two hundred representatives.',
+        origin: 'Shao Yuanchong Diary (1927年5月17日), Shanghai People’s Press 1990, p. 326',
+      },
+      {
+        text: 'The same day Ge Wuqi and Zheng Binggeng were arrested as suspected Communists, to be sent to Nanjing the next day.',
+        origin: 'Shao Yuanchong Diary (1927年5月17日), Shanghai People’s Press 1990, p. 326',
+      },
+    ],
+    relatedMaterials: [
+      { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
+    ],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1927',
+    yearLabelEn: '1927',
+    dateZh: '6月',
+    dateEn: 'June 1927',
+    titleZh: '中共浙江省委成立',
+    titleEn: 'CCP Zhejiang Provincial Committee',
+    locationZh: '杭州',
+    locationEn: 'Hangzhou',
+    sentencesZh: [
+      {
+        text: '中共浙江省委在杭州地委基础上成立，庄文恭任书记。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+      {
+        text: '此后至年底，杭州党组织在白色恐怖下屡遭破坏、屡次重建。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'The CCP Zhejiang Provincial Committee was formed from the Hangzhou committee, with Zhuang Wengong as secretary.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+      {
+        text: 'For the rest of the year the Hangzhou organizations were repeatedly destroyed and rebuilt.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    relatedMaterials: [],
+  },
+  {
     track: 'ma',
     yearLabelZh: '1927',
     yearLabelEn: '1927',
@@ -549,6 +788,119 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     relatedMaterials: [
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
     ],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1927',
+    yearLabelEn: '1927',
+    dateZh: '7月6日',
+    dateEn: 'July 6, 1927',
+    titleZh: '蒋介石电令撤换公安局长章烈',
+    titleEn: 'Police Chief Zhang Lie Removed',
+    locationZh: '杭州',
+    locationEn: 'Hangzhou',
+    sentencesZh: [
+      {
+        text: '邵元冲得蒋介石来电，章烈的杭州公安局长已免职，改派杭毅接任。',
+        origin: '《邵元冲日记》（1927年7月6日），上海人民出版社1990年版，第341页',
+      },
+      {
+        text: '但1928年1月28日《民国日报》仍称“市公安局长章烈”，章烈是否复任待考。',
+        origin: '本馆据《邵元冲日记》与 MDL-DOC-004 比勘',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'Shao received Chiang Kai-shek’s telegram that Zhang Lie had been removed as Hangzhou police chief and Hang Yi appointed.',
+        origin: 'Shao Yuanchong Diary (1927年7月6日), Shanghai People’s Press 1990, p. 341',
+      },
+      {
+        text: 'Yet Minguo Ribao of January 28, 1928 still calls Zhang Lie the city police director; whether he returned to the post is unresolved.',
+        origin: 'Diary compared with MDL-DOC-004',
+      },
+    ],
+    relatedMaterials: [
+      { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
+      { archiveId: 'MDL-DOC-004', slugKey: '1928-01-28-minguo-ribao-arrest-report' },
+    ],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1927',
+    yearLabelEn: '1927',
+    dateZh: '8月13日—15日',
+    dateEn: 'Aug. 13–15, 1927',
+    titleZh: '石天柱被捕；蒋介石下野震动省政',
+    titleEn: 'Shi Tianzhu Arrested; Chiang’s Resignation',
+    locationZh: '杭州',
+    locationEn: 'Hangzhou',
+    sentencesZh: [
+      {
+        text: '8月13日邵元冲得报石天柱已被捕，称其为共产党驻浙首领。',
+        origin: '《邵元冲日记》（1927年8月13日），上海人民出版社1990年版，第351页',
+      },
+      {
+        text: '14日夜传来蒋介石辞职消息，马叙伦宣布辞职，省政府委员相约暂行维持。',
+        origin: '《邵元冲日记》（1927年8月14日），上海人民出版社1990年版，第351页',
+      },
+      {
+        text: '15日省政府委员会商议维持治安。',
+        origin: '《邵元冲日记》（1927年8月15日），上海人民出版社1990年版，第351页',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'On August 13 Shao was told that Shi Tianzhu, described as the Communist leader in Zhejiang, had been arrested.',
+        origin: 'Shao Yuanchong Diary (1927年8月13日), Shanghai People’s Press 1990, p. 351',
+      },
+      {
+        text: 'On the night of the 14th came news of Chiang’s resignation; Ma Xulun announced his own, and the remaining provincial committee agreed to hold on.',
+        origin: 'Shao Yuanchong Diary (1927年8月14日), Shanghai People’s Press 1990, p. 351',
+      },
+      {
+        text: 'On the 15th the provincial committee met on keeping order.',
+        origin: 'Shao Yuanchong Diary (1927年8月15日), Shanghai People’s Press 1990, p. 351',
+      },
+    ],
+    relatedMaterials: [
+      { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
+    ],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1927',
+    yearLabelEn: '1927',
+    dateZh: '9月29日',
+    dateEn: 'Sept. 29, 1927',
+    titleZh: '省委书记张秋人在三潭印月被捕',
+    titleEn: 'Provincial Secretary Zhang Qiuren Arrested',
+    locationZh: '西湖三潭印月',
+    locationEn: 'Three Pools Mirroring the Moon, West Lake',
+    sentencesZh: [
+      {
+        text: '9月28日张秋人被选为中共浙江省委书记，次日即在杭州被捕。',
+        origin: '浙江省历任省委书记（浙江党史和文献网）',
+        originUrl: 'https://www.zjds.org.cn/dsgl/37176.jhtml',
+      },
+      {
+        text: '他于上午在三潭印月被认出而被捕。',
+        origin: '〈土地革命战争时期为什么在2年内先后换了10位中共浙江省委书记〉（台州史志网，2017-12-08）',
+        originUrl: 'http://tzsz.zjtz.gov.cn/art/2017/12/8/art_1229142704_54202914.html',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'Zhang Qiuren was chosen provincial secretary on September 28 and arrested in Hangzhou the next day.',
+        origin: 'Successive secretaries of the Zhejiang committee (Zhejiang Party History site)',
+        originUrl: 'https://www.zjds.org.cn/dsgl/37176.jhtml',
+      },
+      {
+        text: 'He was recognized and seized that morning at the Three Pools on West Lake.',
+        origin: 'Taizhou local-history site article on the succession of Zhejiang secretaries (Dec. 8, 2017)',
+        originUrl: 'http://tzsz.zjtz.gov.cn/art/2017/12/8/art_1229142704_54202914.html',
+      },
+    ],
+    relatedMaterials: [],
   },
   {
     track: 'ma',
@@ -611,6 +963,42 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     ],
   },
   {
+    track: 'hangzhou',
+    yearLabelZh: '1927',
+    yearLabelEn: '1927',
+    dateZh: '11月',
+    dateEn: 'Nov. 1927',
+    titleZh: '省委机关遭破获，王家谟在温州遇害',
+    titleEn: 'Provincial Office Raided; Wang Jiamo Executed',
+    locationZh: '杭州 · 温州',
+    locationEn: 'Hangzhou · Wenzhou',
+    sentencesZh: [
+      {
+        text: '11月上旬，中共浙江省委在杭州的机关被破获，浙东暴动计划和领导人员名单被搜走。',
+        origin: '〈王家谟：“建设苏维埃政府的努力者”〉（中共温州市委党史研究室）',
+        originUrl: 'https://movement.gzstv.com/news/detail/A38r9/',
+      },
+      {
+        text: '王家谟11月12日在温州被捕，18日遇害。',
+        origin: '〈王家谟烈士手稿〉（象山县档案馆，浙江新闻，2021-06-02）',
+        originUrl: 'https://zjnews.zjol.com.cn/ztjj/gjdar2021/bnbd/202106/t20210601_22614702.shtml',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'In early November the provincial committee’s office in Hangzhou was raided and the uprising plan and list of leaders seized.',
+        origin: '“Wang Jiamo” (Wenzhou Party History Office)',
+        originUrl: 'https://movement.gzstv.com/news/detail/A38r9/',
+      },
+      {
+        text: 'Wang Jiamo was arrested in Wenzhou on November 12 and killed on the 18th.',
+        origin: '“Manuscripts of martyr Wang Jiamo” (Xiangshan County Archives, Zhejiang News, 2021)',
+        originUrl: 'https://zjnews.zjol.com.cn/ztjj/gjdar2021/bnbd/202106/t20210601_22614702.shtml',
+      },
+    ],
+    relatedMaterials: [],
+  },
+  {
     track: 'ma',
     yearLabelZh: '1927',
     yearLabelEn: '1927',
@@ -643,6 +1031,32 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     relatedMaterials: [
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
     ],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1928',
+    yearLabelEn: '1928',
+    dateZh: '1月起',
+    dateEn: 'From Jan. 1928',
+    titleZh: '西镇等地农民武装暴动',
+    titleEn: 'Armed Peasant Risings',
+    locationZh: '余杭西镇等地',
+    locationEn: 'Xizhen, Yuhang and elsewhere',
+    sentencesZh: [
+      {
+        text: '自1928年1月至次年10月，建德、萧山、富阳、淳安、桐庐毕浦和余杭西镇等地先后爆发农民武装暴动。',
+        origin: '杭州网《中国共产党杭州百年大事记》（2022-07-02）',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'From January 1928 to October 1929 armed peasant risings broke out at Jiande, Xiaoshan, Fuyang, Chun’an, Tonglu and Yuhang’s Xizhen, among other places.',
+        origin: '“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)',
+        originUrl: 'https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm',
+      },
+    ],
+    relatedMaterials: [],
   },
   {
     track: 'ma',
