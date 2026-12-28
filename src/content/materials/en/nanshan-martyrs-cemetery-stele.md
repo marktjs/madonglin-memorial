@@ -16,7 +16,7 @@ summary: "The stele carries a short official life signed June 1983: born 1906, a
 summaryOrigin: "Photograph of the stele inscription"
 ---
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-nanshan-cemetery-ma-donglin-stele">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/nanshan-cemetery-ma-donglin-stele.jpg" data-zoom-caption="Back of Martyr Ma Donglin’s tomb stele" data-zoom-alt="Back of Martyr Ma Donglin’s tomb stele">
     <img src="/images/materials/nanshan-cemetery-ma-donglin-stele.jpg" alt="Back of Martyr Ma Donglin’s tomb stele" />
   </button>

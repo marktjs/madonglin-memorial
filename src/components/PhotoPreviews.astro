@@ -1,0 +1,20 @@
+---
+import type { CollectionEntry } from 'astro:content';
+
+// Thumbnails of the pictures in a photo-archive record, for use inside list rows.
+interface Props {
+  entry: CollectionEntry<'materials'>;
+}
+
+const { entry } = Astro.props;
+const images =
+  entry.data.category === 'photographs'
+    ? [...(entry.body ?? '').matchAll(/<img src="([^"]+)"/g)].map((m) => m[1])
+    : [];
+---
+
+{images.length > 0 && (
+  <span class="row-previews">
+    {images.map((src) => <img src={src} alt="" loading="lazy" />)}
+  </span>
+)}

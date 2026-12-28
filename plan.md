@@ -216,3 +216,10 @@ src/
 | 2026-12-26 | Added the armed squad, those arrested with Ma and the 1982 grave relocation (family speech) to the biography and timeline. | `src/data/{biography,timeline}.ts` |
 | 2026-12-26 | Extended the Hangzhou track of the timeline to 1920–1928 (13 entries) from the Hangzhou party chronology, Shao Yuanchong’s diary (pp. 326, 341, 351) and party-history pages; added people pages for new names. | `src/data/{timeline,people}.ts` |
 | 2026-12-27 | Made the 1927 date of the Yalan village branch explicit in the biography, timeline and homepage; the 1926 timeline entry now names only the recruitment of Ma Guohua. | `src/i18n/ui.ts`, `src/data/{biography,timeline}.ts` |
+| 2026-12-28 | Source tags now show as small numbered markers that open on click, with a page button to show all; full text still prints. | `src/layouts/BaseLayout.astro`, `src/styles/global.css` |
+| 2026-12-28 | Opened source tags now link to the archive records they cite (matched by archive number or title). | `src/data/sources.ts`, `src/middleware.ts`, `src/styles/global.css` |
+| 2026-12-28 | Linked the biography, dual-track chronology, people index and publication index named in the homepage introduction. | `src/components/HomeView.astro`, `src/styles/global.css` |
+| 2026-12-28 | Added photo records MDL-PHO-001..003 from existing images, numbered categories consecutively, and turned the header archive link into a category menu. | `src/content/materials/{zh,en}/`, `src/i18n/ui.ts`, `src/layouts/BaseLayout.astro` |
+| 2026-12-28 | MDL-PHO-002 and 003 now show thumbnails that link to the records holding the full images. | `src/content/materials/{zh,en}/`, `src/styles/global.css` |
+| 2026-12-28 | Photo archive entries show thumbnails in the collection, archive index and related-record lists. | `src/components/` |
+| 2026-12-28 | Photo previews link straight to the picture inside its source record. | `src/content/materials/{zh,en}/`, `src/styles/global.css` |

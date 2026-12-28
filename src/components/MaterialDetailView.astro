@@ -2,6 +2,7 @@
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import OriginTag from './OriginTag.astro';
+import PhotoPreviews from './PhotoPreviews.astro';
 import { CATEGORY_MAP, UI_TEXT, assetPath, localePath, type Locale } from '../i18n/ui';
 
 interface Props {
@@ -154,6 +155,7 @@ const alternateHref = localePath(alternateLocale, `/archive/${entry.data.slugKey
                     {rel.data.summary}
                     <OriginTag locale={locale} origin={rel.data.summaryOrigin} />
                   </p>
+                  <PhotoPreviews entry={rel} />
                 </div>
               </a>
             ))}

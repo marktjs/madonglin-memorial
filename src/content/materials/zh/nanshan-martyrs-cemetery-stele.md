@@ -16,7 +16,7 @@ summary: "墓碑背面刻杭州市人民政府1983年6月署款的烈士简历�
 summaryOrigin: "墓碑背面碑文照片"
 ---
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-nanshan-cemetery-ma-donglin-stele">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/nanshan-cemetery-ma-donglin-stele.jpg" data-zoom-caption="马东林烈士墓碑背面" data-zoom-alt="马东林烈士墓碑背面">
     <img src="/images/materials/nanshan-cemetery-ma-donglin-stele.jpg" alt="马东林烈士墓碑背面" />
   </button>

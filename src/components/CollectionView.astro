@@ -2,7 +2,8 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import OriginTag from './OriginTag.astro';
-import { CATEGORIES, CATEGORY_MAP, UI_TEXT, localePath, type CategoryId, type Locale } from '../i18n/ui';
+import PhotoPreviews from './PhotoPreviews.astro';
+import { CATEGORY_MAP, numberedCategories, UI_TEXT, localePath, type CategoryId, type Locale } from '../i18n/ui';
 
 interface Props {
   locale: Locale;
@@ -11,8 +12,7 @@ interface Props {
 
 const { locale, categoryId } = Astro.props;
 const t = UI_TEXT[locale];
-const category = CATEGORY_MAP[categoryId];
-const catDesc = category.description[locale];
+const catDesc = CATEGORY_MAP[categoryId].description[locale];
 
 const allActive = await getCollection('materials', ({ data }) => data.locale === locale && !data.isPlaceholder);
 const items = allActive
@@ -25,7 +25,9 @@ const items = allActive
   );
 
 const activeCategoryIds = new Set(allActive.map((e) => e.data.category));
-const otherCategories = CATEGORIES.filter((c) => c.id !== categoryId && activeCategoryIds.has(c.id));
+const numbered = numberedCategories(activeCategoryIds);
+const category = numbered.find((c) => c.id === categoryId) ?? CATEGORY_MAP[categoryId];
+const otherCategories = numbered.filter((c) => c.id !== categoryId);
 ---
 
 <BaseLayout
@@ -68,6 +70,7 @@ const otherCategories = CATEGORIES.filter((c) => c.id !== categoryId && activeCa
                   {item.data.summary}
                   <OriginTag locale={locale} origin={item.data.summaryOrigin} />
                 </p>
+                <PhotoPreviews entry={item} />
               </div>
               <div class="catalog-tags">
                 <span class="badge badge-category">{item.data.date}</span>

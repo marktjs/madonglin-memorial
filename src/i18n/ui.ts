@@ -174,12 +174,12 @@ export const CATEGORIES: CategoryMeta[] = [
     },
     description: {
       zh: {
-        text: '预留用于存放人物肖像、旧址影像与文物照片，支持放大检视。',
-        origin: '本站分卷占位结构',
+        text: '收录人物肖像、纪念场所与展陈照片，支持放大检视（现已录入 MDL-PHO-001 至 MDL-PHO-003）。',
+        origin: '本站馆藏目录状态',
       },
       en: {
-        text: 'Reserved for portraits, historic site images, and artifact photographs with zoom inspection.',
-        origin: 'Archive series structure',
+        text: 'Portraits, memorial-site and exhibition photographs with zoom inspection (now holding MDL-PHO-001 through MDL-PHO-003).',
+        origin: 'Archive catalog status',
       },
     },
     placeholderHint: {
@@ -208,11 +208,11 @@ export const CATEGORIES: CategoryMeta[] = [
     description: {
       zh: {
         text: '收录战友追忆、亲属记录、口述访谈文字稿及家族整理资料（现已录入 MDL-MEM-001）。',
-        origin: '本站分卷占位结构',
+        origin: '本站馆藏目录状态',
       },
       en: {
         text: 'Recollections, family notes, oral history transcripts, and family compilations (now holding MDL-MEM-001).',
-        origin: 'Archive series structure',
+        origin: 'Archive catalog status',
       },
     },
     placeholderHint: {
@@ -273,7 +273,7 @@ export const UI_TEXT = {
     nav: {
       home: '首页',
       biography: '马东林传',
-      archive: '史料馆藏',
+      archive: '史料分类',
       people: '人物',
       publications: '报刊',
       timeline: '生平年表',
@@ -296,7 +296,7 @@ export const UI_TEXT = {
       name: '马东林',
       courtesy: 'Ma Donglin',
       metaPrimary: {
-        text: '现藏 1926–1983 年一手与二手史料 10 件 · 附《马东林传》与双侧年表',
+        text: '现藏 1926–1983 年一手与二手史料 13 件 · 附《马东林传》与双侧年表',
         origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-007、MDL-HZ-001、MDL-HZ-002）',
       } as CitedText,
       leadSentences: [
@@ -309,7 +309,7 @@ export const UI_TEXT = {
           origin: '卓兰芳〈悼马东林同志〉（MDL-BIO-001）；《时事新报》《华北日报》《民国日报》（MDL-DOC-001 至 MDL-DOC-004）；鸭兰村支部据展板照片（MDL-MEM-001）',
         },
         {
-          text: '本馆汇集关于马东林与同时期杭州的一手及二手历史资料（现藏 10 件），提供原件影印校录、人物与报刊索引、双侧对照年表及逐句溯源的《马东林传》。',
+          text: '本馆汇集关于马东林与同时期杭州的一手及二手历史资料（现藏 13 件），提供原件影印校录、人物与报刊索引、双侧对照年表及逐句溯源的《马东林传》。',
           origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-007、MDL-HZ-001、MDL-HZ-002）',
         },
       ] as CitedText[],
@@ -367,7 +367,7 @@ export const UI_TEXT = {
       eyebrow: '馆藏目录',
       title: '史料分类',
       subtitle: {
-        text: '按文献性质分为生平与年表、一手文献、二手史料、同时期杭州、回忆与口述、纪念名胜六类公开展示；其余待录入分卷将在新增正式史料后自动显示。',
+        text: '按文献性质分为生平与年表、一手文献、二手史料、同时期杭州、历史影像、回忆与口述、纪念名胜七类公开展示。',
         origin: '本站馆藏目录状态',
       } as CitedText,
       itemCount: (n: number) => `${n} 件录存`,
@@ -571,7 +571,7 @@ export const UI_TEXT = {
     nav: {
       home: 'Home',
       biography: 'Biography',
-      archive: 'Archive',
+      archive: 'Collections',
       people: 'People',
       publications: 'Publications',
       timeline: 'Timeline',
@@ -594,7 +594,7 @@ export const UI_TEXT = {
       name: 'Ma Donglin',
       courtesy: '马东林',
       metaPrimary: {
-        text: '10 cataloged primary & secondary records (1926–1983) · Editorial biography & dual-track chronology',
+        text: '13 cataloged primary & secondary records (1926–1983) · Editorial biography & dual-track chronology',
         origin: 'Archive catalog & editorial scope (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-007, MDL-HZ-001 and MDL-HZ-002)',
       } as CitedText,
       leadSentences: [
@@ -607,7 +607,7 @@ export const UI_TEXT = {
           origin: 'Zhuo Lanfang (MDL-BIO-001); Shishi Xinbao, Huabei Ribao & Minguo Ribao (MDL-DOC-001 to MDL-DOC-005); Yalan branch from a panel photograph (MDL-MEM-001)',
         },
         {
-          text: 'This archive preserves ten first-hand and secondary historical records on Ma Donglin and Hangzhou in his era—with scans, transcriptions, people and publication indexes, a dual-track chronology, and a sentence-cited biography.',
+          text: 'This archive preserves thirteen first-hand and secondary historical records on Ma Donglin and Hangzhou in his era—with scans, transcriptions, people and publication indexes, a dual-track chronology, and a sentence-cited biography.',
           origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-007, MDL-HZ-001 and MDL-HZ-002)',
         },
       ] as CitedText[],
@@ -665,7 +665,7 @@ export const UI_TEXT = {
       eyebrow: 'Collections',
       title: 'Historical Materials',
       subtitle: {
-        text: 'Currently displaying six active archival series—Biography & Chronology, Primary Documents, Secondary Sources, Hangzhou in His Era, Memoirs & Oral Histories, and Memorial Sites; additional series appear automatically once verified records are added.',
+        text: 'Currently displaying seven active archival series—Biography & Chronology, Primary Documents, Secondary Sources, Hangzhou in His Era, Archival Photographs, Memoirs & Oral Histories, and Memorial Sites.',
         origin: 'Archive catalog status',
       } as CitedText,
       itemCount: (n: number) => `${n} ${n === 1 ? 'record' : 'records'}`,
@@ -917,4 +917,14 @@ export function switchLocalePath(currentPathname: string, targetLocale: Locale):
     return withBase(withoutEn);
   }
   return withBase(withoutEn === '/' ? '/en/' : `/en${withoutEn}`);
+}
+
+/** The categories that hold material, numbered consecutively in display order. */
+export function numberedCategories(present: Iterable<string>): CategoryMeta[] {
+  const ids = new Set(present);
+  return CATEGORIES.filter((c) => ids.has(c.id)).map((c, i) => ({
+    ...c,
+    numeralZh: '壹贰叁肆伍陆柒捌玖'[i],
+    numeralEn: ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'][i],
+  }));
 }

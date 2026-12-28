@@ -15,7 +15,7 @@ featured: false
 addedOrder: 9
 ---
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-qingzhi-corridor-plaque">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/qingzhi-corridor-plaque.jpg" data-zoom-caption="马东林展板近照" data-zoom-alt="马东林展板近照">
     <img src="/images/materials/qingzhi-corridor-plaque.jpg" alt="马东林展板近照" />
   </button>
@@ -24,7 +24,7 @@ addedOrder: 9
   </figcaption>
 </figure>
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-qingzhi-corridor-view">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/qingzhi-corridor-view.jpg" data-zoom-caption="长廊内的马东林展板" data-zoom-alt="长廊内的马东林展板">
     <img src="/images/materials/qingzhi-corridor-view.jpg" alt="长廊内的马东林展板" />
   </button>

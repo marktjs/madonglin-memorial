@@ -37,7 +37,7 @@ addedOrder: 12
 
 ## 鸭兰村支部与杭县党组织（展板照片）
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-family-yalan-branch-panel">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-yalan-branch-panel.jpg" data-zoom-caption="“中共鸭兰村支部成立”展板" data-zoom-alt="“中共鸭兰村支部成立”展板">
     <img src="/images/materials/family-yalan-branch-panel.jpg" alt="“中共鸭兰村支部成立”展板" />
   </button>
@@ -50,7 +50,7 @@ addedOrder: 12
 
 以上照展板文字转录；展陈单位照片中未显示。 <cite class="origin-tag">〔来源：本馆校录说明〕</cite>
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-family-hang-county-panel">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-hang-county-panel.jpg" data-zoom-caption="“杭县党组织的发展壮大”展板" data-zoom-alt="“杭县党组织的发展壮大”展板">
     <img src="/images/materials/family-hang-county-panel.jpg" alt="“杭县党组织的发展壮大”展板" />
   </button>
@@ -73,7 +73,7 @@ addedOrder: 12
 
 ## 狱中诗
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-family-prison-poem">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-prison-poem.jpg" data-zoom-caption="书写《狱中咏怀》的书法作品" data-zoom-alt="书写《狱中咏怀》的书法作品">
     <img src="/images/materials/family-prison-poem.jpg" alt="书写《狱中咏怀》的书法作品" />
   </button>
@@ -123,7 +123,7 @@ addedOrder: 12
 
 该证登记栏载：出生1906年，籍贯西湖区，1926年入党，生前任中共浙江省委候补委员，1928年2月在杭州浙江陆军监狱牺牲；执证人马烈诚，称谓“儿子”。 <cite class="origin-tag">〔来源：2014年《烈士证明书》登记栏〕</cite>
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-family-museum-tablet">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-museum-tablet.jpg" data-zoom-caption="展馆中的马东林烈士展牌" data-zoom-alt="展馆中的马东林烈士展牌">
     <img src="/images/materials/family-museum-tablet.jpg" alt="展馆中的马东林烈士展牌" />
   </button>

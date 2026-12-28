@@ -1,7 +1,9 @@
-// Links every person and publication named in a page to its page on this site.
+// Links every person and publication named in a page to its page on this site,
+// and adds to each source tag links to the archive records it cites.
 import { defineMiddleware } from 'astro:middleware';
 import { PEOPLE } from './data/people';
 import { PUBLICATIONS } from './data/publications';
+import { sourcesIn } from './data/sources';
 import { localePath, type Locale } from './i18n/ui';
 
 const TRADITIONAL: Record<string, string> = {
@@ -46,9 +48,18 @@ const pattern = new RegExp(
 // Text inside these elements is left alone (no nested or heading links).
 const SKIP = new Set(['a', 'button', 'h1', 'script', 'style', 'option', 'textarea']);
 
+function sourceLinks(citation: string, locale: Locale, pathname: string): string {
+  const links = sourcesIn(citation)
+    .map((source) => ({ source, href: localePath(locale, `/archive/${source.slug}/`) }))
+    .filter(({ href }) => href !== pathname)
+    .map(({ source, href }) => `<a class="source-link" href="${href}">${source[locale]} →</a>`);
+  return links.length ? `<span class="source-links">${links.join(' ')}</span>` : '';
+}
+
 export function linkNames(html: string, locale: Locale, pathname: string): string {
   let inMain = false;
   let skipping = 0;
+  let citation: string | null = null; // text of the source tag being read
   return html
     .split(/(<!--[\s\S]*?-->|<(?:"[^"]*"|'[^']*'|[^'">])*>)/)
     .map((part, i) => {
@@ -59,9 +70,18 @@ export function linkNames(html: string, locale: Locale, pathname: string): strin
           const el = name.toLowerCase();
           if (el === 'main') inMain = !close;
           else if (SKIP.has(el) && !part.endsWith('/>')) skipping += close ? -1 : 1;
+          if (el === 'cite') {
+            if (!close) citation = part.includes('origin-tag') ? '' : null;
+            else if (citation !== null) {
+              const links = skipping > 0 ? '' : sourceLinks(citation, locale, pathname);
+              citation = null;
+              return links + part;
+            }
+          }
         }
         return part;
       }
+      if (citation !== null) citation += part;
       if (!inMain || skipping > 0) return part;
       return part.replace(pattern, (name) => {
         const href = localePath(locale, targets.get(name)!);

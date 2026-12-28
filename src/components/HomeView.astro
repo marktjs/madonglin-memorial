@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import OriginTag from './OriginTag.astro';
-import { CATEGORIES, CATEGORY_MAP, UI_TEXT, assetPath, localePath, type Locale } from '../i18n/ui';
+import { numberedCategories, CATEGORY_MAP, UI_TEXT, assetPath, localePath, type Locale } from '../i18n/ui';
 import { getPeopleStats } from '../data/people';
 import { ALL_BIOGRAPHY_REFS } from '../data/biography';
 
@@ -27,7 +27,19 @@ const countByCategory = new Map<string, number>();
 for (const entry of allMaterials) {
   countByCategory.set(entry.data.category, (countByCategory.get(entry.data.category) ?? 0) + 1);
 }
-const activeCategories = CATEGORIES.filter((c) => (countByCategory.get(c.id) ?? 0) > 0);
+const activeCategories = numberedCategories(countByCategory.keys());
+
+// Phrases in the introduction that link to the page they name.
+const summaryLinks: [string, string][] =
+  locale === 'zh'
+    ? [['《马东林传》', '/biography/'], ['双侧对照年表', '/timeline/'], ['双侧年表', '/timeline/'], ['报刊索引', '/publications/'], ['人物', '/people/']]
+    : [['sentence-cited biography', '/biography/'], ['Editorial biography', '/biography/'], ['dual-track chronology', '/timeline/'], ['publication indexes', '/publications/'], ['people', '/people/']];
+const summaryPattern = new RegExp(`(${summaryLinks.map(([phrase]) => (phrase === '人物' ? '人物(?=与报刊)' : phrase)).join('|')})`);
+const withLinks = (text: string) =>
+  text.split(summaryPattern).map((part) => {
+    const match = summaryLinks.find(([phrase]) => phrase === part);
+    return { part, href: match ? localePath(locale, match[1]) : undefined };
+  });
 
 const formatOriginInline = (origin: string) =>
   locale === 'zh' ? `〔来源：${origin}〕` : `[Origin: ${origin}]`;
@@ -112,7 +124,7 @@ const formatOriginInline = (origin: string) =>
 
         <div class="hero-meta-strip">
           <span>
-            {t.hero.metaPrimary.text}
+            {withLinks(t.hero.metaPrimary.text).map(({ part, href }) => (href ? <a class="summary-link" href={href}>{part}</a> : part))}
             <OriginTag locale={locale} origin={t.hero.metaPrimary.origin} />
           </span>
         </div>
@@ -120,7 +132,7 @@ const formatOriginInline = (origin: string) =>
         <p class="hero-lead">
           {t.hero.leadSentences.map((s) => (
             <span class="cited-sentence">
-              {s.text}
+              {withLinks(s.text).map(({ part, href }) => (href ? <a class="summary-link" href={href}>{part}</a> : part))}
               <OriginTag locale={locale} origin={s.origin} href={s.originUrl} />
             </span>
           ))}

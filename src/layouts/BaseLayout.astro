@@ -1,7 +1,8 @@
 ---
+import { getCollection } from 'astro:content';
 import '../styles/global.css';
 import OriginTag from '../components/OriginTag.astro';
-import { UI_TEXT, assetPath, localePath, switchLocalePath, type Locale } from '../i18n/ui';
+import { UI_TEXT, assetPath, localePath, numberedCategories, switchLocalePath, type Locale } from '../i18n/ui';
 
 interface Props {
   locale: Locale;
@@ -35,6 +36,9 @@ const navItems = [
   { key: 'timeline', label: t.nav.timeline, href: localePath(locale, '/timeline/') },
   { key: 'about', label: t.nav.about, href: localePath(locale, '/about/') },
 ] as const;
+
+const held = await getCollection('materials', ({ data }) => data.locale === locale && !data.isPlaceholder);
+const menuCategories = numberedCategories(held.map((e) => e.data.category));
 ---
 
 <!doctype html>
@@ -71,16 +75,39 @@ const navItems = [
 
         <div class="header-right">
           <nav class="site-nav" aria-label={locale === 'zh' ? '主导航' : 'Primary navigation'}>
-            {navItems.map((item) => (
-              <a
-                href={item.href}
-                class:list={['nav-link', { 'is-active': activeNav === item.key }]}
-                aria-current={activeNav === item.key ? 'page' : undefined}
-              >
-                {item.label}
+            {navItems.map((item) =>
+              item.key === 'archive' ? (
+                <button
+                  type="button"
+                  id="category-menu-btn"
+                  class:list={['nav-link', 'nav-menu-btn', { 'is-active': activeNav === item.key }]}
+                  popovertarget="category-menu"
+                >
+                  {item.label} ▾
+                </button>
+              ) : (
+                <a
+                  href={item.href}
+                  class:list={['nav-link', { 'is-active': activeNav === item.key }]}
+                  aria-current={activeNav === item.key ? 'page' : undefined}
+                >
+                  {item.label}
+                </a>
+              )
+            )}
+          </nav>
+
+          <div id="category-menu" class="category-menu" popover>
+            {menuCategories.map((category) => (
+              <a href={localePath(locale, `/collections/${category.id}/`)}>
+                <span class="category-menu-numeral">{locale === 'zh' ? category.numeralZh : category.numeralEn}</span>
+                {category.name[locale]}
               </a>
             ))}
-          </nav>
+            <a class="category-menu-all" href={localePath(locale, '/archive/')}>
+              {locale === 'zh' ? '全部史料' : 'All records'} →
+            </a>
+          </div>
 
           <div class="lang-switch" role="group" aria-label={t.langSwitch.label}>
             <a
@@ -126,6 +153,78 @@ const navItems = [
         </div>
       </div>
     </footer>
+
+    <button
+      type="button"
+      id="origin-toggle"
+      class="origin-toggle"
+      aria-pressed="false"
+      data-label-show={locale === 'zh' ? '显示全部来源' : 'Show all sources'}
+      data-label-hide={locale === 'zh' ? '收起来源' : 'Hide sources'}
+      hidden
+    ></button>
+
+    <script is:inline>
+      // Sources show as small numbered markers; click one, or the page button, to read them.
+      (() => {
+        const tags = Array.from(document.querySelectorAll('cite.origin-tag'));
+        const toggle = document.getElementById('origin-toggle');
+        if (!tags.length || !toggle) return;
+
+        const setOpen = (tag, open) => {
+          tag.classList.toggle('is-collapsed', !open);
+          tag.setAttribute('aria-expanded', String(open));
+        };
+        const flip = (event) => {
+          if (event.target.closest('a')) return;
+          event.preventDefault();
+          event.stopPropagation();
+          const tag = event.currentTarget;
+          setOpen(tag, tag.classList.contains('is-collapsed'));
+        };
+
+        tags.forEach((tag, i) => {
+          tag.dataset.n = String(i + 1);
+          tag.title = tag.textContent.replace(/\s+/g, ' ').trim();
+          tag.tabIndex = 0;
+          tag.setAttribute('role', 'button');
+          tag.addEventListener('click', flip);
+          tag.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') flip(event);
+          });
+        });
+
+        const setAll = (open) => {
+          tags.forEach((tag) => setOpen(tag, open));
+          toggle.setAttribute('aria-pressed', String(open));
+          toggle.textContent = toggle.getAttribute(open ? 'data-label-hide' : 'data-label-show');
+        };
+        let saved = false;
+        try { saved = localStorage.getItem('show-sources') === '1'; } catch {}
+        setAll(saved);
+        toggle.hidden = false;
+        toggle.addEventListener('click', () => {
+          const open = toggle.getAttribute('aria-pressed') !== 'true';
+          setAll(open);
+          try { localStorage.setItem('show-sources', open ? '1' : '0'); } catch {}
+        });
+      })();
+    </script>
+
+    <script is:inline>
+      // Place the category menu under its button.
+      (() => {
+        const button = document.getElementById('category-menu-btn');
+        const menu = document.getElementById('category-menu');
+        if (!button || !menu) return;
+        menu.addEventListener('beforetoggle', (event) => {
+          if (event.newState !== 'open') return;
+          const box = button.getBoundingClientRect();
+          menu.style.top = `${box.bottom + 8}px`;
+          menu.style.left = `${Math.max(8, Math.min(box.left, window.innerWidth - 240))}px`;
+        });
+      })();
+    </script>
 
     <dialog id="lightbox-dialog" class="lightbox-dialog" aria-label={t.lightbox.close}>
       <div class="lightbox-header">

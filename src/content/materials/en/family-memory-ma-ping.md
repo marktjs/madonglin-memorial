@@ -37,7 +37,7 @@ Ma Donglin and Lin Qingzeng sponsored Ma Guohua, who joined the Party’s Jinsha
 
 ## Yalan village branch and the Hang County organization (exhibition panels, original Chinese)
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-family-yalan-branch-panel">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-yalan-branch-panel.jpg" data-zoom-caption="Panel on the founding of the Yalan village branch" data-zoom-alt="Panel on the founding of the Yalan village branch">
     <img src="/images/materials/family-yalan-branch-panel.jpg" alt="Panel on the founding of the Yalan village branch" />
   </button>
@@ -50,7 +50,7 @@ Ma Donglin and Lin Qingzeng sponsored Ma Guohua, who joined the Party’s Jinsha
 
 The panel says Ma Donglin recruited Ma Guohua in the winter of 1926 and, in June 1927, chaired the meeting founding the first village Party branch in Hangzhou, with Ma Guohua as secretary. <cite class="origin-tag">〔Origin: archive summary of the panel〕</cite>
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-family-hang-county-panel">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-hang-county-panel.jpg" data-zoom-caption="Panel on the growth of the Hang County Party organization" data-zoom-alt="Panel on the growth of the Hang County Party organization">
     <img src="/images/materials/family-hang-county-panel.jpg" alt="Panel on the growth of the Hang County Party organization" />
   </button>
@@ -71,7 +71,7 @@ The panel says Ma Donglin recruited Ma Guohua in the winter of 1926 and, in June
 
 ## Prison poem
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-family-prison-poem">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-prison-poem.jpg" data-zoom-caption="Calligraphy of the prison poem" data-zoom-alt="Calligraphy of the prison poem">
     <img src="/images/materials/family-prison-poem.jpg" alt="Calligraphy of the prison poem" />
   </button>
@@ -113,7 +113,7 @@ The calligraphy is a later work; the archive has found no early source for the p
 
 The 2014 register gives: born 1906; native place West Lake District; joined the Party 1926; alternate member of the CCP Zhejiang Provincial Committee; died February 1928 at the Zhejiang Army Prison, Hangzhou; holder Ma Liecheng, son. <cite class="origin-tag">〔Origin: register column of the 2014 certificate〕</cite>
 
-<figure class="artifact-figure">
+<figure class="artifact-figure" id="photo-family-museum-tablet">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-museum-tablet.jpg" data-zoom-caption="Museum tablet for Martyr Ma Donglin" data-zoom-alt="Museum tablet for Martyr Ma Donglin">
     <img src="/images/materials/family-museum-tablet.jpg" alt="Museum tablet for Martyr Ma Donglin" />
   </button>
