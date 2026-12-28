@@ -223,3 +223,4 @@ src/
 | 2026-12-28 | MDL-PHO-002 and 003 now show thumbnails that link to the records holding the full images. | `src/content/materials/{zh,en}/`, `src/styles/global.css` |
 | 2026-12-28 | Photo archive entries show thumbnails in the collection, archive index and related-record lists. | `src/components/` |
 | 2026-12-28 | Photo previews link straight to the picture inside its source record. | `src/content/materials/{zh,en}/`, `src/styles/global.css` |
+| 2026-12-28 | Identified the April 1, 1927 NRA General Headquarters “马秘书处长 / Secretariat Chief Ma” in `src/data/biography.ts` as likely **马文车 (Ma Wenche)** and registered his title/name aliases in `src/middleware.ts` so all mentions across the biography, timeline, and archive auto-link to `/people/ma-wenche/`. | `src/data/biography.ts`, `src/middleware.ts`, `plan.md` (Section 10) |

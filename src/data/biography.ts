@@ -190,8 +190,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
       [
         {
-          text: '4月1日下午三时，代表团赴上海国民革命军总司令部晋谒蒋总司令，请愿撤换公安局长章烈、封闭职工联合会及拘捕杜震卿（次日同报异作「杜震乡」）等人；因蒋氏军务繁忙，由马秘书长代见并允转达。',
-          origin: '《时事新报》1927年4月2日第二张第一版〈杭州总工会代表来沪〉（MDL-DOC-003）',
+          text: '4月1日下午三时，代表团赴上海国民革命军总司令部晋谒蒋总司令，请愿撤换公安局长章烈、封闭职工联合会及拘捕杜震卿（次日同报异作「杜震乡」）等人；因蒋氏军务繁忙，由马秘书处长（原报未署全名，据1927年总司令部职官考订疑为马文车）代见并允转达。',
+          origin: '《时事新报》1927年4月2日第二张第一版〈杭州总工会代表来沪〉（MDL-DOC-003）；职官考订据中文维基百科〈马文车〉',
         },
         {
           text: '4月2日下午四时，代表团在上海总工会议事厅招待新闻记者，由梁子光陈述事变经过，并发表联名呈文；马东林在呈文末尾署名为「杭县农民协会马东林」。',
@@ -230,8 +230,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
       [
         {
-          text: 'At 3:00 p.m. on April 1, the delegation visited General Headquarters in Shanghai to petition Chiang Kai-shek for the dismissal of Zhang Lie, closure of the Workers’ Federation, and arrest of Du Zhenqing (spelled “Du Zhenxiang” the next day); Secretariat Chief Ma received them on Chiang’s behalf.',
-          origin: 'Shishi Xinbao, April 2, 1927, Sheet 2, p. 1 (MDL-DOC-003)',
+          text: 'At 3:00 p.m. on April 1, the delegation visited General Headquarters in Shanghai to petition Chiang Kai-shek for the dismissal of Zhang Lie, closure of the Workers’ Federation, and arrest of Du Zhenqing (spelled “Du Zhenxiang” the next day); Secretariat Chief Ma (given without personal name in the report, likely Ma Wenche based on 1927 NRA General Headquarters officeholders) received them on Chiang’s behalf.',
+          origin: 'Shishi Xinbao, April 2, 1927, Sheet 2, p. 1 (MDL-DOC-003); identification cross-checked with Chinese Wikipedia (“马文车”)',
         },
         {
           text: 'At 4:00 p.m. on April 2, the delegates briefed the press at the Shanghai General Labor Union assembly hall (with Liang Ziguang presenting the events) and co-signed a formal petition, on which Ma signed as “Hang County Peasant Association, Ma Donglin.”',
