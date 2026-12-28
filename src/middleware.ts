@@ -32,6 +32,7 @@ for (const [n, s] of [["夷初", "ma-xulun"], ["马夷初", "ma-xulun"], ["孑�
 for (const [n, s] of [["楊委員銓", "yang-xingfo"], ["鈕委員永建", "niu-yongjian"], ["孫總理", "sun-yat-sen"], ["孫文", "sun-yat-sen"], ["列甯", "lenin"], ["吳稚暉", "wu-zhihui"], ["黃季寬", "huang-shaohong"]]) add(n, `/people/${s}/`);
 add('兰芳', '/people/zhuo-lanfang/');
 add('徐重平', '/people/xu-zhongping/');
+for (const [n, s] of [['汤剑豪', 'tang-yuanbing'], ['Tang Jianhao', 'tang-yuanbing'], ['赵晋先', 'men-qichong'], ['沈似莲', 'shen-zhitian'], ['李舍珍', 'li-suzhen'], ['Li Shezhen', 'li-suzhen']]) add(n, `/people/${s}/`);
 for (const n of ['马秘书处长', '馬秘書處長', '马秘书长', '马处长', '馬處長', '马文车', '馬文車', 'Secretariat Chief Ma', 'Chief Ma', 'Ma Wenche']) add(n, '/people/ma-wenche/');
 for (const pub of PUBLICATIONS) {
   for (const alias of pub.aliases) add(alias, `/publications/${pub.slug}/`);

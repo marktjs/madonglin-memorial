@@ -11,7 +11,9 @@ export type PersonGroup =
   | 'publishers'
   | 'northern-expedition'
   | 'martyr-certificate'
-  | 'family-record';
+  | 'family-record'
+  | 'literature-record'
+  | 'source-authors';
 
 export interface PersonArchiveMention {
   archiveId: string;
@@ -55,6 +57,8 @@ export const PERSON_GROUPS: PersonGroup[] = [
   'northern-expedition',
   'martyr-certificate',
   'family-record',
+  'literature-record',
+  'source-authors',
 ];
 
 const QINGDANG_WIKI_URL =
@@ -168,10 +172,13 @@ export const PEOPLE: PersonRecord[] = [
         origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）；籍贯另据马氏家族成员口述（本馆资料提供者转述）',
       },
       {
-        text: '公开网络党史文章另记其为浙江嵊州人、字旭初、曾用名施仁（生于1906年，就义日期另说1928年2月28日）；2月28日一说与悼文、墓碑所记2月8日不合。',
-        origin: '公开网络文章（搜狐“青年话党史”，2021-07-10）与 MDL-BIO-001 比勘',
-        originUrl: 'https://www.sohu.com/a/476615203_121123831',
+        text: "公开网络党史文章记他为浙江嵊州人、字旭初、曾用名施仁，生于1906年；另一篇党史文章记就义日期为1928年2月28日，与悼文、墓碑所记2月8日不合。",
+        origin: "搜狐“青年话党史”（字号、籍贯、生年）；中国军网英烈纪念堂转载省委党史和文献研究室文章（2月28日说）",
+        originUrl: "http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html",
       },
+      {"text":"1928年2月10日《时报》报道：浙江特种刑庭庭长钱西樵于2月8日呈请枪决张秋人、叶天底、赵晋先、沈似莲、马东林五人，经省政府委员会议决照准，当日下午在陆军监狱执行。","origin":"彭小瑜文（引《时报》1928年2月10日〈浙省枪决共党五名〉），《中华读书报》2012-12-19","originUrl":"https://epaper.gmw.cn/zhdsb/html/2012-12/19/nw.D110000zhdsb_20121219_1-15.htm"},
+      {"text":"省委党史研究室文章记，他1926年经卓兰芳、郦咸明介绍加入中国共产党。","origin":"张守刚〈马东林：“人囚西湖，卧薪尝胆”〉，中共浙江省委党史和文献研究室（中国军网英烈纪念堂转载，2024-03-26）","originUrl":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html"},
+      {"text":"该文记，1927年3月31日他率400多名农民参加抗议解散杭州总工会的集会与游行，遭军警开枪镇压时负伤脱险；4月13日与宣中华等63人一同被登报通缉。","origin":"张守刚〈马东林：“人囚西湖，卧薪尝胆”〉，中共浙江省委党史和文献研究室（中国军网英烈纪念堂转载，2024-03-26）","originUrl":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html"},
     ],
     summaryEn: [
       {
@@ -187,10 +194,13 @@ export const PEOPLE: PersonRecord[] = [
         origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002)',
       },
       {
-        text: 'Public online party-history articles additionally cite Zhejiang Shengzhou ancestry, courtesy name Xuchu, alias Shi Ren, birth year 1906, and an alternative execution date of February 28, 1928; the February 28 date conflicts with the February 8 given by both the 1928 essay and the stele.',
-        origin: 'Public Sohu party-history article (2021-07-10) compared with MDL-BIO-001',
-        originUrl: 'https://www.sohu.com/a/476615203_121123831',
+        text: "Public party-history articles give Shengzhou, Zhejiang, as his native place, Xuchu as his courtesy name, Shi Ren as an alias and 1906 as his birth year; one of them dates his death to February 28, 1928, which conflicts with the February 8 of the memorial essay and the stele.",
+        origin: "Sohu “Youth Talk Party History” (names, origin, birth year); China Military Online reprint of a Zhejiang Party History Research Office article (February 28)",
+        originUrl: "http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html",
       },
+      {"text":"Shibao reported on February 10, 1928 that on February 8 the head of the Zhejiang special criminal court, Qian Xiqiao, asked for the execution of Zhang Qiuren, Ye Tiandi, Zhao Jinxian, Shen Silian and Ma Donglin; the provincial government approved, and they were shot that afternoon at the Army Prison.","origin":"Peng Xiaoyu, China Reading Weekly, Dec. 19, 2012, quoting Shibao, Feb. 10, 1928","originUrl":"https://epaper.gmw.cn/zhdsb/html/2012-12/19/nw.D110000zhdsb_20121219_1-15.htm"},
+      {"text":"A provincial party-history article states that he joined the CCP in 1926, introduced by Zhuo Lanfang and Li Xianming.","origin":"Zhang Shougang, biography of Ma Donglin, CCP Zhejiang Party History Research Office (China Military Online, Mar. 26, 2024)","originUrl":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html"},
+      {"text":"According to the same article, on March 31, 1927 he led more than 400 peasants in the rally and march against the dissolution of the Hangzhou General Labor Union and escaped wounded when police opened fire; on April 13 he was one of 63 people, Xuan Zhonghua among them, named in a published wanted notice.","origin":"Zhang Shougang, biography of Ma Donglin, CCP Zhejiang Party History Research Office (China Military Online, Mar. 26, 2024)","originUrl":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html"},
     ],
     externalLinks: [
       {
@@ -200,6 +210,8 @@ export const PEOPLE: PersonRecord[] = [
         kind: 'reference',
       },
       QINGDANG_EVENT_LINK,
+      {"labelZh":"中国军网英烈纪念堂：马东林（省委党史和文献研究室文）","labelEn":"China Military Online memorial: Ma Donglin","url":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html","kind":"reference"},
+      {"labelZh":"中华读书报（2012-12-19）：引1928年《时报》处决报道","labelEn":"China Reading Weekly (2012): 1928 Shibao execution report","url":"https://epaper.gmw.cn/zhdsb/html/2012-12/19/nw.D110000zhdsb_20121219_1-15.htm","kind":"reference"},
     ],
   },
   {
@@ -233,6 +245,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈卓兰芳〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E5%8D%93%E5%85%B0%E8%8A%B3',
       },
+      {"text":"1927年初他赴上海参加党校学习，四一二政变后回奉化布置隐蔽工作，4至5月赴武汉出席中共五大。","origin":"中文维基百科〈卓兰芳〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%8D%93%E5%85%B0%E8%8A%B3"},
+      {"text":"1930年4月起任中共中央巡视员，巡视浙江各地并组织诸暨、建德农民暴动。","origin":"中文维基百科〈卓兰芳〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%8D%93%E5%85%B0%E8%8A%B3"},
     ],
     summaryEn: [
       {
@@ -245,6 +259,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese Wikipedia, “卓兰芳”',
         originUrl: 'https://zh.wikipedia.org/wiki/%E5%8D%93%E5%85%B0%E8%8A%B3',
       },
+      {"text":"In early 1927 he attended a party training course in Shanghai; after the April 12 coup he arranged underground work in Fenghua, then attended the CCP’s Fifth Congress in Wuhan (April–May).","origin":"Chinese Wikipedia, “卓兰芳”","originUrl":"https://zh.wikipedia.org/wiki/%E5%8D%93%E5%85%B0%E8%8A%B3"},
+      {"text":"From April 1930 he was a Central Committee inspector in Zhejiang and organized peasant uprisings in Zhuji and Jiande.","origin":"Chinese Wikipedia, “卓兰芳”","originUrl":"https://zh.wikipedia.org/wiki/%E5%8D%93%E5%85%B0%E8%8A%B3"},
     ],
     externalLinks: [
       {
@@ -286,6 +302,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈张秋人〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E5%BC%A0%E7%A7%8B%E4%BA%BA',
       },
+      {"text":"他1927年9月到杭州接任后不久即在西湖被跟踪，曾跳入湖中毁掉党员名单，随后被关入浙江陆军监狱。","origin":"秦原〈省委书记上任次日 就在西湖边被捕〉，《杭州党史》（中国作家网，2018-04-09）","originUrl":"http://www.chinawriter.com.cn/n1/2018/0409/c416789-29915164.html"},
     ],
     summaryEn: [
       {
@@ -298,6 +315,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese Wikipedia, “张秋人”',
         originUrl: 'https://zh.wikipedia.org/wiki/%E5%BC%A0%E7%A7%8B%E4%BA%BA',
       },
+      {"text":"Shortly after arriving in Hangzhou in September 1927 he was trailed on West Lake, jumped into the water to destroy a list of party members, and was then held in the Zhejiang Army Prison.","origin":"Qin Yuan, Hangzhou Party History (China Writers Net, Apr. 9, 2018)","originUrl":"http://www.chinawriter.com.cn/n1/2018/0409/c416789-29915164.html"},
     ],
     externalLinks: [
       {
@@ -306,6 +324,7 @@ export const PEOPLE: PersonRecord[] = [
         url: 'https://zh.wikipedia.org/wiki/%E5%BC%A0%E7%A7%8B%E4%BA%BA',
         kind: 'wikipedia-zh',
       },
+      {"labelZh":"中国作家网：张秋人在西湖边被捕（《杭州党史》）","labelEn":"China Writers Net: Zhang Qiuren’s arrest (Hangzhou Party History)","url":"http://www.chinawriter.com.cn/n1/2018/0409/c416789-29915164.html","kind":"reference"},
     ],
   },
   {
@@ -339,6 +358,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: '浙江党史网〈叶天底〉与中文维基百科〈中共苏州独立支部旧址〉',
         originUrl: 'https://www.zjds.org.cn/dsdm/37819.html',
       },
+      {"text":"1927年11月他在上虞谢家桥患重病时被捕，旋押往杭州浙江陆军监狱。","origin":"〈丰碑——叶天底〉，浙江党史和文献网，2021-07-08","originUrl":"https://www.zjds.org.cn/dsdm/37819.html"},
+      {"text":"1928年2月3日他致兄绝命书，2月8日因病不能行走，被用门板抬赴刑场。","origin":"〈丰碑——叶天底〉，浙江党史和文献网，2021-07-08","originUrl":"https://www.zjds.org.cn/dsdm/37819.html"},
     ],
     summaryEn: [
       {
@@ -351,6 +372,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Zhejiang Party History Network & Chinese Wikipedia (“中共苏州独立支部旧址”)',
         originUrl: 'https://www.zjds.org.cn/dsdm/37819.html',
       },
+      {"text":"In November 1927 he was arrested, gravely ill, at Xiejiaqiao in Shangyu and taken to the Zhejiang Army Prison in Hangzhou.","origin":"Zhejiang Party History and Documents website, July 8, 2021","originUrl":"https://www.zjds.org.cn/dsdm/37819.html"},
+      {"text":"He wrote a farewell letter to his elder brother on February 3, 1928, and on February 8, too ill to walk, was carried to the execution ground on a door plank.","origin":"Zhejiang Party History and Documents website, July 8, 2021","originUrl":"https://www.zjds.org.cn/dsdm/37819.html"},
     ],
     externalLinks: [
       {
@@ -399,9 +422,10 @@ export const PEOPLE: PersonRecord[] = [
       },
       {
         text: '赵晋先曾任中共杭州县委常委，1927年12月10日杭州县委西湖饭店会议遭密告被捕，1928年2月8日经浙江特种刑事地方临时法庭呈准枪决于杭州。',
-        origin: '中文维基百科〈中国共产党杭州市委员会〉及《中华读书报》（2012-12-19）',
+        origin: "中文维基百科〈中国共产党杭州市委员会〉（被捕经过）；《中华读书报》2012-12-19（处决）",
         originUrl: 'https://epaper.gmw.cn/zhdsb/html/2012-12/19/nw.D110000zhdsb_20121219_1-15.htm',
       },
+      {"text":"1928年2月10日《时报》所列2月8日处决名单中有“赵晋先”，报道称系经浙江省政府委员会议决照准后，当日下午在陆军监狱枪决。","origin":"彭小瑜文（引《时报》1928年2月10日〈浙省枪决共党五名〉），《中华读书报》2012-12-19","originUrl":"https://epaper.gmw.cn/zhdsb/html/2012-12/19/nw.D110000zhdsb_20121219_1-15.htm"},
     ],
     summaryEn: [
       {
@@ -411,9 +435,10 @@ export const PEOPLE: PersonRecord[] = [
       },
       {
         text: 'As a standing committee member of the CCP Hangzhou County Committee, Zhao was arrested during the December 10, 1927 raid on the West Lake Hotel meeting and executed in Hangzhou on February 8, 1928.',
-        origin: 'Chinese Wikipedia & China Reading Weekly (2012-12-19)',
+        origin: "Chinese Wikipedia, “中国共产党杭州市委员会” (arrest); China Reading Weekly, Dec. 19, 2012 (execution)",
         originUrl: 'https://epaper.gmw.cn/zhdsb/html/2012-12/19/nw.D110000zhdsb_20121219_1-15.htm',
       },
+      {"text":"Shibao of February 10, 1928 lists “Zhao Jinxian” among those shot on the afternoon of February 8 at the Army Prison, after approval by the Zhejiang provincial government.","origin":"Peng Xiaoyu, China Reading Weekly, Dec. 19, 2012, quoting Shibao, Feb. 10, 1928","originUrl":"https://epaper.gmw.cn/zhdsb/html/2012-12/19/nw.D110000zhdsb_20121219_1-15.htm"},
     ],
     externalLinks: [
       {
@@ -462,9 +487,11 @@ export const PEOPLE: PersonRecord[] = [
       },
       {
         text: '沈资田曾任中共浙江省委委员、杭州县委书记，1927年12月初留在杭州重建县委并筹备农暴，12月10日在西湖饭店会议被捕，1928年2月8日与张秋人等一同遇害。',
-        origin: '中文维基百科〈中国共产党杭州市委员会〉及《中华读书报》（2012-12-19）',
+        origin: "中文维基百科〈中国共产党杭州市委员会〉（被捕经过）；《中华读书报》2012-12-19（处决）",
         originUrl: 'https://epaper.gmw.cn/zhdsb/html/2012-12/19/nw.D110000zhdsb_20121219_1-15.htm',
       },
+      {"text":"上海烈士资料记沈资田生于1892年，上海人，1921年加入社会主义青年团后转党，曾任中共上海南市部委书记，并在上海工人三次武装起义中任南市指挥员。","origin":"上海市退役军人事务局〈沈资田〉（黄浦区烈士介绍，2019）","originUrl":"https://tyjr.sh.gov.cn/shtyjrswj/hpq/20191118/0036-78fd157f-7ddc-4736-82fd-b30136561cf1.html"},
+      {"text":"四一二政变后他遭通缉，转赴杭州，任江干区、中城区区委书记等职，1927年12月被捕。","origin":"上海市退役军人事务局〈沈资田〉（黄浦区烈士介绍，2019）","originUrl":"https://tyjr.sh.gov.cn/shtyjrswj/hpq/20191118/0036-78fd157f-7ddc-4736-82fd-b30136561cf1.html"},
     ],
     summaryEn: [
       {
@@ -474,9 +501,11 @@ export const PEOPLE: PersonRecord[] = [
       },
       {
         text: 'Serving as CCP Zhejiang Provincial Committee member and Hangzhou County Committee secretary, he rebuilt the county committee in December 1927, was arrested at the December 10 West Lake Hotel meeting, and was executed alongside Zhang Qiuren and Ma Donglin on February 8, 1928.',
-        origin: 'Chinese Wikipedia & China Reading Weekly (2012-12-19)',
+        origin: "Chinese Wikipedia, “中国共产党杭州市委员会” (arrest); China Reading Weekly, Dec. 19, 2012 (execution)",
         originUrl: 'https://epaper.gmw.cn/zhdsb/html/2012-12/19/nw.D110000zhdsb_20121219_1-15.htm',
       },
+      {"text":"A Shanghai martyr register gives Shen Zitian’s birth year as 1892 and origin as Shanghai; he joined the Socialist Youth League in 1921 and then the CCP, headed the party’s Nanshi branch committee, and commanded in Nanshi during the three Shanghai workers’ uprisings.","origin":"Shanghai Veterans Affairs Bureau, martyr entry for Shen Zitian (Huangpu District, 2019)","originUrl":"https://tyjr.sh.gov.cn/shtyjrswj/hpq/20191118/0036-78fd157f-7ddc-4736-82fd-b30136561cf1.html"},
+      {"text":"Wanted after the April 12 coup, he moved to Hangzhou, served as party secretary of the Jianggan and Zhongcheng districts, and was arrested in December 1927.","origin":"Shanghai Veterans Affairs Bureau, martyr entry for Shen Zitian (Huangpu District, 2019)","originUrl":"https://tyjr.sh.gov.cn/shtyjrswj/hpq/20191118/0036-78fd157f-7ddc-4736-82fd-b30136561cf1.html"},
     ],
     externalLinks: [
       {
@@ -491,6 +520,7 @@ export const PEOPLE: PersonRecord[] = [
         url: 'https://epaper.gmw.cn/zhdsb/html/2012-12/19/nw.D110000zhdsb_20121219_1-15.htm',
         kind: 'reference',
       },
+      {"labelZh":"上海市退役军人事务局：沈资田","labelEn":"Shanghai Veterans Affairs Bureau: Shen Zitian","url":"https://tyjr.sh.gov.cn/shtyjrswj/hpq/20191118/0036-78fd157f-7ddc-4736-82fd-b30136561cf1.html","kind":"reference"},
     ],
   },
 
@@ -730,7 +760,7 @@ export const PEOPLE: PersonRecord[] = [
         originUrl: 'http://www.81.cn/yljnt_208627/ylml/S_208648/7909123.html',
       },
       {
-        text: '相关资料记载，1927年“四一二”事变后沈干城等沪杭甬铁路总工会执委被捕受审期间，许重平亦受牵连，后经多方周旋获释脱险。',
+        text: "相关资料记载，1927年沈干城等沪杭甬铁路总工会执委被捕期间，许重平亦受牵连，后因沈干城极力开脱，与王汝高一同获释出狱。",
         origin: '中国军网英烈纪念堂相关资料',
         originUrl: 'http://www.81.cn/yljnt_208627/ylml/S_208648/7909123.html',
       },
@@ -742,7 +772,7 @@ export const PEOPLE: PersonRecord[] = [
         originUrl: 'http://www.81.cn/yljnt_208627/ylml/S_208648/7909123.html',
       },
       {
-        text: 'Those records indicate that during the 1927 arrests of Shanghai–Hangzhou–Ningbo Railway General Labor Union executives alongside Shen Gancheng, Xu Zhongping was implicated and later released.',
+        text: "Those records say that during the 1927 arrests of the Shanghai–Hangzhou–Ningbo Railway General Labor Union executives, Xu Zhongping was implicated, and was released with Wang Rugao after Shen Gancheng strenuously cleared them.",
         origin: 'China Military Online memorial record',
         originUrl: 'http://www.81.cn/yljnt_208627/ylml/S_208648/7909123.html',
       },
@@ -760,6 +790,8 @@ export const PEOPLE: PersonRecord[] = [
     slug: 'jin-baishun',
     nameZh: '金百顺',
     nameEn: 'Jin Baishun',
+    lifespanZh: "1878—1954",
+    lifespanEn: "1878–1954",
     aliasesZh: '原报繁体：金百順',
     aliasesEn: 'Traditional: 金百順',
     group: 'hangzhou-delegation',
@@ -785,6 +817,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: '维基文库：《申报》1927年7月24日、7月26日',
         originUrl: 'https://zh.wikisource.org/wiki/%E7%94%B3%E5%A0%B1/1927/07/24',
       },
+      {"text":"金百顺即近代金融家金润泉（1878—1954，名百顺），萧山金西桥村（今蜀山街道）人，钱庄学徒出身，1909年任大清银行浙江分行经理，后长期主持中国银行浙江（杭州）分行。","origin":"萧山区政府网〈金润泉的信用，确立了其浙江金融的领袖地位〉，2024-09-19","originUrl":"https://www.xiaoshan.gov.cn/art/2024/9/19/art_1229433350_59103994.html"},
+      {"text":"他曾任杭州商会会长，中华人民共和国成立后任政协杭州市第一届委员会副主席。","origin":"杭州网〈金润泉陈列室正式启用〉（2014-08-25）及萧山区政府网","originUrl":"https://hznews.hangzhou.com.cn/xinzheng/quxian/content/2014-08/25/content_5416546.htm"},
     ],
     summaryEn: [
       {
@@ -797,6 +831,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Wikisource: Shenbao, July 24 & 26, 1927',
         originUrl: 'https://zh.wikisource.org/wiki/%E7%94%B3%E5%A0%B1/1927/07/24',
       },
+      {"text":"Jin Baishun is the banker Jin Runquan (1878–1954, given name Baishun) of Xiaoshan; a former native-bank apprentice, he became manager of the Da-Qing Bank’s Zhejiang branch in 1909 and later long headed the Bank of China’s branch in Hangzhou.","origin":"Xiaoshan District Government website, Sept. 19, 2024","originUrl":"https://www.xiaoshan.gov.cn/art/2024/9/19/art_1229433350_59103994.html"},
+      {"text":"He also headed the Hangzhou chamber of commerce and after 1949 was a vice-chairman of the first Hangzhou committee of the CPPCC.","origin":"Hangzhou.com.cn, Aug. 25, 2014, and Xiaoshan District Government website","originUrl":"https://hznews.hangzhou.com.cn/xinzheng/quxian/content/2014-08/25/content_5416546.htm"},
     ],
     externalLinks: [
       {
@@ -811,6 +847,8 @@ export const PEOPLE: PersonRecord[] = [
         url: 'https://zh.wikisource.org/wiki/%E7%94%B3%E5%A0%B1/1927/07/26',
         kind: 'wikisource',
       },
+      {"labelZh":"萧山区政府网：金润泉","labelEn":"Xiaoshan District Government: Jin Runquan","url":"https://www.xiaoshan.gov.cn/art/2024/9/19/art_1229433350_59103994.html","kind":"reference"},
+      {"labelZh":"杭州网：金润泉陈列室","labelEn":"Hangzhou.com.cn: Jin Runquan exhibition room","url":"https://hznews.hangzhou.com.cn/xinzheng/quxian/content/2014-08/25/content_5416546.htm","kind":"reference"},
     ],
   },
 
@@ -923,6 +961,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈孫傳芳〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E5%AD%AB%E5%82%B3%E8%8A%B3',
       },
+      {"text":"1927年3月南京失守后，其势力仅剩长江以北的江苏地区；1935年在天津刺杀他的是为父报仇的施剑翘。","origin":"中文维基百科〈孫傳芳〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%AD%AB%E5%82%B3%E8%8A%B3"},
     ],
     summaryEn: [
       {
@@ -935,6 +974,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'English Wikipedia, “Sun Chuanfang”',
         originUrl: 'https://en.wikipedia.org/wiki/Sun_Chuanfang',
       },
+      {"text":"After losing Nanjing in March 1927 he held only the part of Jiangsu north of the Yangtze; his assassin in 1935 was Shi Jianqiao, avenging her father.","origin":"Chinese Wikipedia, “孫傳芳”","originUrl":"https://zh.wikipedia.org/wiki/%E5%AD%AB%E5%82%B3%E8%8A%B3"},
     ],
     externalLinks: [
       {
@@ -994,6 +1034,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: '抗日战争纪念网〈章烈〉及维基文库《申报》1927年7月26日',
         originUrl: 'https://m.krzzjn.com/show-1495-73080.html',
       },
+      {"text":"章烈字一定，杭州卸任后历任南京下关公安分局局长、武进及辉县县长，抗战时期任陕西行政督察专员，1941年因病辞职，后在西安病逝。","origin":"〈黄埔军校第一二期步科考官章烈〉，抗日战争纪念网，2018-05-09","originUrl":"https://m.krzzjn.com/show-1495-73080.html"},
+      {"text":"中共党史文章记，1927年3月31日他率军警冲入杭州湖滨抗议集会企图强行解散。","origin":"张守刚〈马东林：“人囚西湖，卧薪尝胆”〉，中共浙江省委党史和文献研究室（中国军网英烈纪念堂转载，2024-03-26）","originUrl":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html"},
     ],
     summaryEn: [
       {
@@ -1006,6 +1048,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'KRZZJN & Wikisource (Shenbao, July 26, 1927)',
         originUrl: 'https://m.krzzjn.com/show-1495-73080.html',
       },
+      {"text":"Zhang Lie (courtesy name Yiding) later headed the Xiaguan police sub-bureau in Nanjing, served as magistrate of Wujin and Huixian, and was a regional inspector-commissioner in Shaanxi during the War of Resistance; he resigned for illness in 1941 and died in Xi’an.","origin":"Anti-Japanese War Memorial Net, May 9, 2018","originUrl":"https://m.krzzjn.com/show-1495-73080.html"},
+      {"text":"A CCP party-history article records that on March 31, 1927 he led police into the protest rally at the Hangzhou lakeside and tried to break it up.","origin":"Zhang Shougang, biography of Ma Donglin, CCP Zhejiang Party History Research Office (China Military Online, Mar. 26, 2024)","originUrl":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html"},
     ],
     externalLinks: [
       {
@@ -1106,6 +1150,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈马文车〉及党史文化网资料',
         originUrl: 'https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6',
       },
+      {"text":"他1911年毕业于浙江两级师范学堂，后赴日本法政大学留学，1925年起在黄埔军校、广州及国民政府军事系统任职。","origin":"中文维基百科〈马文车〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6"},
+      {"text":"1927年他曾设法营救被张静江逮捕的褚辅成、沈钧儒。","origin":"中文维基百科〈马文车〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6"},
     ],
     summaryEn: [
       {
@@ -1118,6 +1164,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese Wikipedia, “马文车”',
         originUrl: 'https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6',
       },
+      {"text":"He graduated from the Zhejiang Two-Level Normal School in 1911, studied at Hosei University in Japan, and from 1925 held posts at Whampoa, in Guangzhou and in the Nationalist military administration.","origin":"Chinese Wikipedia, “马文车”","originUrl":"https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6"},
+      {"text":"In 1927 he tried to rescue Chu Fucheng and Shen Junru, who had been arrested on Zhang Jingjiang’s orders.","origin":"Chinese Wikipedia, “马文车”","originUrl":"https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6"},
     ],
     externalLinks: [
       {
@@ -1135,7 +1183,7 @@ export const PEOPLE: PersonRecord[] = [
     aliasesZh: '4月2日报作「杜震卿」，4月3日报作「杜震鄉」',
     aliasesEn: 'Printed 杜震卿 on Apr. 2 and 杜震鄉 on Apr. 3, 1927',
     group: 'officials-opponents',
-    wikiStatus: 'archive-only',
+    wikiStatus: 'reference',
     roleInArchiveZh: '杭州总工会指认之东阳工界同乡会 / 职工联合会为首者',
     roleInArchiveEn: 'Named by the Hangzhou union as a leader of the rival Workers’ Federation',
     archiveMentions: [
@@ -1161,6 +1209,8 @@ export const PEOPLE: PersonRecord[] = [
         text: '据本馆所藏《时事新报》1927年4月2日与3日报道，杭州总工会方面指其为东阳工界同乡会及职工联合会首要分子并呈请拘捕。',
         origin: '本馆 MDL-DOC-001、MDL-DOC-003',
       },
+      {"text":"五卅运动期间，东阳旅省绅商杜震芗、张浩、赵伯苏组织东阳工界协会声援上海罢工，该会至1927年3月号称会员10万余人；陈希豪以此为基础组织杭州职工联合会和纠察队，与杭州总工会对抗。","origin":"王才友〈“丁惟汾系”与国民党派系政治〉，《历史研究》2026年第1期（中国历史研究院腾讯账号转载）","originUrl":"https://news.qq.com/rain/a/20260408A07K4Z00"},
+      {"text":"1927年3月初，国民党东阳县党部的西山会议派人士联络张浩、杜震芗等东阳旅杭保守派，计划“清党”。","origin":"王才友〈中国共产党东阳党组织嵌入与革命发展的地方特质（1923—1928）〉，《近代史研究》2024年第4期","originUrl":"http://marxism.cass.cn/dsydj/202408/t20240814_5772021.shtml"},
     ],
     summaryEn: [
       {
@@ -1171,8 +1221,13 @@ export const PEOPLE: PersonRecord[] = [
         text: 'Shishi Xinbao reports from April 2–3, 1927 show the Hangzhou General Labor Union accusing him of organizing the rival Workers’ Federation and demanding his arrest.',
         origin: 'Archive records MDL-DOC-001 & MDL-DOC-003',
       },
+      {"text":"During the May Thirtieth Movement, Du Zhenxiang, Zhang Hao and Zhao Bosu, Dongyang gentry-merchants living in Hangzhou, formed a Dongyang workers’ association that claimed over 100,000 members by March 1927; Chen Xihao built on it to set up the Hangzhou Workers’ Federation and pickets opposing the General Labor Union.","origin":"Wang Caiyou, “The Ding Weifen Group and KMT Factional Politics,” Historical Research 2026, no. 1 (reposted by the Chinese Academy of History)","originUrl":"https://news.qq.com/rain/a/20260408A07K4Z00"},
+      {"text":"In early March 1927, Western Hills faction members of the Dongyang KMT organization contacted Zhang Hao, Du Zhenxiang and other Dongyang conservatives in Hangzhou to plan a party purge.","origin":"Wang Caiyou, article on the CCP organization in Dongyang, 1923–1928, Modern Chinese History Studies 2024, no. 4","originUrl":"http://marxism.cass.cn/dsydj/202408/t20240814_5772021.shtml"},
     ],
-    externalLinks: [],
+    externalLinks: [
+      {"labelZh":"历史研究（2026）：“丁惟汾系”与国民党派系政治","labelEn":"Historical Research (2026): the Ding Weifen group","url":"https://news.qq.com/rain/a/20260408A07K4Z00","kind":"reference"},
+      {"labelZh":"近代史研究（2024）：东阳党组织研究","labelEn":"Modern Chinese History Studies (2024): Dongyang","url":"http://marxism.cass.cn/dsydj/202408/t20240814_5772021.shtml","kind":"reference"}
+    ],
   },
   {
     slug: 'zhang-hao',
@@ -1181,7 +1236,7 @@ export const PEOPLE: PersonRecord[] = [
     aliasesZh: '原报异文：〈总罢工决定办法〉作「張濠」，下文作「張浩」（注：非化名张浩的林育英）',
     aliasesEn: 'Also printed 張濠; distinct from CCP leader Lin Yuying (alias Zhang Hao)',
     group: 'officials-opponents',
-    wikiStatus: 'archive-only',
+    wikiStatus: 'reference',
     roleInArchiveZh: '杭州总工会指认之东阳工界同乡会 / 职工联合会骨干',
     roleInArchiveEn: 'Named by the Hangzhou union as a rival Workers’ Federation leader',
     archiveMentions: [
@@ -1201,6 +1256,8 @@ export const PEOPLE: PersonRecord[] = [
         text: '维基百科〈张浩〉消歧义页虽列有多位同名人物（如林育英化名张浩），但均不能确认为本件所述杭州工潮中的张浩，故暂归仅见本馆条目。',
         origin: '维基百科API检索与本馆考订说明',
       },
+      {"text":"五卅运动期间，东阳旅省绅商杜震芗、张浩、赵伯苏组织东阳工界协会声援上海罢工，该会至1927年3月号称会员10万余人；陈希豪以此为基础组织杭州职工联合会和纠察队，与杭州总工会对抗。","origin":"王才友〈“丁惟汾系”与国民党派系政治〉，《历史研究》2026年第1期（中国历史研究院腾讯账号转载）","originUrl":"https://news.qq.com/rain/a/20260408A07K4Z00"},
+      {"text":"1927年3月初，国民党东阳县党部的西山会议派人士联络张浩、杜震芗等东阳旅杭保守派，计划“清党”。","origin":"王才友〈中国共产党东阳党组织嵌入与革命发展的地方特质（1923—1928）〉，《近代史研究》2024年第4期","originUrl":"http://marxism.cass.cn/dsydj/202408/t20240814_5772021.shtml"},
     ],
     summaryEn: [
       {
@@ -1211,8 +1268,13 @@ export const PEOPLE: PersonRecord[] = [
         text: 'Although Wikipedia lists several namesakes (including CCP leader Lin Yuying’s alias), none can be confirmed as this individual, so the entry remains archive-only.',
         origin: 'Wikipedia API check & editorial verification',
       },
+      {"text":"During the May Thirtieth Movement, Du Zhenxiang, Zhang Hao and Zhao Bosu, Dongyang gentry-merchants living in Hangzhou, formed a Dongyang workers’ association that claimed over 100,000 members by March 1927; Chen Xihao built on it to set up the Hangzhou Workers’ Federation and pickets opposing the General Labor Union.","origin":"Wang Caiyou, “The Ding Weifen Group and KMT Factional Politics,” Historical Research 2026, no. 1 (reposted by the Chinese Academy of History)","originUrl":"https://news.qq.com/rain/a/20260408A07K4Z00"},
+      {"text":"In early March 1927, Western Hills faction members of the Dongyang KMT organization contacted Zhang Hao, Du Zhenxiang and other Dongyang conservatives in Hangzhou to plan a party purge.","origin":"Wang Caiyou, article on the CCP organization in Dongyang, 1923–1928, Modern Chinese History Studies 2024, no. 4","originUrl":"http://marxism.cass.cn/dsydj/202408/t20240814_5772021.shtml"},
     ],
-    externalLinks: [],
+    externalLinks: [
+      {"labelZh":"历史研究（2026）：“丁惟汾系”与国民党派系政治","labelEn":"Historical Research (2026): the Ding Weifen group","url":"https://news.qq.com/rain/a/20260408A07K4Z00","kind":"reference"},
+      {"labelZh":"近代史研究（2024）：东阳党组织研究","labelEn":"Modern Chinese History Studies (2024): Dongyang","url":"http://marxism.cass.cn/dsydj/202408/t20240814_5772021.shtml","kind":"reference"}
+    ],
   },
   {
     slug: 'zhao-bosu',
@@ -1221,7 +1283,7 @@ export const PEOPLE: PersonRecord[] = [
     aliasesZh: '原报繁体：趙伯素',
     aliasesEn: 'Traditional: 趙伯素',
     group: 'officials-opponents',
-    wikiStatus: 'archive-only',
+    wikiStatus: 'reference',
     roleInArchiveZh: '杭州总工会指认之职工联合会骨干',
     roleInArchiveEn: 'Named by the Hangzhou union as a rival Workers’ Federation figure',
     archiveMentions: [
@@ -1241,6 +1303,7 @@ export const PEOPLE: PersonRecord[] = [
         text: '据本馆 MDL-DOC-001，杭州总工会方面在呈文、复工条例与致武汉电中均点名要求严办赵伯素。',
         origin: '本馆 MDL-DOC-001',
       },
+      {"text":"五卅运动期间，东阳旅省绅商杜震芗、张浩、赵伯苏组织东阳工界协会声援上海罢工，该会至1927年3月号称会员10万余人；陈希豪以此为基础组织杭州职工联合会和纠察队，与杭州总工会对抗。","origin":"王才友〈“丁惟汾系”与国民党派系政治〉，《历史研究》2026年第1期（中国历史研究院腾讯账号转载）","originUrl":"https://news.qq.com/rain/a/20260408A07K4Z00"},
     ],
     summaryEn: [
       {
@@ -1251,8 +1314,11 @@ export const PEOPLE: PersonRecord[] = [
         text: 'In MDL-DOC-001, the Hangzhou General Labor Union names Zhao Bosu among the rival leaders whose arrest it demanded.',
         origin: 'Archive record MDL-DOC-001',
       },
+      {"text":"During the May Thirtieth Movement, Du Zhenxiang, Zhang Hao and Zhao Bosu, Dongyang gentry-merchants living in Hangzhou, formed a Dongyang workers’ association that claimed over 100,000 members by March 1927; Chen Xihao built on it to set up the Hangzhou Workers’ Federation and pickets opposing the General Labor Union.","origin":"Wang Caiyou, “The Ding Weifen Group and KMT Factional Politics,” Historical Research 2026, no. 1 (reposted by the Chinese Academy of History)","originUrl":"https://news.qq.com/rain/a/20260408A07K4Z00"},
     ],
-    externalLinks: [],
+    externalLinks: [
+      {"labelZh":"历史研究（2026）：“丁惟汾系”与国民党派系政治","labelEn":"Historical Research (2026): the Ding Weifen group","url":"https://news.qq.com/rain/a/20260408A07K4Z00","kind":"reference"}
+    ],
   },
   {
     slug: 'wang-weishi',
@@ -1364,6 +1430,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈鄧澤如〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E9%84%A7%E6%BE%A4%E5%A6%82',
       },
+      {"text":"1924年6月他与张继、谢持以中央监察委员名义提出弹劾共产党案。","origin":"中文维基百科〈鄧澤如〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%84%A7%E6%BE%A4%E5%A6%82"},
+      {"text":"1927年5月以他为首的清党委员会成立，颁布《清党条例》。","origin":"中文维基百科〈鄧澤如〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%84%A7%E6%BE%A4%E5%A6%82"},
     ],
     summaryEn: [
       {
@@ -1371,6 +1439,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese Wikipedia, “鄧澤如”',
         originUrl: 'https://zh.wikipedia.org/wiki/%E9%84%A7%E6%BE%A4%E5%A6%82',
       },
+      {"text":"In June 1924, with Zhang Ji and Xie Chi, he filed a Central Supervisory Committee impeachment of the Communists.","origin":"Chinese Wikipedia, “鄧澤如”","originUrl":"https://zh.wikipedia.org/wiki/%E9%84%A7%E6%BE%A4%E5%A6%82"},
+      {"text":"In May 1927 he headed the newly formed Party Purge Committee, which issued purge regulations.","origin":"Chinese Wikipedia, “鄧澤如”","originUrl":"https://zh.wikipedia.org/wiki/%E9%84%A7%E6%BE%A4%E5%A6%82"},
     ],
     externalLinks: [
       {
@@ -1458,6 +1528,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈吳稚暉〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E5%90%B3%E7%A8%9A%E6%9A%89',
       },
+      {"text":"1927年3月28日上海中央监察委员会会议上，他与蔡元培、张静江、李石曾提出发动“护党救国”运动。","origin":"中文维基百科〈蔡元培〉","originUrl":"https://zh.wikipedia.org/wiki/%E8%94%A1%E5%85%83%E5%9F%B9"},
     ],
     summaryEn: [
       {
@@ -1465,6 +1536,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese & English Wikipedia, “Wu Zhihui”',
         originUrl: 'https://en.wikipedia.org/wiki/Wu_Zhihui',
       },
+      {"text":"At the Central Supervisory Committee meeting in Shanghai on March 28, 1927, he, Cai Yuanpei, Zhang Jingjiang and Li Shizeng proposed the campaign to “protect the party and save the nation.”","origin":"Chinese Wikipedia, “蔡元培”","originUrl":"https://zh.wikipedia.org/wiki/%E8%94%A1%E5%85%83%E5%9F%B9"},
     ],
     externalLinks: [
       {
@@ -1507,6 +1579,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈李石曾〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E6%9D%8E%E7%9F%B3%E6%9B%BE',
       },
+      {"text":"1927年3月28日上海中央监察委员会会议上，他与蔡元培、吴稚晖、张静江提出发动“护党救国”运动。","origin":"中文维基百科〈蔡元培〉","originUrl":"https://zh.wikipedia.org/wiki/%E8%94%A1%E5%85%83%E5%9F%B9"},
     ],
     summaryEn: [
       {
@@ -1514,6 +1587,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese & English Wikipedia, “Li Shizeng”',
         originUrl: 'https://en.wikipedia.org/wiki/Li_Shizeng',
       },
+      {"text":"On March 28, 1927 he joined Cai Yuanpei, Wu Zhihui and Zhang Jingjiang in proposing the campaign to “protect the party and save the nation.”","origin":"Chinese Wikipedia, “蔡元培”","originUrl":"https://zh.wikipedia.org/wiki/%E8%94%A1%E5%85%83%E5%9F%B9"},
     ],
     externalLinks: [
       {
@@ -1558,6 +1632,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈蔡元培〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E8%94%A1%E5%85%83%E5%9F%B9',
       },
+      {"text":"1927年3月28日他在上海主持中央监察委员会会议，与吴稚晖、张静江、李石曾提出发动“护党救国”运动。","origin":"中文维基百科〈蔡元培〉","originUrl":"https://zh.wikipedia.org/wiki/%E8%94%A1%E5%85%83%E5%9F%B9"},
     ],
     summaryEn: [
       {
@@ -1565,6 +1640,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese & English Wikipedia, “Cai Yuanpei”',
         originUrl: 'https://en.wikipedia.org/wiki/Cai_Yuanpei',
       },
+      {"text":"On March 28, 1927 he chaired a Central Supervisory Committee meeting in Shanghai at which he, Wu Zhihui, Zhang Jingjiang and Li Shizeng proposed a campaign to “protect the party and save the nation.”","origin":"Chinese Wikipedia, “蔡元培”","originUrl":"https://zh.wikipedia.org/wiki/%E8%94%A1%E5%85%83%E5%9F%B9"},
     ],
     externalLinks: [
       {
@@ -1607,6 +1683,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈古应芬〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%BA%94%E8%8A%AC',
       },
+      {"text":"1926年1月当选国民党第二届中央监察委员，1927年支持四一二清党，并在广州排除共产党人。","origin":"中文维基百科〈古应芬〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%BA%94%E8%8A%AC"},
     ],
     summaryEn: [
       {
@@ -1614,6 +1691,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese Wikipedia, “古应芬”',
         originUrl: 'https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%BA%94%E8%8A%AC',
       },
+      {"text":"Elected to the KMT Central Supervisory Committee in January 1926, he backed the April 1927 purge and carried it out against Communists in Guangzhou.","origin":"Chinese Wikipedia, “古应芬”","originUrl":"https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%BA%94%E8%8A%AC"},
     ],
     externalLinks: [
       {
@@ -1652,6 +1730,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈張靜江〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E5%BC%B5%E9%9D%9C%E6%B1%9F',
       },
+      {"text":"四一二后他任浙江省政府主席，主持省政及清党，1927年8月蒋介石下野后去职，1928年复任。","origin":"中文维基百科〈張靜江〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%BC%B5%E9%9D%9C%E6%B1%9F"},
     ],
     summaryEn: [
       {
@@ -1659,6 +1738,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese & English Wikipedia, “Zhang Renjie”',
         originUrl: 'https://en.wikipedia.org/wiki/Zhang_Renjie',
       },
+      {"text":"After April 1927 he headed the Zhejiang provincial government and its party purge, left when Chiang stepped down in August 1927, and returned in 1928.","origin":"Chinese Wikipedia, “張靜江”","originUrl":"https://zh.wikipedia.org/wiki/%E5%BC%B5%E9%9D%9C%E6%B1%9F"},
     ],
     externalLinks: [
       {
@@ -1701,6 +1781,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈陳果夫〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E9%99%B3%E6%9E%9C%E5%A4%AB',
       },
+      {"text":"1926年当选国民党第二届中央监察委员并代理中央组织部部长；1927年4月初与吴稚晖、张静江等提出弹劾共产党案。","origin":"中文维基百科〈陳果夫〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%B3%E6%9E%9C%E5%A4%AB"},
     ],
     summaryEn: [
       {
@@ -1708,6 +1789,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese & English Wikipedia, “Chen Guofu”',
         originUrl: 'https://en.wikipedia.org/wiki/Chen_Guofu',
       },
+      {"text":"Elected to the Central Supervisory Committee in 1926 and acting head of the Organization Department, in early April 1927 he joined Wu Zhihui, Zhang Jingjiang and others in moving to impeach the Communists.","origin":"Chinese Wikipedia, “陳果夫”","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%B3%E6%9E%9C%E5%A4%AB"},
     ],
     externalLinks: [
       {
@@ -1754,6 +1836,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈刘尔崧〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E5%88%98%E5%B0%94%E5%B4%A7',
       },
+      {"text":"1925年4月当选广州工人代表大会执行委员会主席，同年11月任国民党广东省党部执行委员、工人部部长。","origin":"中文维基百科〈刘尔崧〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%88%98%E5%B0%94%E5%B4%A7"},
     ],
     summaryEn: [
       {
@@ -1761,6 +1844,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese Wikipedia, “刘尔崧”',
         originUrl: 'https://zh.wikipedia.org/wiki/%E5%88%98%E5%B0%94%E5%B4%A7',
       },
+      {"text":"He was elected chairman of the executive committee of the Guangzhou Workers’ Delegates Congress in April 1925, and in November became an executive member and labour department head of the KMT Guangdong provincial party.","origin":"Chinese Wikipedia, “刘尔崧”","originUrl":"https://zh.wikipedia.org/wiki/%E5%88%98%E5%B0%94%E5%B4%A7"},
     ],
     externalLinks: [
       {
@@ -1797,6 +1881,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈陆沉〉',
         originUrl: 'https://zh.wikipedia.org/wiki/%E9%99%86%E6%B2%89',
       },
+      {"text":"1929年因参加“托陈取消派”被开除党籍，1935年加入中统，后在国民党任职。","origin":"中文维基百科〈陆沉〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%86%E6%B2%89"},
+      {"text":"1941年因国民党内部派系斗争，在山东莱阳被蓝衣社杀害。","origin":"中文维基百科〈陆沉〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%86%E6%B2%89"},
     ],
     summaryEn: [
       {
@@ -1804,6 +1890,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese Wikipedia, “陆沉”',
         originUrl: 'https://zh.wikipedia.org/wiki/%E9%99%86%E6%B2%89',
       },
+      {"text":"He was expelled from the CCP in 1929 for joining the Trotskyist–Chen Duxiu opposition, joined the KMT’s Central Statistics intelligence organization in 1935, and later held KMT posts.","origin":"Chinese Wikipedia, “陆沉”","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%86%E6%B2%89"},
+      {"text":"In 1941 he was killed by the Blue Shirts in Laiyang, Shandong, amid factional struggle within the KMT.","origin":"Chinese Wikipedia, “陆沉”","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%86%E6%B2%89"},
     ],
     externalLinks: [
       {
@@ -1845,6 +1933,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中共中央党史和文献研究院网与中国宁波网',
         originUrl: 'https://www.dswxyjy.org.cn/BIG5/n/2013/1113/c222137-23530243.html',
       },
+      {"text":"王鲲生于鄞县江东忠介街，原籍奉化大堰；1927年1月当选中共宁波地委职工运动委员会书记。","origin":"《宁波工人运动先驱王鲲》，《宁波晚报》/中国宁波网，2011-06-30","originUrl":"http://news.cnnb.com.cn/system/2011/06/30/006979656.shtml"},
+      {"text":"王鲲烈士纪念馆与墓位于奉化大堰镇五份地村，纪念馆2005年建成。","origin":"《王鲲烈士纪念馆（宁波篇）》，中共中央党史和文献研究院网，2013-11-13","originUrl":"https://www.dswxyjy.org.cn/BIG5/n/2013/1113/c222137-23530243.html"},
     ],
     summaryEn: [
       {
@@ -1857,6 +1947,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'CCP Institute of Party History and Literature & CNNB',
         originUrl: 'https://www.dswxyjy.org.cn/BIG5/n/2013/1113/c222137-23530243.html',
       },
+      {"text":"Wang Kun was born on Zhongjie Street in Jiangdong, Yin county, with his family home in Dayan, Fenghua; in January 1927 he became secretary of the labour movement committee of the CCP Ningbo local committee.","origin":"“Wang Kun, pioneer of Ningbo’s labour movement” (Chinese), Ningbo Evening News / CNNB, 2011-06-30","originUrl":"http://news.cnnb.com.cn/system/2011/06/30/006979656.shtml"},
+      {"text":"His memorial hall, completed in 2005, and his grave are in Wufendi village, Dayan, Fenghua.","origin":"“Wang Kun Martyr Memorial Hall” (Chinese), CCP Institute of Party History and Literature website, 2013-11-13","originUrl":"https://www.dswxyjy.org.cn/BIG5/n/2013/1113/c222137-23530243.html"},
     ],
     externalLinks: [
       {
@@ -1902,6 +1994,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈第一次国共合作年表 (1923年)〉及〈中国国民党清党〉',
         originUrl: QINGDANG_WIKI_URL,
       },
+      {"text":"1923年2月，黄侠生与张瑞成领导的广东工会联合会在广州成立。","origin":"中文维基百科〈第一次国共合作年表 (1923年)〉","originUrl":"https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%90%88%E4%BD%9C%E5%B9%B4%E8%A1%A8_(1923%E5%B9%B4)"},
+      {"text":"1927年4月16日南京国民政府所发通缉共产党首要名单（197人）中亦列有黄侠生。","origin":"中文维基百科〈中国国民党清党〉（名单转录，引李云汉《从容共到清党》）","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     summaryEn: [
       {
@@ -1914,6 +2008,8 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese Wikipedia & MDL-DOC-002',
         originUrl: QINGDANG_WIKI_URL,
       },
+      {"text":"In February 1923 the Guangdong Federation of Trade Unions, led by Zhang Ruicheng and Huang Xiasheng, was founded in Guangzhou.","origin":"Chinese Wikipedia, “第一次国共合作年表 (1923年)”","originUrl":"https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%90%88%E4%BD%9C%E5%B9%B4%E8%A1%A8_(1923%E5%B9%B4)"},
+      {"text":"The Nanjing Nationalist government’s wanted list of 197 people, issued on April 16, 1927, also includes him.","origin":"Chinese Wikipedia, “中国国民党清党” (transcribed list, citing Li Yunhan)","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     externalLinks: [
       {
@@ -1932,7 +2028,7 @@ export const PEOPLE: PersonRecord[] = [
     aliasesZh: '原报繁体：李花白',
     aliasesEn: 'Traditional: 李花白',
     group: 'qingdang-list',
-    wikiStatus: 'archive-only',
+    wikiStatus: 'reference',
     roleInArchiveZh: '〈举发之共党名单〉同栏列名人（第1列）',
     roleInArchiveEn: 'Adjacent name on the April 9, 1927 denounced list (column 1)',
     archiveMentions: [
@@ -1948,12 +2044,14 @@ export const PEOPLE: PersonRecord[] = [
         text: '李花白目前在维基百科及公开权威人物库中尚无独立传记词条，仅见于1927年4月清党举发名单。',
         origin: '维基百科API检索及本馆 MDL-DOC-002',
       },
+      {"text":"1927年4月16日南京国民政府所发通缉共产党首要名单（197人）中亦列有李花白。","origin":"中文维基百科〈中国国民党清党〉（名单转录，引李云汉《从容共到清党》）","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     summaryEn: [
       {
         text: 'No standalone Wikipedia or authoritative biographical entry for Li Huabai was found; he appears here as a name on the April 1927 denounced list.',
         origin: 'Wikipedia API check & archive record MDL-DOC-002',
       },
+      {"text":"The Nanjing Nationalist government’s wanted list of 197 people, issued on April 16, 1927, also includes Li Huabai.","origin":"Chinese Wikipedia, “中国国民党清党” (transcribed list, citing Li Yunhan)","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     externalLinks: [QINGDANG_EVENT_LINK],
   },
@@ -1964,7 +2062,7 @@ export const PEOPLE: PersonRecord[] = [
     aliasesZh: '原报繁体：李汩之（网录名单亦作「李汨之」）',
     aliasesEn: 'Printed 李汩之 (online copies also transcribe 李汨之)',
     group: 'qingdang-list',
-    wikiStatus: 'archive-only',
+    wikiStatus: 'reference',
     roleInArchiveZh: '〈举发之共党名单〉同栏列名人（第2列）',
     roleInArchiveEn: 'Adjacent name on the April 9, 1927 denounced list (column 2)',
     archiveMentions: [
@@ -1980,12 +2078,14 @@ export const PEOPLE: PersonRecord[] = [
         text: '李汩之（网录亦作李汨之）目前在维基百科及公开权威人物库中尚无独立传记词条，仅见于1927年4月清党举发名单。',
         origin: '维基百科API检索及本馆 MDL-DOC-002',
       },
+      {"text":"1927年4月16日南京国民政府所发通缉共产党首要名单（197人）中亦列有其名（作“李汨之”）。","origin":"中文维基百科〈中国国民党清党〉（名单转录，引李云汉《从容共到清党》）","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     summaryEn: [
       {
         text: 'No standalone Wikipedia or authoritative biographical entry for Li Guzhi (sometimes transcribed Li Mizhi) was located; he appears here on the April 1927 denounced list.',
         origin: 'Wikipedia API check & archive record MDL-DOC-002',
       },
+      {"text":"The Nanjing Nationalist government’s wanted list of 197 people, issued on April 16, 1927, also includes him (transcribed 李汨之).","origin":"Chinese Wikipedia, “中国国民党清党” (transcribed list, citing Li Yunhan)","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     externalLinks: [QINGDANG_EVENT_LINK],
   },
@@ -1996,7 +2096,7 @@ export const PEOPLE: PersonRecord[] = [
     aliasesZh: '原报繁体：許廣武',
     aliasesEn: 'Traditional: 許廣武',
     group: 'qingdang-list',
-    wikiStatus: 'archive-only',
+    wikiStatus: 'reference',
     roleInArchiveZh: '〈举发之共党名单〉同栏列名人（第2列）',
     roleInArchiveEn: 'Adjacent name on the April 9, 1927 denounced list (column 2)',
     archiveMentions: [
@@ -2012,12 +2112,14 @@ export const PEOPLE: PersonRecord[] = [
         text: '许广武目前在维基百科及公开权威人物库中尚无独立传记词条，仅见于1927年4月清党举发名单。',
         origin: '维基百科API检索及本馆 MDL-DOC-002',
       },
+      {"text":"1927年4月16日南京国民政府所发通缉共产党首要名单（197人）中亦列有许广武。","origin":"中文维基百科〈中国国民党清党〉（名单转录，引李云汉《从容共到清党》）","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     summaryEn: [
       {
         text: 'No standalone Wikipedia or authoritative biographical entry for Xu Guangwu was located; he appears here on the April 1927 denounced list.',
         origin: 'Wikipedia API check & archive record MDL-DOC-002',
       },
+      {"text":"The Nanjing Nationalist government’s wanted list of 197 people, issued on April 16, 1927, also includes Xu Guangwu.","origin":"Chinese Wikipedia, “中国国民党清党” (transcribed list, citing Li Yunhan)","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     externalLinks: [QINGDANG_EVENT_LINK],
   },
@@ -2028,7 +2130,7 @@ export const PEOPLE: PersonRecord[] = [
     aliasesZh: '原报繁体：華翀',
     aliasesEn: 'Traditional: 華翀',
     group: 'qingdang-list',
-    wikiStatus: 'archive-only',
+    wikiStatus: 'reference',
     roleInArchiveZh: '〈举发之共党名单〉同栏列名人（第2列末）',
     roleInArchiveEn: 'Adjacent name on the April 9, 1927 denounced list (column 2)',
     archiveMentions: [
@@ -2044,12 +2146,14 @@ export const PEOPLE: PersonRecord[] = [
         text: '华翀目前在维基百科及公开权威人物库中尚无独立传记词条，仅见于1927年4月清党举发名单。',
         origin: '维基百科API检索及本馆 MDL-DOC-002',
       },
+      {"text":"1927年4月16日南京国民政府所发通缉共产党首要名单（197人）中亦列有华翀。","origin":"中文维基百科〈中国国民党清党〉（名单转录，引李云汉《从容共到清党》）","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     summaryEn: [
       {
         text: 'No standalone Wikipedia or authoritative biographical entry for Hua Chong was located; he appears here on the April 1927 denounced list.',
         origin: 'Wikipedia API check & archive record MDL-DOC-002',
       },
+      {"text":"The Nanjing Nationalist government’s wanted list of 197 people, issued on April 16, 1927, also includes Hua Chong.","origin":"Chinese Wikipedia, “中国国民党清党” (transcribed list, citing Li Yunhan)","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     externalLinks: [QINGDANG_EVENT_LINK],
   },
@@ -2060,7 +2164,7 @@ export const PEOPLE: PersonRecord[] = [
     aliasesZh: '原报繁体：王崧壽（网录亦作「王松寿」，注：非十六国西秦同名官吏）',
     aliasesEn: 'Printed 王崧壽 (online copies also transcribe 王松寿; distinct from the 4th-century official)',
     group: 'qingdang-list',
-    wikiStatus: 'archive-only',
+    wikiStatus: 'reference',
     roleInArchiveZh: '〈举发之共党名单〉同栏列名人（第3列首位）',
     roleInArchiveEn: 'Adjacent name on the April 9, 1927 denounced list (column 3)',
     archiveMentions: [
@@ -2076,12 +2180,14 @@ export const PEOPLE: PersonRecord[] = [
         text: '王崧寿（网录亦作王松寿）目前在维基百科及公开权威人物库中尚无对应近代人物词条（维基百科同名页面为十六国西秦人物）。',
         origin: '维基百科API检索与本馆 MDL-DOC-002 辨析',
       },
+      {"text":"1927年4月16日南京国民政府所发通缉共产党首要名单（197人）中亦列有其名（作“王松寿”）。","origin":"中文维基百科〈中国国民党清党〉（名单转录，引李云汉《从容共到清党》）","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     summaryEn: [
       {
         text: 'No modern biographical page exists for Wang Songshou (Wikipedia’s matching title refers to an unrelated 4th-century Western Qin official).',
         origin: 'Wikipedia API check & archive record MDL-DOC-002',
       },
+      {"text":"The Nanjing Nationalist government’s wanted list of 197 people, issued on April 16, 1927, also includes him (transcribed 王松寿).","origin":"Chinese Wikipedia, “中国国民党清党” (transcribed list, citing Li Yunhan)","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     externalLinks: [QINGDANG_EVENT_LINK],
   },
@@ -2092,7 +2198,7 @@ export const PEOPLE: PersonRecord[] = [
     aliasesZh: '原报繁体：邱學訓',
     aliasesEn: 'Traditional: 邱學訓',
     group: 'qingdang-list',
-    wikiStatus: 'archive-only',
+    wikiStatus: 'reference',
     roleInArchiveZh: '〈举发之共党名单〉同栏列名人（第3列）',
     roleInArchiveEn: 'Adjacent name on the April 9, 1927 denounced list (column 3)',
     archiveMentions: [
@@ -2108,12 +2214,14 @@ export const PEOPLE: PersonRecord[] = [
         text: '邱学训目前在维基百科及公开权威人物库中尚无独立传记词条，仅见于1927年4月清党举发名单。',
         origin: '维基百科API检索及本馆 MDL-DOC-002',
       },
+      {"text":"1927年4月16日南京国民政府所发通缉共产党首要名单（197人）中亦列有邱学训。","origin":"中文维基百科〈中国国民党清党〉（名单转录，引李云汉《从容共到清党》）","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     summaryEn: [
       {
         text: 'No standalone Wikipedia or authoritative biographical entry for Qiu Xuexun was located; he appears here directly above Mi Weicong on the April 1927 denounced list.',
         origin: 'Wikipedia API check & archive record MDL-DOC-002',
       },
+      {"text":"The Nanjing Nationalist government’s wanted list of 197 people, issued on April 16, 1927, also includes Qiu Xuexun.","origin":"Chinese Wikipedia, “中国国民党清党” (transcribed list, citing Li Yunhan)","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     externalLinks: [QINGDANG_EVENT_LINK],
   },
@@ -2156,7 +2264,7 @@ export const PEOPLE: PersonRecord[] = [
     aliasesZh: '原报繁体：陳東（注：非宋代陈东或当代同名人物）',
     aliasesEn: 'Traditional: 陳東 (distinct from Song-dynasty and modern namesakes)',
     group: 'qingdang-list',
-    wikiStatus: 'archive-only',
+    wikiStatus: 'reference',
     roleInArchiveZh: '〈举发之共党名单〉同栏列名人（第4列末）',
     roleInArchiveEn: 'Adjacent name on the April 9, 1927 denounced list (column 4)',
     archiveMentions: [
@@ -2172,12 +2280,14 @@ export const PEOPLE: PersonRecord[] = [
         text: '维基百科〈陳東〉消歧义页所列均为宋代太学生或当代人物，并无对应1927年清党名单中「陳東」的独立传记词条。',
         origin: '维基百科API检索与本馆 MDL-DOC-002 辨析',
       },
+      {"text":"1927年4月16日南京国民政府所发通缉共产党首要名单（197人）中亦列有陈东。","origin":"中文维基百科〈中国国民党清党〉（名单转录，引李云汉《从容共到清党》）","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     summaryEn: [
       {
         text: 'Wikipedia’s disambiguation page for Chen Dong lists only a Song-dynasty figure and modern individuals; no standalone biography exists for the Chen Dong on the 1927 denounced list.',
         origin: 'Wikipedia API check & archive record MDL-DOC-002',
       },
+      {"text":"The Nanjing Nationalist government’s wanted list of 197 people, issued on April 16, 1927, also includes a Chen Dong.","origin":"Chinese Wikipedia, “中国国民党清党” (transcribed list, citing Li Yunhan)","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%B0%91%E5%85%9A%E6%B8%85%E5%85%9A"},
     ],
     externalLinks: [QINGDANG_EVENT_LINK],
   },
@@ -2208,7 +2318,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "马叙伦1927年浙江省政府成立后兼任民政厅长，并在回忆录中记述清党决定的经过。",
         "origin": "《我在六十岁以前》书页第106页"
-      }
+      },
+      {"text":"1927年4月2日中央监察委员会在上海开会议决清党后，张静江于4月10日派马叙伦与蒋梦麟回杭州，主持浙江省政治分会。","origin":"中文维基百科〈马叙伦〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%8F%99%E4%BC%A6"}
     ],
     "summaryEn": [
       {
@@ -2219,7 +2330,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Ma Xulun headed civil affairs in the Zhejiang government formed in 1927 and recorded in a memoir how the purge was decided.",
         "origin": "“Before I Was Sixty,” printed p. 106"
-      }
+      },
+      {"text":"After the Central Supervisory Committee voted in Shanghai on April 2, 1927 to purge the Communists, Zhang Jingjiang on April 10 sent Ma Xulun and Jiang Menglin back to Hangzhou to run the Zhejiang political branch council.","origin":"Chinese Wikipedia, “马叙伦”","originUrl":"https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%8F%99%E4%BC%A6"}
     ],
     "externalLinks": [
       {
@@ -2257,7 +2369,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "1915年梁启超委托黄群主持进步党在上海所办的《时事新报》。",
         "origin": "维基百科《黄群》条目",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
-      }
+      },
+      {"text":"1912年任南京临时参议院议员，参与制订《中华民国临时约法》；1945年卒于重庆。","origin":"中文维基百科〈黄群〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%BB%84%E7%BE%A4"}
     ],
     "summaryEn": [
       {
@@ -2269,7 +2382,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "In 1915 Liang Qichao entrusted Huang Qun with running Shishi Xinbao, the Progressive Party’s Shanghai paper.",
         "origin": "Chinese Wikipedia article on 黄群",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
-      }
+      },
+      {"text":"He sat in the Nanjing Provisional Senate in 1912 and helped draft the Provisional Constitution; he died in Chongqing in 1945.","origin":"Chinese Wikipedia, “黄群”","originUrl":"https://zh.wikipedia.org/wiki/%E9%BB%84%E7%BE%A4"}
     ],
     "externalLinks": [
       {
@@ -2301,7 +2415,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "1915年梁启超委托黄群主持《时事新报》。",
         "origin": "维基百科《黄群》条目",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
-      }
+      },
+      {"text":"1913年进步党成立时当选理事，后一度出任段祺瑞政府财政总长。","origin":"中文维基百科〈梁启超〉","originUrl":"https://zh.wikipedia.org/wiki/%E6%A2%81%E5%90%AF%E8%B6%85"}
     ],
     "summaryEn": [
       {
@@ -2313,7 +2428,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "In 1915 Liang entrusted Huang Qun with running Shishi Xinbao.",
         "origin": "Chinese Wikipedia article on 黄群",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%BB%84%E7%BE%A4"
-      }
+      },
+      {"text":"He was elected a director of the Progressive Party at its founding in 1913 and later served for a time as finance minister under Duan Qirui.","origin":"Chinese Wikipedia, “梁启超”","originUrl":"https://zh.wikipedia.org/wiki/%E6%A2%81%E5%90%AF%E8%B6%85"}
     ],
     "externalLinks": [
       {
@@ -2336,6 +2452,8 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "zhang-zhuping",
     "nameZh": "张竹平",
     "nameEn": "Zhang Zhuping",
+    lifespanZh: "1886—1961",
+    lifespanEn: "1886–1961",
     "group": "publishers",
     "wikiStatus": "reference",
     "roleInArchiveZh": "1927年后接办《时事新报》的报人",
@@ -2349,7 +2467,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "中文维基百科的“张竹平”标题指向一位同名的明代人物，并非此人。",
         "origin": "本馆链接核查"
-      }
+      },
+      {"text":"张竹平（1886—1961），太仓人，将《时事新报》《大陆报》《大晚报》与申时电讯社联合组成“四社”，1935年5月辞去“四社”董事、总经理职务。","origin":"周利成《张竹平首创报业托拉斯——上海“四社”》，《文史天地》2024年第2期（抗日战争纪念网转载）","originUrl":"https://m.krzzjn.com/show-557-142287.html"},
+      {"text":"樊文文章称，1933年“福建事变”前后他与反蒋的福建方面接洽出让《时事新报》，事后在蒋介石方面压力下被迫将该报售予孔祥熙。","origin":"樊文《民国报业大亨张竹平》，《人民政协报》（中新网转载），2012-01-21","originUrl":"https://www.chinanews.com.cn/cul/2012/01-21/3621145.shtml"}
     ],
     "summaryEn": [
       {
@@ -2359,7 +2479,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The Chinese Wikipedia title for this name leads to a Ming-dynasty namesake, not this newspaperman.",
         "origin": "Archive link check"
-      }
+      },
+      {"text":"Zhang Zhuping (1886–1961), from Taicang, combined Shishi Xinbao, the China Press, the Dawan Bao and the Shenshi news agency into the “Four Companies” group, and resigned as its director and general manager in May 1935.","origin":"Zhou Licheng, “Zhang Zhuping founds a newspaper trust” (Chinese), Wenshi Tiandi 2024 no. 2, reprinted at krzzjn.com","originUrl":"https://m.krzzjn.com/show-557-142287.html"},
+      {"text":"According to Fan Wen, after he negotiated with the anti-Chiang Fujian government of 1933 over selling it Shishi Xinbao, pressure from Chiang’s side forced him to sell the paper to H. H. Kung.","origin":"Fan Wen, “Zhang Zhuping, Republican-era press magnate” (Chinese), CPPCC Daily via China News Service, 2012-01-21","originUrl":"https://www.chinanews.com.cn/cul/2012/01-21/3621145.shtml"}
     ],
     "externalLinks": [
       {
@@ -2367,7 +2489,9 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Guizhou CPPCC article on Zhang Zhuping",
         "url": "https://www.gzszx.gov.cn/wstd/wsmb/35530.shtml",
         "kind": "reference"
-      }
+      },
+      {"labelZh":"张竹平首创报业托拉斯（《文史天地》）","labelEn":"Zhou Licheng on Zhang Zhuping (Chinese)","url":"https://m.krzzjn.com/show-557-142287.html","kind":"reference"},
+      {"labelZh":"民国报业大亨张竹平（中新网）","labelEn":"China News Service article on Zhang Zhuping (Chinese)","url":"https://www.chinanews.com.cn/cul/2012/01-21/3621145.shtml","kind":"reference"}
     ]
   },
   {
@@ -2389,7 +2513,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "1935年《时事新报》产权转让给孔祥熙财团。",
         "origin": "维基百科《时事新报 (中国)》条目",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5%20%28%E4%B8%AD%E5%9B%BD%29"
-      }
+      },
+      {"text":"1933年起任中央银行总裁，同年接任财政部部长，任职至1944年。","origin":"中文维基百科〈孔祥熙〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%AD%94%E7%A5%A5%E7%86%99"}
     ],
     "summaryEn": [
       {
@@ -2401,7 +2526,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "In 1935 Shishi Xinbao passed to H. H. Kung’s group.",
         "origin": "Chinese Wikipedia article on 时事新报 (中国)",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5%20%28%E4%B8%AD%E5%9B%BD%29"
-      }
+      },
+      {"text":"He became governor of the Central Bank in 1933 and the same year took over as finance minister, a post he held until 1944.","origin":"Chinese Wikipedia, “孔祥熙”","originUrl":"https://zh.wikipedia.org/wiki/%E5%AD%94%E7%A5%A5%E7%86%99"}
     ],
     "externalLinks": [
       {
@@ -2439,7 +2565,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "《民国日报》由陈其美等人于1916年创立。",
         "origin": "维基百科《民国日报》条目",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
-      }
+      },
+      {"text":"陈其美字英士，浙江吴兴人，是青帮代表人物。","origin":"中文维基百科〈陈其美〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%88%E5%85%B6%E7%BE%8E"}
     ],
     "summaryEn": [
       {
@@ -2451,7 +2578,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "Chen Qimei and others founded Minguo Ribao in 1916.",
         "origin": "Chinese Wikipedia article on 民国日报",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"
-      }
+      },
+      {"text":"Chen Qimei, courtesy name Yingshi, came from Wuxing, Zhejiang, and was a prominent figure in the Green Gang.","origin":"Chinese Wikipedia, “陈其美”","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%88%E5%85%B6%E7%BE%8E"}
     ],
     "externalLinks": [
       {
@@ -2489,7 +2617,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "他与邵力子共同创办《民国日报》并任总编辑。",
         "origin": "维基百科《叶楚伧》条目",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8F%B6%E6%A5%9A%E4%BC%A7"
-      }
+      },
+      {"text":"1925年参加西山会议，1926年声明退出西山会议派；1930年任江苏省政府主席。","origin":"中文维基百科〈叶楚伧〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%8F%B6%E6%A5%9A%E4%BC%A7"}
     ],
     "summaryEn": [
       {
@@ -2501,7 +2630,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "He co-founded Minguo Ribao with Shao Lizi and was its editor-in-chief.",
         "origin": "Chinese Wikipedia article on 叶楚伧",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8F%B6%E6%A5%9A%E4%BC%A7"
-      }
+      },
+      {"text":"He joined the Western Hills conference in 1925, disavowed that faction in 1926, and became chairman of the Jiangsu provincial government in 1930.","origin":"Chinese Wikipedia, “叶楚伧”","originUrl":"https://zh.wikipedia.org/wiki/%E5%8F%B6%E6%A5%9A%E4%BC%A7"}
     ],
     "externalLinks": [
       {
@@ -2535,7 +2665,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "邵力子与叶楚伧在上海成立《民国日报》并任总主笔（该条目记为1915年，他处记为1916年）。",
         "origin": "维基百科《邵力子》条目",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%8A%9B%E5%AD%90"
-      }
+      },
+      {"text":"邵力子是浙江绍兴人；1949年任南京国民政府和谈代表团代表。","origin":"中文维基百科〈邵力子〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%82%B5%E5%8A%9B%E5%AD%90"}
     ],
     "summaryEn": [
       {
@@ -2547,7 +2678,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "He set up Minguo Ribao in Shanghai with Ye Chucang and was chief writer (this article says 1915; others say 1916).",
         "origin": "Chinese Wikipedia article on 邵力子",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%8A%9B%E5%AD%90"
-      }
+      },
+      {"text":"Shao Lizi came from Shaoxing, Zhejiang; in 1949 he was a member of the Nanjing government’s peace delegation to the Communists.","origin":"Chinese Wikipedia, “邵力子”","originUrl":"https://zh.wikipedia.org/wiki/%E9%82%B5%E5%8A%9B%E5%AD%90"}
     ],
     "externalLinks": [
       {
@@ -2564,6 +2696,8 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "chen-dezheng",
     "nameZh": "陈德徵",
     "nameEn": "Chen Dezheng",
+    lifespanZh: "1899—1951",
+    lifespanEn: "1899–1951",
     "group": "publishers",
     "wikiStatus": "reference",
     "roleInArchiveZh": "《民国日报》总编辑（总主笔）",
@@ -2578,7 +2712,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "目前未找到可核实的独立传记词条，生卒年待考。",
         "origin": "本馆链接核查"
-      }
+      },
+      {"text":"陈德徵（1899—1951），字待秋，浙江浦江人，曾就读之江大学化学系，五四运动时为杭州学生领袖之一。","origin":"《浦江百年人物系列（34）陈德徵》，浦江县人民政府网，2020-12-03","originUrl":"http://www.pj.gov.cn/art/2020/12/3/art_1229397054_59057122.html"},
+      {"text":"他1929年5月出任上海市教育局长，1930年10月因人事纠纷被拘而去职，1951年10月在上海去世。","origin":"《浦江百年人物系列（34）陈德徵》，浦江县人民政府网，2020-12-03","originUrl":"http://www.pj.gov.cn/art/2020/12/3/art_1229397054_59057122.html"}
     ],
     "summaryEn": [
       {
@@ -2589,12 +2725,14 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "No standalone biography could be verified, and his dates are unconfirmed.",
         "origin": "Archive link check"
-      }
+      },
+      {"text":"Chen Dezheng (1899–1951), courtesy name Daiqiu, from Pujiang, Zhejiang, studied chemistry at Hangchow (Zhijiang) University and was one of Hangzhou’s student leaders in the May Fourth Movement.","origin":"“Pujiang figures of the century (34): Chen Dezheng” (Chinese), Pujiang county government, 2020-12-03","originUrl":"http://www.pj.gov.cn/art/2020/12/3/art_1229397054_59057122.html"},
+      {"text":"He became head of Shanghai’s education bureau in May 1929, lost the post after being detained over a personnel dispute in October 1930, and died in Shanghai in October 1951.","origin":"“Pujiang figures of the century (34): Chen Dezheng” (Chinese), Pujiang county government, 2020-12-03","originUrl":"http://www.pj.gov.cn/art/2020/12/3/art_1229397054_59057122.html"}
     ],
     "externalLinks": [
       {
-        "labelZh": "浦江县政府网《浦江百年人物系列：陈德徵》（检索所见，未能核读）",
-        "labelEn": "Pujiang county biography (seen in search only)",
+        "labelZh": "浦江县政府网《浦江百年人物系列：陈德徵》",
+        "labelEn": "Pujiang county biography",
         "url": "http://www.pj.gov.cn/art/2020/12/3/art_1229397054_59057122.html",
         "kind": "reference"
       }
@@ -2628,7 +2766,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "东路军总指挥，奉命由闽浙进攻上海。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"贵州兴义人，日本陆军士官学校毕业，1926年1月接任国民革命军第一军军长。","origin":"维基百科《何应钦》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%BD%95%E5%BA%94%E9%92%A6"},
+      {"text":"北伐时他率东路军由广东入闽，1926年12月攻克福州；1949年赴台湾。","origin":"维基百科《何应钦》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%BD%95%E5%BA%94%E9%92%A6"}
     ],
     "summaryEn": [
       {
@@ -2639,7 +2779,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Commander of the Eastern Route Army, ordered to advance on Shanghai through Fujian and Zhejiang.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"Born in Xingyi, Guizhou, and trained at the Japanese Army Academy, he succeeded to command of the First Army in January 1926.","origin":"Chinese Wikipedia article on He Yingqin","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%BD%95%E5%BA%94%E9%92%A6"},
+      {"text":"In the Northern Expedition he advanced from Guangdong into Fujian, taking Fuzhou in December 1926; he moved to Taiwan in 1949.","origin":"Chinese Wikipedia article on He Yingqin","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%BD%95%E5%BA%94%E9%92%A6"}
     ],
     "externalLinks": [
       {
@@ -2647,7 +2789,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): He Yingqin",
         "url": "https://zh.wikipedia.org/zh-hans/%E4%BD%95%E5%BA%94%E9%92%A6",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：何应钦","labelEn":"Wikipedia (EN): He Yingqin","url":"https://en.wikipedia.org/wiki/He_Yingqin","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1890—1987",
     "lifespanEn": "1890–1987"
@@ -2677,7 +2820,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "记为中央军江左军总指挥。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"广西桂林人，新桂系首领，1926年任国民革命军第七军军长参加北伐。","origin":"维基百科《李宗仁》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E5%AE%97%E4%BB%81"},
+      {"text":"1948年当选中华民国副总统，1949年代行总统职权，1965年回到中国大陆，1969年病逝于北京。","origin":"维基百科《李宗仁》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E5%AE%97%E4%BB%81"}
     ],
     "summaryEn": [
       {
@@ -2688,7 +2833,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Named as commander of the Central Army’s Left River force.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"A native of Guilin and leader of the New Guangxi clique, he joined the Northern Expedition in 1926 as commander of the Seventh Army.","origin":"Chinese Wikipedia article on Li Zongren","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E5%AE%97%E4%BB%81"},
+      {"text":"Elected vice president of the Republic of China in 1948 and acting president in 1949, he returned to mainland China in 1965 and died in Beijing in 1969.","origin":"Chinese Wikipedia article on Li Zongren","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E5%AE%97%E4%BB%81"}
     ],
     "externalLinks": [
       {
@@ -2696,7 +2843,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Li Zongren",
         "url": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E5%AE%97%E4%BB%81",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：李宗仁","labelEn":"Wikipedia (EN): Li Zongren","url":"https://en.wikipedia.org/wiki/Li_Zongren","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1891—1969",
     "lifespanEn": "1891–1969"
@@ -2726,7 +2874,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "记为江右军总指挥。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"湖南醴陵人，同盟会元老，北伐时任国民革命军第六军军长，1927年3月率部攻占南京。","origin":"维基百科《程潜》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%A8%8B%E6%BD%9C"},
+      {"text":"1949年在湖南接受中共的和平协定，此后任全国人大常委会副委员长等职。","origin":"维基百科《程潜》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%A8%8B%E6%BD%9C"}
     ],
     "summaryEn": [
       {
@@ -2737,7 +2887,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Named as commander of the Right River force.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"A Tongmenghui veteran from Liling, Hunan, he commanded the Sixth Army in the Northern Expedition and took Nanjing in March 1927.","origin":"Chinese Wikipedia article on Cheng Qian","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%A8%8B%E6%BD%9C"},
+      {"text":"In 1949 he accepted the Communists’ peace terms in Hunan and later served as a vice-chairman of the National People’s Congress Standing Committee.","origin":"Chinese Wikipedia article on Cheng Qian","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%A8%8B%E6%BD%9C"}
     ],
     "externalLinks": [
       {
@@ -2745,7 +2897,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Cheng Qian",
         "url": "https://zh.wikipedia.org/zh-hans/%E7%A8%8B%E6%BD%9C",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：程潜","labelEn":"Wikipedia (EN): Cheng Qian","url":"https://en.wikipedia.org/wiki/Cheng_Qian","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1882—1968",
     "lifespanEn": "1882–1968"
@@ -2764,7 +2917,8 @@ export const PEOPLE: PersonRecord[] = [
         "slugKey": "li-yunhan-qingdang-hangzhou",
         "noteZh": "东路军前敌总指挥，进驻龙华，并奉令查封总政治部上海办事处；记其率部占领上海。",
         "noteEn": "Front-line commander of the Eastern Route Army; moved into Longhua and was ordered to seal the General Political Department’s Shanghai office. Recorded as occupying Shanghai."
-      }
+      },
+      {"archiveId":"MDL-HZ-002","slugKey":"shao-yuanchong-diary-hangzhou-1927","noteZh":"4月11日邵元冲至龙华与之接洽清党办法（日记作“健生”）。","noteEn":"Shao met him at Longhua on April 11 about the purge (the diary calls him by his courtesy name, Jiansheng)."}
     ],
     "summaryZh": [
       {
@@ -2775,7 +2929,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "东路军前敌总指挥，进驻龙华，并奉令查封总政治部上海办事处。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"广西桂林人，回族穆斯林家庭出身；1927年率部克复杭州、上海，随后任淞沪卫戍司令并参与清党。","origin":"维基百科《白崇禧》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%99%BD%E5%B4%87%E7%A6%A7"},
+      {"text":"后任中华民国首任国防部长，1966年病逝于台北。","origin":"维基百科《白崇禧》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%99%BD%E5%B4%87%E7%A6%A7"}
     ],
     "summaryEn": [
       {
@@ -2786,7 +2942,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Front-line commander of the Eastern Route Army; moved into Longhua and was ordered to seal the General Political Department’s Shanghai office.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"Born in Guilin to a Muslim family, he took Hangzhou and Shanghai in 1927, then became Shanghai–Wusong garrison commander and took part in the party purge.","origin":"Chinese Wikipedia article on Bai Chongxi","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%99%BD%E5%B4%87%E7%A6%A7"},
+      {"text":"He later became the Republic of China’s first Minister of National Defense and died in Taipei in 1966.","origin":"Chinese Wikipedia article on Bai Chongxi","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%99%BD%E5%B4%87%E7%A6%A7"}
     ],
     "externalLinks": [
       {
@@ -2794,7 +2952,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Bai Chongxi",
         "url": "https://zh.wikipedia.org/zh-hans/%E7%99%BD%E5%B4%87%E7%A6%A7",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：白崇禧","labelEn":"Wikipedia (EN): Bai Chongxi","url":"https://en.wikipedia.org/wiki/Bai_Chongxi","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1893—1966",
     "lifespanEn": "1893–1966"
@@ -2808,7 +2967,6 @@ export const PEOPLE: PersonRecord[] = [
     "roleInArchiveZh": "3月21日派代表与白崇禧谈判投诚条件。",
     "roleInArchiveEn": "Sent a representative on March 21 to negotiate surrender terms with Bai Chongxi.",
     "archiveMentions": [
-      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "4月11日邵元冲至龙华与之接洽（日记作“健生”）。", "noteEn": "Met Shao at Longhua on April 11."},
       {
         "archiveId": "MDL-HZ-001",
         "slugKey": "li-yunhan-qingdang-hangzhou",
@@ -2825,7 +2983,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "3月21日派代表与白崇禧谈判投诚条件。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"字莘舫，山东文登人，张宗昌部将领，1927年初率直鲁联军第八军驻守上海。","origin":"维基百科《毕庶澄》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%AF%95%E5%BA%B6%E6%BE%84"},
+      {"text":"1927年3月乘日本商船退往青岛，4月4日在济南被褚玉璞假传张宗昌手令暗杀。","origin":"维基百科《毕庶澄》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%AF%95%E5%BA%B6%E6%BE%84"}
     ],
     "summaryEn": [
       {
@@ -2836,7 +2996,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Sent a representative on March 21 to negotiate surrender terms with Bai Chongxi.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"Courtesy name Xinfang, from Wendeng, Shandong, he was one of Zhang Zongchang’s generals and held Shanghai with the Eighth Army in early 1927.","origin":"Chinese Wikipedia article on Bi Shucheng","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%AF%95%E5%BA%B6%E6%BE%84"},
+      {"text":"He left for Qingdao on a Japanese ship in March 1927 and was assassinated in Jinan on April 4 on an order Chu Yupu forged in Zhang Zongchang’s name.","origin":"Chinese Wikipedia article on Bi Shucheng","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%AF%95%E5%BA%B6%E6%BE%84"}
     ],
     "externalLinks": [
       {
@@ -2874,7 +3036,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "所部3月22日将毕庶澄残部缴械。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"1927年清党时因反对枪杀被捕的共产党人，被迫离开第一军，回广东改任李济深第四军新编第二师师长。","origin":"维基百科《薛岳》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%96%9B%E5%B2%B3"}
     ],
     "summaryEn": [
       {
@@ -2885,7 +3048,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Xue’s force disarmed the remaining troops of Bi Shucheng on March 22.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"During the 1927 purge he opposed shooting arrested Communists, was forced out of the First Army and took command of a new 2nd Division in Li Jishen’s Fourth Army in Guangdong.","origin":"Chinese Wikipedia article on Xue Yue","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%96%9B%E5%B2%B3"}
     ],
     "externalLinks": [
       {
@@ -2893,7 +3057,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Xue Yue",
         "url": "https://zh.wikipedia.org/zh-hans/%E8%96%9B%E5%B2%B3",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：薛岳","labelEn":"Wikipedia (EN): Xue Yue","url":"https://en.wikipedia.org/wiki/Xue_Yue","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1896—1998",
     "lifespanEn": "1896–1998"
@@ -2923,7 +3088,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "接替江董琴任东路军政治部主任。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"字人鹤，福建长汀人，1927年参与策划四一二事变，其后与杨虎在上海、宁波主持清党。","origin":"维基百科《陈群》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BE%A4_(1890%E5%B9%B4)"},
+      {"text":"抗战时期投敌，为中华民国维新政府要人。","origin":"维基百科《陈群》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BE%A4_(1890%E5%B9%B4)"}
     ],
     "summaryEn": [
       {
@@ -2934,7 +3101,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Replaced Jiang Dongqin as the army’s political department director.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"Courtesy name Renhe, from Changting, Fujian, he helped plan the April 12 Incident of 1927 and then directed the purge with Yang Hu in Shanghai and Ningbo.","origin":"Chinese Wikipedia article on Chen Qun","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BE%A4_(1890%E5%B9%B4)"},
+      {"text":"During the war with Japan he collaborated and became a leading figure of the Japanese-sponsored Reformed Government.","origin":"Chinese Wikipedia article on Chen Qun","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BE%A4_(1890%E5%B9%B4)"}
     ],
     "externalLinks": [
       {
@@ -2972,7 +3141,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "以海军总司令身份领衔通告清党。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"此前任北洋政府海军总司令；1929年任首任海军部长，并任福建省政府主席，1934年在上海病逝。","origin":"维基百科《杨树庄》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9D%A8%E6%A0%91%E5%BA%84"}
     ],
     "summaryEn": [
       {
@@ -2983,7 +3153,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "As navy commander-in-chief, headed the public announcement of the purge.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"He had been the Beiyang government’s navy commander-in-chief; in 1929 he became the first Navy Minister, also chaired the Fujian government, and died in Shanghai in 1934.","origin":"Chinese Wikipedia article on Yang Shuzhuang","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9D%A8%E6%A0%91%E5%BA%84"}
     ],
     "externalLinks": [
       {
@@ -3021,7 +3192,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "1926年10月宣言响应革命，不久败亡。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"浙江青田人，长期掌管浙江警务；1926年10月任国民革命军第十八军军长，10月16日宣布浙江独立。","origin":"维基百科《夏超》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%A4%8F%E8%B6%85_(1882%E5%B9%B4)"},
+      {"text":"兵败后被孙传芳部俘获，10月23日遭秘密处决。","origin":"维基百科《夏超》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%A4%8F%E8%B6%85_(1882%E5%B9%B4)"}
     ],
     "summaryEn": [
       {
@@ -3032,7 +3205,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Declared for the revolution in October 1926 and was soon defeated.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"From Qingtian, Zhejiang, he long headed the provincial police; in October 1926 he was named commander of the Eighteenth Army and declared Zhejiang independent on October 16.","origin":"Chinese Wikipedia article on Xia Chao","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%A4%8F%E8%B6%85_(1882%E5%B9%B4)"},
+      {"text":"Defeated and captured by Sun Chuanfang’s troops, he was secretly executed on October 23.","origin":"Chinese Wikipedia article on Xia Chao","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%A4%8F%E8%B6%85_(1882%E5%B9%B4)"}
     ],
     "externalLinks": [
       {
@@ -3040,7 +3215,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Xia Chao",
         "url": "https://zh.wikipedia.org/zh-hans/%E5%A4%8F%E8%B6%85_(1882%E5%B9%B4)",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：夏超","labelEn":"Wikipedia (EN): Xia Chao","url":"https://en.wikipedia.org/wiki/Xia_Chao","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1882—1926",
     "lifespanEn": "1882–1926"
@@ -3070,7 +3246,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "记为孙传芳部将，重据浙江并大事搜捕。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"山东寿张人，1926年12月任孙传芳五省联军第三方面军司令兼代理浙军总司令，1927年2月为东路军击败。","origin":"维基百科《孟昭月》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AD%9F%E6%98%AD%E6%9C%88"},
+      {"text":"此后避居天津租界，拒绝出任汪精卫政权职务；条目注明1967年卒年说出自《台前县志》。","origin":"维基百科《孟昭月》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AD%9F%E6%98%AD%E6%9C%88"}
     ],
     "summaryEn": [
       {
@@ -3081,7 +3259,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Recorded as Sun Chuanfang’s general who retook Zhejiang and carried out wide arrests.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"From Shouzhang, Shandong, he was made commander of Sun Chuanfang’s Third Front Army and acting Zhejiang commander in December 1926, and was beaten by the Eastern Route Army in February 1927.","origin":"Chinese Wikipedia article on Meng Zhaoyue","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AD%9F%E6%98%AD%E6%9C%88"},
+      {"text":"He then withdrew to the Tianjin concessions and refused a post under Wang Jingwei’s regime; the article sources the 1967 death year to the Taiqian county gazetteer.","origin":"Chinese Wikipedia article on Meng Zhaoyue","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AD%9F%E6%98%AD%E6%9C%88"}
     ],
     "externalLinks": [
       {
@@ -3119,7 +3299,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "浙江临时政治会议组成人员。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"浙江诸暨人，日本陆军士官学校毕业，光复会、同盟会员，1912年任浙江都督。","origin":"维基百科《蒋尊簋》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%92%8B%E5%B0%8A%E7%B0%8B"}
     ],
     "summaryEn": [
       {
@@ -3130,7 +3311,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Member of the provisional political council of Zhejiang.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"From Zhuji, Zhejiang, a Japanese Army Academy graduate and member of the Restoration Society and Tongmenghui, he served as military governor of Zhejiang in 1912.","origin":"Chinese Wikipedia article on Jiang Zungui","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%92%8B%E5%B0%8A%E7%B0%8B"}
     ],
     "externalLinks": [
       {
@@ -3169,7 +3351,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "浙江临时政务委员会代理主席。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"浙江嘉兴人，光复会、同盟会员，1927年任浙江省政府委员兼民政厅长。","origin":"维基百科《褚辅成》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%A4%9A%E8%BE%85%E6%88%90"},
+      {"text":"后在嘉兴掩护韩国临时政府领导人金九避难。","origin":"维基百科《褚辅成》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%A4%9A%E8%BE%85%E6%88%90"}
     ],
     "summaryEn": [
       {
@@ -3180,7 +3364,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Acting chair of Zhejiang’s provisional administrative committee.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"From Jiaxing, a Restoration Society and Tongmenghui member, he was a Zhejiang provincial government member and head of civil affairs in 1927.","origin":"Chinese Wikipedia article on Chu Fucheng","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%A4%9A%E8%BE%85%E6%88%90"},
+      {"text":"He later sheltered Kim Gu, a leader of the Korean Provisional Government, in Jiaxing.","origin":"Chinese Wikipedia article on Chu Fucheng","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%A4%9A%E8%BE%85%E6%88%90"}
     ],
     "externalLinks": [
       {
@@ -3218,7 +3404,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "受张人杰派遣与夏超联络。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"杭州人，北京大学国文系毕业；1926年任国民革命军第十八军党代表，与马叙伦等赴杭促请夏超起义。","origin":"维基百科《许宝驹》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%AE%B8%E5%AE%9D%E9%A9%B9"},
+      {"text":"后为三民主义同志联合会创始人之一和民革中央常委。","origin":"维基百科《许宝驹》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%AE%B8%E5%AE%9D%E9%A9%B9"}
     ],
     "summaryEn": [
       {
@@ -3229,7 +3417,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Sent by Zhang Renjie to make contact with Xia Chao.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"A Hangzhou native and Peking University graduate, he was party representative of the Eighteenth Army in 1926 and went with Ma Xulun and others to urge Xia Chao to rise.","origin":"Chinese Wikipedia article on Xu Baoju","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%AE%B8%E5%AE%9D%E9%A9%B9"},
+      {"text":"He later co-founded the Federation of Comrades of the Three Principles of the People and sat on the Revolutionary Committee of the Kuomintang’s central standing committee.","origin":"Chinese Wikipedia article on Xu Baoju","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%AE%B8%E5%AE%9D%E9%A9%B9"}
     ],
     "externalLinks": [
       {
@@ -3267,7 +3457,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "书中记其与宣中华把持浙江党务。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"浙江安吉人，律师；夏超败亡后赴江西任东路军总参议，引军入浙。","origin":"维基百科《韩宝华》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%9F%A9%E5%AE%9D%E5%8D%8E"},
+      {"text":"四一二后因参与反对张静江主浙而遭缉捕，避居上海。","origin":"维基百科《韩宝华》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%9F%A9%E5%AE%9D%E5%8D%8E"}
     ],
     "summaryEn": [
       {
@@ -3278,7 +3470,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The book says Han and Xuan Zhonghua controlled the party apparatus in Zhejiang.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"A lawyer from Anji, Zhejiang, he fled to Jiangxi after Xia Chao’s fall, became chief adviser to the Eastern Route Army and guided it into Zhejiang.","origin":"Chinese Wikipedia article on Han Baohua","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%9F%A9%E5%AE%9D%E5%8D%8E"},
+      {"text":"After April 12, 1927 he was hunted for opposing Zhang Jingjiang’s control of Zhejiang and withdrew to Shanghai.","origin":"Chinese Wikipedia article on Han Baohua","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%9F%A9%E5%AE%9D%E5%8D%8E"}
     ],
     "externalLinks": [
       {
@@ -3316,7 +3510,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "1927年3月杭州冲突后到场处置的师长。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"江苏靖江人，黄埔军校战术教官出身，1926年12月任国民革命军第22师师长，参与浙江战事。","origin":"维基百科《陈继承》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BB%A7%E6%89%BF"}
     ],
     "summaryEn": [
       {
@@ -3327,7 +3522,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Division commander who arrived to settle the Hangzhou clashes of March 1927.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"From Jingjiang, Jiangsu, a former Whampoa tactics instructor, he became commander of the 22nd Division in December 1926 and fought in the Zhejiang campaign.","origin":"Chinese Wikipedia article on Chen Jicheng","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E7%BB%A7%E6%89%BF"}
     ],
     "externalLinks": [
       {
@@ -3365,7 +3561,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "4月27日杭州各界集会欢迎。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"江西武宁人，1927年4月起任南京国民政府常务委员兼军事委员会常务委员。","origin":"维基百科《李烈钧》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%83%88%E9%92%A7"}
     ],
     "summaryEn": [
       {
@@ -3376,7 +3573,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Welcomed at the Hangzhou mass meeting of April 27.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"From Wuning, Jiangxi, he was from April 1927 a standing member of the Nanjing National Government and of its Military Affairs Commission.","origin":"Chinese Wikipedia article on Li Liejun","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%83%88%E9%92%A7"}
     ],
     "externalLinks": [
       {
@@ -3384,7 +3582,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Li Liejun",
         "url": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%83%88%E9%92%A7",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：李烈钧","labelEn":"Wikipedia (EN): Li Liejun","url":"https://en.wikipedia.org/wiki/Li_Liejun","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1882—1946",
     "lifespanEn": "1882–1946"
@@ -3415,7 +3614,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "中央组织部派赴浙江的特派员。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"浙江浦江人，后任国民党中央农工部副部长、陆军中将，1949年赴台湾。","origin":"维基百科《葛武棨》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%91%9B%E6%AD%A6%E6%A3%A8"}
     ],
     "summaryEn": [
       {
@@ -3426,7 +3626,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Special envoy sent to Zhejiang by the Central Organization Department.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"From Pujiang, Zhejiang, he later became deputy head of the KMT’s Peasants and Workers Department and a lieutenant general, moving to Taiwan in 1949.","origin":"Chinese Wikipedia article on Ge Wuqi","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%91%9B%E6%AD%A6%E6%A3%A8"}
     ],
     "externalLinks": [
       {
@@ -3465,7 +3666,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "中央组织部派赴浙江的特派员。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"原名郑异，字亦同，浙江乐清人；1927年4月15日与萧铮等受中央指派接收浙江省党部。","origin":"维基百科《郑异》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%83%91%E5%BC%82"},
+      {"text":"1950年移居新加坡，改名郑衍通，任南洋大学教授。","origin":"维基百科《郑异》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%83%91%E5%BC%82"}
     ],
     "summaryEn": [
       {
@@ -3476,7 +3679,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Special envoy sent to Zhejiang by the Central Organization Department.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"Born Zheng Yi, courtesy name Yitong, of Yueqing, Zhejiang, he was appointed on April 15, 1927, with Xiao Zheng and others, to take over the Zhejiang provincial party.","origin":"Chinese Wikipedia article on Zheng Yi","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%83%91%E5%BC%82"},
+      {"text":"He moved to Singapore in 1950 under the name Zheng Yantong and became a professor at Nanyang University.","origin":"Chinese Wikipedia article on Zheng Yi","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%83%91%E5%BC%82"}
     ],
     "externalLinks": [
       {
@@ -3514,7 +3719,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "书中记其后被捕杀。",
         "origin": "李云汉《从容共到清党》第十章第三节（电子书，页码待核）"
-      }
+      },
+      {"text":"直隶丰润人，1922年加入中共，1923年起任教杭州法政专门学校，1926年赴黄埔军校任政治教官。","origin":"维基百科《安体诚》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AE%89%E4%BD%93%E8%AF%9A"},
+      {"text":"四一二后在上海法租界被捕，1927年5月16日在龙华遇害。","origin":"维基百科《安体诚》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AE%89%E4%BD%93%E8%AF%9A"}
     ],
     "summaryEn": [
       {
@@ -3525,7 +3732,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Recorded as later arrested and killed.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge,” ch. 10, §3 (e-book)"
-      }
+      },
+      {"text":"From Fengrun, Zhili, he joined the Communist Party in 1922, taught at the Hangzhou law and political college from 1923 and became a Whampoa political instructor in 1926.","origin":"Chinese Wikipedia article on An Ticheng","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AE%89%E4%BD%93%E8%AF%9A"},
+      {"text":"Arrested in Shanghai’s French Concession after April 12, he was killed at Longhua on May 16, 1927.","origin":"Chinese Wikipedia article on An Ticheng","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AE%89%E4%BD%93%E8%AF%9A"}
     ],
     "externalLinks": [
       {
@@ -3580,8 +3789,10 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "xuan-zhonghua",
     "nameZh": "宣中华",
     "nameEn": "Xuan Zhonghua",
+    lifespanZh: "1898—1927",
+    lifespanEn: "1898–1927",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "书中记其与韩宝华把持浙江党务。",
     "roleInArchiveEn": "The book says Xuan and Han Baohua controlled the party apparatus in Zhejiang.",
     "archiveMentions":     [
@@ -3595,37 +3806,37 @@ export const PEOPLE: PersonRecord[] = [
     "summaryZh": [
       {"text": "《邵元冲日记》注释记其原名钟华，字广文，生于1898年，浙江诸暨人；1924年加入中国共产党，1927年4月在龙华车站被捕，同月就义。", "origin": "《邵元冲日记》（上海人民出版社1990年版），第318页注"},
       {
-        "text": "本馆尚未找到可核实的独立传记页面。",
-        "origin": "本馆编者说明"
-      },
-      {
         "text": "书中记其与韩宝华把持浙江党务。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"1921年加入社会主义青年团，五四时期任浙江省中等以上学生联合会理事长；1925年1月任中共杭州地委书记，后任国民党浙江省党部常委兼中共党团书记。","origin":"宣中华，上海红色文化资源网（内容来源：中共上海市委党史研究室），2019-05-04","originUrl":"https://shhongse.fudan.edu.cn/info/1059/1830.htm"},
+      {"text":"1927年4月14日赴上海途中被捕，4月17日在龙华遇害。","origin":"宣中华，上海红色文化资源网（内容来源：中共上海市委党史研究室），2019-05-04","originUrl":"https://shhongse.fudan.edu.cn/info/1059/1830.htm"}
     ],
     "summaryEn": [
       {"text": "A footnote in the Shao Yuanchong Diary says Xuan was born in 1898 in Zhuji, joined the Communist Party in 1924, was arrested at Longhua station in April 1927 and was killed that month.", "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318, footnote"},
       {
-        "text": "The archive has not yet found a verifiable biography page.",
-        "origin": "Archive editorial note"
-      },
-      {
         "text": "The book says Xuan and Han Baohua controlled the party apparatus in Zhejiang.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"He joined the Socialist Youth League in 1921 after leading Zhejiang’s student federation in the May Fourth era; he became secretary of the CCP Hangzhou Local Committee in January 1925 and later a standing member of the KMT provincial party and secretary of its CCP group.","origin":"“Xuan Zhonghua”, Shanghai Red Culture Resources (source: Shanghai Party History Research Office), 2019-05-04","originUrl":"https://shhongse.fudan.edu.cn/info/1059/1830.htm"},
+      {"text":"Arrested on April 14, 1927 on the way to Shanghai, he was executed at Longhua on April 17.","origin":"“Xuan Zhonghua”, Shanghai Red Culture Resources (source: Shanghai Party History Research Office), 2019-05-04","originUrl":"https://shhongse.fudan.edu.cn/info/1059/1830.htm"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"上海红色文化资源网：宣中华","labelEn":"Shanghai Red Culture Resources: Xuan Zhonghua","url":"https://shhongse.fudan.edu.cn/info/1059/1830.htm","kind":"reference"}
+    ]
   },
   {
     "slug": "wang-jun",
     "nameZh": "王俊",
     "nameEn": "Wang Jun",
+    lifespanZh: "1894—1976",
+    lifespanEn: "1894–1976",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'wiki',
     "roleInArchiveZh": "宁温台防守司令，下令解散宁波总工会。",
     "roleInArchiveEn": "Ningbo–Wenzhou–Taizhou defense commander who ordered the Ningbo General Union dissolved.",
     "archiveMentions": [
-      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "4月14日记从其箱中检出电稿。", "noteEn": "Telegram drafts were reported found in Xuan’s trunk (April 14)."},
+      {"archiveId": "MDL-HZ-002", "slugKey": "shao-yuanchong-diary-hangzhou-1927", "noteZh": "4月14日记从宣中华箱中检出电稿。", "noteEn": "Telegram drafts were reported found in Xuan’s trunk (April 14)."},
       {
         "archiveId": "MDL-HZ-001",
         "slugKey": "li-yunhan-qingdang-hangzhou",
@@ -3635,25 +3846,23 @@ export const PEOPLE: PersonRecord[] = [
     ],
     "summaryZh": [
       {
-        "text": "本馆尚未找到可核实的独立传记页面。",
-        "origin": "本馆编者说明"
-      },
-      {
         "text": "宁温台防守司令，下令解散宁波总工会。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"字达天，广东澄迈（今属海南）人，日本陆军士官学校毕业、黄埔军校教官；北伐中任第一军第一师师长、东路军指挥官，后调任浙东警备司令。","origin":"维基百科《王俊 (立法委員)》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%8E%8B%E4%BF%8A_(%E7%AB%8B%E6%B3%95%E5%A7%94%E5%91%98)"},
+      {"text":"1927年蒋介石下野时随之去职赴日深造，后创办陆军步兵学校，抗战时任第十二集团军副总司令，1976年在台北病逝。","origin":"维基百科《王俊 (立法委員)》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%8E%8B%E4%BF%8A_(%E7%AB%8B%E6%B3%95%E5%A7%94%E5%91%98)"}
     ],
     "summaryEn": [
       {
-        "text": "The archive has not yet found a verifiable biography page.",
-        "origin": "Archive editorial note"
-      },
-      {
         "text": "Ningbo–Wenzhou–Taizhou defense commander who ordered the Ningbo General Union dissolved.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"Courtesy name Datian, from Chengmai (now in Hainan), a Japanese Army Academy graduate and Whampoa instructor, he commanded the 1st Division and Eastern Route forces before becoming garrison commander for eastern Zhejiang.","origin":"Chinese Wikipedia article on Wang Jun (1894–1976)","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%8E%8B%E4%BF%8A_(%E7%AB%8B%E6%B3%95%E5%A7%94%E5%91%98)"},
+      {"text":"He left his post when Chiang resigned in 1927 to study in Japan, later founded the Infantry School, was deputy commander of the 12th Army Group in the war with Japan and died in Taipei in 1976.","origin":"Chinese Wikipedia article on Wang Jun (1894–1976)","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%8E%8B%E4%BF%8A_(%E7%AB%8B%E6%B3%95%E5%A7%94%E5%91%98)"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科：王俊","labelEn":"Wikipedia (ZH): Wang Jun","url":"https://zh.wikipedia.org/zh-hans/%E7%8E%8B%E4%BF%8A_(%E7%AB%8B%E6%B3%95%E5%A7%94%E5%91%98)","kind":"wikipedia-zh"}
+    ]
   },
   {
     "slug": "du-zhenqing",
@@ -3736,7 +3945,7 @@ export const PEOPLE: PersonRecord[] = [
     "nameZh": "李云汉",
     "nameEn": "Li Yunhan",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "本条史料所据著作的作者。",
     "roleInArchiveEn": "Author of the study this record draws on.",
     "archiveMentions":     [
@@ -3749,25 +3958,23 @@ export const PEOPLE: PersonRecord[] = [
     ],
     "summaryZh": [
       {
-        "text": "本馆尚未找到可核实的独立传记页面。",
-        "origin": "本馆编者说明"
-      },
-      {
         "text": "本条史料所据著作的作者。",
         "origin": "李云汉《从容共到清党》（MDL-HZ-001）"
-      }
+      },
+      {"text":"1927年生于山东的中国近现代史学者，任教政治大学三十余年。","origin":"博客來《懷元廬存稿之一：雲漢悠悠九十年》作者简介","originUrl":"https://www.books.com.tw/products/0010789786"},
+      {"text":"曾任中国国民党党史会主任委员和中国历史学会理事长。","origin":"博客來《懷元廬存稿之一：雲漢悠悠九十年》作者简介","originUrl":"https://www.books.com.tw/products/0010789786"}
     ],
     "summaryEn": [
       {
-        "text": "The archive has not yet found a verifiable biography page.",
-        "origin": "Archive editorial note"
-      },
-      {
         "text": "Author of the study this record draws on.",
         "origin": "Li Yunhan, “From Admitting the Communists to the Party Purge” (MDL-HZ-001)"
-      }
+      },
+      {"text":"A historian of modern China born in Shandong in 1927, he taught at National Chengchi University for more than thirty years.","origin":"Author biography on the Books.com.tw page for Li Yun-han’s memoir","originUrl":"https://www.books.com.tw/products/0010789786"},
+      {"text":"He chaired the Kuomintang’s Party History Committee and also headed the Chinese Historical Society.","origin":"Author biography on the Books.com.tw page for Li Yun-han’s memoir","originUrl":"https://www.books.com.tw/products/0010789786"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"博客來：李雲漢作者简介","labelEn":"Books.com.tw: author note on Li Yun-han (Chinese)","url":"https://www.books.com.tw/products/0010789786","kind":"reference"}
+    ]
   },
   {
     "slug": "shao-yuanchong",
@@ -3798,7 +4005,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "日记作者；浙江省党部常务委员兼宣传部长，被推为杭州市长。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第317–321页"
-      }
+      },
+      {"text":"1925年参加“西山会议”派；1927年10月离任杭州市长。","origin":"维基百科《邵元冲》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%85%83%E5%86%B2"},
+      {"text":"1936年在西安事变中中弹，不治身亡。","origin":"维基百科《邵元冲》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%85%83%E5%86%B2"}
     ],
     "summaryEn": [
       {
@@ -3813,7 +4022,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Author of the diary; standing member and propaganda head of the provincial party, put forward as mayor of Hangzhou.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), pp. 317–321"
-      }
+      },
+      {"text":"He joined the Western Hills group in 1925 and left the Hangzhou mayoralty in October 1927.","origin":"Chinese Wikipedia article on Shao Yuanchong","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%85%83%E5%86%B2"},
+      {"text":"He was shot during the Xi’an Incident of 1936 and died of his wounds.","origin":"Chinese Wikipedia article on Shao Yuanchong","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%85%83%E5%86%B2"}
     ],
     "externalLinks": [
       {
@@ -3821,7 +4032,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Shao Yuanchong",
         "url": "https://zh.wikipedia.org/zh-hans/%E9%82%B5%E5%85%83%E5%86%B2",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：邵元冲","labelEn":"Wikipedia (EN): Shao Yuanchong","url":"https://en.wikipedia.org/wiki/Shao_Yuanchong","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1890—1936",
     "lifespanEn": "1890–1936"
@@ -3851,7 +4063,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "与邵元冲同赴杭州，任省政委员兼教育。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第317–321页"
-      }
+      },
+      {"text":"1927年任浙江省教育厅长和第三中山大学（后浙江大学）校长，后长期主持北京大学。","origin":"维基百科《蒋梦麟》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%92%8B%E6%A2%A6%E9%BA%9F"}
     ],
     "summaryEn": [
       {
@@ -3862,7 +4075,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Went to Hangzhou with Shao; took the education portfolio.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), pp. 317–321"
-      }
+      },
+      {"text":"In 1927 he headed Zhejiang’s education department and the Third Zhongshan University (later Zhejiang University), and afterwards led Peking University for many years.","origin":"Chinese Wikipedia article on Jiang Menglin","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%92%8B%E6%A2%A6%E9%BA%9F"}
     ],
     "externalLinks": [
       {
@@ -3870,7 +4084,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Jiang Menglin",
         "url": "https://zh.wikipedia.org/zh-hans/%E8%92%8B%E6%A2%A6%E9%BA%9F",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：蒋梦麟","labelEn":"Wikipedia (EN): Jiang Menglin","url":"https://en.wikipedia.org/wiki/Jiang_Menglin","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1886—1964",
     "lifespanEn": "1886–1964"
@@ -3880,7 +4095,7 @@ export const PEOPLE: PersonRecord[] = [
     "nameZh": "蒋伯诚",
     "nameEn": "Jiang Bocheng",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "与邵元冲同赴杭州，任省政常务委员兼军事。",
     "roleInArchiveEn": "Went to Hangzhou with Shao; standing committee member with military affairs.",
     "archiveMentions": [
@@ -3893,25 +4108,23 @@ export const PEOPLE: PersonRecord[] = [
     ],
     "summaryZh": [
       {
-        "text": "本馆尚未找到可核实的独立传记页面。",
-        "origin": "本馆编者说明"
-      },
-      {
         "text": "与邵元冲同赴杭州，任省政常务委员兼军事。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第317–321页"
-      }
+      },
+      {"text":"浙江诸暨人，1927年任何应钦第一路军总指挥部参谋长，5月任浙江省政府委员，10月兼军事厅厅长；1928年5月至11月代理省政府主席。","origin":"百度百科“蒋伯诚”词条（仅作参考）","originUrl":"https://baike.baidu.com/item/%E8%92%8B%E4%BC%AF%E8%AF%9A/8063386"},
+      {"text":"抗战时期潜伏上海从事地下工作，1944年被日军逮捕，1952年3月在上海病逝。","origin":"百度百科“蒋伯诚”词条（仅作参考）","originUrl":"https://baike.baidu.com/item/%E8%92%8B%E4%BC%AF%E8%AF%9A/8063386"}
     ],
     "summaryEn": [
       {
-        "text": "The archive has not yet found a verifiable biography page.",
-        "origin": "Archive editorial note"
-      },
-      {
         "text": "Went to Hangzhou with Shao; standing committee member with military affairs.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), pp. 317–321"
-      }
+      },
+      {"text":"From Zhuji, he was chief of staff to He Yingqin’s First Route Army in 1927, joined the provincial government in May, added the military department in October, and was acting provincial chairman from May to November 1928.","origin":"Baidu Baike entry on Jiang Bocheng (lower-reliability source)","originUrl":"https://baike.baidu.com/item/%E8%92%8B%E4%BC%AF%E8%AF%9A/8063386"},
+      {"text":"He worked underground in occupied Shanghai, was arrested by the Japanese in 1944 and died in Shanghai in March 1952.","origin":"Baidu Baike entry on Jiang Bocheng (lower-reliability source)","originUrl":"https://baike.baidu.com/item/%E8%92%8B%E4%BC%AF%E8%AF%9A/8063386"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"百度百科：蒋伯诚","labelEn":"Baidu Baike: Jiang Bocheng (Chinese)","url":"https://baike.baidu.com/item/%E8%92%8B%E4%BC%AF%E8%AF%9A/8063386","kind":"reference"}
+    ]
   },
   {
     "slug": "chen-qicai",
@@ -3938,7 +4151,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "省政委员兼财政。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第317、319页"
-      }
+      },
+      {"text":"陈其美之弟，日本陆军士官学校毕业，后转入银行界；1927年5月任浙江省财政厅长。","origin":"维基百科《陈其采》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%85%B6%E9%87%87"},
+      {"text":"后任国民政府主计长，1954年在台湾病逝。","origin":"维基百科《陈其采》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%85%B6%E9%87%87"}
     ],
     "summaryEn": [
       {
@@ -3949,7 +4164,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Provincial committee member for finance.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 317, 319"
-      }
+      },
+      {"text":"A younger brother of Chen Qimei trained at the Japanese Army Academy, he moved into banking and headed Zhejiang’s finance department from May 1927.","origin":"Chinese Wikipedia article on Chen Qicai","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%85%B6%E9%87%87"},
+      {"text":"He later became Comptroller-General of the National Government and died in Taiwan in 1954.","origin":"Chinese Wikipedia article on Chen Qicai","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%85%B6%E9%87%87"}
     ],
     "externalLinks": [
       {
@@ -3991,7 +4208,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "4月14日记其与褚辅成被看守于行营。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第318页"
-      }
+      },
+      {"text":"四一二后曾被拘禁，后经营救获释；1949年后任最高人民法院首任院长。","origin":"维基百科《沈钧儒》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%B2%88%E9%92%A7%E5%84%92"}
     ],
     "summaryEn": [
       {
@@ -4006,7 +4224,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Recorded on April 14 as held at the field headquarters with Chu Fucheng.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318"
-      }
+      },
+      {"text":"Detained after April 12, 1927 and later freed through others’ efforts, he became the first president of the Supreme People’s Court after 1949.","origin":"Chinese Wikipedia article on Shen Junru","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%B2%88%E9%92%A7%E5%84%92"}
     ],
     "externalLinks": [
       {
@@ -4014,7 +4233,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Shen Junru",
         "url": "https://zh.wikipedia.org/zh-hans/%E6%B2%88%E9%92%A7%E5%84%92",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：沈钧儒","labelEn":"Wikipedia (EN): Shen Junru","url":"https://en.wikipedia.org/wiki/Shen_Junru","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1875—1963",
     "lifespanEn": "1875–1963"
@@ -4023,6 +4243,8 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "jiang-cilie",
     "nameZh": "姜次裂",
     "nameEn": "Jiang Cilie",
+    lifespanZh: "1897—1981",
+    lifespanEn: "1897–1981",
     "group": "northern-expedition",
     "wikiStatus": "reference",
     "roleInArchiveZh": "党务特派员，任省党部青年部长。",
@@ -4043,7 +4265,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "党务特派员，任省党部青年部长。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第317–318页"
-      }
+      },
+      {"text":"即姜绍谟，号次烈，浙江江山人，北京大学法科毕业；1926年秋南下任东路军总指挥部参议，协助筹组浙江省党部。","origin":"维基百科《姜绍谟》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%A7%9C%E7%BB%8D%E8%B0%9F"},
+      {"text":"后任浙江法政专门学校校长，抗战时加入军统潜伏上海，1951年在台湾递补为立法委员。","origin":"维基百科《姜绍谟》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%A7%9C%E7%BB%8D%E8%B0%9F"}
     ],
     "summaryEn": [
       {
@@ -4053,9 +4277,13 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Party commissioner; head of the youth department.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), pp. 317–318"
-      }
+      },
+      {"text":"This is Jiang Shaomo, art name Cilie, of Jiangshan, a Peking University law graduate who came south in autumn 1926 as an Eastern Route Army adviser and helped organize the Zhejiang provincial party.","origin":"Chinese Wikipedia article on Jiang Shaomo","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%A7%9C%E7%BB%8D%E8%B0%9F"},
+      {"text":"He later headed the Zhejiang law and political college, did intelligence work for Juntong in occupied Shanghai, and took a seat in the Legislative Yuan in Taiwan in 1951.","origin":"Chinese Wikipedia article on Jiang Shaomo","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%A7%9C%E7%BB%8D%E8%B0%9F"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科：姜绍谟","labelEn":"Wikipedia (ZH): Jiang Shaomo","url":"https://zh.wikipedia.org/zh-hans/%E5%A7%9C%E7%BB%8D%E8%B0%9F","kind":"wikipedia-zh"}
+    ]
   },
   {
     "slug": "xiao-zheng",
@@ -4086,7 +4314,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "党务特派员，任省党部常务委员兼组织部长。日记作“肖铮”。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第318页"
-      }
+      },
+      {"text":"1926年由国民党中央组织部派为浙江特派员，秘密回浙策应北伐。","origin":"维基百科《萧铮》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%90%A7%E9%93%AE"},
+      {"text":"后毕生从事土地改革研究，是台湾土地改革的主要推动者之一。","origin":"维基百科《萧铮》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%90%A7%E9%93%AE"}
     ],
     "summaryEn": [
       {
@@ -4101,7 +4331,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Party commissioner; standing member and organization head (printed as 肖铮).",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318"
-      }
+      },
+      {"text":"In 1926 the KMT Organization Department sent him as its Zhejiang envoy to work covertly in support of the Northern Expedition.","origin":"Chinese Wikipedia article on Xiao Zheng","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%90%A7%E9%93%AE"},
+      {"text":"He went on to devote his career to land reform and was a principal promoter of it in Taiwan.","origin":"Chinese Wikipedia article on Xiao Zheng","originUrl":"https://zh.wikipedia.org/zh-hans/%E8%90%A7%E9%93%AE"}
     ],
     "externalLinks": [
       {
@@ -4118,6 +4350,8 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "chen-xihao",
     "nameZh": "陈希豪",
     "nameEn": "Chen Xihao",
+    lifespanZh: "1897—1965",
+    lifespanEn: "1897–1965",
     "group": "northern-expedition",
     "wikiStatus": "reference",
     "roleInArchiveZh": "党务特派员，任省党部工人部长。",
@@ -4138,7 +4372,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "党务特派员，任省党部工人部长。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第318–319页"
-      }
+      },
+      {"text":"字亦昂，1922年加入国民党，1926年任中央组织部指导员；1927年任浙江省政务委员会委员兼工人部部长。","origin":"维基百科《陈希豪》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B8%8C%E8%B1%AA"},
+      {"text":"后任国民参政会参政员，1949年后任上海市政府参事室参事、民革上海市委委员。","origin":"维基百科《陈希豪》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B8%8C%E8%B1%AA"}
     ],
     "summaryEn": [
       {
@@ -4148,9 +4384,13 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Party commissioner; head of the workers’ department.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), pp. 318–319"
-      }
+      },
+      {"text":"Courtesy name Yiang, he joined the KMT in 1922, was an Organization Department instructor in 1926 and in 1927 sat on the Zhejiang administrative committee heading workers’ affairs.","origin":"Chinese Wikipedia article on Chen Xihao","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B8%8C%E8%B1%AA"},
+      {"text":"He later served in the People’s Political Council and, after 1949, as a counsellor to the Shanghai government and a member of the city’s Revolutionary Committee of the Kuomintang.","origin":"Chinese Wikipedia article on Chen Xihao","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B8%8C%E8%B1%AA"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科：陈希豪","labelEn":"Wikipedia (ZH): Chen Xihao","url":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B8%8C%E8%B1%AA","kind":"wikipedia-zh"}
+    ]
   },
   {
     "slug": "zhuang-songfu",
@@ -4177,7 +4417,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "浙江政治分会委员。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
-      }
+      },
+      {"text":"1908年在上海加入同盟会，辛亥后任浙江军政府财政司长，1926年任浙江省临时政府委员。","origin":"维基百科《庄崧甫》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%BA%84%E5%B4%A7%E7%94%AB"},
+      {"text":"1927年在家乡参与创办奉化孤儿院并任院长。","origin":"维基百科《庄崧甫》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%BA%84%E5%B4%A7%E7%94%AB"}
     ],
     "summaryEn": [
       {
@@ -4188,7 +4430,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Member of the Zhejiang political sub-council.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
-      }
+      },
+      {"text":"He joined the Tongmenghui in Shanghai in 1908, headed finance in the 1911 Zhejiang military government and sat on the provisional provincial government in 1926.","origin":"Chinese Wikipedia article on Zhuang Songfu","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%BA%84%E5%B4%A7%E7%94%AB"},
+      {"text":"In 1927 he co-founded the Fenghua orphanage in his home county and became its director.","origin":"Chinese Wikipedia article on Zhuang Songfu","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%BA%84%E5%B4%A7%E7%94%AB"}
     ],
     "externalLinks": [
       {
@@ -4205,6 +4449,8 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "cheng-zhenjun",
     "nameZh": "程振钧",
     "nameEn": "Cheng Zhenjun",
+    lifespanZh: "1886—1932",
+    lifespanEn: "1886–1932",
     "group": "northern-expedition",
     "wikiStatus": "reference",
     "roleInArchiveZh": "省政委员兼建设。",
@@ -4225,7 +4471,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "省政委员兼建设。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
-      }
+      },
+      {"text":"留英公路运输专家，1921年任安徽省道局局长，拟订《省道计划书》。","origin":"李贤彬《芜湖公路运输发展史话》（《芜湖文史资料》第7辑；个人网站“话说鸠兹”2021-06-16转载，仅作参考）","originUrl":"https://wuhurec.com/archives/258/"},
+      {"text":"1932年任安徽省政府委员兼建设厅厅长，同年8月8日因脑溢血去世。","origin":"李贤彬《芜湖公路运输发展史话》（《芜湖文史资料》第7辑；个人网站“话说鸠兹”2021-06-16转载，仅作参考）","originUrl":"https://wuhurec.com/archives/258/"}
     ],
     "summaryEn": [
       {
@@ -4235,7 +4483,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Provincial committee member for construction.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
-      }
+      },
+      {"text":"A British-trained road transport specialist, he headed Anhui’s provincial road bureau from 1921 and drafted its trunk-road plan.","origin":"Li Xianbin, history of Wuhu road transport (Wuhu Literary and Historical Materials, vol. 7; reposted on a personal site, 2021; lower reliability)","originUrl":"https://wuhurec.com/archives/258/"},
+      {"text":"In 1932 he returned as Anhui’s construction commissioner and died of a cerebral haemorrhage on August 8 that year.","origin":"Li Xianbin, history of Wuhu road transport (Wuhu Literary and Historical Materials, vol. 7; reposted on a personal site, 2021; lower reliability)","originUrl":"https://wuhurec.com/archives/258/"}
     ],
     "externalLinks": []
   },
@@ -4264,7 +4514,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "省政委员兼司法。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
-      }
+      },
+      {"text":"曾任杭州律师公会会长十余年，主持浙江省宪法起草。","origin":"维基百科《阮性存》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%98%AE%E6%80%A7%E5%AD%98"},
+      {"text":"1928年积劳病逝，杭州曾以“性存路”纪念他。","origin":"维基百科《阮性存》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%98%AE%E6%80%A7%E5%AD%98"}
     ],
     "summaryEn": [
       {
@@ -4275,7 +4527,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Provincial committee member for justice.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
-      }
+      },
+      {"text":"He led the Hangzhou bar association for more than a decade and directed the drafting of Zhejiang’s provincial constitution.","origin":"Chinese Wikipedia article on Ruan Xingcun","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%98%AE%E6%80%A7%E5%AD%98"},
+      {"text":"He died in 1928, worn out by work; Hangzhou named Xingcun Road after him.","origin":"Chinese Wikipedia article on Ruan Xingcun","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%98%AE%E6%80%A7%E5%AD%98"}
     ],
     "externalLinks": [
       {
@@ -4313,7 +4567,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "省政委员兼农工。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
-      }
+      },
+      {"text":"曾任北京大学、中山大学地质学教授，1926年三一八惨案后遭北京当局通缉南归。","origin":"维基百科《朱家骅》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9C%B1%E5%AE%B6%E9%AA%85"},
+      {"text":"后任教育部长、浙江省政府主席等职，1963年病逝。","origin":"维基百科《朱家骅》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9C%B1%E5%AE%B6%E9%AA%85"}
     ],
     "summaryEn": [
       {
@@ -4324,7 +4580,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Provincial committee member for agriculture and labor.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
-      }
+      },
+      {"text":"A geology professor at Peking and Sun Yat-sen universities, he left Beijing after being wanted over the March 18 Massacre of 1926.","origin":"Chinese Wikipedia article on Zhu Jiahua","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9C%B1%E5%AE%B6%E9%AA%85"},
+      {"text":"He later served as Education Minister and Zhejiang provincial chairman, among other posts, and died in 1963.","origin":"Chinese Wikipedia article on Zhu Jiahua","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9C%B1%E5%AE%B6%E9%AA%85"}
     ],
     "externalLinks": [
       {
@@ -4332,7 +4590,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Zhu Jiahua",
         "url": "https://zh.wikipedia.org/zh-hans/%E6%9C%B1%E5%AE%B6%E9%AA%85",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：朱家骅","labelEn":"Wikipedia (EN): Chu Chia-hua","url":"https://en.wikipedia.org/wiki/Chu_Chia-hua","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1893—1963",
     "lifespanEn": "1893–1963"
@@ -4404,7 +4663,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "省政府委员。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
-      }
+      },
+      {"text":"同盟会员，曾领导宁波光复；后两度出任杭州市市长，创办浙江省立西湖博物馆。","origin":"维基百科《陈屺怀》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B1%BA%E6%80%80"},
+      {"text":"抗战时期任浙江省战时临时议会议长，1943年病逝于云和。","origin":"维基百科《陈屺怀》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B1%BA%E6%80%80"}
     ],
     "summaryEn": [
       {
@@ -4419,7 +4680,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Member of the provincial government.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
-      }
+      },
+      {"text":"A Tongmenghui member who led the 1911 takeover of Ningbo, he later twice served as mayor of Hangzhou and founded the West Lake Museum.","origin":"Chinese Wikipedia article on Chen Qihuai","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B1%BA%E6%80%80"},
+      {"text":"During the war with Japan he presided over Zhejiang’s wartime provisional assembly and died at Yunhe in 1943.","origin":"Chinese Wikipedia article on Chen Qihuai","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%99%88%E5%B1%BA%E6%80%80"}
     ],
     "externalLinks": [
       {
@@ -4461,7 +4724,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "省政府委员。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
-      }
+      },
+      {"text":"早年留日，与蒋介石交好；1926年任北伐总司令部参事，后任沪宁、津浦等铁路局长。","origin":"维基百科《孙鹤皋》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AD%99%E9%B9%A4%E7%9A%8B"},
+      {"text":"1930年代转营银行与实业。","origin":"维基百科《孙鹤皋》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AD%99%E9%B9%A4%E7%9A%8B"}
     ],
     "summaryEn": [
       {
@@ -4476,7 +4741,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Member of the provincial government.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
-      }
+      },
+      {"text":"A friend of Chiang Kai-shek from student days in Japan, he was a counsellor at Northern Expedition headquarters in 1926 and later directed railway administrations including the Tianjin–Pukou line.","origin":"Chinese Wikipedia article on Sun Hegao","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AD%99%E9%B9%A4%E7%9A%8B"},
+      {"text":"In the 1930s he turned to banking and industry.","origin":"Chinese Wikipedia article on Sun Hegao","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%AD%99%E9%B9%A4%E7%9A%8B"}
     ],
     "externalLinks": [
       {
@@ -4493,8 +4760,10 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "zhou-fengqi",
     "nameZh": "周凤岐",
     "nameEn": "Zhou Fengqi",
+    lifespanZh: "1879—1938",
+    lifespanEn: "1879–1938",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'wiki',
     "roleInArchiveZh": "浙江政治分会委员。",
     "roleInArchiveEn": "Member of the Zhejiang political sub-council.",
     "archiveMentions": [
@@ -4507,32 +4776,32 @@ export const PEOPLE: PersonRecord[] = [
     ],
     "summaryZh": [
       {
-        "text": "本馆尚未找到可核实的独立传记页面。",
-        "origin": "本馆编者说明"
-      },
-      {
         "text": "浙江政治分会委员。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
-      }
+      },
+      {"text":"字恭先，浙江长兴人；原为孙传芳部浙江陆军第三师师长，1926年12月投北伐军，任国民革命军第二十六军军长，1927年4月在上海参与清党。","origin":"维基百科《周凤岐 (近代军政人物)》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)"},
+      {"text":"1927年8月蒋介石下野后一度主持浙江省政，宁汉合流后被撤职；1938年3月7日因与日方接触，在上海被军统刺杀。","origin":"维基百科《周凤岐 (近代军政人物)》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)"}
     ],
     "summaryEn": [
       {
-        "text": "The archive has not yet found a verifiable biography page.",
-        "origin": "Archive editorial note"
-      },
-      {
         "text": "Member of the Zhejiang political sub-council.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
-      }
+      },
+      {"text":"Courtesy name Gongxian, from Changxing, he commanded a Zhejiang division under Sun Chuanfang, went over to the Northern Expedition in December 1926 as commander of the 26th Army and took part in the April 1927 purge in Shanghai.","origin":"Chinese Wikipedia article on Zhou Fengqi","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)"},
+      {"text":"He briefly headed Zhejiang’s government after Chiang resigned in August 1927 and was then dismissed; after contacts with the Japanese he was shot by Juntong agents in Shanghai on March 7, 1938.","origin":"Chinese Wikipedia article on Zhou Fengqi","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科：周凤岐","labelEn":"Wikipedia (ZH): Zhou Fengqi","url":"https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)","kind":"wikipedia-zh"}
+    ]
   },
   {
     "slug": "zhou-peizhen",
     "nameZh": "周佩箴",
     "nameEn": "Zhou Peizhen",
+    lifespanZh: "1884—1952",
+    lifespanEn: "1884–1952",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "省政委员兼土地。",
     "roleInArchiveEn": "Provincial committee member for land.",
     "archiveMentions": [
@@ -4545,32 +4814,32 @@ export const PEOPLE: PersonRecord[] = [
     ],
     "summaryZh": [
       {
-        "text": "本馆尚未找到可核实的独立传记页面。",
-        "origin": "本馆编者说明"
-      },
-      {
         "text": "省政委员兼土地。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
-      }
+      },
+      {"text":"原名延绅，浙江南浔人，同盟会员，周柏年（觉）之弟；1926年11月任广东省政府委员兼土地厅厅长。","origin":"江南布衣《孙中山赞周佩箴“天下为公”》，《湖州晚报》（辛亥革命网转载，2013-07-11）","originUrl":"http://www.xhgmw.com/html/xiezhen/renwu/2014/0716/2167.html"},
+      {"text":"1927年5月受命筹建中央银行，后任浙江省政府委员兼土地厅厅长等职，1952年在台湾病逝。","origin":"江南布衣《孙中山赞周佩箴“天下为公”》，《湖州晚报》（辛亥革命网转载，2013-07-11）","originUrl":"http://www.xhgmw.com/html/xiezhen/renwu/2014/0716/2167.html"}
     ],
     "summaryEn": [
       {
-        "text": "The archive has not yet found a verifiable biography page.",
-        "origin": "Archive editorial note"
-      },
-      {
         "text": "Provincial committee member for land.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
-      }
+      },
+      {"text":"Born Zhou Yanshen in Nanxun, a Tongmenghui member and younger brother of Zhou Bonian, he became Guangdong’s land commissioner in November 1926.","origin":"Huzhou Evening News article on Zhou Peizhen, reposted by the Xinhai Revolution Network, 2013-07-11","originUrl":"http://www.xhgmw.com/html/xiezhen/renwu/2014/0716/2167.html"},
+      {"text":"Charged with setting up the Central Bank in May 1927, he later headed Zhejiang’s land department among other posts and died in Taiwan in 1952.","origin":"Huzhou Evening News article on Zhou Peizhen, reposted by the Xinhai Revolution Network, 2013-07-11","originUrl":"http://www.xhgmw.com/html/xiezhen/renwu/2014/0716/2167.html"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"辛亥革命网：周佩箴","labelEn":"Xinhai Revolution Network: Zhou Peizhen (Chinese)","url":"http://www.xhgmw.com/html/xiezhen/renwu/2014/0716/2167.html","kind":"reference"}
+    ]
   },
   {
     "slug": "qiu-jisheng",
     "nameZh": "裘吉生",
     "nameEn": "Qiu Jisheng",
+    lifespanZh: "1873—1947",
+    lifespanEn: "1873–1947",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "4月18日与邵元冲会面。",
     "roleInArchiveEn": "Met Shao on April 18.",
     "archiveMentions": [
@@ -4583,25 +4852,23 @@ export const PEOPLE: PersonRecord[] = [
     ],
     "summaryZh": [
       {
-        "text": "本馆尚未找到可核实的独立传记页面。",
-        "origin": "本馆编者说明"
-      },
-      {
         "text": "4月18日与邵元冲会面。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第319页"
-      }
+      },
+      {"text":"名庆元，字吉生，绍兴人，近代浙江名医，辛亥时期曾改名激声，后在绍兴开设裘氏医院。","origin":"《裘吉生对医经的贡献研究》，浙江省中医药学会（澎湃号），2019-01-02","originUrl":"https://m.thepaper.cn/newsDetail_forward_2806836"},
+      {"text":"同盟会员，1923年在杭州创办中西医结合的三三医院。","origin":"维基百科《三三医院旧址》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%B8%89%E4%B8%89%E5%8C%BB%E9%99%A2%E6%97%A7%E5%9D%80"}
     ],
     "summaryEn": [
       {
-        "text": "The archive has not yet found a verifiable biography page.",
-        "origin": "Archive editorial note"
-      },
-      {
         "text": "Met Shao on April 18.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319"
-      }
+      },
+      {"text":"Named Qingyuan, courtesy name Jisheng, a noted physician from Shaoxing who used the name Jisheng 激声 around 1911 and later opened a hospital there.","origin":"Study of Qiu Jisheng, Zhejiang Association of Chinese Medicine (The Paper), 2019-01-02","originUrl":"https://m.thepaper.cn/newsDetail_forward_2806836"},
+      {"text":"A Tongmenghui member, in 1923 he founded Hangzhou’s Sansan Hospital, combining Chinese and Western medicine.","origin":"Chinese Wikipedia article on the former Sansan Hospital","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%B8%89%E4%B8%89%E5%8C%BB%E9%99%A2%E6%97%A7%E5%9D%80"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"澎湃号：裘吉生研究","labelEn":"The Paper: study of Qiu Jisheng (Chinese)","url":"https://m.thepaper.cn/newsDetail_forward_2806836","kind":"reference"}
+    ]
   },
   {
     "slug": "luo-mingbai",
@@ -4722,7 +4989,7 @@ export const PEOPLE: PersonRecord[] = [
     "nameZh": "周恭先",
     "nameEn": "Zhou Gongxian",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'wiki',
     "roleInArchiveZh": "省政常务委员。",
     "roleInArchiveEn": "Standing member of the provincial committee.",
     "archiveMentions": [
@@ -4735,25 +5002,23 @@ export const PEOPLE: PersonRecord[] = [
     ],
     "summaryZh": [
       {
-        "text": "本馆尚未找到可核实的独立传记页面。",
-        "origin": "本馆编者说明"
-      },
-      {
         "text": "省政常务委员。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第321页"
-      }
+      },
+      {"text":"“恭先”是周凤岐的字；本条与周凤岐应为同一人。","origin":"维基百科《周凤岐 (近代军政人物)》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)"},
+      {"text":"中文维基百科记周凤岐字恭先，本条与“周凤岐”疑为同一人，待核。","origin":"中文维基百科〈周凤岐〉","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)"}
     ],
     "summaryEn": [
       {
-        "text": "The archive has not yet found a verifiable biography page.",
-        "origin": "Archive editorial note"
-      },
-      {
         "text": "Standing member of the provincial committee.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 321"
-      }
+      },
+      {"text":"Gongxian was Zhou Fengqi’s courtesy name; this record is very probably the same person as Zhou Fengqi.","origin":"Chinese Wikipedia article on Zhou Fengqi","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)"},
+      {"text":"Chinese Wikipedia gives Gongxian as Zhou Fengqi’s courtesy name, so this entry is probably the same person as Zhou Fengqi; not yet confirmed.","origin":"Chinese Wikipedia, “周凤岐”","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科：周凤岐","labelEn":"Wikipedia (ZH): Zhou Fengqi","url":"https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)","kind":"wikipedia-zh"}
+    ]
   },
   {
     "slug": "liu-yingshi",
@@ -4950,7 +5215,7 @@ export const PEOPLE: PersonRecord[] = [
     "nameZh": "王达天",
     "nameEn": "Wang Datian",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'wiki',
     "roleInArchiveZh": "与邵元冲谈宁波党务。",
     "roleInArchiveEn": "Discussed Ningbo party affairs with Shao.",
     "archiveMentions": [
@@ -4963,25 +5228,23 @@ export const PEOPLE: PersonRecord[] = [
     ],
     "summaryZh": [
       {
-        "text": "本馆尚未找到可核实的独立传记页面。",
-        "origin": "本馆编者说明"
-      },
-      {
         "text": "与邵元冲谈宁波党务。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
-      }
+      },
+      {"text":"王俊字达天，1927年任浙东警备司令；日记中的“王达天”很可能即此人。","origin":"维基百科《王俊 (立法委員)》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%8E%8B%E4%BF%8A_(%E7%AB%8B%E6%B3%95%E5%A7%94%E5%91%98)"},
+      {"text":"中文维基百科记王俊字达天，本条与“王俊”疑为同一人，待核。","origin":"中文维基百科〈王俊〉","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%8E%8B%E4%BF%8A_(%E7%AB%8B%E6%B3%95%E5%A7%94%E5%91%98)"}
     ],
     "summaryEn": [
       {
-        "text": "The archive has not yet found a verifiable biography page.",
-        "origin": "Archive editorial note"
-      },
-      {
         "text": "Discussed Ningbo party affairs with Shao.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
-      }
+      },
+      {"text":"Wang Jun, courtesy name Datian, was garrison commander for eastern Zhejiang in 1927; the diary’s Wang Datian is very probably this man.","origin":"Chinese Wikipedia article on Wang Jun (1894–1976)","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%8E%8B%E4%BF%8A_(%E7%AB%8B%E6%B3%95%E5%A7%94%E5%91%98)"},
+      {"text":"Chinese Wikipedia gives Datian as Wang Jun’s courtesy name, so this entry is probably the same person as Wang Jun; not yet confirmed.","origin":"Chinese Wikipedia, “王俊”","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%8E%8B%E4%BF%8A_(%E7%AB%8B%E6%B3%95%E5%A7%94%E5%91%98)"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科：王俊","labelEn":"Wikipedia (ZH): Wang Jun","url":"https://zh.wikipedia.org/zh-hans/%E7%8E%8B%E4%BF%8A_(%E7%AB%8B%E6%B3%95%E5%A7%94%E5%91%98)","kind":"wikipedia-zh"}
+    ]
   },
   {
     "slug": "ge-xiaodong",
@@ -5025,8 +5288,10 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "miyazaki-ryusuke",
     "nameZh": "宫崎龙介",
     "nameEn": "Miyazaki Ryusuke",
+    lifespanZh: "1892—1971",
+    lifespanEn: "1892–1971",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'wiki',
     "roleInArchiveZh": "致书邵元冲，言日本社会民众党愿与国民党携手。",
     "roleInArchiveEn": "Wrote to Shao that Japan’s Social Mass Party wished to work with the Kuomintang.",
     "archiveMentions": [
@@ -5039,25 +5304,23 @@ export const PEOPLE: PersonRecord[] = [
     ],
     "summaryZh": [
       {
-        "text": "本馆尚未找到可核实的独立传记页面。",
-        "origin": "本馆编者说明"
-      },
-      {
         "text": "致书邵元冲，言日本社会民众党愿与国民党携手。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
-      }
+      },
+      {"text":"日本社会主义者，社会活动家宫崎滔天之子，歌人柳原白莲的丈夫。","origin":"英文维基百科 Byakuren Yanagiwara 条目","originUrl":"https://en.wikipedia.org/wiki/Byakuren_Yanagiwara"},
+      {"text":"生卒年为1892—1971。","origin":"The Online Books Page 作者条目（宾夕法尼亚大学图书馆）","originUrl":"https://onlinebooks.library.upenn.edu/webbin/who/Miyazaki%2c%20Ry%26umacr%3bsuke%2c%201892%2d1971"}
     ],
     "summaryEn": [
       {
-        "text": "The archive has not yet found a verifiable biography page.",
-        "origin": "Archive editorial note"
-      },
-      {
         "text": "Wrote to Shao that Japan’s Social Mass Party wished to work with the Kuomintang.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
-      }
+      },
+      {"text":"A Japanese socialist, he was the son of the political activist Miyazaki Tōten and husband of the poet Byakuren Yanagiwara.","origin":"English Wikipedia article on Byakuren Yanagiwara","originUrl":"https://en.wikipedia.org/wiki/Byakuren_Yanagiwara"},
+      {"text":"He lived from 1892 to 1971.","origin":"The Online Books Page author record (University of Pennsylvania Libraries)","originUrl":"https://onlinebooks.library.upenn.edu/webbin/who/Miyazaki%2c%20Ry%26umacr%3bsuke%2c%201892%2d1971"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科（英文）：柳原白莲（含宫崎龙介事迹）","labelEn":"Wikipedia (EN): Byakuren Yanagiwara (on Miyazaki)","url":"https://en.wikipedia.org/wiki/Byakuren_Yanagiwara","kind":"wikipedia-en"}
+    ]
   },
   {
     "slug": "shi-jingci",
@@ -5122,7 +5385,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "日记提及：释净慈自称系其义子。",
         "origin": "《邵元冲日记》（上海人民出版社1990年版），第320页"
-      }
+      },
+      {"text":"广西梧州人，天京陷落后被俘，写下《李秀成自述》，1864年8月7日被处死。","origin":"维基百科《李秀成》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%A7%80%E6%88%90"}
     ],
     "summaryEn": [
       {
@@ -5133,7 +5397,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Mentioned because the monk Jingci was said to be his adopted son.",
         "origin": "Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320"
-      }
+      },
+      {"text":"From Wuzhou, Guangxi, he was captured after the fall of Nanjing, wrote his confession and was executed on August 7, 1864.","origin":"Chinese Wikipedia article on Li Xiucheng","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%A7%80%E6%88%90"}
     ],
     "externalLinks": [
       {
@@ -5141,7 +5406,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Li Xiucheng",
         "url": "https://zh.wikipedia.org/zh-hans/%E6%9D%8E%E7%A7%80%E6%88%90",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"维基百科（英文）：李秀成","labelEn":"Wikipedia (EN): Li Xiucheng","url":"https://en.wikipedia.org/wiki/Li_Xiucheng","kind":"wikipedia-en"}
     ],
     "lifespanZh": "1823—1864",
     "lifespanEn": "1823–1864"
@@ -5173,7 +5439,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "呈文引其关于共产党员以个人资格加入国民党的声明。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第1页"
-      }
+      },
+      {"text":"1927年4月6日他在北京苏联使馆区内被张作霖当局逮捕，4月28日被处绞刑。","origin":"中文维基百科〈李大钊〉","originUrl":"https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%A4%A7%E9%92%8A"}
     ],
     "summaryEn": [
       {
@@ -5184,7 +5451,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The petition cites Li’s statement that Communists joined the Kuomintang as individuals.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 1"
-      }
+      },
+      {"text":"He was arrested on April 6, 1927 at the Soviet embassy compound in Beijing by Zhang Zuolin’s authorities and hanged on April 28.","origin":"Chinese Wikipedia, “李大钊”","originUrl":"https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%A4%A7%E9%92%8A"}
     ],
     "externalLinks": [
       {
@@ -5222,7 +5490,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "呈文记其3月6日与吴稚晖的谈话。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3–5、12页"
-      }
+      },
+      {"text":"中共主要创始人及早期领导人，1927年国民党清党后被迫辞职，1929年被开除党籍，后成为中国托派领袖。","origin":"中文维基百科〈陈独秀〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%88%E7%8B%AC%E7%A7%80"}
     ],
     "summaryEn": [
       {
@@ -5233,7 +5502,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The petition reports his talk with Wu on March 6.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 3–5, 12"
-      }
+      },
+      {"text":"A founder and first leader of the CCP, he was forced to resign after the 1927 purge, expelled in 1929, and became a leader of Chinese Trotskyism.","origin":"Chinese Wikipedia, “陈独秀”","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%88%E7%8B%AC%E7%A7%80"}
     ],
     "externalLinks": [
       {
@@ -5271,7 +5541,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "呈文指控的主要对象之一。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3、9–12页"
-      }
+      },
+      {"text":"他1923至1927年任共产国际及苏联驻广州政府代表，1949年被捕流放，1951年死于雅库茨克附近劳改营。","origin":"中文维基百科〈米哈伊爾·鮑羅廷〉","originUrl":"https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%93%88%E4%BC%8A%E7%88%BE%C2%B7%E9%AE%91%E7%BE%85%E5%BB%B7"}
     ],
     "summaryEn": [
       {
@@ -5282,7 +5553,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "A principal target of the petition.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 3, 9–12"
-      }
+      },
+      {"text":"He represented the Comintern and the USSR with the Guangzhou government from 1923 to 1927; arrested in 1949, he died in 1951 in a labor camp near Yakutsk.","origin":"Chinese Wikipedia, “米哈伊爾·鮑羅廷”","originUrl":"https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%93%88%E4%BC%8A%E7%88%BE%C2%B7%E9%AE%91%E7%BE%85%E5%BB%B7"}
     ],
     "externalLinks": [
       {
@@ -5320,7 +5592,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "呈文提及其与孙中山的谈话。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3–4页"
-      }
+      },
+      {"text":"苏联外交官，曾与孙中山会谈，1927年11月16日在莫斯科自杀。","origin":"中文维基百科〈阿道夫·越飛〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%B6%8A%E9%A3%9B"}
     ],
     "summaryEn": [
       {
@@ -5331,7 +5604,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The petition refers to Joffe’s talks with Sun Yat-sen.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 3–4"
-      }
+      },
+      {"text":"A Soviet diplomat who held talks with Sun Yat-sen, he took his own life in Moscow on November 16, 1927.","origin":"Chinese Wikipedia, “阿道夫·越飛”","originUrl":"https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%B6%8A%E9%A3%9B"}
     ],
     "externalLinks": [
       {
@@ -5369,7 +5643,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "3月6日谈话在场的中共上海负责人。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3–4页"
-      }
+      },
+      {"text":"1925年起任中共江浙区委书记，与周恩来、赵世炎等领导上海工人三次武装起义。","origin":"中文维基百科〈罗亦农〉","originUrl":"https://zh.wikipedia.org/wiki/%E7%BD%97%E4%BA%A6%E5%86%9C"},
+      {"text":"1928年4月15日在上海公共租界因叛徒出卖被捕，旋即遇害。","origin":"中文维基百科〈罗亦农〉","originUrl":"https://zh.wikipedia.org/wiki/%E7%BD%97%E4%BA%A6%E5%86%9C"}
     ],
     "summaryEn": [
       {
@@ -5380,7 +5656,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The Communist leader in Shanghai present on March 6.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 3–4"
-      }
+      },
+      {"text":"CCP Jiangsu–Zhejiang regional secretary from 1925, he led the three Shanghai workers’ uprisings with Zhou Enlai and Zhao Shiyan.","origin":"Chinese Wikipedia, “罗亦农”","originUrl":"https://zh.wikipedia.org/wiki/%E7%BD%97%E4%BA%A6%E5%86%9C"},
+      {"text":"He was betrayed and arrested in Shanghai’s International Settlement on April 15, 1928 and executed that month.","origin":"Chinese Wikipedia, “罗亦农”","originUrl":"https://zh.wikipedia.org/wiki/%E7%BD%97%E4%BA%A6%E5%86%9C"}
     ],
     "externalLinks": [
       {
@@ -5418,7 +5696,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "3月6日谈话在场者。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3–4页"
-      }
+      },
+      {"text":"1927年任大学院副院长，1933年6月18日在上海被国民党军统特务暗杀。","origin":"中文维基百科〈杨杏佛〉","originUrl":"https://zh.wikipedia.org/wiki/%E6%9D%A8%E6%9D%8F%E4%BD%9B"}
     ],
     "summaryEn": [
       {
@@ -5429,7 +5708,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Present at the March 6 talk.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 3–4"
-      }
+      },
+      {"text":"Deputy head of the University Council in 1927, he was assassinated by Nationalist secret agents in Shanghai on June 18, 1933.","origin":"Chinese Wikipedia, “杨杏佛”","originUrl":"https://zh.wikipedia.org/wiki/%E6%9D%A8%E6%9D%8F%E4%BD%9B"}
     ],
     "externalLinks": [
       {
@@ -5467,7 +5747,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "吴稚晖随其在上海注意时局；3月6日谈话在其办公处。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3页"
-      }
+      },
+      {"text":"1927年4月18日南京国民政府成立，他被任命为国民政府秘书长。","origin":"中文维基百科〈钮永建〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%92%AE%E6%B0%B8%E5%BB%BA"}
     ],
     "summaryEn": [
       {
@@ -5478,7 +5759,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Wu worked alongside Niu in Shanghai; the March 6 talk was held in Niu’s office.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 3"
-      }
+      },
+      {"text":"When the Nanjing government was formed on April 18, 1927 he was appointed its secretary-general.","origin":"Chinese Wikipedia, “钮永建”","originUrl":"https://zh.wikipedia.org/wiki/%E9%92%AE%E6%B0%B8%E5%BB%BA"}
     ],
     "externalLinks": [
       {
@@ -5516,7 +5798,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "呈文称共产党视其为可利用的军人。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第6页"
-      }
+      },
+      {"text":"1927年4月任第二集团军总司令，6月先后在郑州会汪精卫、在徐州会蒋介石。","origin":"中文维基百科〈冯玉祥〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%86%AF%E7%8E%89%E7%A5%A5"}
     ],
     "summaryEn": [
       {
@@ -5527,7 +5810,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The petition says the Communists meant to use him.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 6"
-      }
+      },
+      {"text":"Named commander of the Second Army Group in April 1927, he met Wang Jingwei at Zhengzhou and Chiang Kai-shek at Xuzhou that June.","origin":"Chinese Wikipedia, “冯玉祥”","originUrl":"https://zh.wikipedia.org/wiki/%E5%86%AF%E7%8E%89%E7%A5%A5"}
     ],
     "externalLinks": [
       {
@@ -5565,7 +5849,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "呈文称共产党视其为可利用的军人。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第6页"
-      }
+      },
+      {"text":"1927年任武汉国民政府委员、第四集团军总司令，宁汉战争中败给李宗仁，11月赴日本。","origin":"中文维基百科〈唐生智〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%94%90%E7%94%9F%E6%99%BA"}
     ],
     "summaryEn": [
       {
@@ -5576,7 +5861,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The petition says the Communists meant to use him.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 6"
-      }
+      },
+      {"text":"In 1927 he sat in the Wuhan government and commanded the Fourth Army Group; defeated by Li Zongren, he left for Japan in November.","origin":"Chinese Wikipedia, “唐生智”","originUrl":"https://zh.wikipedia.org/wiki/%E5%94%90%E7%94%9F%E6%99%BA"}
     ],
     "externalLinks": [
       {
@@ -5614,7 +5900,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "呈文附件存于其处。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第7、13页"
-      }
+      },
+      {"text":"1927年4月就任武汉国民政府常务委员会主席，反对蒋介石清共。","origin":"中文维基百科〈汪精卫〉","originUrl":"https://zh.wikipedia.org/wiki/%E6%B1%AA%E7%B2%BE%E5%8D%AB"}
     ],
     "summaryEn": [
       {
@@ -5625,7 +5912,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The petition’s enclosure was lodged with Wang.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 7, 13"
-      }
+      },
+      {"text":"In April 1927 he took the chair of the Wuhan government’s standing committee and opposed Chiang’s purge.","origin":"Chinese Wikipedia, “汪精卫”","originUrl":"https://zh.wikipedia.org/wiki/%E6%B1%AA%E7%B2%BE%E5%8D%AB"}
     ],
     "externalLinks": [
       {
@@ -5663,7 +5951,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "呈文以其容共本意立论。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第1–2、7页"
-      }
+      },
+      {"text":"1925年3月12日在北京逝世。","origin":"中文维基百科〈孙中山〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%AD%99%E4%B8%AD%E5%B1%B1"}
     ],
     "summaryEn": [
       {
@@ -5674,7 +5963,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The petition argues from his purpose in admitting Communists.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 1–2, 7"
-      }
+      },
+      {"text":"He died in Beijing on March 12, 1925.","origin":"Chinese Wikipedia, “孙中山”","originUrl":"https://zh.wikipedia.org/wiki/%E5%AD%99%E4%B8%AD%E5%B1%B1"}
     ],
     "externalLinks": [
       {
@@ -5712,7 +6002,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "呈文提及列宁式共产主义。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第4–5、7页"
-      }
+      },
+      {"text":"俄国十月革命主要领导人、苏联主要缔造者，1924年1月21日逝世。","origin":"中文维基百科〈列宁〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%88%97%E5%AE%81"}
     ],
     "summaryEn": [
       {
@@ -5723,7 +6014,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The petition refers to Leninist communism.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), pp. 4–5, 7"
-      }
+      },
+      {"text":"Leader of the October Revolution and principal founder of the Soviet state, he died on January 21, 1924.","origin":"Chinese Wikipedia, “列宁”","originUrl":"https://zh.wikipedia.org/wiki/%E5%88%97%E5%AE%81"}
     ],
     "externalLinks": [
       {
@@ -5761,7 +6053,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "第94页以“叶贺”并称。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第94页"
-      }
+      },
+      {"text":"北伐名将，1924年加入中共，1927年参与指挥南昌起义和广州起义。","origin":"中文维基百科〈叶挺〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%8F%B6%E6%8C%BA"}
     ],
     "summaryEn": [
       {
@@ -5772,7 +6065,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Named with He Long on p. 94.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 94"
-      }
+      },
+      {"text":"A noted Northern Expedition commander who joined the CCP in 1924, he helped lead the Nanchang and Guangzhou uprisings in 1927.","origin":"Chinese Wikipedia, “叶挺”","originUrl":"https://zh.wikipedia.org/wiki/%E5%8F%B6%E6%8C%BA"}
     ],
     "externalLinks": [
       {
@@ -5810,7 +6104,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "第94页以“叶贺”并称。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第94页"
-      }
+      },
+      {"text":"1927年8月1日任南昌起义总指挥。","origin":"中文维基百科〈贺龙〉","originUrl":"https://zh.wikipedia.org/wiki/%E8%B4%BA%E9%BE%99"}
     ],
     "summaryEn": [
       {
@@ -5821,7 +6116,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Named with Ye Ting on p. 94.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 94"
-      }
+      },
+      {"text":"He was commander-in-chief of the Nanchang Uprising of August 1, 1927.","origin":"Chinese Wikipedia, “贺龙”","originUrl":"https://zh.wikipedia.org/wiki/%E8%B4%BA%E9%BE%99"}
     ],
     "externalLinks": [
       {
@@ -5859,7 +6155,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "第94页提及。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第94页"
-      }
+      },
+      {"text":"1927年4月赴上海参加蒋介石召集的会议，返粤后展开反共，参与广州“四一五”事变。","origin":"中文维基百科〈李济深〉","originUrl":"https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%B5%8E%E6%B7%B1"}
     ],
     "summaryEn": [
       {
@@ -5870,7 +6167,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Mentioned on p. 94.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 94"
-      }
+      },
+      {"text":"In April 1927 he attended Chiang’s Shanghai conference and then carried out the anti-Communist purge in Guangzhou on April 15.","origin":"Chinese Wikipedia, “李济深”","originUrl":"https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%B5%8E%E6%B7%B1"}
     ],
     "externalLinks": [
       {
@@ -5908,7 +6206,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "第94页以“黄张”提及。",
         "origin": "《吴稚晖反共文汇》（待旦书社印行，出版年不详），第94页"
-      }
+      },
+      {"text":"1927年任国民革命军第四军军长，南昌起义的中共部队原属其麾下。","origin":"中文维基百科〈張發奎〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%99%BC%E5%A5%8E"}
     ],
     "summaryEn": [
       {
@@ -5919,7 +6218,8 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "Referred to as “Zhang” on p. 94.",
         "origin": "Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 94"
-      }
+      },
+      {"text":"Commander of the Fourth Army in 1927, he was the superior of the Communist-led units that rose at Nanchang.","origin":"Chinese Wikipedia, “張發奎”","originUrl":"https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%99%BC%E5%A5%8E"}
     ],
     "externalLinks": [
       {
@@ -6001,7 +6301,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "陈毅（1901—1972），生平详见维基百科。",
         "origin": "维基百科《陈毅》条目",
         "originUrl": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%AF%85"
-      }
+      },
+      {"text":"中华人民共和国成立后任上海市首任市长，1955年被授予元帅军衔。","origin":"中文维基百科〈陈毅〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%88%E6%AF%85"}
     ],
     "summaryEn": [
       {
@@ -6012,7 +6313,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "Chen Yi (1901–1972); see Wikipedia for a full biography.",
         "origin": "Chinese Wikipedia article on Chen Yi",
         "originUrl": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%AF%85"
-      }
+      },
+      {"text":"He was the first mayor of Shanghai under the People’s Republic and was made a marshal in 1955.","origin":"Chinese Wikipedia, “陈毅”","originUrl":"https://zh.wikipedia.org/wiki/%E9%99%88%E6%AF%85"}
     ],
     "externalLinks": [
       {
@@ -6056,7 +6358,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "饶漱石（1903—1975），生平详见维基百科。",
         "origin": "维基百科《饶漱石》条目",
         "originUrl": "https://zh.wikipedia.org/wiki/%E9%A5%B6%E6%BC%B1%E7%9F%B3"
-      }
+      },
+      {"text":"1945年起任中共中央华东局书记；1954年因高岗、饶漱石事件被解职、关押。","origin":"中文维基百科〈饶漱石〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%A5%B6%E6%BC%B1%E7%9F%B3"}
     ],
     "summaryEn": [
       {
@@ -6067,7 +6370,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "Rao Shushi (1903–1975); see Wikipedia for a full biography.",
         "origin": "Chinese Wikipedia article on Rao Shushi",
         "originUrl": "https://zh.wikipedia.org/wiki/%E9%A5%B6%E6%BC%B1%E7%9F%B3"
-      }
+      },
+      {"text":"He headed the CCP’s East China Bureau from 1945; in 1954 he was removed from office and imprisoned in the Gao Gang–Rao Shushi affair.","origin":"Chinese Wikipedia, “饶漱石”","originUrl":"https://zh.wikipedia.org/wiki/%E9%A5%B6%E6%BC%B1%E7%9F%B3"}
     ],
     "externalLinks": [
       {
@@ -6111,7 +6415,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "张云逸（1892—1974），生平详见维基百科。",
         "origin": "维基百科《张云逸》条目",
         "originUrl": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E4%BA%91%E9%80%B8"
-      }
+      },
+      {"text":"1949年起兼任中共广西省委书记、广西省人民政府主席；1955年被授予大将军衔。","origin":"中文维基百科〈张云逸〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%BC%A0%E4%BA%91%E9%80%B8"}
     ],
     "summaryEn": [
       {
@@ -6122,7 +6427,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "Zhang Yunyi (1892–1974); see Wikipedia for a full biography.",
         "origin": "Chinese Wikipedia article on Zhang Yunyi",
         "originUrl": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E4%BA%91%E9%80%B8"
-      }
+      },
+      {"text":"From 1949 he was also CCP secretary and government chairman of Guangxi; he was made a senior general (da jiang) in 1955.","origin":"Chinese Wikipedia, “张云逸”","originUrl":"https://zh.wikipedia.org/wiki/%E5%BC%A0%E4%BA%91%E9%80%B8"}
     ],
     "externalLinks": [
       {
@@ -6166,7 +6472,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "粟裕（1907—1984），生平详见维基百科。",
         "origin": "维基百科《粟裕》条目",
         "originUrl": "https://zh.wikipedia.org/wiki/%E7%B2%9F%E8%A3%95"
-      }
+      },
+      {"text":"1955年被授予大将军衔，位列开国十大将首位。","origin":"中文维基百科〈粟裕〉","originUrl":"https://zh.wikipedia.org/wiki/%E7%B2%9F%E8%A3%95"}
     ],
     "summaryEn": [
       {
@@ -6177,7 +6484,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "Su Yu (1907–1984); see Wikipedia for a full biography.",
         "origin": "Chinese Wikipedia article on Su Yu",
         "originUrl": "https://zh.wikipedia.org/wiki/%E7%B2%9F%E8%A3%95"
-      }
+      },
+      {"text":"In 1955 he was made a senior general (da jiang), ranked first of the ten.","origin":"Chinese Wikipedia, “粟裕”","originUrl":"https://zh.wikipedia.org/wiki/%E7%B2%9F%E8%A3%95"}
     ],
     "externalLinks": [
       {
@@ -6221,7 +6529,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "谭震林（1902—1983），生平详见维基百科。",
         "origin": "维基百科《谭震林》条目",
         "originUrl": "https://zh.wikipedia.org/wiki/%E8%B0%AD%E9%9C%87%E6%9E%97"
-      }
+      },
+      {"text":"1952年起任中共中央华东局第三书记、江苏省人民政府主席，后任国务院副总理。","origin":"中文维基百科〈谭震林〉","originUrl":"https://zh.wikipedia.org/wiki/%E8%B0%AD%E9%9C%87%E6%9E%97"}
     ],
     "summaryEn": [
       {
@@ -6232,7 +6541,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "Tan Zhenlin (1902–1983); see Wikipedia for a full biography.",
         "origin": "Chinese Wikipedia article on Tan Zhenlin",
         "originUrl": "https://zh.wikipedia.org/wiki/%E8%B0%AD%E9%9C%87%E6%9E%97"
-      }
+      },
+      {"text":"From 1952 he was third secretary of the East China Bureau and chairman of the Jiangsu government, and he later became a vice premier.","origin":"Chinese Wikipedia, “谭震林”","originUrl":"https://zh.wikipedia.org/wiki/%E8%B0%AD%E9%9C%87%E6%9E%97"}
     ],
     "externalLinks": [
       {
@@ -6276,7 +6586,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "舒同（1905—1998），生平详见维基百科。",
         "origin": "维基百科《舒同》条目",
         "originUrl": "https://zh.wikipedia.org/wiki/%E8%88%92%E5%90%8C"
-      }
+      },
+      {"text":"舒同是江西东乡人，也是书法家；1954年任中共山东省委第一书记。","origin":"中文维基百科〈舒同〉","originUrl":"https://zh.wikipedia.org/wiki/%E8%88%92%E5%90%8C"}
     ],
     "summaryEn": [
       {
@@ -6287,7 +6598,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "Shu Tong (1905–1998); see Wikipedia for a full biography.",
         "origin": "Chinese Wikipedia article on Shu Tong",
         "originUrl": "https://zh.wikipedia.org/wiki/%E8%88%92%E5%90%8C"
-      }
+      },
+      {"text":"Shu Tong, from Dongxiang, Jiangxi, was also a calligrapher; in 1954 he became first secretary of the Shandong provincial party committee.","origin":"Chinese Wikipedia, “舒同”","originUrl":"https://zh.wikipedia.org/wiki/%E8%88%92%E5%90%8C"}
     ],
     "externalLinks": [
       {
@@ -6308,8 +6620,10 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "tang-liang",
     "nameZh": "唐亮",
     "nameEn": "Tang Liang",
+    lifespanZh: "1910—1986",
+    lifespanEn: "1910–1986",
     "group": "martyr-certificate",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'wiki',
     "roleInArchiveZh": "署名：政治部副主任",
     "roleInArchiveEn": "Signatory: deputy director of the political department",
     "archiveMentions": [
@@ -6328,7 +6642,9 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "本馆尚未核实到其独立传记条目。",
         "origin": "本馆编者说明"
-      }
+      },
+      {"text":"唐亮（1910—1986），湖南浏阳人，中华人民共和国成立后历任华东军区政治部副主任、主任。","origin":"中文维基百科〈唐亮〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%94%90%E4%BA%AE"},
+      {"text":"1955年被授予上将军衔，任南京军区政治委员。","origin":"中文维基百科〈唐亮〉","originUrl":"https://zh.wikipedia.org/wiki/%E5%94%90%E4%BA%AE"}
     ],
     "summaryEn": [
       {
@@ -6338,9 +6654,14 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "The archive has not yet verified a standalone biography entry.",
         "origin": "Archive editorial note"
-      }
+      },
+      {"text":"Tang Liang (1910–1986), from Liuyang, Hunan, served after 1949 as deputy director and then director of the East China Military Region’s political department.","origin":"Chinese Wikipedia, “唐亮”","originUrl":"https://zh.wikipedia.org/wiki/%E5%94%90%E4%BA%AE"},
+      {"text":"He was made a colonel general (shang jiang) in 1955 and became political commissar of the Nanjing Military Region.","origin":"Chinese Wikipedia, “唐亮”","originUrl":"https://zh.wikipedia.org/wiki/%E5%94%90%E4%BA%AE"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科：唐亮","labelEn":"Wikipedia (ZH): Tang Liang","url":"https://zh.wikipedia.org/wiki/%E5%94%90%E4%BA%AE","kind":"wikipedia-zh"},
+      {"labelZh":"英文维基百科：Tang Liang","labelEn":"Wikipedia (EN): Tang Liang","url":"https://en.wikipedia.org/wiki/Tang_Liang","kind":"wikipedia-en"}
+    ]
   },
   {
     "slug": "zhong-qiguang",
@@ -6369,7 +6690,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "钟期光（1909—1991），生平详见维基百科。",
         "origin": "维基百科《钟期光》条目",
         "originUrl": "https://zh.wikipedia.org/wiki/%E9%92%9F%E6%9C%9F%E5%85%89"
-      }
+      },
+      {"text":"钟期光是湖南平江人，1955年9月被授予上将军衔。","origin":"中文维基百科〈钟期光〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%92%9F%E6%9C%9F%E5%85%89"}
     ],
     "summaryEn": [
       {
@@ -6380,7 +6702,8 @@ export const PEOPLE: PersonRecord[] = [
         "text": "Zhong Qiguang (1909–1991); see Wikipedia for a full biography.",
         "origin": "Chinese Wikipedia article on Zhong Qiguang",
         "originUrl": "https://zh.wikipedia.org/wiki/%E9%92%9F%E6%9C%9F%E5%85%89"
-      }
+      },
+      {"text":"Zhong Qiguang, from Pingjiang, Hunan, was made a colonel general (shang jiang) in September 1955.","origin":"Chinese Wikipedia, “钟期光”","originUrl":"https://zh.wikipedia.org/wiki/%E9%92%9F%E6%9C%9F%E5%85%89"}
     ],
     "externalLinks": [
       {
@@ -6435,19 +6758,22 @@ export const PEOPLE: PersonRecord[] = [
         "slugKey": "family-memory-ma-ping",
         "noteZh": "马东林的杭州亲戚、养亲。",
         "noteEn": "Hangzhou relative who adopted Ma Donglin."
-      }
+      },
+      {"archiveId":"MDL-LIT-001","slugKey":"huang-renke-lujun-jianyu","noteZh":"纪实文学《陆军监狱》记他是马东林的表伯，住杭州东山弄。","noteEn":"The documentary-literature book The Army Prison makes him Ma Donglin’s father’s elder cousin, of Dongshan Lane, Hangzhou."},
     ],
     "summaryZh": [
       {
         "text": "家族资料《我的爷爷马东林》或其所收展板记其名：马东林的杭州亲戚、养亲。",
         "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
-      }
+      },
+      {"text":"纪实文学《陆军监狱》记他是马东林的表伯，住杭州东山弄。","origin":"黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第96–97页（MDL-LIT-001）"},
     ],
     "summaryEn": [
       {
         "text": "Named in the family compilation or a panel it reproduces: Hangzhou relative who adopted Ma Donglin.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
-      }
+      },
+      {"text":"The documentary-literature book The Army Prison makes him Ma Donglin’s father’s elder cousin, of Dongshan Lane, Hangzhou.","origin":"Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 96–97 (MDL-LIT-001)"},
     ],
     "externalLinks": []
   },
@@ -6456,7 +6782,7 @@ export const PEOPLE: PersonRecord[] = [
     "nameZh": "郦咸明",
     "nameEn": "Li Xianming",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "马东林入党介绍人之一",
     "roleInArchiveEn": "One of Ma Donglin’s two Party sponsors",
     "archiveMentions": [
@@ -6471,22 +6797,26 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "家族资料《我的爷爷马东林》或其所收展板记其名：马东林入党介绍人之一。",
         "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
-      }
+      },
+      {"text":"中国军网刊载的马东林传略记载，马东林1926年由卓兰芳、郦咸明二人介绍入党。","origin":"张守刚《马东林：“人囚西湖，卧薪尝胆”》，中国军网英烈纪念堂","originUrl":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html"}
     ],
     "summaryEn": [
       {
         "text": "Named in the family compilation or a panel it reproduces: One of Ma Donglin’s two Party sponsors.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
-      }
+      },
+      {"text":"A biography of Ma Donglin on the PLA’s China Military Online says he joined the Party in 1926 on the sponsorship of Zhuo Lanfang and Li Xianming.","origin":"Zhang Shougang, biography of Ma Donglin, China Military Online (81.cn) martyrs’ memorial","originUrl":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"中国军网：马东林传略","labelEn":"China Military Online: biography of Ma Donglin","url":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html","kind":"reference"}
+    ]
   },
   {
     "slug": "ma-guohua",
     "nameZh": "马国华",
     "nameEn": "Ma Guohua",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "鸭兰村党支部书记、西镇区委书记",
     "roleInArchiveEn": "Secretary of the Yalan village branch and Xizhen district committee",
     "archiveMentions": [
@@ -6501,15 +6831,19 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "家族资料《我的爷爷马东林》或其所收展板记其名：鸭兰村党支部书记、西镇区委书记。",
         "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
-      }
+      },
+      {"text":"临平区政府网站称，马国华曾是马东林培养教育的对象，后任中共鸭兰村支部第一任书记。","origin":"《藕花深处·最临平丨临平第一个农村党支部》，杭州市临平区政府网站，2025年3月12日","originUrl":"https://www.linping.gov.cn/art/2025/3/12/art_1229751085_38788.html"}
     ],
     "summaryEn": [
       {
         "text": "Named in the family compilation or a panel it reproduces: Secretary of the Yalan village branch and Xizhen district committee.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
-      }
+      },
+      {"text":"The Linping District government says Ma Donglin had trained and educated Ma Guohua, who became the first secretary of the Yalan village branch.","origin":"“Linping’s first rural Party branch”, Linping District Government, Hangzhou, March 12, 2025","originUrl":"https://www.linping.gov.cn/art/2025/3/12/art_1229751085_38788.html"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"临平区政府：临平第一个农村党支部","labelEn":"Linping District: the first rural Party branch","url":"https://www.linping.gov.cn/art/2025/3/12/art_1229751085_38788.html","kind":"reference"}
+    ]
   },
   {
     "slug": "lin-qingzeng",
@@ -6546,7 +6880,7 @@ export const PEOPLE: PersonRecord[] = [
     "nameZh": "马九成",
     "nameEn": "Ma Jiucheng",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "鸭兰村党员，支部成立会议在其家召开",
     "roleInArchiveEn": "Yalan villager in whose home the branch was founded",
     "archiveMentions": [
@@ -6561,22 +6895,28 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "家族资料《我的爷爷马东林》或其所收展板记其名：鸭兰村党员，支部成立会议在其家召开。",
         "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
-      }
+      },
+      {"text":"临平区政府网站记载，马九成是中共鸭兰村支部副书记。","origin":"《藕花深处·最临平丨临平第一个农村党支部》，杭州市临平区政府网站，2025年3月12日","originUrl":"https://www.linping.gov.cn/art/2025/3/12/art_1229751085_38788.html"}
     ],
     "summaryEn": [
       {
         "text": "Named in the family compilation or a panel it reproduces: Yalan villager in whose home the branch was founded.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
-      }
+      },
+      {"text":"The Linping District government records Ma Jiucheng as deputy secretary of the Yalan village Party branch.","origin":"“Linping’s first rural Party branch”, Linping District Government, Hangzhou, March 12, 2025","originUrl":"https://www.linping.gov.cn/art/2025/3/12/art_1229751085_38788.html"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"临平区政府：临平第一个农村党支部","labelEn":"Linping District: the first rural Party branch","url":"https://www.linping.gov.cn/art/2025/3/12/art_1229751085_38788.html","kind":"reference"}
+    ]
   },
   {
     "slug": "wang-jiamo",
     "nameZh": "王家谟",
     "nameEn": "Wang Jiamo",
+    lifespanZh: "1906—1927",
+    lifespanEn: "1906–1927",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'wiki',
     "roleInArchiveZh": "中共浙江省委组织部主任（又名王小曼）",
     "roleInArchiveEn": "Head of organization of the CCP Zhejiang committee (also Wang Xiaoman)",
     "archiveMentions": [
@@ -6591,15 +6931,21 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "家族资料《我的爷爷马东林》或其所收展板记其名：中共浙江省委组织部主任（又名王小曼）。",
         "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
-      }
+      },
+      {"text":"王家谟，浙江象山人，1906年12月生，1925年加入中国共产党，曾任宁波地委书记，1927年7月调任省委组织部主任，8月一度代理省委书记。","origin":"维基百科中文版“王家谟”条","originUrl":"https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%B6%E8%B0%9F"},
+      {"text":"1927年11月他赴温州时被捕，11月18日遇害。","origin":"维基百科中文版“王家谟”条","originUrl":"https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%B6%E8%B0%9F"}
     ],
     "summaryEn": [
       {
         "text": "Named in the family compilation or a panel it reproduces: Head of organization of the CCP Zhejiang committee (also Wang Xiaoman).",
         "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
-      }
+      },
+      {"text":"Born in Xiangshan, Zhejiang, in December 1906, Wang joined the CCP in 1925, headed the Ningbo committee, became provincial organization head in July 1927 and briefly acted as provincial secretary that August.","origin":"Chinese Wikipedia, “Wang Jiamo”","originUrl":"https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%B6%E8%B0%9F"},
+      {"text":"He was arrested in Wenzhou in November 1927 and killed there on November 18.","origin":"Chinese Wikipedia, “Wang Jiamo”","originUrl":"https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%B6%E8%B0%9F"}
     ],
-    "externalLinks": [],
+    "externalLinks": [
+      {"labelZh":"维基百科：王家谟","labelEn":"Wikipedia (ZH): Wang Jiamo","url":"https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%B6%E8%B0%9F","kind":"wikipedia-zh"}
+    ],
     "aliasesZh": "王小曼",
     "aliasesEn": "Wang Xiaoman"
   },
@@ -6607,8 +6953,10 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "zhao-gang",
     "nameZh": "赵刚",
     "nameEn": "Zhao Gang",
+    lifespanZh: "1887—1930",
+    lifespanEn: "1887–1930",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "中共杭县县委书记（1927年9月）",
     "roleInArchiveEn": "Secretary of the CCP Hang County Committee (September 1927)",
     "archiveMentions": [
@@ -6623,15 +6971,21 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "家族资料《我的爷爷马东林》或其所收展板记其名：中共杭县县委书记（1927年9月）。",
         "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
-      }
+      },
+      {"text":"赵刚（1887—1930），原名廷爱，浙江文成人。","origin":"《丰碑——中国共产党在浙江百年百名英烈：赵刚》，浙江党史和文献网","originUrl":"https://www.zjds.org.cn/dsdm/38025.jhtml"},
+      {"text":"1927年11月省委遭大破坏后，重建的中共杭县县委由沈资田任书记，赵刚改任委员；他于1930年8月27日牺牲。","origin":"《丰碑——中国共产党在浙江百年百名英烈：赵刚》，浙江党史和文献网","originUrl":"https://www.zjds.org.cn/dsdm/38025.jhtml"}
     ],
     "summaryEn": [
       {
         "text": "Named in the family compilation or a panel it reproduces: Secretary of the CCP Hang County Committee (September 1927).",
         "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
-      }
+      },
+      {"text":"Zhao Gang (1887–1930), originally named Ting’ai, was from Wencheng, Zhejiang.","origin":"“Zhao Gang”, 100 Heroes of the CCP in Zhejiang, Zhejiang Party History and Literature website","originUrl":"https://www.zjds.org.cn/dsdm/38025.jhtml"},
+      {"text":"After the provincial committee was badly damaged in November 1927, Shen Zitian headed the rebuilt Hang County committee and Zhao served as a member; he was killed on August 27, 1930.","origin":"“Zhao Gang”, 100 Heroes of the CCP in Zhejiang, Zhejiang Party History and Literature website","originUrl":"https://www.zjds.org.cn/dsdm/38025.jhtml"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"浙江党史和文献网：赵刚","labelEn":"Zhejiang Party History: Zhao Gang","url":"https://www.zjds.org.cn/dsdm/38025.jhtml","kind":"reference"}
+    ]
   },
   {
     "slug": "cao-sumin",
@@ -6667,8 +7021,10 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "long-dadao",
     "nameZh": "龙大道",
     "nameEn": "Long Dadao",
+    lifespanZh: "1901—1931",
+    lifespanEn: "1901–1931",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'wiki',
     "roleInArchiveZh": "中共浙江省委领导人",
     "roleInArchiveEn": "CCP Zhejiang committee leader",
     "archiveMentions": [
@@ -6683,15 +7039,21 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "家族资料《我的爷爷马东林》或其所收展板记其名：中共浙江省委领导人。",
         "origin": "马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）"
-      }
+      },
+      {"text":"龙大道，贵州锦屏人，1901年生；1928年4月到宁波任浙江省委工人部部长，5月任省委常委、代理书记，12月调回上海。","origin":"维基百科中文版“龙大道”条","originUrl":"https://zh.wikipedia.org/wiki/%E9%BE%99%E5%A4%A7%E9%81%93"},
+      {"text":"他1931年1月17日在上海被捕，2月7日与林育南等人在龙华就义。","origin":"维基百科中文版“龙大道”条","originUrl":"https://zh.wikipedia.org/wiki/%E9%BE%99%E5%A4%A7%E9%81%93"}
     ],
     "summaryEn": [
       {
         "text": "Named in the family compilation or a panel it reproduces: CCP Zhejiang committee leader.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026)"
-      }
+      },
+      {"text":"Born in 1901 in Jinping, Guizhou, Long became head of the Zhejiang committee’s workers’ department at Ningbo in April 1928, standing committee member and acting secretary in May, and was recalled to Shanghai in December.","origin":"Chinese Wikipedia, “Long Dadao”","originUrl":"https://zh.wikipedia.org/wiki/%E9%BE%99%E5%A4%A7%E9%81%93"},
+      {"text":"Arrested on January 17, 1931, he was executed at Longhua, Shanghai, with Lin Yunan and others on February 7.","origin":"Chinese Wikipedia, “Long Dadao”","originUrl":"https://zh.wikipedia.org/wiki/%E9%BE%99%E5%A4%A7%E9%81%93"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科：龙大道","labelEn":"Wikipedia (ZH): Long Dadao","url":"https://zh.wikipedia.org/wiki/%E9%BE%99%E5%A4%A7%E9%81%93","kind":"wikipedia-zh"}
+    ]
   },
   {
     "slug": "zheng-qiulin",
@@ -6817,8 +7179,10 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "qian-duhan",
     "nameZh": "钱独罕",
     "nameEn": "Qian Duhan",
+    lifespanZh: "1901—1928",
+    lifespanEn: "1901–1928",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "曾任桐乡县长、中共杭县县委军事负责人（家族演讲稿记述）",
     "roleInArchiveEn": "County head of Tongxiang and later military officer of the CCP Hang County Committee (per the family speech)",
     "archiveMentions": [
@@ -6827,28 +7191,39 @@ export const PEOPLE: PersonRecord[] = [
         "slugKey": "family-memory-ma-ping",
         "noteZh": "曾任桐乡县长、中共杭县县委军事负责人（家族演讲稿记述）。",
         "noteEn": "County head of Tongxiang and later military officer of the CCP Hang County Committee (per the family speech)."
-      }
+      },
+      {"archiveId":"MDL-LIT-001","slugKey":"huang-renke-lujun-jianyu","noteZh":"纪实文学《陆军监狱》记他任桐乡县长时放走马东林，1928年1月20日死于陆军监狱。","noteEn":"The documentary-literature book The Army Prison says he freed Ma while county head of Tongxiang and died in the Army Prison on January 20, 1928."},
     ],
     "summaryZh": [
       {
         "text": "马平演讲稿记其名：曾任桐乡县长、中共杭县县委军事负责人（家族演讲稿记述）。",
         "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
-      }
+      },
+      {"text":"纪实文学《陆军监狱》记他任桐乡县长时放走马东林，1928年1月20日死于陆军监狱。","origin":"黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第103–104页（MDL-LIT-001）"},
+      {"text":"钱独罕（1901—1928），金华金东人，1927年加入中国共产党，曾任中共杭州县委委员、湖州县委负责人等职。","origin":"《夜读党史240丨遥祭金华英烈（二）》，浙江在线金华频道，2020年4月","originUrl":"https://jinhua.zjol.com.cn/ydds/202004/t20200406_11853035.shtml"},
+      {"text":"1927年12月10日他在杭州被捕，次年1月20日牺牲于浙江陆军监狱。","origin":"《夜读党史240丨遥祭金华英烈（二）》，浙江在线金华频道，2020年4月","originUrl":"https://jinhua.zjol.com.cn/ydds/202004/t20200406_11853035.shtml"},
     ],
     "summaryEn": [
       {
         "text": "Named in Ma Ping’s speech: County head of Tongxiang and later military officer of the CCP Hang County Committee (per the family speech).",
         "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
-      }
+      },
+      {"text":"The documentary-literature book The Army Prison says he freed Ma while county head of Tongxiang and died in the Army Prison on January 20, 1928.","origin":"Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 103–104 (MDL-LIT-001)"},
+      {"text":"Qian Duhan (1901–1928), from Jindong, Jinhua, joined the CCP in 1927 and served on the Hang County committee and as a leader of the Huzhou county committee.","origin":"“Remembering Jinhua’s martyrs (2)”, Zhejiang Online, Jinhua channel, April 2020","originUrl":"https://jinhua.zjol.com.cn/ydds/202004/t20200406_11853035.shtml"},
+      {"text":"Arrested in Hangzhou on December 10, 1927, he died in the Zhejiang Army Prison on January 20, 1928.","origin":"“Remembering Jinhua’s martyrs (2)”, Zhejiang Online, Jinhua channel, April 2020","originUrl":"https://jinhua.zjol.com.cn/ydds/202004/t20200406_11853035.shtml"},
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"浙江在线：金华英烈钱独罕","labelEn":"Zhejiang Online: Jinhua martyr Qian Duhan","url":"https://jinhua.zjol.com.cn/ydds/202004/t20200406_11853035.shtml","kind":"reference"}
+    ]
   },
   {
     "slug": "bei-jiefu",
     "nameZh": "贝介夫",
     "nameEn": "Bei Jiefu",
+    lifespanZh: "1903—1927",
+    lifespanEn: "1903–1927",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "“红色恐怖团”组织者",
     "roleInArchiveEn": "Organizer of the “Red Terror Corps”",
     "archiveMentions": [
@@ -6857,28 +7232,39 @@ export const PEOPLE: PersonRecord[] = [
         "slugKey": "family-memory-ma-ping",
         "noteZh": "“红色恐怖团”组织者。",
         "noteEn": "Organizer of the “Red Terror Corps”."
-      }
+      },
+      {"archiveId":"MDL-LIT-001","slugKey":"huang-renke-lujun-jianyu","noteZh":"纪实文学《陆军监狱》记他组织“红色恐怖团”，交给马东林组建“打狗队”的任务。","noteEn":"The documentary-literature book The Army Prison says he organized the “Red Terror Corps” and charged Ma with forming an armed squad."},
     ],
     "summaryZh": [
       {
         "text": "马平演讲稿记其名：“红色恐怖团”组织者。",
         "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
-      }
+      },
+      {"text":"纪实文学《陆军监狱》记他组织“红色恐怖团”，交给马东林组建“打狗队”的任务。","origin":"黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第97页（MDL-LIT-001）"},
+      {"text":"贝介夫（1903—1927），浙江余姚人，黄埔军校第四期学员，1927年9月任浙江省委常委兼军事部主任、中共杭州县委书记。","origin":"《丰碑——中国共产党在浙江百年百名英烈：贝介夫》，浙江党史和文献网","originUrl":"https://www.zjds.org.cn/dsdm/37717.jhtml"},
+      {"text":"他1927年11月6日因叛徒出卖在杭州被捕，12月18日被枪杀。","origin":"《丰碑——中国共产党在浙江百年百名英烈：贝介夫》，浙江党史和文献网","originUrl":"https://www.zjds.org.cn/dsdm/37717.jhtml"},
     ],
     "summaryEn": [
       {
         "text": "Named in Ma Ping’s speech: Organizer of the “Red Terror Corps”.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
-      }
+      },
+      {"text":"The documentary-literature book The Army Prison says he organized the “Red Terror Corps” and charged Ma with forming an armed squad.","origin":"Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 97 (MDL-LIT-001)"},
+      {"text":"Bei Jiefu (1903–1927), born in Yuyao, trained in the fourth class at Whampoa and in September 1927 became a provincial standing committee member, head of its military department and secretary of the Hang County committee.","origin":"“Bei Jiefu”, 100 Heroes of the CCP in Zhejiang, Zhejiang Party History and Literature website","originUrl":"https://www.zjds.org.cn/dsdm/37717.jhtml"},
+      {"text":"Betrayed and arrested in Hangzhou on November 6, 1927, he was shot on December 18.","origin":"“Bei Jiefu”, 100 Heroes of the CCP in Zhejiang, Zhejiang Party History and Literature website","originUrl":"https://www.zjds.org.cn/dsdm/37717.jhtml"},
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"浙江党史和文献网：贝介夫","labelEn":"Zhejiang Party History: Bei Jiefu","url":"https://www.zjds.org.cn/dsdm/37717.jhtml","kind":"reference"}
+    ]
   },
   {
     "slug": "shen-leshan",
     "nameZh": "沈乐山",
     "nameEn": "Shen Leshan",
+    lifespanZh: "1900—1928",
+    lifespanEn: "1900–1928",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "《布尔什维克》悼文所列浙江死难者",
     "roleInArchiveEn": "Named among the Zhejiang dead mourned in Bolshevik",
     "archiveMentions": [
@@ -6893,22 +7279,30 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "马平演讲稿记其名：《布尔什维克》悼文所列浙江死难者。",
         "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
-      }
+      },
+      {"text":"沈乐山（1900—1928），浙江上虞人，铁路工运领导人，曾任中共杭县县委工人部长、浙江省委职工运动委员会主任。","origin":"《丰碑——中国共产党在浙江百年百名英烈：沈乐山》，浙江党史和文献网","originUrl":"https://www.zjds.org.cn/dsdm/37721.jhtml"},
+      {"text":"1927年11月在杭州被捕，1928年1月9日在浙江陆军监狱遇害。","origin":"《丰碑——中国共产党在浙江百年百名英烈：沈乐山》，浙江党史和文献网","originUrl":"https://www.zjds.org.cn/dsdm/37721.jhtml"}
     ],
     "summaryEn": [
       {
         "text": "Named in Ma Ping’s speech: Named among the Zhejiang dead mourned in Bolshevik.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
-      }
+      },
+      {"text":"Shen Leshan (1900–1928), from Shangyu, was a railway labour leader who headed the workers’ department of the Hang County committee and the provincial labour movement committee.","origin":"“Shen Leshan”, 100 Heroes of the CCP in Zhejiang, Zhejiang Party History and Literature website","originUrl":"https://www.zjds.org.cn/dsdm/37721.jhtml"},
+      {"text":"Arrested in Hangzhou in November 1927, he was killed in the Zhejiang Army Prison on January 9, 1928.","origin":"“Shen Leshan”, 100 Heroes of the CCP in Zhejiang, Zhejiang Party History and Literature website","originUrl":"https://www.zjds.org.cn/dsdm/37721.jhtml"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"浙江党史和文献网：沈乐山","labelEn":"Zhejiang Party History: Shen Leshan","url":"https://www.zjds.org.cn/dsdm/37721.jhtml","kind":"reference"}
+    ]
   },
   {
     "slug": "zhao-jimeng",
     "nameZh": "赵济猛",
     "nameEn": "Zhao Jimeng",
+    lifespanZh: "1904—1928",
+    lifespanEn: "1904–1928",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'wiki',
     "roleInArchiveZh": "《布尔什维克》悼文所列浙江死难者",
     "roleInArchiveEn": "Named among the Zhejiang dead mourned in Bolshevik",
     "archiveMentions": [
@@ -6923,22 +7317,30 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "马平演讲稿记其名：《布尔什维克》悼文所列浙江死难者。",
         "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
-      }
+      },
+      {"text":"赵济猛（1904—1928），浙江东阳人，曾任中共宁波地委书记，1927年出席中共五大后任浙江省委宣传部主任。","origin":"维基百科中文版“赵济猛”条","originUrl":"https://zh.wikipedia.org/wiki/%E8%B5%B5%E6%B5%8E%E7%8C%9B"},
+      {"text":"1927年10月在杭州被捕，1928年1月9日遇害，1957年被追认为烈士。","origin":"维基百科中文版“赵济猛”条","originUrl":"https://zh.wikipedia.org/wiki/%E8%B5%B5%E6%B5%8E%E7%8C%9B"}
     ],
     "summaryEn": [
       {
         "text": "Named in Ma Ping’s speech: Named among the Zhejiang dead mourned in Bolshevik.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
-      }
+      },
+      {"text":"Zhao Jimeng (1904–1928), from Dongyang, headed the CCP Ningbo committee and, after attending the Fifth Party Congress in 1927, the Zhejiang committee’s propaganda department.","origin":"Chinese Wikipedia, “Zhao Jimeng”","originUrl":"https://zh.wikipedia.org/wiki/%E8%B5%B5%E6%B5%8E%E7%8C%9B"},
+      {"text":"Arrested in Hangzhou in October 1927 and killed on January 9, 1928, he was recognized as a martyr in 1957.","origin":"Chinese Wikipedia, “Zhao Jimeng”","originUrl":"https://zh.wikipedia.org/wiki/%E8%B5%B5%E6%B5%8E%E7%8C%9B"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科：赵济猛","labelEn":"Wikipedia (ZH): Zhao Jimeng","url":"https://zh.wikipedia.org/wiki/%E8%B5%B5%E6%B5%8E%E7%8C%9B","kind":"wikipedia-zh"}
+    ]
   },
   {
     "slug": "qian-xiqiao",
     "nameZh": "钱西樵",
     "nameEn": "Qian Xiqiao",
+    lifespanZh: "1884—1974",
+    lifespanEn: "1884–1974",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'wiki',
     "roleInArchiveZh": "浙江省特种刑庭庭长",
     "roleInArchiveEn": "Head of the Zhejiang Special Criminal Court",
     "archiveMentions": [
@@ -6947,21 +7349,30 @@ export const PEOPLE: PersonRecord[] = [
         "slugKey": "family-memory-ma-ping",
         "noteZh": "浙江省特种刑庭庭长。",
         "noteEn": "Head of the Zhejiang Special Criminal Court."
-      }
+      },
+      {"archiveId":"MDL-LIT-001","slugKey":"huang-renke-lujun-jianyu","noteZh":"纪实文学《陆军监狱》记他为浙江临安人，沈定一的知交，马东林两次谋刺的对象。","noteEn":"The documentary-literature book The Army Prison says he came from Lin’an, was close to Shen Dingyi, and was the target of Ma’s two attempts."},
     ],
     "summaryZh": [
       {
         "text": "马平演讲稿记其名：浙江省特种刑庭庭长。",
         "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
-      }
+      },
+      {"text":"纪实文学《陆军监狱》记他为浙江临安人，沈定一的知交，马东林两次谋刺的对象。","origin":"黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第57–58、97–100页（MDL-LIT-001）"},
+      {"text":"维基百科记钱西樵（1884—1974）为浙江诸暨人、律师，经沈定一、张静江介绍加入中国国民党。","origin":"维基百科中文版“钱西樵”条","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%92%B1%E8%A5%BF%E6%A8%B5"},
+      {"text":"该条称他后来曾任浙江省律师公会会长，1937年抗战爆发后出任军法处长。","origin":"维基百科中文版“钱西樵”条","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%92%B1%E8%A5%BF%E6%A8%B5"},
     ],
     "summaryEn": [
       {
         "text": "Named in Ma Ping’s speech: Head of the Zhejiang Special Criminal Court.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
-      }
+      },
+      {"text":"The documentary-literature book The Army Prison says he came from Lin’an, was close to Shen Dingyi, and was the target of Ma’s two attempts.","origin":"Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 57–58, 97–100 (MDL-LIT-001)"},
+      {"text":"Chinese Wikipedia describes Qian Xiqiao (1884–1974) as a lawyer from Zhuji who joined the Kuomintang on the introduction of Shen Dingyi and Zhang Jingjiang.","origin":"Chinese Wikipedia, “Qian Xiqiao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%92%B1%E8%A5%BF%E6%A8%B5"},
+      {"text":"It says he later headed the Zhejiang lawyers’ association and, after war broke out in 1937, served as a military-law office chief.","origin":"Chinese Wikipedia, “Qian Xiqiao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E9%92%B1%E8%A5%BF%E6%A8%B5"},
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科：钱西樵","labelEn":"Wikipedia (ZH): Qian Xiqiao","url":"https://zh.wikipedia.org/zh-hans/%E9%92%B1%E8%A5%BF%E6%A8%B5","kind":"wikipedia-zh"}
+    ]
   },
   {
     "slug": "tang-yuanbing",
@@ -6977,19 +7388,26 @@ export const PEOPLE: PersonRecord[] = [
         "slugKey": "family-memory-ma-ping",
         "noteZh": "马东林的警卫员，同时被捕；后任浙江省副省长。",
         "noteEn": "Ma Donglin’s guard, arrested with him; later vice-governor of Zhejiang."
-      }
+      },
+      {"archiveId":"MDL-LIT-001","slugKey":"huang-renke-lujun-jianyu","noteZh":"纪实文学《陆军监狱》称他汤剑豪，记他以中共杭州地委人员身份来商谈工作时与马家人一同被捕，与家族稿“警卫员”说不同。","noteEn":"The documentary-literature book The Army Prison, calling him Tang Jianhao, says he was arrested with the household while visiting on business for the Hangzhou Local Committee; the family speech instead calls him Ma’s guard."},
     ],
     "summaryZh": [
       {
         "text": "马平演讲稿记其名：马东林的警卫员，同时被捕；后任浙江省副省长。",
         "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
-      }
+      },
+      {"text":"纪实文学《陆军监狱》称他汤剑豪，记他以中共杭州地委人员身份来商谈工作时与马家人一同被捕，与家族稿“警卫员”说不同。","origin":"黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第100–101页（MDL-LIT-001）"},
+      {"text":"汤元炳是江苏南通人，1925年加入国民党，1927年脱离，同年8月加入中国共产党。","origin":"《德高望重的汤元炳》，浙江民建网站","originUrl":"https://zjmj.cn/news_show.aspx?id=7739"},
+      {"text":"1928年他在杭州从事地下斗争时遭告密被捕，关押于浙江陆军监狱，1933年获释。","origin":"《德高望重的汤元炳》，浙江民建网站","originUrl":"https://zjmj.cn/news_show.aspx?id=7739"},
     ],
     "summaryEn": [
       {
         "text": "Named in Ma Ping’s speech: Ma Donglin’s guard, arrested with him; later vice-governor of Zhejiang.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
-      }
+      },
+      {"text":"The documentary-literature book The Army Prison, calling him Tang Jianhao, says he was arrested with the household while visiting on business for the Hangzhou Local Committee; the family speech instead calls him Ma’s guard.","origin":"Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 100–101 (MDL-LIT-001)"},
+      {"text":"Tang Yuanbing, from Nantong, Jiangsu, joined the Kuomintang in 1925, left it in 1927 and joined the CCP that August.","origin":"“The esteemed Tang Yuanbing”, China National Democratic Construction Association, Zhejiang","originUrl":"https://zjmj.cn/news_show.aspx?id=7739"},
+      {"text":"Informed on while doing underground work in Hangzhou in 1928, he was held in the Army Prison until his release in 1933.","origin":"“The esteemed Tang Yuanbing”, China National Democratic Construction Association, Zhejiang","originUrl":"https://zjmj.cn/news_show.aspx?id=7739"},
     ],
     "externalLinks": [
       {
@@ -6997,7 +7415,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Tang Yuanbing",
         "url": "https://zh.wikipedia.org/wiki/%E6%B1%A4%E5%85%83%E7%82%B3",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"浙江民建：汤元炳传略","labelEn":"Zhejiang CNDCA: biography of Tang Yuanbing","url":"https://zjmj.cn/news_show.aspx?id=7739","kind":"reference"}
     ]
   },
   {
@@ -7014,19 +7433,22 @@ export const PEOPLE: PersonRecord[] = [
         "slugKey": "family-memory-ma-ping",
         "noteZh": "浙江政法专门学校学生，目睹审讯。",
         "noteEn": "Law-school student who witnessed an interrogation."
-      }
+      },
+      {"archiveId":"MDL-LIT-001","slugKey":"huang-renke-lujun-jianyu","noteZh":"纪实文学《陆军监狱》记他是马东林的钓鱼朋友，并引其对审讯与就刑的回忆。","noteEn":"The documentary-literature book The Army Prison calls him Ma’s fishing friend and quotes his recollections of the interrogation and execution."},
     ],
     "summaryZh": [
       {
         "text": "马平演讲稿记其名：浙江政法专门学校学生，目睹审讯。",
         "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
-      }
+      },
+      {"text":"纪实文学《陆军监狱》记他是马东林的钓鱼朋友，并引其对审讯与就刑的回忆。","origin":"黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第102、137–138页（MDL-LIT-001）"},
     ],
     "summaryEn": [
       {
         "text": "Named in Ma Ping’s speech: Law-school student who witnessed an interrogation.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
-      }
+      },
+      {"text":"The documentary-literature book The Army Prison calls him Ma’s fishing friend and quotes his recollections of the interrogation and execution.","origin":"Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 102, 137–138 (MDL-LIT-001)"},
     ],
     "externalLinks": []
   },
@@ -7065,7 +7487,7 @@ export const PEOPLE: PersonRecord[] = [
     "nameZh": "汪性天",
     "nameEn": "Wang Xingtian",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "中共杭州地委委员、烈士",
     "roleInArchiveEn": "Member of the CCP Hangzhou prefectural committee; martyr",
     "archiveMentions": [
@@ -7080,22 +7502,28 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "马平演讲稿记其名：中共杭州地委委员、烈士。",
         "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
-      }
+      },
+      {"text":"《中国共产党杭州百年大事记》记载，1926年11月贺威圣与杭州地委委员汪性天牺牲。","origin":"《中国共产党杭州百年大事记》，杭州网，2022年7月2日","originUrl":"https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm"},
+      {"text":"杭州市革命烈士陵园的安葬烈士中有汪性天。","origin":"《“足迹 分享 升华——我的红色团日之旅”主题活动专题报道三》，浙江大学网站，2011年4月19日（转述杭州市革命烈士陵园介绍）","originUrl":"http://me.zju.edu.cn/mecn/2011/0419/c6378a456554/page.htm"}
     ],
     "summaryEn": [
       {
         "text": "Named in Ma Ping’s speech: Member of the CCP Hangzhou prefectural committee; martyr.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
-      }
+      },
+      {"text":"The centenary chronicle of the CCP in Hangzhou records that He Weisheng and Wang Xingtian, a member of the prefectural committee, died in November 1926.","origin":"“A Century of the CCP in Hangzhou: Chronicle”, Hangzhou.com.cn, July 2, 2022","originUrl":"https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm"},
+      {"text":"Wang is among the martyrs interred at the Hangzhou Revolutionary Martyrs’ Cemetery.","origin":"Report on a student visit, Zhejiang University website, April 19, 2011 (relaying the Hangzhou Revolutionary Martyrs’ Cemetery description)","originUrl":"http://me.zju.edu.cn/mecn/2011/0419/c6378a456554/page.htm"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"杭州网：中国共产党杭州百年大事记","labelEn":"Hangzhou.com.cn: CCP Hangzhou centenary chronicle","url":"https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm","kind":"reference"}
+    ]
   },
   {
     "slug": "xiang-zhicheng",
     "nameZh": "项志成",
     "nameEn": "Xiang Zhicheng",
     "group": "family-record",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "中共浙江省委交通主任、烈士",
     "roleInArchiveEn": "Head of liaison of the CCP Zhejiang committee; martyr",
     "archiveMentions": [
@@ -7110,13 +7538,17 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "马平演讲稿记其名：中共浙江省委交通主任、烈士。",
         "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
-      }
+      },
+      {"text":"项志成与沈乐山、赵济猛等人均经浙江省特种刑事法庭判决杀害。","origin":"维基百科中文版“中国共产党浙江省委员会”条","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"},
+      {"text":"杭州市革命烈士陵园的安葬烈士中列有省委交通主任项志成。","origin":"《“足迹 分享 升华——我的红色团日之旅”主题活动专题报道三》，浙江大学网站，2011年4月19日（转述杭州市革命烈士陵园介绍）","originUrl":"http://me.zju.edu.cn/mecn/2011/0419/c6378a456554/page.htm"}
     ],
     "summaryEn": [
       {
         "text": "Named in Ma Ping’s speech: Head of liaison of the CCP Zhejiang committee; martyr.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
-      }
+      },
+      {"text":"Xiang Zhicheng was among those, with Shen Leshan and Zhao Jimeng, put to death on sentences of the Zhejiang Special Criminal Court.","origin":"Chinese Wikipedia, “Zhejiang Provincial Committee of the CCP”","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"},
+      {"text":"The Hangzhou Revolutionary Martyrs’ Cemetery lists him, as head of provincial liaison, among those interred there.","origin":"Report on a student visit, Zhejiang University website, April 19, 2011 (relaying the Hangzhou Revolutionary Martyrs’ Cemetery description)","originUrl":"http://me.zju.edu.cn/mecn/2011/0419/c6378a456554/page.htm"}
     ],
     "externalLinks": []
   },
@@ -7170,13 +7602,15 @@ export const PEOPLE: PersonRecord[] = [
       {
         "text": "马平演讲稿记其名：为浙江陆军监狱死难烈士题词。",
         "origin": "马平《我的爷爷马东林》演讲稿（文末署2026年1月23日）"
-      }
+      },
+      {"text":"1985年4月，杭州有关部门致信请陈云为浙江陆军监狱牺牲烈士题词，他题写了“死难烈士永垂不朽！”，并委托狱中幸存者陈伯清从北京送往杭州。","origin":"《陈云的烈士情结》，上海党史网","originUrl":"https://www.ccphistory.org.cn/shds/shhm/content/bd6389b6-f3b5-45b9-ae28-02073b984f2b.html"}
     ],
     "summaryEn": [
       {
         "text": "Named in Ma Ping’s speech: Wrote the inscription for the dead of the Zhejiang Army Prison.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
-      }
+      },
+      {"text":"In April 1985, at Hangzhou’s request, Chen Yun wrote “Eternal glory to the martyrs who died” and had Chen Boqing, a survivor of the prison, carry it from Beijing to Hangzhou.","origin":"“Chen Yun and the martyrs”, Shanghai Party History website","originUrl":"https://www.ccphistory.org.cn/shds/shhm/content/bd6389b6-f3b5-45b9-ae28-02073b984f2b.html"}
     ],
     "externalLinks": [
       {
@@ -7184,7 +7618,8 @@ export const PEOPLE: PersonRecord[] = [
         "labelEn": "Wikipedia (ZH): Chen Yun",
         "url": "https://zh.wikipedia.org/wiki/%E9%99%88%E4%BA%91",
         "kind": "wikipedia-zh"
-      }
+      },
+      {"labelZh":"上海党史网：陈云的烈士情结","labelEn":"Shanghai Party History: Chen Yun and the martyrs","url":"https://www.ccphistory.org.cn/shds/shhm/content/bd6389b6-f3b5-45b9-ae28-02073b984f2b.html","kind":"reference"}
     ]
   },
   {
@@ -7237,8 +7672,10 @@ export const PEOPLE: PersonRecord[] = [
     "slug": "zhuang-wengong",
     "nameZh": "庄文恭",
     "nameEn": "Zhuang Wengong",
+    lifespanZh: "1901—1965",
+    lifespanEn: "1901–1965",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'wiki',
     "roleInArchiveZh": "首任中共浙江省委书记（1927年6月）",
     "roleInArchiveEn": "First secretary of the CCP Zhejiang committee (June 1927)",
     "archiveMentions": [],
@@ -7247,23 +7684,31 @@ export const PEOPLE: PersonRecord[] = [
         "text": "生平年表记其名：首任中共浙江省委书记（1927年6月）。",
         "origin": "杭州网《中国共产党杭州百年大事记》（2022-07-02）",
         "originUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm"
-      }
+      },
+      {"text":"浙江绍兴人，学名韩春龄，曾赴莫斯科东方大学学习，1922年加入中共；1927年4月当选中共五届中央候补委员。","origin":"维基百科《庄文恭》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%BA%84%E6%96%87%E6%81%AD"},
+      {"text":"1927年8月24日因肺病等原因请辞省委书记，1928年脱党；1949年后在上海、北京从事税务和财会工作。","origin":"维基百科《庄文恭》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%BA%84%E6%96%87%E6%81%AD"}
     ],
     "summaryEn": [
       {
         "text": "Named in the timeline: First secretary of the CCP Zhejiang committee (June 1927).",
         "origin": "“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)",
         "originUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm"
-      }
+      },
+      {"text":"From Shaoxing (school name Han Chunling), he studied at Moscow’s University of the Toilers of the East, joined the CCP in 1922 and was elected an alternate Central Committee member in April 1927.","origin":"Chinese Wikipedia article on Zhuang Wengong","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%BA%84%E6%96%87%E6%81%AD"},
+      {"text":"He asked to resign as provincial secretary on August 24, 1927, citing lung disease among other reasons, lost touch with the party in 1928, and after 1949 worked in tax and accounting posts in Shanghai and Beijing.","origin":"Chinese Wikipedia article on Zhuang Wengong","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%BA%84%E6%96%87%E6%81%AD"}
     ],
-    "externalLinks": []
+    "externalLinks": [
+      {"labelZh":"维基百科：庄文恭","labelEn":"Wikipedia (ZH): Zhuang Wengong","url":"https://zh.wikipedia.org/zh-hans/%E5%BA%84%E6%96%87%E6%81%AD","kind":"wikipedia-zh"}
+    ]
   },
   {
     "slug": "he-weisheng",
     "nameZh": "贺威圣",
     "nameEn": "He Weisheng",
+    lifespanZh: "1902—1926",
+    lifespanEn: "1902–1926",
     "group": "northern-expedition",
-    "wikiStatus": "archive-only",
+    "wikiStatus": 'reference',
     "roleInArchiveZh": "中共杭州地委书记，1926年11月遇害",
     "roleInArchiveEn": "Secretary of the Hangzhou Local Committee, killed November 1926",
     "archiveMentions": [],
@@ -7272,13 +7717,1970 @@ export const PEOPLE: PersonRecord[] = [
         "text": "生平年表记其名：中共杭州地委书记，1926年11月遇害。",
         "origin": "杭州网《中国共产党杭州百年大事记》（2022-07-02）",
         "originUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm"
-      }
+      },
+      {"text":"浙江象山人，1924年在上海大学加入中共，1925年参与创建象山第一个中共支部。","origin":"《丰碑——中国共产党在浙江百年百名英烈：贺威圣》，中共浙江省委党史和文献研究室（浙江党史和文献网），2021-06-02","originUrl":"https://www.zjds.org.cn/dsdm/37573.jhtml"},
+      {"text":"1926年11月3日在杭州被捕，11月13日与汪性天一同就义。","origin":"《丰碑——中国共产党在浙江百年百名英烈：贺威圣》，中共浙江省委党史和文献研究室（浙江党史和文献网），2021-06-02","originUrl":"https://www.zjds.org.cn/dsdm/37573.jhtml"}
     ],
     "summaryEn": [
       {
         "text": "Named in the timeline: Secretary of the Hangzhou Local Committee, killed November 1926.",
         "origin": "“Centenary Chronology of the CPC in Hangzhou” (Hangzhou News, July 2, 2022)",
         "originUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2022-07/02/content_8296541.htm"
+      },
+      {"text":"From Xiangshan, Zhejiang, he joined the CCP at Shanghai University in 1924 and helped found Xiangshan’s first party branch in 1925.","origin":"“He Weisheng”, Zhejiang Party History and Documents Network, 2021-06-02","originUrl":"https://www.zjds.org.cn/dsdm/37573.jhtml"},
+      {"text":"Arrested in Hangzhou on November 3, 1926, he was executed with Wang Xingtian on November 13.","origin":"“He Weisheng”, Zhejiang Party History and Documents Network, 2021-06-02","originUrl":"https://www.zjds.org.cn/dsdm/37573.jhtml"}
+    ],
+    "externalLinks": [
+      {"labelZh":"浙江党史和文献网：贺威圣","labelEn":"Zhejiang Party History Network: He Weisheng","url":"https://www.zjds.org.cn/dsdm/37573.jhtml","kind":"reference"}
+    ]
+  },
+  {
+    "slug": "huang-renke",
+    "nameZh": "黄仁柯",
+    "nameEn": "Huang Renke",
+    "group": "source-authors",
+    "wikiStatus": "reference",
+    "roleInArchiveZh": "纪实文学《陆军监狱》作者",
+    "roleInArchiveEn": "Author of The Army Prison",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》后记记1991年末受托撰写反映陆军监狱的专著，1992年12月在杭州完稿。",
+        "noteEn": "The afterword of the documentary-literature book The Army Prison says he was asked at the end of 1991 to write a book on the Army Prison and finished it in Hangzhou in December 1992."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "黄仁柯，1943年生，湖南澧县人，笔名黄河。",
+        "origin": "中国作家网会员页《黄仁柯》（2016年6月27日）",
+        "originUrl": "http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"
+      },
+      {
+        "text": "1958年肄业于浙江萧山中学高中，曾任工人、解放军战士、杭州市作协副秘书长、浙江省作协创联部主任。",
+        "origin": "中国作家网会员页《黄仁柯》（2016年6月27日）",
+        "originUrl": "http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"
+      },
+      {
+        "text": "1965年开始发表作品，1994年加入中国作家协会，文学创作一级。",
+        "origin": "中国作家网会员页《黄仁柯》（2016年6月27日）",
+        "originUrl": "http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"
+      },
+      {
+        "text": "著有长篇小说《东瀛喋血》《八百壮士》《民国悬案》和长篇纪实文学《沙孟海兄弟风雨录》《中国禁赌纪实》等。",
+        "origin": "中国作家网会员页《黄仁柯》（2016年6月27日）",
+        "originUrl": "http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"
+      },
+      {
+        "text": "《陆军监狱》与《生死天山——俞秀松与盛世才兄妹》《鲁艺人——红色艺术家们》分获浙江省优秀文学作品奖。",
+        "origin": "中国作家网会员页《黄仁柯》（2016年6月27日）",
+        "originUrl": "http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"
+      },
+      {
+        "text": "纪实文学《陆军监狱》后记记1991年末受托撰写反映陆军监狱的专著，1992年12月在杭州完稿。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364–365页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Huang Renke, born 1943, is from Li County, Hunan; his pen name is Huang He.",
+        "origin": "China Writers Association website, member page “Huang Renke” (June 27, 2016)",
+        "originUrl": "http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"
+      },
+      {
+        "text": "He left the senior section of Xiaoshan Middle School in Zhejiang in 1958 without graduating, and was later a worker, a PLA soldier, deputy secretary-general of the Hangzhou Writers Association and head of a liaison department of the Zhejiang Writers Association.",
+        "origin": "China Writers Association website, member page “Huang Renke” (June 27, 2016)",
+        "originUrl": "http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"
+      },
+      {
+        "text": "He began publishing in 1965, joined the China Writers Association in 1994, and holds the first-class rank for literary writers.",
+        "origin": "China Writers Association website, member page “Huang Renke” (June 27, 2016)",
+        "originUrl": "http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"
+      },
+      {
+        "text": "His books include the novels Dongying Diexue, Babai Zhuangshi and Minguo Xuan’an and the documentary works Sha Menghai Xiongdi Fengyu Lu and Zhongguo Jindu Jishi.",
+        "origin": "China Writers Association website, member page “Huang Renke” (June 27, 2016)",
+        "originUrl": "http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"
+      },
+      {
+        "text": "The Army Prison and two other documentary books each received a Zhejiang Provincial Award for Outstanding Literary Works.",
+        "origin": "China Writers Association website, member page “Huang Renke” (June 27, 2016)",
+        "originUrl": "http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"
+      },
+      {
+        "text": "The afterword of the documentary-literature book The Army Prison says he was asked at the end of 1991 to write a book on the Army Prison and finished it in Hangzhou in December 1992.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 364–365 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "中国作家网会员页",
+        "labelEn": "China Writers Association member page",
+        "url": "http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html",
+        "kind": "reference"
+      }
+    ],
+    "lifespanZh": "1943—",
+    "lifespanEn": "1943–"
+  },
+  {
+    "slug": "fan-xili",
+    "nameZh": "范希利",
+    "nameEn": "Fan Xili",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "纪实文学记为马东林行刺时的帮手",
+    "roleInArchiveEn": "Ma’s helper in the attempts, per the documentary-literature book",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记他是马东林的远房堂侄、农民自卫军小队长，两次协助马东林谋刺钱西樵。",
+        "noteEn": "The documentary-literature book The Army Prison says he was Ma’s distant nephew, a squad leader in the peasant self-defence force, and helped in both attempts on Qian Xiqiao."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记他是马东林的远房堂侄、农民自卫军小队长，两次协助马东林谋刺钱西樵。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第97–100页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The documentary-literature book The Army Prison says he was Ma’s distant nephew, a squad leader in the peasant self-defence force, and helped in both attempts on Qian Xiqiao.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 97–100 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "li-suzhen",
+    "nameZh": "李素珍",
+    "nameEn": "Li Suzhen",
+    "group": "family-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "马东林之妻（家族记忆）",
+    "roleInArchiveEn": "Ma Donglin’s wife (family memory)",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记她是马东林之妻，与马东林同时被捕，关押于陆军监狱女监。",
+        "noteEn": "The documentary-literature book The Army Prison says she was Ma’s wife, was arrested with him and held in the women’s section of the Army Prison."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "据家族记忆，马东林的妻子名叫李素珍；纪实文学《陆军监狱》作“李舍珍”。",
+        "origin": "马氏家族成员口述（本馆资料提供者转述）；黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第100–101页（MDL-LIT-001）"
+      },
+      {
+        "text": "纪实文学《陆军监狱》记她是马东林之妻，与马东林同时被捕，关押于陆军监狱女监。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第100–101、166–167页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "According to family memory, Ma Donglin’s wife was named Li Suzhen; the documentary-literature book The Army Prison calls her Li Shezhen.",
+        "origin": "Ma family members’ account, relayed by the archive’s contributor; Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 100–101 (MDL-LIT-001)"
+      },
+      {
+        "text": "The documentary-literature book The Army Prison says she was Ma’s wife, was arrested with him and held in the women’s section of the Army Prison.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 100–101, 166–167 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": [],
+    "aliasesZh": "纪实文学《陆军监狱》作“李舍珍”",
+    "aliasesEn": "Called Li Shezhen in the documentary-literature book The Army Prison"
+  },
+  {
+    "slug": "shao-baokang",
+    "nameZh": "邵宝康",
+    "nameEn": "Shao Baokang",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "纪实文学记为告发马东林藏身处者",
+    "roleInArchiveEn": "Said by the documentary-literature book to have given away Ma’s hiding place",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》引汤剑豪回忆，记邵宝康是马东林养父小老婆的兄弟，抓捕时向侦缉队示意夹墙所在。",
+        "noteEn": "The documentary-literature book The Army Prison quotes Tang Jianhao as saying Shao, brother of the concubine of Ma’s adoptive father, signalled the hollow wall to the detectives."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》引汤剑豪回忆，记邵宝康是马东林养父小老婆的兄弟，抓捕时向侦缉队示意夹墙所在。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第101页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The documentary-literature book The Army Prison quotes Tang Jianhao as saying Shao, brother of the concubine of Ma’s adoptive father, signalled the hollow wall to the detectives.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 101 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "song-mengqi",
+    "nameZh": "宋梦岐",
+    "nameEn": "Song Mengqi",
+    "group": "literature-record",
+    "wikiStatus": 'reference',
+    "roleInArchiveZh": "中共萧山地方党部负责人，四一一政变后被捕",
+    "roleInArchiveEn": "Head of the CCP organization in Xiaoshan, arrested after the April 1927 coup",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：中共萧山地方党部负责人，四一一政变后被捕。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Head of the CCP organization in Xiaoshan, arrested after the April 1927 coup."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：中共萧山地方党部负责人，四一一政变后被捕。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第57页（MDL-LIT-001）"
+      },
+      {"text":"中文维基百科“沈定一”条目记载，四一二事件后，中共萧山党部的宋梦岐遭沈定一方面逮捕。","origin":"维基百科中文版“沈定一”条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%9A%E4%B8%80"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Head of the CCP organization in Xiaoshan, arrested after the April 1927 coup.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 57 (MDL-LIT-001)"
+      },
+      {"text":"Chinese Wikipedia’s article on Shen Dingyi records that after the April 12 purge Song Mengqi of the Communist Party organisation in Xiaoshan was arrested in Shen’s campaign.","origin":"Chinese Wikipedia, “沈定一”","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%9A%E4%B8%80"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "shen-dingyi",
+    "nameZh": "沈定一",
+    "nameEn": "Shen Dingyi",
+    lifespanZh: "1883—1928",
+    lifespanEn: "1883–1928",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "浙江萧山人，1927年任浙江省清党委员会主任委员",
+    "roleInArchiveEn": "From Xiaoshan; chairman of the Zhejiang Party Purge Committee in 1927",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：浙江萧山人，1927年任浙江省清党委员会主任委员。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: From Xiaoshan; chairman of the Zhejiang Party Purge Committee in 1927."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：浙江萧山人，1927年任浙江省清党委员会主任委员。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第57页（MDL-LIT-001）"
+      },
+      {"text":"他早年参加同盟会，曾任浙江省议会议长，1920年参与上海共产主义小组，回家乡萧山衙前从事农民运动，1925年被开除中共党籍。","origin":"维基百科中文版“沈定一”条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%9A%E4%B8%80"},
+      {"text":"1928年8月28日，他返回衙前时在车站遇刺身亡。","origin":"维基百科中文版“沈定一”条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%9A%E4%B8%80"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: From Xiaoshan; chairman of the Zhejiang Party Purge Committee in 1927.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 57 (MDL-LIT-001)"
+      },
+      {"text":"An early member of the Tongmenghui and once speaker of the Zhejiang Provincial Assembly, he joined the Shanghai communist group in 1920, organised peasants in his home town of Yaqian in Xiaoshan, and was expelled from the Communist Party in 1925.","origin":"Chinese Wikipedia, “沈定一”","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%9A%E4%B8%80"},
+      {"text":"He was assassinated at the Yaqian station on 28 August 1928 while returning home.","origin":"Chinese Wikipedia, “沈定一”","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%9A%E4%B8%80"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：沈定一","labelEn":"Chinese Wikipedia: 沈定一","url":"https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%9A%E4%B8%80","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "shen-erqiao",
+    "nameZh": "沈尔乔",
+    "nameEn": "Shen Erqiao",
+    lifespanZh: "1896—？",
+    lifespanEn: "1896–？",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "沈定一委派重建临时省党部者之一",
+    "roleInArchiveEn": "Sent by Shen Dingyi to rebuild the provisional provincial Party office",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：沈定一委派重建临时省党部者之一。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Sent by Shen Dingyi to rebuild the provisional provincial Party office."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：沈定一委派重建临时省党部者之一。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第57页（MDL-LIT-001）"
+      },
+      {"text":"沈尔乔，字守约，浙江萧山人，律师，曾任国民党浙江省党部执行委员兼妇女部部长；1940年起在汪精卫政权任职，曾代理浙江省政府主席。","origin":"维基百科中文版“沈尔乔”条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%88%E5%B0%94%E4%B9%94"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Sent by Shen Dingyi to rebuild the provisional provincial Party office.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 57 (MDL-LIT-001)"
+      },
+      {"text":"Shen Erqiao, a Xiaoshan lawyer, served on the Zhejiang provincial Kuomintang executive committee and headed its women’s department; from 1940 he held office in the Wang Jingwei regime, including a spell as acting governor of Zhejiang.","origin":"Chinese Wikipedia, “沈尔乔”","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%88%E5%B0%94%E4%B9%94"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：沈尔乔","labelEn":"Chinese Wikipedia: 沈尔乔","url":"https://zh.wikipedia.org/wiki/%E6%B2%88%E5%B0%94%E4%B9%94","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "wang-neyan",
+    "nameZh": "王讷言",
+    "nameEn": "Wang Neyan",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "沈定一委派重建临时省党部者之一",
+    "roleInArchiveEn": "Sent by Shen Dingyi to rebuild the provisional provincial Party office",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：沈定一委派重建临时省党部者之一。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Sent by Shen Dingyi to rebuild the provisional provincial Party office."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：沈定一委派重建临时省党部者之一。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第57页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Sent by Shen Dingyi to rebuild the provisional provincial Party office.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 57 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "yuan-shikai",
+    "nameZh": "袁世凯",
+    "nameEn": "Yuan Shikai",
+    lifespanZh: "1859—1916",
+    lifespanEn: "1859–1916",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "曾通缉沈定一",
+    "roleInArchiveEn": "Had ordered Shen Dingyi’s arrest",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：曾通缉沈定一。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Had ordered Shen Dingyi’s arrest."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：曾通缉沈定一。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第57页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Had ordered Shen Dingyi’s arrest.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 57 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：袁世凯","labelEn":"Chinese Wikipedia: 袁世凯","url":"https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%AF","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "liu-dabai",
+    "nameZh": "刘大白",
+    "nameEn": "Liu Dabai",
+    lifespanZh: "1880—1932",
+    lifespanEn: "1880–1932",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "与沈定一等诗文唱和的诗人",
+    "roleInArchiveEn": "Poet who exchanged verse with Shen Dingyi",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：与沈定一等诗文唱和的诗人。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Poet who exchanged verse with Shen Dingyi."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：与沈定一等诗文唱和的诗人。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第57页（MDL-LIT-001）"
+      },
+      {"text":"刘大白是浙江绍兴人，白话诗先驱之一，曾任复旦大学教授、浙江大学秘书长和教育部次长。","origin":"维基百科中文版“刘大白”条目","originUrl":"https://zh.wikipedia.org/wiki/%E5%88%98%E5%A4%A7%E7%99%BD"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Poet who exchanged verse with Shen Dingyi.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 57 (MDL-LIT-001)"
+      },
+      {"text":"A native of Shaoxing and a pioneer of vernacular poetry, Liu Dabai taught at Fudan University and later served as secretary-general of Zhejiang University and vice-minister of education.","origin":"Chinese Wikipedia, “刘大白”","originUrl":"https://zh.wikipedia.org/wiki/%E5%88%98%E5%A4%A7%E7%99%BD"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：刘大白","labelEn":"Chinese Wikipedia: 刘大白","url":"https://zh.wikipedia.org/wiki/%E5%88%98%E5%A4%A7%E7%99%BD","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "kong-xuexiong",
+    "nameZh": "孔雪雄",
+    "nameEn": "Kong Xuexiong",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "沈定一的亲信",
+    "roleInArchiveEn": "A confidant of Shen Dingyi",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：沈定一的亲信。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: A confidant of Shen Dingyi."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：沈定一的亲信。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第58页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: A confidant of Shen Dingyi.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 58 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zheng-caichen",
+    "nameZh": "郑采臣",
+    "nameEn": "Zheng Caichen",
+    lifespanZh: "1888—1927",
+    lifespanEn: "1888–1927",
+    "group": "literature-record",
+    "wikiStatus": 'reference',
+    "roleInArchiveZh": "四一一政变后被杀者之一",
+    "roleInArchiveEn": "One of those killed after the April 1927 coup",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：四一一政变后被杀者之一。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: One of those killed after the April 1927 coup."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：四一一政变后被杀者之一。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第58页（MDL-LIT-001）"
+      },
+      {"text":"郑采臣即郑恻尘（字采臣），永嘉人，时任国民党浙江省党部商民部部长，1927年4月11日在杭州被捕。","origin":"《郑恻尘烈士墓亭》，中共温州市委党史研究室，2015年7月30日","originUrl":"https://wzszw.wenzhou.gov.cn/art/2015/7/30/art_1258572_3595416.html"},
+      {"text":"1927年7月29日凌晨，他在杭州陆军监狱被秘密杀害。","origin":"《郑恻尘烈士墓亭》，中共温州市委党史研究室，2015年7月30日","originUrl":"https://wzszw.wenzhou.gov.cn/art/2015/7/30/art_1258572_3595416.html"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: One of those killed after the April 1927 coup.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 58 (MDL-LIT-001)"
+      },
+      {"text":"Zheng Caichen is Zheng Cechen (courtesy name Caichen) of Yongjia, head of the merchants’ department of the Zhejiang provincial Kuomintang headquarters, who was arrested in Hangzhou on 11 April 1927.","origin":"“Tomb pavilion of the martyr Zheng Cechen”, Party History Research Office of the CCP Wenzhou Committee, 30 July 2015","originUrl":"https://wzszw.wenzhou.gov.cn/art/2015/7/30/art_1258572_3595416.html"},
+      {"text":"He was secretly put to death in the army prison in Hangzhou in the early hours of 29 July 1927.","origin":"“Tomb pavilion of the martyr Zheng Cechen”, Party History Research Office of the CCP Wenzhou Committee, 30 July 2015","originUrl":"https://wzszw.wenzhou.gov.cn/art/2015/7/30/art_1258572_3595416.html"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "he-chihua",
+    "nameZh": "何赤华",
+    "nameEn": "He Chihua",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "四一一政变后被杀者之一",
+    "roleInArchiveEn": "One of those killed after the April 1927 coup",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：四一一政变后被杀者之一。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: One of those killed after the April 1927 coup."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：四一一政变后被杀者之一。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第58页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: One of those killed after the April 1927 coup.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 58 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "xuan-zhongchan",
+    "nameZh": "宣中禅",
+    "nameEn": "Xuan Zhongchan",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "四一一政变后被杀者之一",
+    "roleInArchiveEn": "One of those killed after the April 1927 coup",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：四一一政变后被杀者之一。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: One of those killed after the April 1927 coup."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：四一一政变后被杀者之一。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第58页（MDL-LIT-001）"
+      },
+      {"text":"《陆军监狱》第58页原文作“宣中禅”；本馆未查到其人，疑为“宣中华”之误，待考。","origin":"本馆编者说明"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: One of those killed after the April 1927 coup.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 58 (MDL-LIT-001)"
+      },
+      {"text":"The Army Prison, p. 58, prints “宣中禅” (Xuan Zhongchan); the archive found no such person and suspects a misprint for Xuan Zhonghua, unconfirmed.","origin":"Editorial note"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "qian-yingying",
+    "nameZh": "钱莹莹",
+    "nameEn": "Qian Yingying",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "钱西樵之女，省医专学生",
+    "roleInArchiveEn": "Qian Xiqiao’s daughter, a student at the provincial medical college",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：钱西樵之女，省医专学生。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Qian Xiqiao’s daughter, a student at the provincial medical college."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：钱西樵之女，省医专学生。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第58页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Qian Xiqiao’s daughter, a student at the provincial medical college.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 58 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "cao-atang",
+    "nameZh": "曹阿堂",
+    "nameEn": "Cao Atang",
+    "group": "literature-record",
+    "wikiStatus": 'reference',
+    "roleInArchiveZh": "光华火柴厂支部书记，红色恐怖团成员",
+    "roleInArchiveEn": "Branch secretary at the Guanghua match factory and member of the Red Terror Corps",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：光华火柴厂支部书记，红色恐怖团成员。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Branch secretary at the Guanghua match factory and member of the Red Terror Corps."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：光华火柴厂支部书记，红色恐怖团成员。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第96页（MDL-LIT-001）"
+      },
+      {"text":"中文维基百科记曹阿堂经浙江省特种刑事法庭判决被杀害。","origin":"维基百科中文版“中国共产党浙江省委员会”条目","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Branch secretary at the Guanghua match factory and member of the Red Terror Corps.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 96 (MDL-LIT-001)"
+      },
+      {"text":"Chinese Wikipedia lists Cao Atang among those condemned by the Zhejiang Provincial Special Criminal Court and put to death.","origin":"Chinese Wikipedia, “中国共产党浙江省委员会”","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhou-ding",
+    "nameZh": "周定",
+    "nameEn": "Zhou Ding",
+    lifespanZh: "1897—1927",
+    lifespanEn: "1897–1927",
+    "group": "literature-record",
+    "wikiStatus": 'reference',
+    "roleInArchiveZh": "省委特派员，1927年被枪决",
+    "roleInArchiveEn": "Provincial committee special commissioner, shot in 1927",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：省委特派员，1927年被枪决。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Provincial committee special commissioner, shot in 1927."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：省委特派员，1927年被枪决。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第96页（MDL-LIT-001）"
+      },
+      {"text":"周定曾任温州南屏小学教师、校长，1926年在上海加入中国共产党，1927年10月任中共浙江省委特派员。","origin":"《【白鹿英烈】周定：封建家庭的革命战士》，温州市鹿城区政府网，2024年10月29日","originUrl":"http://www.lucheng.gov.cn/art/2024/10/29/art_1229824838_59078779.html"},
+      {"text":"1927年11月18日，他在温州华盖山麓被枪杀。","origin":"《【白鹿英烈】周定：封建家庭的革命战士》，温州市鹿城区政府网，2024年10月29日","originUrl":"http://www.lucheng.gov.cn/art/2024/10/29/art_1229824838_59078779.html"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Provincial committee special commissioner, shot in 1927.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 96 (MDL-LIT-001)"
+      },
+      {"text":"A teacher and later principal of Nanping Primary School in Wenzhou, Zhou Ding joined the Communist Party in Shanghai in 1926 and became a special commissioner of the Zhejiang Provincial Committee in October 1927.","origin":"“Zhou Ding, revolutionary from a feudal family”, Lucheng District Government of Wenzhou, 29 October 2024","originUrl":"http://www.lucheng.gov.cn/art/2024/10/29/art_1229824838_59078779.html"},
+      {"text":"He was shot at the foot of Huagai Hill in Wenzhou on 18 November 1927.","origin":"“Zhou Ding, revolutionary from a feudal family”, Lucheng District Government of Wenzhou, 29 October 2024","originUrl":"http://www.lucheng.gov.cn/art/2024/10/29/art_1229824838_59078779.html"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zheng-jingheng",
+    "nameZh": "郑敬衡",
+    "nameEn": "Zheng Jingheng",
+    "group": "literature-record",
+    "wikiStatus": 'reference',
+    "roleInArchiveZh": "省委特派员，1927年被枪决",
+    "roleInArchiveEn": "Provincial committee special commissioner, shot in 1927",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：省委特派员，1927年被枪决。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Provincial committee special commissioner, shot in 1927."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：省委特派员，1927年被枪决。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第96页（MDL-LIT-001）"
+      },
+      {"text":"1927年10月，郑敬衡与周定一同被中共浙江省委任命为省委特派员，协助王家谟实施浙东暴动计划。","origin":"《【白鹿英烈】周定：封建家庭的革命战士》，温州市鹿城区政府网，2024年10月29日","originUrl":"http://www.lucheng.gov.cn/art/2024/10/29/art_1229824838_59078779.html"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Provincial committee special commissioner, shot in 1927.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 96 (MDL-LIT-001)"
+      },
+      {"text":"In October 1927 the Zhejiang Provincial Committee appointed Zheng Jingheng and Zhou Ding its special commissioners to help Wang Jiamo carry out the planned uprising in eastern Zhejiang.","origin":"“Zhou Ding, revolutionary from a feudal family”, Lucheng District Government of Wenzhou, 29 October 2024","originUrl":"http://www.lucheng.gov.cn/art/2024/10/29/art_1229824838_59078779.html"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhao-yousheng",
+    "nameZh": "赵友生",
+    "nameEn": "Zhao Yousheng",
+    "group": "literature-record",
+    "wikiStatus": 'reference',
+    "roleInArchiveZh": "红色恐怖队队长，1927年被捕",
+    "roleInArchiveEn": "Captain of the Red Terror squad, arrested in 1927",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：红色恐怖队队长，1927年被捕。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Captain of the Red Terror squad, arrested in 1927."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：红色恐怖队队长，1927年被捕。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第96页（MDL-LIT-001）"
+      },
+      {"text":"《陆军监狱》第96页作“赵友生”，中文维基百科记“红色恐怖团”队长为胡友生，两者异同待考。","origin":"中文维基百科〈中国共产党浙江省委员会〉与《陆军监狱》比勘","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Captain of the Red Terror squad, arrested in 1927.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 96 (MDL-LIT-001)"
+      },
+      {"text":"The Army Prison, p. 96, has Zhao Yousheng; Chinese Wikipedia names a Hu Yousheng as captain of the Red Terror Squad. Whether they are the same person is unconfirmed.","origin":"Chinese Wikipedia, “中国共产党浙江省委员会”, compared with The Army Prison","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "ge-hanchen",
+    "nameZh": "葛汉臣",
+    "nameEn": "Ge Hanchen",
+    "group": "literature-record",
+    "wikiStatus": 'reference',
+    "roleInArchiveZh": "杭州总工会组织委员，1927年被捕",
+    "roleInArchiveEn": "Organization member of the Hangzhou General Labor Union, arrested in 1927",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：杭州总工会组织委员，1927年被捕。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Organization member of the Hangzhou General Labor Union, arrested in 1927."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：杭州总工会组织委员，1927年被捕。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第96页（MDL-LIT-001）"
+      },
+      {"text":"中文维基百科记葛汉臣经浙江省特种刑事法庭判决被杀害。","origin":"维基百科中文版“中国共产党浙江省委员会”条目","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Organization member of the Hangzhou General Labor Union, arrested in 1927.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 96 (MDL-LIT-001)"
+      },
+      {"text":"Chinese Wikipedia lists Ge Hanchen among those condemned by the Zhejiang Provincial Special Criminal Court and put to death.","origin":"Chinese Wikipedia, “中国共产党浙江省委员会”","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "fan-zhongfu",
+    "nameZh": "樊仲甫",
+    "nameEn": "Fan Zhongfu",
+    "group": "literature-record",
+    "wikiStatus": 'reference',
+    "roleInArchiveZh": "中共宁波县委书记，1928年1月在杭被枪决",
+    "roleInArchiveEn": "Secretary of the CCP Ningbo county committee, shot in Hangzhou in January 1928",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：中共宁波县委书记，1928年1月在杭被枪决。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Secretary of the CCP Ningbo county committee, shot in Hangzhou in January 1928."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：中共宁波县委书记，1928年1月在杭被枪决。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第97页（MDL-LIT-001）"
+      },
+      {"text":"中文维基百科记樊仲甫经浙江省特种刑事法庭判决被杀害。","origin":"维基百科中文版“中国共产党浙江省委员会”条目","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Secretary of the CCP Ningbo county committee, shot in Hangzhou in January 1928.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 97 (MDL-LIT-001)"
+      },
+      {"text":"Chinese Wikipedia records that Fan Zhongfu was condemned by the Zhejiang Provincial Special Criminal Court and put to death.","origin":"Chinese Wikipedia, “中国共产党浙江省委员会”","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhu-xiaoxun",
+    "nameZh": "朱效巡",
+    "nameEn": "Zhu Xiaoxun",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "1928年1月在杭被枪决",
+    "roleInArchiveEn": "Shot in Hangzhou in January 1928",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：1928年1月在杭被枪决。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Shot in Hangzhou in January 1928."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：1928年1月在杭被枪决。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第97页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Shot in Hangzhou in January 1928.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 97 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "yu-zhangfa",
+    "nameZh": "俞章法",
+    "nameEn": "Yu Zhangfa",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "与张秋人同监的囚徒",
+    "roleInArchiveEn": "Prisoner held with Zhang Qiuren",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：与张秋人同监的囚徒。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Prisoner held with Zhang Qiuren."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：与张秋人同监的囚徒。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第136页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Prisoner held with Zhang Qiuren.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 136 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "xue-muqiao",
+    "nameZh": "薛暮桥",
+    "nameEn": "Xue Muqiao",
+    lifespanZh: "1904—2005",
+    lifespanEn: "1904–2005",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "与张秋人同睡一铺的狱友，作者的受访者",
+    "roleInArchiveEn": "Zhang Qiuren’s bunk-mate, later interviewed by the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：与张秋人同睡一铺的狱友，作者的受访者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Zhang Qiuren’s bunk-mate, later interviewed by the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：与张秋人同睡一铺的狱友，作者的受访者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第136页（MDL-LIT-001）"
+      },
+      {"text":"薛暮桥是江苏无锡人，1927年在杭州参与组织沪杭甬铁路工会，1930年12月保释出狱。","origin":"维基百科中文版“薛暮桥”条目","originUrl":"https://zh.wikipedia.org/wiki/%E8%96%9B%E6%9A%AE%E6%A1%A5"},
+      {"text":"他后来成为经济学家，当选中国科学院哲学社会科学学部委员，曾任国家统计局局长。","origin":"维基百科中文版“薛暮桥”条目","originUrl":"https://zh.wikipedia.org/wiki/%E8%96%9B%E6%9A%AE%E6%A1%A5"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Zhang Qiuren’s bunk-mate, later interviewed by the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 136 (MDL-LIT-001)"
+      },
+      {"text":"A native of Wuxi, Xue Muqiao helped organise the Shanghai–Hangzhou–Ningbo railway union in Hangzhou in 1927 and was released from prison on bail in December 1930.","origin":"Chinese Wikipedia, “薛暮桥”","originUrl":"https://zh.wikipedia.org/wiki/%E8%96%9B%E6%9A%AE%E6%A1%A5"},
+      {"text":"He became a prominent economist, a member of the Chinese Academy of Sciences’ Division of Philosophy and Social Sciences and head of the State Statistical Bureau.","origin":"Chinese Wikipedia, “薛暮桥”","originUrl":"https://zh.wikipedia.org/wiki/%E8%96%9B%E6%9A%AE%E6%A1%A5"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：薛暮桥","labelEn":"Chinese Wikipedia: 薛暮桥","url":"https://zh.wikipedia.org/wiki/%E8%96%9B%E6%9A%AE%E6%A1%A5","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "cao-juren",
+    "nameZh": "曹聚仁",
+    "nameEn": "Cao Juren",
+    lifespanZh: "1900—1972",
+    lifespanEn: "1900–1972",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "叶天底的同学",
+    "roleInArchiveEn": "Schoolmate of Ye Tiandi",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：叶天底的同学。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Schoolmate of Ye Tiandi."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：叶天底的同学。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第137页（MDL-LIT-001）"
+      },
+      {"text":"曹聚仁是浙江浦江人，1921年毕业于浙江省立第一师范学校，后为作家、记者，1950年起旅居香港。","origin":"维基百科中文版“曹聚仁”条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%9B%B9%E8%81%9A%E4%BB%81"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Schoolmate of Ye Tiandi.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 137 (MDL-LIT-001)"
+      },
+      {"text":"From Pujiang in Zhejiang, Cao Juren graduated from Zhejiang First Normal School in 1921, became a writer and journalist, and lived in Hong Kong from 1950.","origin":"Chinese Wikipedia, “曹聚仁”","originUrl":"https://zh.wikipedia.org/wiki/%E6%9B%B9%E8%81%9A%E4%BB%81"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：曹聚仁","labelEn":"Chinese Wikipedia: 曹聚仁","url":"https://zh.wikipedia.org/wiki/%E6%9B%B9%E8%81%9A%E4%BB%81","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "cheng-yangzhi",
+    "nameZh": "程仰之",
+    "nameEn": "Cheng Yangzhi",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "叶天底的同学",
+    "roleInArchiveEn": "Schoolmate of Ye Tiandi",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：叶天底的同学。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Schoolmate of Ye Tiandi."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：叶天底的同学。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第137页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Schoolmate of Ye Tiandi.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 137 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "wu-shutian",
+    "nameZh": "吴曙天",
+    "nameEn": "Wu Shutian",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "叶天底曾托人为其谋小学教职",
+    "roleInArchiveEn": "Person for whom Ye Tiandi sought a teaching post",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：叶天底曾托人为其谋小学教职。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Person for whom Ye Tiandi sought a teaching post."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：叶天底曾托人为其谋小学教职。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第137页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Person for whom Ye Tiandi sought a teaching post.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 137 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhang-jinbiao",
+    "nameZh": "张金表",
+    "nameEn": "Zhang Jinbiao",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "张秋人的大哥",
+    "roleInArchiveEn": "Zhang Qiuren’s eldest brother",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：张秋人的大哥。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Zhang Qiuren’s eldest brother."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：张秋人的大哥。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第138页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Zhang Qiuren’s eldest brother.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 138 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhang-yinbiao",
+    "nameZh": "张银表",
+    "nameEn": "Zhang Yinbiao",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "张秋人的二哥",
+    "roleInArchiveEn": "Zhang Qiuren’s second brother",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：张秋人的二哥。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Zhang Qiuren’s second brother."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：张秋人的二哥。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第138页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Zhang Qiuren’s second brother.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 138 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "dai-jitao",
+    "nameZh": "戴季陶",
+    "nameEn": "Dai Jitao",
+    lifespanZh: "1891—1949",
+    lifespanEn: "1891–1949",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "曾致电营救张秋人",
+    "roleInArchiveEn": "Telegraphed in an attempt to save Zhang Qiuren",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：曾致电营救张秋人。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Telegraphed in an attempt to save Zhang Qiuren."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：曾致电营救张秋人。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第138页（MDL-LIT-001）"
+      },
+      {"text":"戴季陶原籍浙江吴兴，国民党元老，曾任考试院院长。","origin":"维基百科中文版“戴季陶”条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%88%B4%E5%AD%A3%E9%99%B6"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Telegraphed in an attempt to save Zhang Qiuren.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 138 (MDL-LIT-001)"
+      },
+      {"text":"A Kuomintang elder whose ancestral home was Wuxing in Zhejiang, Dai Jitao went on to head the Examination Yuan.","origin":"Chinese Wikipedia, “戴季陶”","originUrl":"https://zh.wikipedia.org/wiki/%E6%88%B4%E5%AD%A3%E9%99%B6"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：戴季陶","labelEn":"Chinese Wikipedia: 戴季陶","url":"https://zh.wikipedia.org/wiki/%E6%88%B4%E5%AD%A3%E9%99%B6","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "ye-huanwei",
+    "nameZh": "叶焕蔚",
+    "nameEn": "Ye Huanwei",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "叶天底死后向母亲隐瞒其死讯者",
+    "roleInArchiveEn": "Kept the news of Ye Tiandi’s death from his mother",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：叶天底死后向母亲隐瞒其死讯者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Kept the news of Ye Tiandi’s death from his mother."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：叶天底死后向母亲隐瞒其死讯者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第138页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Kept the news of Ye Tiandi’s death from his mother.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 138 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "dai-xuenan",
+    "nameZh": "戴学南",
+    "nameEn": "Dai Xuenan",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "陆军监狱女监囚徒",
+    "roleInArchiveEn": "Prisoner in the women’s section of the Army Prison",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：陆军监狱女监囚徒。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Prisoner in the women’s section of the Army Prison."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：陆军监狱女监囚徒。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第166页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Prisoner in the women’s section of the Army Prison.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 166 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "gong-huizhen",
+    "nameZh": "龚惠珍",
+    "nameEn": "Gong Huizhen",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "戴学南的学生，探监时被捕",
+    "roleInArchiveEn": "Dai Xuenan’s pupil, arrested while visiting her",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：戴学南的学生，探监时被捕。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Dai Xuenan’s pupil, arrested while visiting her."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：戴学南的学生，探监时被捕。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第166页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Dai Xuenan’s pupil, arrested while visiting her.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 166 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "shen-bin",
+    "nameZh": "沈彬",
+    "nameEn": "Shen Bin",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "CY杭州地委秘书，女监囚徒",
+    "roleInArchiveEn": "Secretary of the Hangzhou Youth League committee, held in the women’s section",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：CY杭州地委秘书，女监囚徒。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Secretary of the Hangzhou Youth League committee, held in the women’s section."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：CY杭州地委秘书，女监囚徒。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第166页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Secretary of the Hangzhou Youth League committee, held in the women’s section.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 166 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "jia-nanpo",
+    "nameZh": "贾南坡",
+    "nameEn": "Jia Nanpo",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "原名方国迪，CY杭州地委宣传部长",
+    "roleInArchiveEn": "Born Fang Guodi; propaganda head of the Hangzhou Youth League committee",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：原名方国迪，CY杭州地委宣传部长。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Born Fang Guodi; propaganda head of the Hangzhou Youth League committee."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：原名方国迪，CY杭州地委宣传部长。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第166页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Born Fang Guodi; propaganda head of the Hangzhou Youth League committee.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 166 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "wu-fengying",
+    "nameZh": "邬凤英",
+    "nameEn": "Wu Fengying",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "赵济猛之妻，同时在押",
+    "roleInArchiveEn": "Zhao Jimeng’s wife, held at the same time",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：赵济猛之妻，同时在押。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Zhao Jimeng’s wife, held at the same time."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：赵济猛之妻，同时在押。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第166页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Zhao Jimeng’s wife, held at the same time.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 166 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "jiang-zhi",
+    "nameZh": "蒋治",
+    "nameEn": "Jiang Zhi",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "与妻子李翠兰同时在押",
+    "roleInArchiveEn": "Held at the same time as his wife Li Cuilan",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：与妻子李翠兰同时在押。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Held at the same time as his wife Li Cuilan."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：与妻子李翠兰同时在押。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第166页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Held at the same time as his wife Li Cuilan.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 166 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "li-cuilan",
+    "nameZh": "李翠兰",
+    "nameEn": "Li Cuilan",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "蒋治之妻，同时在押",
+    "roleInArchiveEn": "Jiang Zhi’s wife, held at the same time",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：蒋治之妻，同时在押。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Jiang Zhi’s wife, held at the same time."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：蒋治之妻，同时在押。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第166页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Jiang Zhi’s wife, held at the same time.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 166 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhao-die",
+    "nameZh": "赵嫡娥",
+    "nameEn": "Zhao Di’e",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "永康县妇女协会筹备委员，死于陆军监狱",
+    "roleInArchiveEn": "Member preparing the Yongkang women’s association; died in the Army Prison",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：永康县妇女协会筹备委员，死于陆军监狱。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Member preparing the Yongkang women’s association; died in the Army Prison."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：永康县妇女协会筹备委员，死于陆军监狱。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第166页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Member preparing the Yongkang women’s association; died in the Army Prison.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 166 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "shi-aiyun",
+    "nameZh": "石爱云",
+    "nameEn": "Shi Aiyun",
+    "group": "literature-record",
+    "wikiStatus": 'reference',
+    "roleInArchiveZh": "前省委妇女部长，叛变后关押于女监",
+    "roleInArchiveEn": "Former head of the provincial committee’s women’s department, held after turning informer",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：前省委妇女部长，叛变后关押于女监。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Former head of the provincial committee’s women’s department, held after turning informer."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：前省委妇女部长，叛变后关押于女监。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第166页（MDL-LIT-001）"
+      },
+      {"text":"1927年9月下旬中共浙江省委改选，石爱云当选省委委员，并在9月28日的分工中负责妇女部。","origin":"维基百科中文版“中国共产党浙江省委员会”条目","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Former head of the provincial committee’s women’s department, held after turning informer.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 166 (MDL-LIT-001)"
+      },
+      {"text":"When the Zhejiang Provincial Committee was re-elected in late September 1927, Shi Aiyun became a member and on 28 September was put in charge of its women’s department.","origin":"Chinese Wikipedia, “中国共产党浙江省委员会”","originUrl":"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%91%98%E4%BC%9A"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "luo-gengmo",
+    "nameZh": "骆耕漠",
+    "nameEn": "Luo Gengmo",
+    lifespanZh: "1908—2008",
+    lifespanEn: "1908–2008",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "陆军监狱幸存者，作者的受访者",
+    "roleInArchiveEn": "Survivor of the Army Prison interviewed by the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      },
+      {"text":"骆耕漠原名丁士通，浙江於潜人，四一二事件后被捕，关押在杭州小车桥浙江陆军监狱。","origin":"维基百科中文版“骆耕漠”条目","originUrl":"https://zh.wikipedia.org/wiki/%E9%AA%86%E8%80%95%E6%BC%A0"},
+      {"text":"他后来成为经济学家，曾任国家计划委员会副主任，1955年当选中国科学院学部委员。","origin":"维基百科中文版“骆耕漠”条目","originUrl":"https://zh.wikipedia.org/wiki/%E9%AA%86%E8%80%95%E6%BC%A0"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      },
+      {"text":"Born Ding Shitong in Yuqian, Zhejiang, Luo Gengmo was arrested after the April 12 purge and held in the Zhejiang Army Prison at Xiaocheqiao, Hangzhou.","origin":"Chinese Wikipedia, “骆耕漠”","originUrl":"https://zh.wikipedia.org/wiki/%E9%AA%86%E8%80%95%E6%BC%A0"},
+      {"text":"He became an economist, served as a vice-chairman of the State Planning Commission and was elected to the Chinese Academy of Sciences’ academic division in 1955.","origin":"Chinese Wikipedia, “骆耕漠”","originUrl":"https://zh.wikipedia.org/wiki/%E9%AA%86%E8%80%95%E6%BC%A0"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：骆耕漠","labelEn":"Chinese Wikipedia: 骆耕漠","url":"https://zh.wikipedia.org/wiki/%E9%AA%86%E8%80%95%E6%BC%A0","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "zhang-chongwen",
+    "nameZh": "张崇文",
+    "nameEn": "Zhang Chongwen",
+    lifespanZh: "1906—1995",
+    lifespanEn: "1906–1995",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "陆军监狱幸存者，作者的受访者",
+    "roleInArchiveEn": "Survivor of the Army Prison interviewed by the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      },
+      {"text":"张崇文是浙江临海人，1930年11月任中共杭州中心县委组织委员时被捕，关入浙江陆军监狱，先后任狱中党支部委员、书记，1937年出狱。","origin":"《张崇文的两副象棋》，澎湃新闻·澎湃号","originUrl":"https://www.thepaper.cn/newsDetail_forward_12033184"},
+      {"text":"1955年他被授予中国人民解放军少将军衔。","origin":"维基百科中文版“张崇文”条目","originUrl":"https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%B4%87%E6%96%87"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      },
+      {"text":"A native of Linhai, Zhang Chongwen was arrested in November 1930 while organisation commissioner of the Party’s Hangzhou central county committee, served as member and then secretary of the Party branch inside the Army Prison, and was released in 1937.","origin":"“Zhang Chongwen’s two chess sets”, The Paper (government-affairs channel)","originUrl":"https://www.thepaper.cn/newsDetail_forward_12033184"},
+      {"text":"He was made a major general of the People’s Liberation Army in 1955.","origin":"Chinese Wikipedia, “张崇文”","originUrl":"https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%B4%87%E6%96%87"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：张崇文","labelEn":"Chinese Wikipedia: 张崇文","url":"https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%B4%87%E6%96%87","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "xu-xuehan",
+    "nameZh": "徐雪寒",
+    "nameEn": "Xu Xuehan",
+    lifespanZh: "1911—2005",
+    lifespanEn: "1911–2005",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "陆军监狱幸存者，作者的受访者",
+    "roleInArchiveEn": "Survivor of the Army Prison interviewed by the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      },
+      {"text":"徐雪寒原名徐汉臣，浙江慈溪人，1926年在宁波加入中国共产党。","origin":"维基百科中文版“徐雪寒”条目","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E9%9B%AA%E5%AF%92"},
+      {"text":"他后来创办新知书店，1949年后曾任对外贸易部副部长，是知名经济学家。","origin":"维基百科中文版“徐雪寒”条目","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E9%9B%AA%E5%AF%92"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      },
+      {"text":"Born Xu Hanchen in Cixi, Zhejiang, Xu Xuehan joined the Communist Party in Ningbo in 1926.","origin":"Chinese Wikipedia, “徐雪寒”","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E9%9B%AA%E5%AF%92"},
+      {"text":"He later founded the Xinzhi Bookstore, served after 1949 as a vice-minister of foreign trade and became a well-known economist.","origin":"Chinese Wikipedia, “徐雪寒”","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E9%9B%AA%E5%AF%92"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：徐雪寒","labelEn":"Chinese Wikipedia: 徐雪寒","url":"https://zh.wikipedia.org/wiki/%E5%BE%90%E9%9B%AA%E5%AF%92","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "zhuang-qidong",
+    "nameZh": "庄启东",
+    "nameEn": "Zhuang Qidong",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "陆军监狱幸存者，作者的受访者",
+    "roleInArchiveEn": "Survivor of the Army Prison interviewed by the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "chen-liu",
+    "nameZh": "陈流",
+    "nameEn": "Chen Liu",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "陆军监狱幸存者，作者的受访者",
+    "roleInArchiveEn": "Survivor of the Army Prison interviewed by the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "su-zhongchang",
+    "nameZh": "苏中常",
+    "nameEn": "Su Zhongchang",
+    lifespanZh: "1908—1995",
+    lifespanEn: "1908–1995",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "陆军监狱幸存者，作者的受访者",
+    "roleInArchiveEn": "Survivor of the Army Prison interviewed by the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      },
+      {"text":"苏中常即学者苏渊雷（原名中常），浙江平阳人，1926年加入中国共产党，四一二政变中被判刑，1933年6月保释出狱后改名苏渊雷。","origin":"维基百科中文版“苏渊雷”条目","originUrl":"https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%B8%8A%E9%9B%B7"},
+      {"text":"他后来任华东师范大学历史系教授，研究文学、史学、哲学与佛学。","origin":"维基百科中文版“苏渊雷”条目","originUrl":"https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%B8%8A%E9%9B%B7"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      },
+      {"text":"Su Zhongchang is the scholar Su Yuanlei (born Su Zhongchang) of Pingyang, who joined the Communist Party in 1926, was sentenced in the 1927 purge and took the name Yuanlei after his release on bail in June 1933.","origin":"Chinese Wikipedia, “苏渊雷”","originUrl":"https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%B8%8A%E9%9B%B7"},
+      {"text":"He later became a history professor at East China Normal University, writing on literature, history, philosophy and Buddhism.","origin":"Chinese Wikipedia, “苏渊雷”","originUrl":"https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%B8%8A%E9%9B%B7"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：苏渊雷","labelEn":"Chinese Wikipedia: 苏渊雷","url":"https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%B8%8A%E9%9B%B7","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "zhang-xuehen",
+    "nameZh": "张雪痕",
+    "nameEn": "Zhang Xuehen",
+    lifespanZh: "1910—？",
+    lifespanEn: "1910–？",
+    "group": "literature-record",
+    "wikiStatus": 'reference',
+    "roleInArchiveZh": "陆军监狱幸存者，作者的受访者",
+    "roleInArchiveEn": "Survivor of the Army Prison interviewed by the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      },
+      {"text":"张雪痕原名张亨淇，浙江象山人，1927年4月加入中国共产党，后任中共定海独立支部书记，不久在宁波被捕，解往杭州陆军监狱。","origin":"《张雪痕(1910-？)》，《今日普陀》第4版，2025年4月16日","originUrl":"http://paper.cztvcloud.com/jrpt/pc/content/202504/16/content_543923.html"},
+      {"text":"他初判无期徒刑，1932年改判8年，1940年获释。","origin":"《张雪痕(1910-？)》，《今日普陀》第4版，2025年4月16日","originUrl":"http://paper.cztvcloud.com/jrpt/pc/content/202504/16/content_543923.html"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      },
+      {"text":"Born Zhang Hengqi in Xiangshan, Zhang Xuehen joined the Communist Party in April 1927, led its independent branch in Dinghai, and was soon arrested in Ningbo and sent to the army prison in Hangzhou.","origin":"“Zhang Xuehen (1910–?)”, Jinri Putuo newspaper, p. 4, 16 April 2025","originUrl":"http://paper.cztvcloud.com/jrpt/pc/content/202504/16/content_543923.html"},
+      {"text":"Sentenced to life, he had the term reduced on appeal to eight years in 1932 and was released in 1940.","origin":"“Zhang Xuehen (1910–?)”, Jinri Putuo newspaper, p. 4, 16 April 2025","originUrl":"http://paper.cztvcloud.com/jrpt/pc/content/202504/16/content_543923.html"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "fang-turen",
+    "nameZh": "方土人",
+    "nameEn": "Fang Turen",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "陆军监狱幸存者，作者的受访者",
+    "roleInArchiveEn": "Survivor of the Army Prison interviewed by the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：陆军监狱幸存者，作者的受访者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Survivor of the Army Prison interviewed by the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "sha-wenwei",
+    "nameZh": "沙文威",
+    "nameEn": "Sha Wenwei",
+    "group": "literature-record",
+    "wikiStatus": 'reference',
+    "roleInArchiveZh": "作者后记致谢的前辈",
+    "roleInArchiveEn": "Elder thanked in the author’s afterword",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：作者后记致谢的前辈。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Elder thanked in the author’s afterword."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：作者后记致谢的前辈。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      },
+      {"text":"沙文威后名史永，是书法家沙孟海的四弟，曾任全国政协副秘书长。","origin":"维基百科中文版“沙孟海”条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%99%E5%AD%9F%E6%B5%B7"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Elder thanked in the author’s afterword.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      },
+      {"text":"Sha Wenwei, later known as Shi Yong, was the fourth brother of the calligrapher Sha Menghai and became a deputy secretary-general of the CPPCC National Committee.","origin":"Chinese Wikipedia, “沙孟海”","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%99%E5%AD%9F%E6%B5%B7"}
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "luo-xuezan",
+    "nameZh": "罗学瓒",
+    "nameEn": "Luo Xuezan",
+    lifespanZh: "1893—1930",
+    lifespanEn: "1893–1930",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "烈士，其遗属协助作者",
+    "roleInArchiveEn": "Martyr whose family helped the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：烈士，其遗属协助作者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Martyr whose family helped the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：烈士，其遗属协助作者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      },
+      {"text":"罗学瓒是湖南湘潭人，新民学会会员，曾赴法勤工俭学，1929年到杭州任中共浙江省委宣传部部长、书记。","origin":"维基百科中文版“罗学瓒”条目","originUrl":"https://zh.wikipedia.org/wiki/%E7%BD%97%E5%AD%A6%E7%93%92"},
+      {"text":"1930年8月27日，他在杭州被秘密处决。","origin":"维基百科中文版“罗学瓒”条目","originUrl":"https://zh.wikipedia.org/wiki/%E7%BD%97%E5%AD%A6%E7%93%92"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Martyr whose family helped the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      },
+      {"text":"From Xiangtan in Hunan, a member of the New People’s Study Society and a work-study student in France, Luo Xuezan came to Hangzhou in 1929 and led the Zhejiang Provincial Committee, first as propaganda chief and then as secretary.","origin":"Chinese Wikipedia, “罗学瓒”","originUrl":"https://zh.wikipedia.org/wiki/%E7%BD%97%E5%AD%A6%E7%93%92"},
+      {"text":"He was secretly executed in Hangzhou on 27 August 1930.","origin":"Chinese Wikipedia, “罗学瓒”","originUrl":"https://zh.wikipedia.org/wiki/%E7%BD%97%E5%AD%A6%E7%93%92"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：罗学瓒","labelEn":"Chinese Wikipedia: 罗学瓒","url":"https://zh.wikipedia.org/wiki/%E7%BD%97%E5%AD%A6%E7%93%92","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "xu-ying",
+    "nameZh": "徐英",
+    "nameEn": "Xu Ying",
+    lifespanZh: "1907—1930",
+    lifespanEn: "1907–1930",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "烈士，其遗属协助作者",
+    "roleInArchiveEn": "Martyr whose family helped the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：烈士，其遗属协助作者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Martyr whose family helped the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：烈士，其遗属协助作者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      },
+      {"text":"徐英原名胡连，浙江武义人，1929年1月任中共浙江省委书记。","origin":"维基百科中文版“徐英 (1907年)”条目","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E8%8B%B1%20%281907%E5%B9%B4%29"},
+      {"text":"他1929年12月在宁波被捕，1930年8月27日在浙江陆军监狱被处决。","origin":"维基百科中文版“徐英 (1907年)”条目","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E8%8B%B1%20%281907%E5%B9%B4%29"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Martyr whose family helped the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      },
+      {"text":"Born Hu Lian in Wuyi, Zhejiang, Xu Ying became secretary of the CCP Zhejiang Provincial Committee in January 1929.","origin":"Chinese Wikipedia, “徐英 (1907年)”","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E8%8B%B1%20%281907%E5%B9%B4%29"},
+      {"text":"Arrested in Ningbo in December 1929, he was executed in the Zhejiang Army Prison on 27 August 1930.","origin":"Chinese Wikipedia, “徐英 (1907年)”","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E8%8B%B1%20%281907%E5%B9%B4%29"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：徐英 (1907年)","labelEn":"Chinese Wikipedia: 徐英 (1907年)","url":"https://zh.wikipedia.org/wiki/%E5%BE%90%E8%8B%B1%20%281907%E5%B9%B4%29","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "xu-wei",
+    "nameZh": "徐玮",
+    "nameEn": "Xu Wei",
+    lifespanZh: "1903—1928",
+    lifespanEn: "1903–1928",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "烈士，其遗属协助作者",
+    "roleInArchiveEn": "Martyr whose family helped the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：烈士，其遗属协助作者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Martyr whose family helped the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：烈士，其遗属协助作者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      },
+      {"text":"徐玮是江苏海门人，曾任共青团江浙区委书记，1927年到浙江主持团省委工作，同年11月被捕。","origin":"维基百科中文版“徐玮 (1903年)”条目","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E7%8E%AE%20%281903%E5%B9%B4%29"},
+      {"text":"1928年5月3日，他在浙江陆军监狱被处决。","origin":"维基百科中文版“徐玮 (1903年)”条目","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E7%8E%AE%20%281903%E5%B9%B4%29"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Martyr whose family helped the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      },
+      {"text":"From Haimen in Jiangsu, Xu Wei had been secretary of the Youth League’s Jiangsu–Zhejiang committee before taking charge of the League in Zhejiang in 1927; he was arrested that November.","origin":"Chinese Wikipedia, “徐玮 (1903年)”","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E7%8E%AE%20%281903%E5%B9%B4%29"},
+      {"text":"He was executed in the Zhejiang Army Prison on 3 May 1928.","origin":"Chinese Wikipedia, “徐玮 (1903年)”","originUrl":"https://zh.wikipedia.org/wiki/%E5%BE%90%E7%8E%AE%20%281903%E5%B9%B4%29"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：徐玮 (1903年)","labelEn":"Chinese Wikipedia: 徐玮 (1903年)","url":"https://zh.wikipedia.org/wiki/%E5%BE%90%E7%8E%AE%20%281903%E5%B9%B4%29","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "fei-dezhao",
+    "nameZh": "费德昭",
+    "nameEn": "Fei Dezhao",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "烈士，其遗属协助作者",
+    "roleInArchiveEn": "Martyr whose family helped the author",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：烈士，其遗属协助作者。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Martyr whose family helped the author."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：烈士，其遗属协助作者。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Martyr whose family helped the author.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 364 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "zhao-huijun",
+    "nameZh": "赵辉君",
+    "nameEn": "Zhao Huijun",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "杭州市文联领导，参与组织本书写作",
+    "roleInArchiveEn": "Official of the Hangzhou literary federation who helped organize the book",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：杭州市文联领导，参与组织本书写作。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Official of the Hangzhou literary federation who helped organize the book."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：杭州市文联领导，参与组织本书写作。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第365页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Official of the Hangzhou literary federation who helped organize the book.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 365 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "dong-xiaochang",
+    "nameZh": "董校昌",
+    "nameEn": "Dong Xiaochang",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "杭州市文联领导，参与组织本书写作",
+    "roleInArchiveEn": "Official of the Hangzhou literary federation who helped organize the book",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：杭州市文联领导，参与组织本书写作。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Official of the Hangzhou literary federation who helped organize the book."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：杭州市文联领导，参与组织本书写作。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第365页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Official of the Hangzhou literary federation who helped organize the book.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 365 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "wei-deping",
+    "nameZh": "魏德平",
+    "nameEn": "Wei Deping",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "参与组织本书采访写作",
+    "roleInArchiveEn": "Helped organize the research for the book",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：参与组织本书采访写作。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Helped organize the research for the book."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：参与组织本书采访写作。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第365页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Helped organize the research for the book.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 365 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "sha-menghai",
+    "nameZh": "沙孟海",
+    "nameEn": "Sha Menghai",
+    lifespanZh: "1900—1992",
+    lifespanEn: "1900–1992",
+    "group": "literature-record",
+    "wikiStatus": 'wiki',
+    "roleInArchiveZh": "为本书题写书名",
+    "roleInArchiveEn": "Wrote the calligraphy of the book’s title",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：为本书题写书名。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: Wrote the calligraphy of the book’s title."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：为本书题写书名。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第365页（MDL-LIT-001）"
+      },
+      {"text":"沙孟海原名沙文若，浙江鄞县人，书法家、篆刻家，曾任西泠印社社长。","origin":"维基百科中文版“沙孟海”条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%99%E5%AD%9F%E6%B5%B7"}
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: Wrote the calligraphy of the book’s title.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 365 (MDL-LIT-001)"
+      },
+      {"text":"Born Sha Wenruo in Yin county, Zhejiang, Sha Menghai was a calligrapher and seal carver who became president of the Xiling Seal Art Society.","origin":"Chinese Wikipedia, “沙孟海”","originUrl":"https://zh.wikipedia.org/wiki/%E6%B2%99%E5%AD%9F%E6%B5%B7"}
+    ],
+    "externalLinks": [
+      {"labelZh":"维基百科：沙孟海","labelEn":"Chinese Wikipedia: 沙孟海","url":"https://zh.wikipedia.org/wiki/%E6%B2%99%E5%AD%9F%E6%B5%B7","kind":"wikipedia-zh"}
+    ]
+  },
+  {
+    "slug": "wang-xufeng",
+    "nameZh": "王旭烽",
+    "nameEn": "Wang Xufeng",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "作者的同行，提供资料和意见",
+    "roleInArchiveEn": "The author’s colleague, who supplied material and advice",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "纪实文学《陆军监狱》记其人：作者的同行，提供资料和意见。",
+        "noteEn": "Named in the documentary-literature book The Army Prison: The author’s colleague, who supplied material and advice."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "纪实文学《陆军监狱》记其人：作者的同行，提供资料和意见。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第365页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Named in the documentary-literature book The Army Prison: The author’s colleague, who supplied material and advice.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 365 (MDL-LIT-001)"
       }
     ],
     "externalLinks": []

@@ -26,8 +26,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）；籍贯另据马氏家族成员口述（本馆资料提供者转述）',
         },
         {
-          text: '据家族资料，他原姓施，未满周岁父母双亡，由杭州亲戚马阿兴收为养子，此后生活在杭州。',
-          origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）',
+          text: '家族资料与纪实文学《陆军监狱》均记，他原姓施，未满周岁父母双亡，由杭州亲戚马阿兴收为养子；该书称马阿兴是住在东山弄的表伯。',
+          origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）；黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第96–97页（MDL-LIT-001）',
         },
         {
           text: '其家庭为破产的小资产阶级，父亲早死，少时未受完全的小学教育，在家中自己种田。',
@@ -36,6 +36,10 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
         {
           text: '生年与籍贯出自1983年墓碑碑文；卓兰芳悼文等本馆所收1920年代史料未记这两项，碑文也未注明依据。',
           origin: '本馆据 MDL-BIO-001 与 MDL-SITE-002 比勘',
+        },
+        {
+          text: '该书另记他字旭初、化名施仁，1906年生于嵊县一个施姓农家，生年与籍贯和碑文相合。',
+          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第96页（MDL-LIT-001）',
         },
       ],
       [
@@ -56,8 +60,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002); native place also from the Ma family members’ account, relayed by the archive’s contributor',
         },
         {
-          text: 'According to family material, Ma was born with the surname Shi, lost both parents before the age of one, was adopted by a Hangzhou relative, Ma Axing, and thereafter lived in Hangzhou.',
-          origin: '“My Grandfather Ma Donglin,” compiled by Ma Ping, Ma Donglin’s granddaughter (Jan. 25, 2026; MDL-MEM-001)',
+          text: 'Family material and the documentary-literature book The Army Prison both say that he was born with the surname Shi, lost both parents before the age of one and was adopted by Ma Axing, a relative in Hangzhou; the book calls Ma Axing his father’s elder cousin, of Dongshan Lane.',
+          origin: '“My Grandfather Ma Donglin,” compiled by Ma Ping, Ma Donglin’s granddaughter (Jan. 25, 2026; MDL-MEM-001); Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 96–97 (MDL-LIT-001)',
         },
         {
           text: 'He came from a bankrupt petty-bourgeois family; his father died early, he did not complete primary school, and he worked the land at home.',
@@ -66,6 +70,10 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
         {
           text: 'The birth year and native place come from the 1983 stele; the 1920s sources held here, including the memorial essay, record neither, and the stele names no source.',
           origin: 'MDL-BIO-001 compared with MDL-SITE-002',
+        },
+        {
+          text: 'The book also gives his courtesy name as Xuchu and his alias as Shi Ren, and has him born in 1906 to a Shi peasant family in Sheng County, agreeing with the stele on year and county.',
+          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 96 (MDL-LIT-001)',
         },
       ],
       [
@@ -80,6 +88,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
@@ -94,8 +103,16 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
     paragraphsZh: [
       [
         {
-          text: '据家族资料，1926年马东林由卓兰芳、郦咸明介绍加入中国共产党，主要在杭县一带领导农民开展革命运动。',
+          text: '家族资料与《陆军监狱》均记马东林1926年加入中国共产党。',
+          origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）；黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第97–98页（MDL-LIT-001）',
+        },
+        {
+          text: '家族资料称他由卓兰芳、郦咸明介绍入党，主要在杭县一带领导农民开展革命运动。',
           origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）',
+        },
+        {
+          text: '《陆军监狱》则记他1924年先加入国民党，入共产党后在灵隐、玉泉一带发展党员、建立秘密党组织。',
+          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第97–98页（MDL-LIT-001）',
         },
         {
           text: '同年冬，他发展鸭兰村青年马国华入党。',
@@ -124,8 +141,16 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
     paragraphsEn: [
       [
         {
-          text: 'According to family material, Ma joined the Chinese Communist Party in 1926, sponsored by Zhuo Lanfang and Li Xianming, and led peasant work mainly around Hang County.',
+          text: 'Family material and The Army Prison both say that Ma Donglin joined the Chinese Communist Party in 1926.',
+          origin: '“My Grandfather Ma Donglin,” compiled by Ma Ping, Ma Donglin’s granddaughter (Jan. 25, 2026; MDL-MEM-001); Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 97–98 (MDL-LIT-001)',
+        },
+        {
+          text: 'Family material says Zhuo Lanfang and Li Xianming sponsored him and that he led peasant work mainly around Hang County.',
           origin: '“My Grandfather Ma Donglin,” compiled by Ma Ping, Ma Donglin’s granddaughter (Jan. 25, 2026; MDL-MEM-001)',
+        },
+        {
+          text: 'The Army Prison says he had joined the Kuomintang in 1924 and, once a Communist, recruited members and built a clandestine organization around Lingyin and Yuquan.',
+          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 97–98 (MDL-LIT-001)',
         },
         {
           text: 'That winter he recruited Ma Guohua, a young man of Yalan village.',
@@ -152,6 +177,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
       { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
@@ -300,16 +326,40 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
         },
         {
-          text: '据家族演讲稿，贝介夫组织“红色恐怖团”时，交给马东林组建“打狗队”的任务；贝介夫遇难后，省委军事部指示打狗队消灭浙江省特种刑庭庭长钱西樵，由马东林指挥。',
-          origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）',
-        },
-        {
-          text: '稿中记马东林率队守候，向乘黄包车经过的钱西樵连发数枪，子弹打穿车靠背而未击中，此后他被悬赏缉拿。',
-          origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）',
-        },
-        {
           text: '另据1983年墓碑碑文，他1926年加入中国共产党，历任中共杭县县委委员、组织部长、武装部长、西湖区区委书记、中共浙江省委委员和省委特派员，在杭州、湖州、衢州、金华一带从事农运工作。',
           origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
+        },
+      ],
+      [
+        {
+          text: '据《陆军监狱》，1927年7月马东林任中共浙江省委浙西特派员，赴金华、衢州执行任务，途经桐庐时得当地一名警察报信脱险。',
+          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第103页（MDL-LIT-001）',
+        },
+        {
+          text: '《陆军监狱》又记他同年9月在桐乡被捕，当夜县长钱独罕将他放走，钱独罕随后加入共产党。',
+          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第103–104页（MDL-LIT-001）',
+        },
+      ],
+      [
+        {
+          text: '家族演讲稿与《陆军监狱》均记，马东林受贝介夫之命组建“打狗队”，谋刺浙江省特种刑庭庭长钱西樵。',
+          origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）；黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第97–99页（MDL-LIT-001）',
+        },
+        {
+          text: '演讲稿记，贝介夫组织“红色恐怖团”时把组队任务交给马东林，贝遇难后省委军事部又指示打狗队消灭钱西樵，由马东林指挥。',
+          origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）',
+        },
+        {
+          text: '关于行刺经过，演讲稿记马东林率队守候，向乘黄包车经过的钱西樵连发数枪，子弹打穿车靠背而未击中，此后他被悬赏缉拿。',
+          origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）',
+        },
+        {
+          text: '《陆军监狱》则记行刺共两次：第一次由远房堂侄范希利扮车夫开枪，因手枪保险未打开而未遂。',
+          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第97–99页（MDL-LIT-001）',
+        },
+        {
+          text: '第二次由马东林本人连开三枪，首枪打在黄包车的铁档上，钱西樵仍未中弹；《陆军监狱》所系日期与被捕时间相矛盾，本传不采。',
+          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第99–100页（MDL-LIT-001）',
         },
       ],
     ],
@@ -358,20 +408,45 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
         {
-          text: 'According to the family speech, when Bei Jiefu organized the “Red Terror Corps” he asked Ma Donglin to form an armed squad; after Bei’s death the provincial military department ordered it to kill Qian Xiqiao, head of the Zhejiang Special Criminal Court, under Ma’s command.',
-          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001)',
-        },
-        {
-          text: 'The speech says Ma lay in wait and fired several shots at Qian as he passed in a rickshaw; the bullets pierced the seat back but missed him, and a reward was then offered for Ma’s capture.',
-          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001)',
-        },
-        {
           text: 'The 1983 stele further states that he joined the Communist Party in 1926 and served as member of the CCP Hang County Committee, head of organization, head of armed affairs, West Lake District secretary, member of the Zhejiang Provincial Committee and its special commissioner, doing peasant work around Hangzhou, Huzhou, Quzhou and Jinhua.',
           origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002)',
         },
       ],
+      [
+        {
+          text: 'According to The Army Prison, in July 1927 Ma became the provincial committee’s special commissioner for western Zhejiang and, passing through Tonglu on the way to Jinhua and Quzhou, escaped on a warning from a local policeman.',
+          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 103 (MDL-LIT-001)',
+        },
+        {
+          text: 'The Army Prison also says he was arrested in Tongxiang that September and released the same night by the county head, Qian Duhan, who then joined the Communist Party.',
+          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 103–104 (MDL-LIT-001)',
+        },
+      ],
+      [
+        {
+          text: 'The family speech and The Army Prison both say that, on Bei Jiefu’s orders, Ma formed an armed squad to kill Qian Xiqiao, head of the Zhejiang Special Criminal Court.',
+          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001); Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 97–99 (MDL-LIT-001)',
+        },
+        {
+          text: 'According to the speech, Bei gave him the task when organizing the “Red Terror Corps,” and after Bei’s death the provincial military department again ordered the squad to kill Qian, under Ma’s command.',
+          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001)',
+        },
+        {
+          text: 'As for the attempt itself, the speech says Ma lay in wait and fired several shots at Qian as he passed in a rickshaw; the bullets pierced the seat back but missed him, and a reward was then offered for Ma’s capture.',
+          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001)',
+        },
+        {
+          text: 'The Army Prison instead describes two attempts: in the first, Ma’s distant nephew Fan Xili, posing as a rickshaw puller, was to shoot but failed because the safety catch was still on.',
+          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 97–99 (MDL-LIT-001)',
+        },
+        {
+          text: 'In the second, Ma fired three shots himself, the first striking an iron bar of the rickshaw, and Qian again was not hit; the date The Army Prison gives contradicts the date of the arrest and is not adopted here.',
+          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 99–100 (MDL-LIT-001)',
+        },
+      ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-DOC-002', slugKey: '1929-04-12-huabei-ribao-qingdang-list' },
@@ -397,12 +472,28 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）；公历日期据农历换算',
         },
         {
-          text: '家族演讲稿记，马东林与妻子、当时两岁的儿子马烈诚以及警卫员汤元炳一起被捕；汤元炳在陆军监狱关押五年，后曾任浙江省副省长。',
+          text: '家族演讲稿记，马东林与妻子、当时两岁的儿子马烈诚以及汤元炳一起被捕；汤元炳在陆军监狱关押五年，后曾任浙江省副省长。',
           origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）',
+        },
+        {
+          text: '演讲稿称汤元炳是马东林的警卫员，《陆军监狱》则记他是来商谈工作的中共杭州地委人员。',
+          origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）；黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第100页（MDL-LIT-001）',
+        },
+        {
+          text: '《陆军监狱》引汤剑豪（元炳）的回忆：侦缉队包围马家后，邵宝康示意夹墙所在，马东林怕伤及家人，弃枪就捕。',
+          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第100–101页（MDL-LIT-001）',
+        },
+        {
+          text: '马东林的妻子，家族记忆称名叫李素珍，《陆军监狱》作“李舍珍”。',
+          origin: '马氏家族成员口述（本馆资料提供者转述）；黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第100–101页（MDL-LIT-001）',
         },
         {
           text: '卓兰芳悼文记同时被捕者为其妻、两名雇工和一名友人，两说人员不尽相同。',
           origin: '本馆据 MDL-BIO-001 与 MDL-MEM-001 比勘',
+        },
+        {
+          text: '《陆军监狱》记抓捕在旧历大年三十，与卓兰芳所记腊月二十八晚不同，本传以1928年悼文为准。',
+          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第101页（MDL-LIT-001）',
         },
         {
           text: '1月28日《民国日报》〈杭州短简〉亦印证此案，称杭州市公安局长章烈（即1927年4月杭州代表团请愿要求撤换者）据报西湖岳坟马东林家设立共党秘密机关，派队缉拿到局，并于「昨」（约1月27日）解送特种刑庭讯办；但该短讯未列被捕者姓名、人数与具体缉拿日期。',
@@ -419,12 +510,20 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
         },
         {
-          text: '家族资料称他在狱中书有《狱中咏怀》：“马放东林，摇尾嚼草。人囚西牢，卧薪尝胆。”此诗的早期出处本馆尚未见到。',
-          origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）',
+          text: '家族资料称他在狱中书有《狱中咏怀》：“马放东林，摇尾嚼草。人囚西牢，卧薪尝胆。”本馆所见较早的文字记载见于《陆军监狱》，但书中未交代诗句出处。',
+          origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）；黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第104页（MDL-LIT-001）',
+        },
+        {
+          text: '《陆军监狱》引沈安波回忆，记钱西樵以“网开一面”劝降，马东林只答“要杀就杀，何必罗嗦”。',
+          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第102–103页（MDL-LIT-001）',
         },
         {
           text: '1928年2月8日（悼文原文误作「去年二月八日」，本馆据署期考订），他与张秋人、门启冲（即赵晋先）、沈芝田（即沈士莲）、叶天底四位同志同被国民党政府枪决；就刑之际高呼「共产党万岁」。',
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+        },
+        {
+          text: '《陆军监狱》引沈安波回忆称，就刑时马东林踢翻执刑官的桌子，张秋人抢起砚台砸向执刑官，刑场大乱。',
+          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第137–138页（MDL-LIT-001）',
         },
         {
           text: '悼文未记刑场；1983年墓碑碑文记他被捕于岳坟东山弄家中，1928年2月8日在杭州浙江陆军监狱遇害。',
@@ -443,12 +542,28 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001); lunar-to-Gregorian conversion',
         },
         {
-          text: 'The family speech says Ma was arrested with his wife, his two-year-old son Ma Liecheng and his guard Tang Yuanbing, who was held five years in the Army Prison and later served as vice-governor of Zhejiang.',
+          text: 'The family speech says Ma was arrested with his wife, his two-year-old son Ma Liecheng and Tang Yuanbing, who was held five years in the Army Prison and later served as vice-governor of Zhejiang.',
           origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001)',
+        },
+        {
+          text: 'The speech calls Tang his guard, while The Army Prison says he was a member of the CCP Hangzhou Local Committee who had come to discuss work.',
+          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001); Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 100 (MDL-LIT-001)',
+        },
+        {
+          text: 'The Army Prison quotes Tang Jianhao (Yuanbing) as recalling that, after detectives surrounded the house, Shao Baokang signalled where the hollow wall was, and Ma threw out his gun rather than see his family hurt.',
+          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 100–101 (MDL-LIT-001)',
+        },
+        {
+          text: 'Family memory gives the name of Ma’s wife as Li Suzhen; The Army Prison calls her Li Shezhen.',
+          origin: 'Ma family members’ account, relayed by the archive’s contributor; Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 100–101 (MDL-LIT-001)',
         },
         {
           text: 'The 1928 essay instead names his wife, two hired hands and a friend; the two lists differ.',
           origin: 'MDL-BIO-001 compared with MDL-MEM-001',
+        },
+        {
+          text: 'The Army Prison dates the arrest to Lunar New Year’s Eve, unlike Zhuo Lanfang’s evening of the 28th of the twelfth month; this biography follows the 1928 essay.',
+          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 101 (MDL-LIT-001)',
         },
         {
           text: 'Minguo Ribao’s January 28 “Hangzhou Briefs” corroborated the raid, reporting that Public Security Director Zhang Lie—the very official the April 1927 delegation had sought to dismiss—raided Ma’s home at Yuefen, West Lake, and transferred the case to the Special Criminal Court “yesterday” (c. January 27), without listing detainees’ names, count, or exact raid date.',
@@ -465,12 +580,20 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
         {
-          text: 'Family material says he wrote a poem in prison: “A horse let loose in the eastern wood wags its tail and chews the grass; a man held in the western cell sleeps on brushwood and tastes gall.” The archive has found no early source for it.',
-          origin: '“My Grandfather Ma Donglin,” compiled by Ma Ping, Ma Donglin’s granddaughter (Jan. 25, 2026; MDL-MEM-001)',
+          text: 'Family material says he wrote a poem in prison: “A horse let loose in the eastern wood wags its tail and chews the grass; a man held in the western cell sleeps on brushwood and tastes gall.” The earliest written record the archive has seen is in The Army Prison, which does not say where the lines come from.',
+          origin: '“My Grandfather Ma Donglin,” compiled by Ma Ping, Ma Donglin’s granddaughter (Jan. 25, 2026; MDL-MEM-001); Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 104 (MDL-LIT-001)',
+        },
+        {
+          text: 'The Army Prison quotes Shen Anbo as recalling that Qian Xiqiao offered leniency and Ma answered only, “Kill me if you mean to; why all the talk?”',
+          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 102–103 (MDL-LIT-001)',
         },
         {
           text: 'On February 8, 1928 (the essay reads “last year, February 8,” corrected from its February 25, 1928 dateline), the Kuomintang government executed him alongside Zhang Qiuren, Men Qichong (Zhao Jinxian), Shen Zhitian (Shen Shilian), and Ye Tiandi; at the execution ground they shouted “Long live the Communist Party!”',
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+        },
+        {
+          text: 'The Army Prison further quotes Shen Anbo as saying that at the execution Ma kicked over the executing officer’s table while Zhang Qiuren flung the officer’s inkstone at him, throwing the ground into confusion.',
+          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 137–138 (MDL-LIT-001)',
         },
         {
           text: 'The essay does not state the execution site; the 1983 stele records that he was arrested at home in Dongshan Lane, Yuefen, and killed at the Zhejiang Army Prison in Hangzhou on February 8, 1928.',
@@ -479,6 +602,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-DOC-006', slugKey: '1951-04-19-martyr-family-certificate' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
@@ -508,7 +632,11 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '《华东军区革命烈士家属证明书》烈字第107号（1951年4月19日，MDL-DOC-006）；父子关系据马氏家族成员口述（本馆资料提供者转述）',
         },
         {
-          text: '马东林墓原在东山弄，1982年民政部门通知办理迁墓至杭州南山烈士陵园。',
+          text: '关于最初的葬处，《陆军监狱》记其遗体先浮葬清波门外，后经表兄换棺，葬于岳坟后山乌石峰下。',
+          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第138页（MDL-LIT-001）',
+        },
+        {
+          text: '家族演讲稿则称马东林墓原在东山弄，1982年民政部门通知办理迁墓至杭州南山烈士陵园。',
           origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）；所引《杭州日报》2009年4月21日丁云川文本馆尚未查阅',
         },
         {
@@ -528,6 +656,10 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
         {
           text: '本传记述依据六件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004 及同时期杭州日记节录 MDL-HZ-002，其中 MDL-HZ-002 出自清党主持者视角且未提及马东林）与一则二手研究节录（MDL-HZ-001）交叉校勘而成，并参照1983年墓碑碑文（MDL-SITE-002）、烈士证明书与家族资料（MDL-DOC-006、MDL-DOC-007、MDL-MEM-001）等后人文字，所据内容均逐句注明，凡不同立场文献（如大公通信社〈另一方面之报告〉与立于清党一方的李云汉著作）均已注明来源与视角，供读者比读核验。',
           origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-001、MDL-HZ-002）',
+        },
+        {
+          text: '各说不一时，本传以当时史料为准；家族记忆与纪实文学的内容在句中标明，仅供参照。',
+          origin: '本站编纂体例',
         },
         {
           text: '后续若有新的档案、报刊、回忆录或方志材料入藏，本传将据实补充修订。',
@@ -550,8 +682,12 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'PLA East China Military Region martyr’s family certificate, Lie no. 107 (April 19, 1951; MDL-DOC-006); relationship from the Ma family members’ account, relayed by the archive’s contributor',
         },
         {
-          text: 'His grave was originally at Dongshan Lane; in 1982 the civil affairs department gave notice for it to be moved to Nanshan Martyrs’ Cemetery in Hangzhou.',
-          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001); the Hangzhou Daily article by Ding Yunchuan (Apr. 21, 2009) it cites has not been consulted',
+          text: 'As for the first burial, The Army Prison says his body was given a shallow burial outside Qingbo Gate and was later re-coffined by a cousin and buried below Wushi Peak behind the Yue Fei tomb.',
+          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 138 (MDL-LIT-001)',
+        },
+        {
+          text: 'The family speech says Ma Donglin’s grave was originally in Dongshan Lane, and that in 1982 the civil affairs authorities gave notice to move it to the Nanshan Martyrs’ Cemetery.',
+          origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001); the text it cites by Ding Yunchuan (Hangzhou Daily, Apr. 21, 2009) has not been consulted by the archive',
         },
         {
           text: 'In February 1983 the Ministry of Civil Affairs issued a certificate of revolutionary martyr.',
@@ -570,6 +706,10 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
         {
           text: 'This biography is cross-checked against the six primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, and the contemporary Hangzhou diary excerpt MDL-HZ-002, written from a purge organizer’s perspective and not mentioning Ma Donglin) and one secondary study excerpt (MDL-HZ-001) currently published in this archive, with reference to the 1983 tomb stele (MDL-SITE-002), the martyr certificates and family material (MDL-DOC-006, MDL-DOC-007, MDL-MEM-001), all later accounts cited sentence by sentence; sources written from opposing standpoints—such as the Dagong News Agency report and Li Yunhan’s pro-purge study—are explicitly identified so readers may compare perspectives.',
           origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 to MDL-DOC-005, MDL-HZ-001, MDL-HZ-002)',
+        },
+        {
+          text: 'Where accounts differ, this biography follows the contemporary sources; family memory and documentary literature are identified as such in the sentence and given for comparison only.',
+          origin: 'Archive editorial policy',
         },
         {
           text: 'As additional archival records, newspapers, memoirs, or local histories enter the collection, this biography will be revised accordingly.',

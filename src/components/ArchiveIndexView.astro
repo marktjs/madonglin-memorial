@@ -2,8 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import OriginTag from './OriginTag.astro';
-import PhotoPreviews from './PhotoPreviews.astro';
-import { CATEGORIES, CATEGORY_MAP, UI_TEXT, localePath, type Locale } from '../i18n/ui';
+import { CATEGORIES, CATEGORY_MAP, UI_TEXT, localePath, SITE_WORKS, SITE_WORKS_CATEGORY, type Locale } from '../i18n/ui';
 
 interface Props {
   locale: Locale;
@@ -19,6 +18,8 @@ const sortedMaterials = [...allMaterials].sort(
     (b.data.year ?? 0) - (a.data.year ?? 0) ||
     b.data.archiveId.localeCompare(a.data.archiveId)
 );
+const works = SITE_WORKS[locale];
+const total = sortedMaterials.length + works.items.length;
 const activeCategories = CATEGORIES.filter((c) => sortedMaterials.some((m) => m.data.category === c.id));
 ---
 
@@ -68,10 +69,10 @@ const activeCategories = CATEGORIES.filter((c) => sortedMaterials.some((m) => m.
       <p
         id="results-meta"
         class="results-meta"
-        data-total={sortedMaterials.length}
+        data-total={total}
         data-locale={locale}
       >
-        {t.archive.resultsCount(sortedMaterials.length, sortedMaterials.length)}
+        {t.archive.resultsCount(total, total)}
       </p>
 
       <div id="catalog-list" class="catalog-list">
@@ -107,7 +108,6 @@ const activeCategories = CATEGORIES.filter((c) => sortedMaterials.some((m) => m.
                   {item.data.summary}
                   <OriginTag locale={locale} origin={item.data.summaryOrigin} />
                 </p>
-                <PhotoPreviews entry={item} />
               </div>
               <div class="catalog-tags">
                 <span class="badge badge-category">{cat.shortName[locale]}</span>
@@ -115,6 +115,27 @@ const activeCategories = CATEGORIES.filter((c) => sortedMaterials.some((m) => m.
             </a>
           );
         })}
+        {works.items.map((work) => (
+          <a
+            class="catalog-row"
+            href={localePath(locale, work.href)}
+            data-category={SITE_WORKS_CATEGORY}
+            data-search={[work.title, work.summary, works.label, works.badge, CATEGORY_MAP[SITE_WORKS_CATEGORY].name[locale]].join(' ').toLowerCase()}
+          >
+            <span class="catalog-id">{works.label}</span>
+            <span class="catalog-year">2026</span>
+            <div class="catalog-body">
+              <h2 class="catalog-title">{work.title}</h2>
+              <p class="catalog-summary">
+                {work.summary}
+                <OriginTag locale={locale} origin={work.origin} />
+              </p>
+            </div>
+            <div class="catalog-tags">
+              <span class="badge badge-category">{works.badge}</span>
+            </div>
+          </a>
+        ))}
       </div>
 
       <div id="archive-empty" class="empty-state" hidden>

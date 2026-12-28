@@ -2,8 +2,8 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import OriginTag from './OriginTag.astro';
-import PhotoPreviews from './PhotoPreviews.astro';
-import { CATEGORY_MAP, numberedCategories, UI_TEXT, localePath, type CategoryId, type Locale } from '../i18n/ui';
+import ImageGallery from './ImageGallery.astro';
+import { CATEGORY_MAP, numberedCategories, UI_TEXT, localePath, SITE_WORKS, SITE_WORKS_CATEGORY, type CategoryId, type Locale } from '../i18n/ui';
 
 interface Props {
   locale: Locale;
@@ -58,7 +58,7 @@ const otherCategories = numbered.filter((c) => c.id !== categoryId);
 
   <section class="page-section">
     <div class="container">
-      {items.length > 0 ? (
+      {categoryId === 'photographs' ? null : items.length > 0 ? (
         <div class="catalog-list">
           {items.map((item) => (
             <a class="catalog-row" href={localePath(locale, `/archive/${item.data.slugKey}/`)}>
@@ -70,10 +70,25 @@ const otherCategories = numbered.filter((c) => c.id !== categoryId);
                   {item.data.summary}
                   <OriginTag locale={locale} origin={item.data.summaryOrigin} />
                 </p>
-                <PhotoPreviews entry={item} />
               </div>
               <div class="catalog-tags">
                 <span class="badge badge-category">{item.data.date}</span>
+              </div>
+            </a>
+          ))}
+          {categoryId === SITE_WORKS_CATEGORY && SITE_WORKS[locale].items.map((work) => (
+            <a class="catalog-row" href={localePath(locale, work.href)}>
+              <span class="catalog-id">{SITE_WORKS[locale].label}</span>
+              <span class="catalog-year">2026</span>
+              <div class="catalog-body">
+                <h2 class="catalog-title">{work.title}</h2>
+                <p class="catalog-summary">
+                  {work.summary}
+                  <OriginTag locale={locale} origin={work.origin} />
+                </p>
+              </div>
+              <div class="catalog-tags">
+                <span class="badge badge-category">{SITE_WORKS[locale].badge}</span>
               </div>
             </a>
           ))}
@@ -87,6 +102,8 @@ const otherCategories = numbered.filter((c) => c.id !== categoryId);
           </p>
         </div>
       )}
+
+      {categoryId === 'photographs' && <ImageGallery locale={locale} entries={allActive} />}
 
       {otherCategories.length > 0 && (
         <div class="other-collections">

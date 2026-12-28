@@ -1,0 +1,73 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import OriginTag from './OriginTag.astro';
+import { assetPath, localePath, type Locale } from '../i18n/ui';
+import { imageAnchor, imageGroups, PORTRAITS } from '../utils/images';
+
+interface Props {
+  locale: Locale;
+  entries: CollectionEntry<'materials'>[];
+}
+
+const { locale, entries } = Astro.props;
+const zh = locale === 'zh';
+const groups = imageGroups(entries);
+const total = groups.reduce((n, g) => n + g.images.length, PORTRAITS.length);
+---
+
+<section class="image-gallery" id="all-images">
+  <h2 class="other-collections-title">{zh ? `照片与证书（${total} 张）` : `Photographs and certificates (${total})`}</h2>
+  <section class="image-gallery-group">
+    <h3 class="image-gallery-heading">{zh ? '马东林肖像' : 'Portraits of Ma Donglin'}</h3>
+    <div class="photo-grid">
+      {PORTRAITS.map((p) => (
+        <figure class="photo-preview artifact-figure" id={imageAnchor(p.src)}>
+          <button
+            type="button"
+            class="artifact-zoom-btn"
+            data-zoom-src={assetPath(p.src)}
+            data-zoom-caption={p.caption[locale]}
+            data-zoom-alt={p.caption[locale]}
+          >
+            <img src={assetPath(p.src)} alt={p.caption[locale]} loading="lazy" />
+          </button>
+          <figcaption>
+            {p.caption[locale]}
+            <OriginTag locale={locale} origin={p.origin[locale]} />
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+  {groups.map(({ entry, images }) => (
+    <section class="image-gallery-group">
+      <h3 class="image-gallery-heading">
+        <a href={localePath(locale, `/archive/${entry.data.slugKey}/`)}>
+          {entry.data.archiveId} · {entry.data.title}
+        </a>
+        <OriginTag locale={locale} origin={entry.data.summaryOrigin} />
+      </h3>
+      <div class="photo-grid">
+        {images.map((image) => (
+          <figure class="photo-preview artifact-figure" id={imageAnchor(image.src)}>
+            <button
+              type="button"
+              class="artifact-zoom-btn"
+              data-zoom-src={assetPath(image.src)}
+              data-zoom-caption={image.caption}
+              data-zoom-alt={image.caption}
+            >
+              <img src={assetPath(image.src)} alt={image.caption} loading="lazy" />
+            </button>
+            <figcaption>
+              {image.caption}
+              <a class="photo-preview-link" href={localePath(locale, `/archive/${entry.data.slugKey}/`)}>
+                {zh ? '查看原条目' : 'See the full record'} →
+              </a>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+  ))}
+</section>

@@ -11,12 +11,10 @@ export const SOURCES = [
   { id: 'MDL-DOC-007', slug: '1983-martyr-certificate', zh: '1983年烈士证明书', en: '1983 martyr certificate', match: /《革命烈士证明书》|certificate of revolutionary martyr/i },
   { id: 'MDL-HZ-001', slug: 'li-yunhan-qingdang-hangzhou', zh: '李云汉著作节录', en: 'Li Yunhan excerpts', match: /李云汉|Li Yunhan/ },
   { id: 'MDL-HZ-002', slug: 'shao-yuanchong-diary-hangzhou-1927', zh: '《邵元冲日记》节录', en: 'Shao Yuanchong diary excerpts', match: /邵元冲日记|Shao Yuanchong Diary/i },
+  { id: 'MDL-LIT-001', slug: 'huang-renke-lujun-jianyu', zh: '纪实文学《陆军监狱》', en: 'The Army Prison (documentary literature)', match: /《陆军监狱》|黄仁柯|Huang Renke/ },
   { id: 'MDL-MEM-001', slug: 'family-memory-ma-ping', zh: '家族记忆资料', en: 'Family memory file', match: /马平|展板|Ma Ping|[Ee]xhibition panel/ },
   { id: 'MDL-SITE-001', slug: 'qingzhiwu-corridor-plaque', zh: '青芝坞长廊纪念文字', en: 'Qingzhiwu corridor plaque', match: /长廊|corridor/ },
   { id: 'MDL-SITE-002', slug: 'nanshan-martyrs-cemetery-stele', zh: '南山墓碑', en: 'Nanshan tomb stele', match: /墓碑|stele/ },
-  { id: 'MDL-PHO-001', slug: 'ma-donglin-portraits', zh: '马东林肖像', en: 'Portraits of Ma Donglin', match: /MDL-PHO-001/ },
-  { id: 'MDL-PHO-002', slug: 'memorial-site-photographs', zh: '纪念名胜照片', en: 'Memorial site photographs', match: /MDL-PHO-002/ },
-  { id: 'MDL-PHO-003', slug: 'exhibition-photographs', zh: '展陈照片', en: 'Exhibition photographs', match: /MDL-PHO-003/ },
 ];
 
 /** Records named in a citation, by archive number (including "A 至 B" ranges) or by title. */

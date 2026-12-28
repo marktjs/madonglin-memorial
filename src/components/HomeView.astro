@@ -2,9 +2,10 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import OriginTag from './OriginTag.astro';
-import { numberedCategories, CATEGORY_MAP, UI_TEXT, assetPath, localePath, type Locale } from '../i18n/ui';
+import { numberedCategories, CATEGORY_MAP, UI_TEXT, assetPath, localePath, type Locale, SITE_WORKS, SITE_WORKS_CATEGORY } from '../i18n/ui';
 import { getPeopleStats } from '../data/people';
 import { ALL_BIOGRAPHY_REFS } from '../data/biography';
+import { imageGroups, PORTRAITS } from '../utils/images';
 
 interface Props {
   locale: Locale;
@@ -28,6 +29,7 @@ for (const entry of allMaterials) {
   countByCategory.set(entry.data.category, (countByCategory.get(entry.data.category) ?? 0) + 1);
 }
 const activeCategories = numberedCategories(countByCategory.keys());
+const imageCount = imageGroups(allMaterials).reduce((n, g) => n + g.images.length, PORTRAITS.length);
 
 // Phrases in the introduction that link to the page they name.
 const summaryLinks: [string, string][] =
@@ -215,7 +217,9 @@ const formatOriginInline = (origin: string) =>
 
       <div class="directory-grid">
         {activeCategories.map((category) => {
-          const count = countByCategory.get(category.id) ?? 0;
+          const count =
+            (countByCategory.get(category.id) ?? 0) +
+            (category.id === SITE_WORKS_CATEGORY ? SITE_WORKS[locale].items.length : 0);
           const desc = category.description[locale];
           return (
             <a
@@ -226,7 +230,7 @@ const formatOriginInline = (origin: string) =>
                 <span class="directory-numeral">
                   {locale === 'zh' ? category.numeralZh : category.numeralEn}
                 </span>
-                <span class="directory-count">{t.directory.itemCount(count)}</span>
+                <span class="directory-count">{category.id === 'photographs' ? (locale === 'zh' ? `${imageCount} 张图片` : `${imageCount} images`) : t.directory.itemCount(count)}</span>
               </div>
               <h3 class="directory-card-title">{category.name[locale]}</h3>
               <p class="directory-card-desc">

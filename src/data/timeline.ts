@@ -304,7 +304,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         origin: '李云汉《从容共到清党》第十章第三节（电子书，页码待核，MDL-HZ-001）',
       },
       {
-        text: '夏超旋即败亡，浙江重为孙传芳部将孟昭月所据并大事搜捕，许、马等离浙，浙江党务复由左派及共产党人主持活动。',
+        text: '夏超旋即败亡，浙江重为孙传芳部将孟昭月所据并大事搜捕，许宝驹、马叙伦等离浙，浙江党务复由左派及共产党人主持活动。',
         origin: '李云汉《从容共到清党》第十章第三节（电子书，页码待核，MDL-HZ-001）',
       },
     ],
@@ -314,7 +314,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         origin: 'Li Yunhan, From Admitting the Communists to the Party Purge, ch. 10 §3 (e-book, pagination pending, MDL-HZ-001)',
       },
       {
-        text: 'Xia was swiftly defeated and Zhejiang fell back to Sun Chuanfang’s commander Meng Zhaoyue, forcing Xu and Ma to leave while leftists and Communists resumed Party work.',
+        text: 'Xia was swiftly defeated and Zhejiang fell back to Sun Chuanfang’s commander Meng Zhaoyue, forcing Xu Baoju, Ma Xulun and others to leave while leftists and Communists resumed Party work.',
         origin: 'Li Yunhan, ch. 10 §3 (MDL-HZ-001)',
       },
     ],

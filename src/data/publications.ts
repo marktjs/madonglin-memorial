@@ -8,7 +8,7 @@ export interface Publication {
   people: string[];
   zh: CitedText[];
   en: CitedText[];
-  links: { label: string; url: string }[];
+  links: { label: string; labelEn?: string; url: string }[];
 }
 
 export const PUBLICATIONS: Publication[] = [
@@ -65,7 +65,10 @@ export const PUBLICATIONS: Publication[] = [
         "text": "1935年产权转给孔祥熙财团，1949年5月27日停刊。",
         "origin": "维基百科《时事新报》条目",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"
-      }
+      },
+      {"text":"该报前身是1907年12月创刊的《时事报》，1911年与《舆论日报》合并后改用今名。","origin":"维基百科《时事新报》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"},
+      {"text":"1918年3月创办的副刊《学灯》是该报影响最深远的副刊之一。","origin":"维基百科《时事新报》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"},
+      {"text":"1937年11月该报迁重庆出版，1945年9月在上海复刊。","origin":"维基百科《时事新报》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"}
     ],
     "en": [
       {
@@ -96,7 +99,10 @@ export const PUBLICATIONS: Publication[] = [
         "text": "It passed to H. H. Kung’s group in 1935 and closed on May 27, 1949.",
         "origin": "Chinese Wikipedia, “Shishi Xinbao”",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"
-      }
+      },
+      {"text":"It grew out of the Shishi Bao, founded in December 1907, which merged with the Yulun Ribao in 1911 under the new name.","origin":"Chinese Wikipedia, “Shishi Xinbao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"},
+      {"text":"Its supplement Xuedeng (Lamp of Learning), begun in March 1918, was among its most influential.","origin":"Chinese Wikipedia, “Shishi Xinbao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"},
+      {"text":"It moved to Chongqing in November 1937 and resumed in Shanghai in September 1945.","origin":"Chinese Wikipedia, “Shishi Xinbao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%97%B6%E4%BA%8B%E6%96%B0%E6%8A%A5_(%E4%B8%AD%E5%9B%BD)"}
     ],
     "links": [
       {
@@ -154,7 +160,9 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "因此本馆所藏1928年1月28日的报道代表当权一方的立场。",
         "origin": "本馆编者说明"
-      }
+      },
+      {"text":"其副刊《觉悟》1919年6月创刊，由邵力子主编，是新文化运动四大副刊之一。","origin":"维基百科《民国日报》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"},
+      {"text":"1932年1月该报因日方抗议被上海公共租界当局查封，1947年1月31日最终停刊。","origin":"维基百科《民国日报》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"}
     ],
     "en": [
       {
@@ -175,7 +183,9 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "Its report of January 28, 1928 therefore states the authorities’ position.",
         "origin": "Archive editorial note"
-      }
+      },
+      {"text":"Its supplement Juewu (Awakening), launched in June 1919 under Shao Lizi, was one of the four great supplements of the New Culture Movement.","origin":"Chinese Wikipedia, “Minguo Ribao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"},
+      {"text":"The International Settlement authorities closed it in January 1932 after a Japanese protest, and it ceased for good on January 31, 1947.","origin":"Chinese Wikipedia, “Minguo Ribao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E6%B0%91%E5%9B%BD%E6%97%A5%E6%8A%A5"}
     ],
     "links": [
       {
@@ -221,7 +231,9 @@ export const PUBLICATIONS: Publication[] = [
         "text": "1949年2月1日停刊。",
         "origin": "维基百科《华北日报》条目",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"
-      }
+      },
+      {"text":"1930年中原大战期间该报一度被阎锡山派军队查封；1945年10月复刊。","origin":"维基百科《华北日报》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"},
+      {"text":"1949年2月报社被接管，改出《人民日报》北平版。","origin":"维基百科《华北日报》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"}
     ],
     "en": [
       {
@@ -242,7 +254,9 @@ export const PUBLICATIONS: Publication[] = [
         "text": "It closed on February 1, 1949.",
         "origin": "Chinese Wikipedia, “Huabei Ribao”",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"
-      }
+      },
+      {"text":"Troops sent by Yan Xishan shut it for a time during the Central Plains War of 1930; it resumed after the Japanese war in October 1945.","origin":"Chinese Wikipedia, “Huabei Ribao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"},
+      {"text":"In February 1949 its offices were taken over to publish the Beiping edition of the People’s Daily.","origin":"Chinese Wikipedia, “Huabei Ribao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E5%8D%8E%E5%8C%97%E6%97%A5%E6%8A%A5"}
     ],
     "links": [
       {
@@ -337,7 +351,8 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "该书是事隔二十年的个人回忆，作者出版时已站在反对国民党政府的一方。",
         "origin": "本馆编者说明"
-      }
+      },
+      {"text":"生活书店1932年7月由邹韬奋在上海创办，1948年10月与另两家出版机构合并为生活·读书·新知三联书店。","origin":"维基百科《生活书店》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%94%9F%E6%B4%BB%E4%B9%A6%E5%BA%97"}
     ],
     "en": [
       {
@@ -352,7 +367,8 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "The book is a recollection written twenty years later by an author who by then opposed the Kuomintang government.",
         "origin": "Archive editorial note"
-      }
+      },
+      {"text":"Zou Taofen founded the bookstore in Shanghai in July 1932; in October 1948 it merged with two other publishers into the SDX Joint Publishing Company.","origin":"Chinese Wikipedia, “Shenghuo Bookstore”","originUrl":"https://zh.wikipedia.org/zh-hans/%E7%94%9F%E6%B4%BB%E4%B9%A6%E5%BA%97"}
     ],
     "links": [
       {
@@ -362,7 +378,8 @@ export const PUBLICATIONS: Publication[] = [
       {
         "label": "民进网《生活书店是怎样接受党的南方局领导的》",
         "url": "https://www.mj.org.cn/mjzt/jnxbxdc100year/xbxzs_1/200504/t20050411_24224.htm"
-      }
+      },
+      {"label":"维基百科《生活书店》","labelEn":"Chinese Wikipedia, “Shenghuo Bookstore”","url":"https://zh.wikipedia.org/zh-hans/%E7%94%9F%E6%B4%BB%E4%B9%A6%E5%BA%97"}
     ]
   },
   {
@@ -394,7 +411,8 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "本馆所用为简体转排电子书；初版年份与出版者尚未核实。",
         "origin": "本馆编者说明"
-      }
+      },
+      {"text":"本书1966年5月由台北中国学术著作奖助委员会出版，分上下两册，列入该会丛书。","origin":"CiNii Books书目（日本国立情报学研究所）","originUrl":"https://ci.nii.ac.jp/ncid/BA57936217?l=en"}
     ],
     "en": [
       {
@@ -408,9 +426,12 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "The archive uses a simplified-character e-book; the first edition’s year and publisher are not yet verified.",
         "origin": "Archive editorial note"
-      }
+      },
+      {"text":"It was published in two volumes in Taipei in May 1966 by the China Committee for Publication Aid and Prize Awards, in the committee’s own series.","origin":"CiNii Books record (National Institute of Informatics, Japan)","originUrl":"https://ci.nii.ac.jp/ncid/BA57936217?l=en"}
     ],
-    "links": []
+    "links": [
+      {"label":"CiNii Books书目","labelEn":"CiNii Books record","url":"https://ci.nii.ac.jp/ncid/BA57936217?l=en"}
+    ]
   },
   {
     "slug": "geming-wenxian",
@@ -435,7 +456,9 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "本馆尚未见到该书原文，其编者与出版者亦未核实。",
         "origin": "本馆编者说明"
-      }
+      },
+      {"text":"该丛书由罗家伦主编、中国国民党中央委员会党史史料编纂委员会编，在台北出版。","origin":"CiNii Books书目（日本国立情报学研究所）","originUrl":"https://ci.nii.ac.jp/ncid/BN04172659"},
+      {"text":"中山学术资料库著录第十六至十八辑合订本，出版年为1965年。","origin":"中山学术资料库书目","originUrl":"https://sunology.yatsen.gov.tw/detail/cf6dec1e58e966276c9f6b48054610f1/"}
     ],
     "en": [
       {
@@ -445,9 +468,14 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "The archive has not seen the volume itself; its editor and publisher are also unverified.",
         "origin": "Archive editorial note"
-      }
+      },
+      {"text":"The series was edited by Luo Jialun and compiled in Taipei by the Kuomintang Central Committee’s commission on party history.","origin":"CiNii Books record (National Institute of Informatics, Japan)","originUrl":"https://ci.nii.ac.jp/ncid/BN04172659"},
+      {"text":"The Sun Yat-sen studies database lists a combined volume of vols. 16–18 dated 1965.","origin":"Sun Yat-sen Academic Database record","originUrl":"https://sunology.yatsen.gov.tw/detail/cf6dec1e58e966276c9f6b48054610f1/"}
     ],
-    "links": []
+    "links": [
+      {"label":"CiNii Books书目","labelEn":"CiNii Books record","url":"https://ci.nii.ac.jp/ncid/BN04172659"},
+      {"label":"中山学术资料库","labelEn":"Sun Yat-sen Academic Database","url":"https://sunology.yatsen.gov.tw/detail/cf6dec1e58e966276c9f6b48054610f1/"}
+    ]
   },
   {
     "slug": "shao-yuanchong-riji",
@@ -483,7 +511,8 @@ export const PUBLICATIONS: Publication[] = [
         "text": "上海人民出版社成立于1951年，前身华东人民出版社隶属中共中央华东局宣传部，现为上海世纪出版集团成员单位。",
         "origin": "维基百科《上海人民出版社》条目",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E4%B8%8A%E6%B5%B7%E4%BA%BA%E6%B0%91%E5%87%BA%E7%89%88%E7%A4%BE"
-      }
+      },
+      {"text":"1990年版全书约1446页。","origin":"Google图书书目","originUrl":"https://books.google.com/books/about/%E9%82%B5%E5%85%83%E5%86%B2%E6%97%A5%E8%A8%98.html?id=CX-wAAAAIAAJ"}
     ],
     "en": [
       {
@@ -498,13 +527,15 @@ export const PUBLICATIONS: Publication[] = [
         "text": "The publisher was founded in 1951; its predecessor belonged to the propaganda department of the CCP East China Bureau, and it is now part of Shanghai Century Publishing Group.",
         "origin": "Chinese Wikipedia article on the publisher",
         "originUrl": "https://zh.wikipedia.org/zh-hans/%E4%B8%8A%E6%B5%B7%E4%BA%BA%E6%B0%91%E5%87%BA%E7%89%88%E7%A4%BE"
-      }
+      },
+      {"text":"The 1990 edition runs to 1,446 pages.","origin":"Google Books record","originUrl":"https://books.google.com/books/about/%E9%82%B5%E5%85%83%E5%86%B2%E6%97%A5%E8%A8%98.html?id=CX-wAAAAIAAJ"}
     ],
     "links": [
       {
         "label": "维基百科：上海人民出版社",
         "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%8A%E6%B5%B7%E4%BA%BA%E6%B0%91%E5%87%BA%E7%89%88%E7%A4%BE"
-      }
+      },
+      {"label":"Google图书书目","labelEn":"Google Books record","url":"https://books.google.com/books/about/%E9%82%B5%E5%85%83%E5%86%B2%E6%97%A5%E8%A8%98.html?id=CX-wAAAAIAAJ"}
     ]
   },
   {
@@ -533,7 +564,10 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "此报与上海《民国日报》分别立页；本馆尚未核实其创刊与停刊年份。",
         "origin": "本馆编者说明"
-      }
+      },
+      {"text":"该报1927年3月12日由国民党浙江省党部在杭州创办，中共党员宣中华兼任社务委员会主任。","origin":"维基百科《东南日报》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%B8%9C%E5%8D%97%E6%97%A5%E6%8A%A5"},
+      {"text":"1927年4月“清党”中该报停刊并被强行改组，4月14日在国民党右派控制下复刊。","origin":"维基百科《东南日报》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%B8%9C%E5%8D%97%E6%97%A5%E6%8A%A5"},
+      {"text":"1934年6月该报更名为《东南日报》。","origin":"维基百科《东南日报》条目","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%B8%9C%E5%8D%97%E6%97%A5%E6%8A%A5"}
     ],
     "en": [
       {
@@ -543,9 +577,14 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "It has its own page, separate from the Shanghai paper of the same name; its founding and closing years are not yet verified.",
         "origin": "Archive editorial note"
-      }
+      },
+      {"text":"The Kuomintang’s Zhejiang provincial headquarters founded it in Hangzhou on March 12, 1927, with Communist Xuan Zhonghua chairing its management committee.","origin":"Chinese Wikipedia, “Dongnan Ribao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%B8%9C%E5%8D%97%E6%97%A5%E6%8A%A5"},
+      {"text":"During the April 1927 purge it was suspended and forcibly reorganized, resuming on April 14 under the Kuomintang right.","origin":"Chinese Wikipedia, “Dongnan Ribao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%B8%9C%E5%8D%97%E6%97%A5%E6%8A%A5"},
+      {"text":"In June 1934 it was renamed Dongnan Ribao (Southeast Daily).","origin":"Chinese Wikipedia, “Dongnan Ribao”","originUrl":"https://zh.wikipedia.org/zh-hans/%E4%B8%9C%E5%8D%97%E6%97%A5%E6%8A%A5"}
     ],
-    "links": []
+    "links": [
+      {"label":"维基百科《东南日报》","labelEn":"Chinese Wikipedia, “Dongnan Ribao”","url":"https://zh.wikipedia.org/zh-hans/%E4%B8%9C%E5%8D%97%E6%97%A5%E6%8A%A5"}
+    ]
   },
   {
     "slug": "wu-zhihui-fangong-wenhui",
@@ -600,6 +639,7 @@ export const PUBLICATIONS: Publication[] = [
       "《布尔什维克》"
     ],
     "records": [
+      "huang-renke-lujun-jianyu",
       "family-memory-ma-ping"
     ],
     "people": [
@@ -611,14 +651,18 @@ export const PUBLICATIONS: Publication[] = [
         "text": "中共中央机关刊物，1927年10月创刊，设有“我们的死者”专栏。",
         "origin": "人民网〈《布尔塞维克》编辑部故事〉（搜索摘要）",
         "originUrl": "http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"
-      }
+      },
+      {"text":"首任主编瞿秋白；刊物在上海秘密发行，1932年7月停刊，共出5卷52期。","origin":"人民网党史频道《〈布尔塞维克〉编辑部故事》","originUrl":"http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"},
+      {"text":"为躲避查禁，1929年起改用《中央半月刊》《虹》等伪装刊头。","origin":"人民网党史频道《〈布尔塞维克〉编辑部故事》","originUrl":"http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"}
     ],
     "en": [
       {
         "text": "CCP Central Committee journal founded in October 1927, with a column titled “Our Dead.”",
         "origin": "People’s Daily Online on the Bolshevik editorial office (search summary)",
         "originUrl": "http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"
-      }
+      },
+      {"text":"Qu Qiubai was its first chief editor; published secretly in Shanghai, it ran to 52 issues in five volumes and ended in July 1932.","origin":"People’s Daily Online, party history channel, “The Story of the Bolshevik Editorial Office”","originUrl":"http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"},
+      {"text":"To evade censors it appeared from 1929 under disguised titles such as Central Fortnightly and Rainbow.","origin":"People’s Daily Online, party history channel, “The Story of the Bolshevik Editorial Office”","originUrl":"http://dangshi.people.com.cn/n1/2018/0608/c85037-30045805.html"}
     ],
     "links": [
       {
@@ -647,15 +691,21 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "中共中央在上海出版的周刊，1928年11月创刊，晚于1928年2月的马东林悼文。",
         "origin": "本馆编者说明（通行史料记载，本馆尚未核对原刊）"
-      }
+      },
+      {"text":"《红旗》1928年11月20日创刊，由中共中央宣传部负责，第24期起由周刊改为三日刊。","origin":"中国共产党新闻网《早期中共中央机关报刊回眸》","originUrl":"http://cpc.people.com.cn/n1/2023/1116/c443712-40119289.html"},
+      {"text":"1930年8月2日出至第126期，8月15日与《上海报》合并为《红旗日报》。","origin":"中国共产党新闻网《早期中共中央机关报刊回眸》","originUrl":"http://cpc.people.com.cn/n1/2023/1116/c443712-40119289.html"}
     ],
     "en": [
       {
         "text": "CCP weekly published in Shanghai from November 1928, after the February 1928 essay on Ma Donglin.",
         "origin": "Archive editorial note (standard accounts; originals not checked)"
-      }
+      },
+      {"text":"Launched on November 20, 1928 under the Central Propaganda Department, it changed from a weekly to an every-three-days paper with issue 24.","origin":"CPC News (People’s Daily Online), review of early Central Committee periodicals","originUrl":"http://cpc.people.com.cn/n1/2023/1116/c443712-40119289.html"},
+      {"text":"After issue 126 on August 2, 1930, it merged with the Shanghai Bao on August 15 to form the Red Flag Daily.","origin":"CPC News (People’s Daily Online), review of early Central Committee periodicals","originUrl":"http://cpc.people.com.cn/n1/2023/1116/c443712-40119289.html"}
     ],
-    "links": []
+    "links": [
+      {"label":"中国共产党新闻网","labelEn":"CPC News","url":"http://cpc.people.com.cn/n1/2023/1116/c443712-40119289.html"}
+    ]
   },
   {
     "slug": "xin-qingnian",
@@ -678,14 +728,18 @@ export const PUBLICATIONS: Publication[] = [
         "text": "1915年9月陈独秀在上海创办，后成为中国共产党机关刊物。",
         "origin": "维基百科《新青年》条目",
         "originUrl": "https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9D%92%E5%B9%B4"
-      }
+      },
+      {"text":"创刊时名《青年杂志》，由上海群益书社出版，1916年改名《新青年》。","origin":"维基百科《新青年》条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9D%92%E5%B9%B4"},
+      {"text":"1926年7月终刊，共出9卷54号。","origin":"维基百科《新青年》条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9D%92%E5%B9%B4"}
     ],
     "en": [
       {
         "text": "Founded by Chen Duxiu in Shanghai in September 1915; later an organ of the Communist Party.",
         "origin": "Chinese Wikipedia",
         "originUrl": "https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9D%92%E5%B9%B4"
-      }
+      },
+      {"text":"It began as Qingnian Zazhi (Youth Magazine), published by the Qunyi Book Company of Shanghai, and was renamed in 1916.","origin":"Chinese Wikipedia, “New Youth”","originUrl":"https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9D%92%E5%B9%B4"},
+      {"text":"It ended in July 1926 after 54 issues in nine volumes.","origin":"Chinese Wikipedia, “New Youth”","originUrl":"https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9D%92%E5%B9%B4"}
     ],
     "links": [
       {
@@ -704,6 +758,7 @@ export const PUBLICATIONS: Publication[] = [
       "《时报》"
     ],
     "records": [
+      "huang-renke-lujun-jianyu",
       "family-memory-ma-ping"
     ],
     "people": [
@@ -715,14 +770,18 @@ export const PUBLICATIONS: Publication[] = [
         "text": "1904年6月12日创刊于上海的中文日报。",
         "origin": "维基百科《时报》条目",
         "originUrl": "https://zh.wikipedia.org/wiki/%E6%97%B6%E6%8A%A5%20%28%E4%B8%8A%E6%B5%B7%29"
-      }
+      },
+      {"text":"该报由狄楚青主持创办，以每日短评“时评”栏著称。","origin":"维基百科《时报》条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%97%B6%E6%8A%A5%20%28%E4%B8%8A%E6%B5%B7%29"},
+      {"text":"1939年停刊。","origin":"维基百科《时报》条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%97%B6%E6%8A%A5%20%28%E4%B8%8A%E6%B5%B7%29"}
     ],
     "en": [
       {
         "text": "A Chinese daily founded in Shanghai on June 12, 1904.",
         "origin": "Chinese Wikipedia",
         "originUrl": "https://zh.wikipedia.org/wiki/%E6%97%B6%E6%8A%A5%20%28%E4%B8%8A%E6%B5%B7%29"
-      }
+      },
+      {"text":"Di Chuqing led its founding, and it was known for its short daily commentary column, Shiping.","origin":"Chinese Wikipedia, “Shibao”","originUrl":"https://zh.wikipedia.org/wiki/%E6%97%B6%E6%8A%A5%20%28%E4%B8%8A%E6%B5%B7%29"},
+      {"text":"It closed in 1939.","origin":"Chinese Wikipedia, “Shibao”","originUrl":"https://zh.wikipedia.org/wiki/%E6%97%B6%E6%8A%A5%20%28%E4%B8%8A%E6%B5%B7%29"}
     ],
     "links": [
       {
@@ -752,14 +811,18 @@ export const PUBLICATIONS: Publication[] = [
         "text": "1955年11月1日创刊，中共杭州市委机关报。",
         "origin": "维基百科《杭州日报》条目",
         "originUrl": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E6%97%A5%E6%8A%A5"
-      }
+      },
+      {"text":"该报1968年9月一度停刊，同年12月复刊。","origin":"维基百科《杭州日报》条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E6%97%A5%E6%8A%A5"},
+      {"text":"现由杭州日报报业集团主办出版。","origin":"维基百科《杭州日报》条目","originUrl":"https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E6%97%A5%E6%8A%A5"}
     ],
     "en": [
       {
         "text": "Founded November 1, 1955; organ of the CCP Hangzhou Municipal Committee.",
         "origin": "Chinese Wikipedia",
         "originUrl": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E6%97%A5%E6%8A%A5"
-      }
+      },
+      {"text":"It was suspended in September 1968 and resumed that December.","origin":"Chinese Wikipedia, “Hangzhou Daily”","originUrl":"https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E6%97%A5%E6%8A%A5"},
+      {"text":"It is now published by the Hangzhou Daily Press Group.","origin":"Chinese Wikipedia, “Hangzhou Daily”","originUrl":"https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E6%97%A5%E6%8A%A5"}
     ],
     "links": [
       {
@@ -789,14 +852,16 @@ export const PUBLICATIONS: Publication[] = [
         "text": "1987年元旦在杭州创刊，现由浙江日报报业集团主办。",
         "origin": "维基百科《钱江晚报》条目",
         "originUrl": "https://zh.wikipedia.org/wiki/%E9%92%B1%E6%B1%9F%E6%99%9A%E6%8A%A5"
-      }
+      },
+      {"text":"2003年该报由下午出版改为上午出版。","origin":"维基百科《钱江晚报》条目","originUrl":"https://zh.wikipedia.org/wiki/%E9%92%B1%E6%B1%9F%E6%99%9A%E6%8A%A5"}
     ],
     "en": [
       {
         "text": "Founded in Hangzhou on January 1, 1987; run by the Zhejiang Daily Press Group.",
         "origin": "Chinese Wikipedia",
         "originUrl": "https://zh.wikipedia.org/wiki/%E9%92%B1%E6%B1%9F%E6%99%9A%E6%8A%A5"
-      }
+      },
+      {"text":"In 2003 it switched from afternoon to morning publication.","origin":"Chinese Wikipedia, “Qianjiang Evening News”","originUrl":"https://zh.wikipedia.org/wiki/%E9%92%B1%E6%B1%9F%E6%99%9A%E6%8A%A5"}
     ],
     "links": [
       {
@@ -831,6 +896,112 @@ export const PUBLICATIONS: Publication[] = [
       {
         "text": "Named in the speech among the progressive journals Ma read; the archive has not traced its publication details.",
         "origin": "Ma Ping, “My Grandfather Ma Donglin,” speech text (dated January 23, 2026)"
+      }
+    ],
+    "links": []
+  },
+  {
+    "slug": "lujun-jianyu",
+    "name": {
+      "zh": "《陆军监狱》",
+      "en": "The Army Prison (Lujun Jianyu)"
+    },
+    "aliases": [
+      "《陆军监狱》",
+      "The Army Prison"
+    ],
+    "records": [
+      "huang-renke-lujun-jianyu"
+    ],
+    "people": [
+      "ma-donglin",
+      "huang-renke",
+      "fan-xili",
+      "li-suzhen",
+      "shao-baokang"
+    ],
+    "zh": [
+      {
+        "text": "黄仁柯著，中共中央党校出版社1993年9月第1版，属纪实文学。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学）版权页（MDL-LIT-001）"
+      },
+      {
+        "text": "纪实文学《陆军监狱》记述国民党浙江陆军监狱及其关押的共产党人。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第364–365页（MDL-LIT-001）"
+      },
+      {"text":"作者黄仁柯1943年生，湖南澧县人，笔名黄河，曾任浙江省作家协会创作联络部门负责人，1994年加入中国作家协会。","origin":"中国作家网会员介绍《黄仁柯》","originUrl":"http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"}
+    ],
+    "en": [
+      {
+        "text": "By Huang Renke; first edition, CCP Central Party School Press, September 1993; catalogued as documentary literature.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, copyright page (MDL-LIT-001)"
+      },
+      {
+        "text": "The documentary-literature book The Army Prison recounts the Kuomintang’s Zhejiang Army Prison and the Communists held there.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 364–365 (MDL-LIT-001)"
+      },
+      {"text":"The author, Huang Renke (born 1943 in Li County, Hunan; pen name Huang He), headed a department of the Zhejiang Writers Association and joined the China Writers Association in 1994.","origin":"China Writers Association website, member profile of Huang Renke","originUrl":"http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"}
+    ],
+    "links": [
+      {"label":"中国作家网《黄仁柯》","labelEn":"China Writers Association profile","url":"http://www.chinawriter.com.cn/n1/2016/0627/c404935-28488430.html"}
+    ]
+  },
+  {
+    "slug": "shehui-jinhuashi-lun",
+    "name": {
+      "zh": "《社会进化史论》",
+      "en": "On the History of Social Evolution"
+    },
+    "aliases": [
+      "《社会进化史论》"
+    ],
+    "records": [
+      "huang-renke-lujun-jianyu"
+    ],
+    "people": [
+      "gong-huizhen",
+      "dai-xuenan"
+    ],
+    "zh": [
+      {
+        "text": "纪实文学《陆军监狱》记龚惠珍因探监时递送此书被捕。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第166页（MDL-LIT-001）"
+      }
+    ],
+    "en": [
+      {
+        "text": "The documentary-literature book The Army Prison says Gong Huizhen was arrested for passing this book to a prisoner.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 166 (MDL-LIT-001)"
+      }
+    ],
+    "links": []
+  },
+  {
+    "slug": "gao-qingnian-xuesheng-shu",
+    "name": {
+      "zh": "《告青年学生书》",
+      "en": "To Young Students"
+    },
+    "aliases": [
+      "《告青年学生书》"
+    ],
+    "records": [
+      "huang-renke-lujun-jianyu"
+    ],
+    "people": [
+      "qian-yingying",
+      "qian-xiqiao"
+    ],
+    "zh": [
+      {
+        "text": "纪实文学《陆军监狱》记此为杭州市学联印发的小册子。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第58页（MDL-LIT-001）"
+      }
+    ],
+    "en": [
+      {
+        "text": "The documentary-literature book The Army Prison calls this a pamphlet issued by the Hangzhou students’ union.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 58 (MDL-LIT-001)"
       }
     ],
     "links": []

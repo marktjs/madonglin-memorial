@@ -5,7 +5,8 @@ import { CATEGORIES, type CategoryId } from '../../../i18n/ui';
 
 export async function getStaticPaths() {
   const entries = await getCollection('materials', ({ data }) => data.locale === 'en' && !data.isPlaceholder);
-  const activeIds = new Set(entries.map((e) => e.data.category));
+  // The image archive is built from the pictures in all records, so it always exists.
+  const activeIds = new Set([...entries.map((e) => e.data.category), 'photographs']);
   return CATEGORIES.filter((category) => activeIds.has(category.id)).map((category) => ({
     params: { category: category.id },
     props: { categoryId: category.id },

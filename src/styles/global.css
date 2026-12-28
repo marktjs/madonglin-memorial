@@ -3195,3 +3195,23 @@ a.entity-link:hover {
   outline: 2px solid var(--accent-cinnabar);
   outline-offset: 4px;
 }
+
+/* Every picture on the site, on the image archive page */
+.image-gallery {
+  margin-top: 48px;
+}
+
+.image-gallery-heading {
+  margin: 32px 0 12px;
+  font-size: 16px;
+}
+
+.image-gallery .photo-preview .artifact-zoom-btn {
+  display: block;
+  width: 100%;
+}
+
+.image-gallery .photo-preview img {
+  object-fit: contain;
+  background: #fff;
+}

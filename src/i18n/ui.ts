@@ -27,6 +27,27 @@ export interface CategoryMeta {
 
 export const PORTRAIT_SOURCE_URL = 'https://www.sohu.com/a/476615203_121123831';
 
+/** The archive's own AI-compiled pages, listed in Series I after the historical records. */
+export const SITE_WORKS_CATEGORY: CategoryId = 'biography';
+export const SITE_WORKS = {
+  zh: {
+    label: '本站编撰',
+    badge: 'AI 编撰',
+    items: [
+      { href: '/biography/', title: '《马东林传》', summary: '本站以 AI 依据馆藏史料编撰的六章传记，逐句标注来源；属后人整理，不是原始史料。', origin: '本站编撰说明' },
+      { href: '/timeline/', title: '生平年表', summary: '本站以 AI 依据馆藏史料编排的双侧对照年表；属后人整理，不是原始史料。', origin: '本站编撰说明' },
+    ],
+  },
+  en: {
+    label: 'Site-compiled',
+    badge: 'AI-compiled',
+    items: [
+      { href: '/biography/', title: 'Biography of Ma Donglin', summary: 'A six-chapter biography compiled by this site with AI from the archive’s records, cited sentence by sentence; a later synthesis, not a historical source.', origin: 'Editorial note' },
+      { href: '/timeline/', title: 'Life Chronology', summary: 'A dual-track chronology arranged by this site with AI from the archive’s records; a later synthesis, not a historical source.', origin: 'Editorial note' },
+    ],
+  },
+};
+
 export const CATEGORIES: CategoryMeta[] = [
   {
     id: 'biography',
@@ -42,11 +63,11 @@ export const CATEGORIES: CategoryMeta[] = [
     },
     description: {
       zh: {
-        text: '收录记述马东林生平经历、家世与事迹的一手传记与悼念文献（现已录入 MDL-BIO-001）。',
+        text: '收录记述马东林生平经历、家世与事迹的一手传记与悼念文献（现已录入 MDL-BIO-001），并附本站以 AI 编撰的《马东林传》与生平年表。',
         origin: '本站馆藏目录状态',
       },
       en: {
-        text: 'Primary biographical records and memorial essays documenting Ma Donglin’s life and chronology (now holding MDL-BIO-001).',
+        text: 'Primary biographical records and memorial essays documenting Ma Donglin’s life and chronology (now holding MDL-BIO-001), with the site’s AI-compiled biography and chronology.',
         origin: 'Archive catalog status',
       },
     },
@@ -165,20 +186,20 @@ export const CATEGORIES: CategoryMeta[] = [
     numeralZh: '伍',
     numeralEn: 'V',
     name: {
-      zh: '历史影像',
-      en: 'Archival Photographs',
+      zh: '影像档案',
+      en: 'Image Archive',
     },
     shortName: {
       zh: '影像',
-      en: 'Photographs',
+      en: 'Images',
     },
     description: {
       zh: {
-        text: '收录人物肖像、纪念场所与展陈照片，支持放大检视（现已录入 MDL-PHO-001 至 MDL-PHO-003）。',
+        text: '汇总全站的人物肖像、纪念场所与展陈照片及证书影像，支持放大检视（书报翻拍见各史料条目）。',
         origin: '本站馆藏目录状态',
       },
       en: {
-        text: 'Portraits, memorial-site and exhibition photographs with zoom inspection (now holding MDL-PHO-001 through MDL-PHO-003).',
+        text: 'Every portrait, memorial-site and exhibition photograph and certificate on the site, all open to zoom inspection; book and newspaper scans stay with their records.',
         origin: 'Archive catalog status',
       },
     },
@@ -354,7 +375,7 @@ export const UI_TEXT = {
         origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-001、MDL-HZ-002）',
       } as CitedText,
       note: {
-        text: '生年、籍贯、刑场等仅见于1983年墓碑的内容均注明出处；不同立场之报道、清党当事者日记及后人研究著作均注明来源与视角，便于读者交叉核验。',
+        text: '生年、籍贯、刑场等仅见于1983年墓碑的内容均注明出处；不同立场之报道、清党当事者日记及后人研究著作均注明来源与视角；与当时史料不合处以史料为准，家族记忆与纪实文学内容在句中标明。',
         origin: '本站编纂体例',
       } as CitedText,
       tocLabel: '章节目录',
@@ -367,7 +388,7 @@ export const UI_TEXT = {
       eyebrow: '馆藏目录',
       title: '史料分类',
       subtitle: {
-        text: '按文献性质分为生平与年表、一手文献、二手史料、同时期杭州、历史影像、回忆与口述、纪念名胜七类公开展示。',
+        text: '按文献性质分为生平与年表、一手文献、二手史料、同时期杭州、影像档案、回忆与口述、纪念名胜七类公开展示。',
         origin: '本站馆藏目录状态',
       } as CitedText,
       itemCount: (n: number) => `${n} 件录存`,
@@ -494,6 +515,8 @@ export const UI_TEXT = {
         'northern-expedition': '东路军与浙江时局人物',
         'martyr-certificate': '烈士证明书相关人物',
         'family-record': '家族记忆相关人物',
+        'literature-record': '纪实文学所记人物',
+        'source-authors': '史料作者',
       },
       searchPlaceholder: '搜索姓名、异写、身份或档号…',
       resultsCount: (shown: number, total: number) => `显示 ${shown} / ${total} 位人物`,
@@ -652,7 +675,7 @@ export const UI_TEXT = {
         origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-007, MDL-HZ-001 and MDL-HZ-002)',
       } as CitedText,
       note: {
-        text: 'Details known only from the 1983 tomb stele (birth year, native place, execution site) are cited as such; opposing newspaper accounts, a purge organizer’s diary, and secondary scholarship are labeled clearly by perspective for cross-checking.',
+        text: 'Details known only from the 1983 tomb stele (birth year, native place, execution site) are cited as such; opposing newspaper accounts, a purge organizer’s diary, and secondary scholarship are labeled clearly by perspective; contemporary sources prevail, and family memory and documentary literature are identified in the sentence.',
         origin: 'Archive editorial policy',
       } as CitedText,
       tocLabel: 'Chapters',
@@ -665,7 +688,7 @@ export const UI_TEXT = {
       eyebrow: 'Collections',
       title: 'Historical Materials',
       subtitle: {
-        text: 'Currently displaying seven active archival series—Biography & Chronology, Primary Documents, Secondary Sources, Hangzhou in His Era, Archival Photographs, Memoirs & Oral Histories, and Memorial Sites.',
+        text: 'Currently displaying seven active archival series—Biography & Chronology, Primary Documents, Secondary Sources, Hangzhou in His Era, Image Archive, Memoirs & Oral Histories, and Memorial Sites.',
         origin: 'Archive catalog status',
       } as CitedText,
       itemCount: (n: number) => `${n} ${n === 1 ? 'record' : 'records'}`,
@@ -792,6 +815,8 @@ export const UI_TEXT = {
         'northern-expedition': 'Eastern Route Army & Zhejiang Figures',
         'martyr-certificate': 'Named on the Martyr’s Certificate',
         'family-record': 'Named in the Family Record',
+        'literature-record': 'Named in Documentary Literature',
+        'source-authors': 'Source Authors',
       },
       searchPlaceholder: 'Search by name, alias, role, or archive ID…',
       resultsCount: (shown: number, total: number) => `Showing ${shown} of ${total} figures`,
@@ -921,7 +946,7 @@ export function switchLocalePath(currentPathname: string, targetLocale: Locale):
 
 /** The categories that hold material, numbered consecutively in display order. */
 export function numberedCategories(present: Iterable<string>): CategoryMeta[] {
-  const ids = new Set(present);
+  const ids = new Set([...present, 'photographs']);
   return CATEGORIES.filter((c) => ids.has(c.id)).map((c, i) => ({
     ...c,
     numeralZh: '壹贰叁肆伍陆柒捌玖'[i],
