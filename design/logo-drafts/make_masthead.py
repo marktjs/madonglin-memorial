@@ -1,10 +1,10 @@
-"""Outline 马东林纪念史料馆 from a font file: make_masthead.py font out.svg [stroke] [gap]"""
+"""Outline 馬東林紀念史料館 from a font file: make_masthead.py font out.svg [stroke] [gap]"""
 import sys
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.boundsPen import BoundsPen
-TEXT = '马东林纪念史料馆'
+TEXT = '馬東林紀念史料館'
 src, out = sys.argv[1:3]; stroke = float(sys.argv[3]) if len(sys.argv) > 3 else 0; gap = float(sys.argv[4]) if len(sys.argv) > 4 else 0
 f = TTFont(src); gs = f.getGlyphSet(); cm = f.getBestCmap(); k = 1000 / f['head'].unitsPerEm
 x = 0; ds = []; box = None

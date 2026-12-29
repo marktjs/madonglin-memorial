@@ -214,7 +214,7 @@ input {
   color: var(--ink-primary);
 }
 
-/* Site name on Chinese pages, drawn as an image (see design/logo-drafts/make_masthead.py) */
+/* Site name in the header, drawn as an image (see design/logo-drafts/make_masthead.py) */
 .brand-masthead {
   width: 211px;
   max-width: 100%;
@@ -3033,6 +3033,15 @@ a.summary-link {
 @media (max-width: 420px) {
   .brand-subtitle {
     display: none;
+  }
+
+  /* English readers still need the name in English */
+  html[lang="en"] .brand-subtitle {
+    display: block;
+    font-family: var(--font-serif-en);
+    font-size: 10px;
+    letter-spacing: 0;
+    text-transform: none;
   }
 
   .hero-actions {

@@ -371,7 +371,7 @@ export const UI_TEXT = {
       eyebrow: '人物传记 · 逐句溯源',
       title: '马东林传',
       subtitle: {
-        text: '依据六件一手史料与一种研究著作的节录编撰，并参照后人纪念文字与家族资料，分六章串联马东林生平与同时期杭州时局。',
+        text: '本传以六件一手史料为主要依据，并参考一部研究著作、后人的纪念文字和家族资料，分六章讲述马东林的生平，以及当时杭州的局势。',
         origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-001、MDL-HZ-002）',
       } as CitedText,
       note: {

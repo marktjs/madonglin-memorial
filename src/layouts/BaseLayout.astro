@@ -63,12 +63,8 @@ const menuCategories = numberedCategories(held.map((e) => e.data.category));
         <a class="brand" href={localePath(locale, '/')}>
           <SealLogo />
           <span class="brand-text">
-            {locale === 'zh' ? (
-              <img class="brand-masthead" src={assetPath('/masthead.svg')} alt={t.siteTitle} width="211" height="24" />
-            ) : (
-              <span class="brand-title">{t.siteTitle}</span>
-            )}
-            <span class="brand-subtitle">{t.siteSubtitle}</span>
+            <img class="brand-masthead" src={assetPath('/masthead.svg')} alt={t.siteTitle} width="211" height="24" />
+            <span class="brand-subtitle" lang="en">{UI_TEXT.en.siteTitle}</span>
           </span>
         </a>
 
