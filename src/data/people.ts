@@ -97,6 +97,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '本馆纪念主体 · 杭县农民协会代表、中共浙江省委农运干部',
     roleInArchiveEn: 'Archive subject · Hang County Peasant Association delegate & CCP Zhejiang peasant-movement organizer',
     archiveMentions: [
+      {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》报道其于2月8日在陆军监狱被枪决，并录特种刑庭所列罪状。","noteEn":"Shibao reports Ma’s execution at the Army Prison on February 8 and prints the court’s charges."},
       {
         archiveId: 'MDL-HZ-001',
         slugKey: M_HZ_001,
@@ -284,6 +285,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '与马东林同日就义的中共浙江省委书记',
     roleInArchiveEn: 'CCP Zhejiang Provincial Committee secretary executed alongside Ma Donglin',
     archiveMentions: [
+      {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》所载被枪决五人之一；布告称其曾任共产党上海区执行委员。","noteEn":"One of the five shot, according to Shibao; the notice says Zhang had served on the CCP Shanghai regional committee."},
       {
         archiveId: 'MDL-BIO-001',
         slugKey: M_BIO_001,
@@ -340,6 +342,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '与马东林同日就义的早期中共党员、画家',
     roleInArchiveEn: 'Early CCP organizer and artist executed alongside Ma Donglin',
     archiveMentions: [
+      {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》所载被枪决五人之一；布告称其任上虞县执行委员。","noteEn":"One of the five shot, according to Shibao; the notice says Ye served on the Shangyu county committee."},
       {
         archiveId: 'MDL-BIO-001',
         slugKey: M_BIO_001,
@@ -407,6 +410,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '与马东林同日就义的中共杭州县委常委（赵晋先）',
     roleInArchiveEn: 'CCP Hangzhou County Committee standing member executed alongside Ma Donglin',
     archiveMentions: [
+      {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》作“赵晋先”，被枪决五人之一；布告称其为中央特派员，携款来杭。","noteEn":"Named Zhao Jinxian in Shibao, one of the five shot; the notice calls Zhao a special envoy of the central Party who brought funds to Hangzhou."},
       {
         archiveId: 'MDL-BIO-001',
         slugKey: M_BIO_001,
@@ -466,6 +470,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '与马东林同日就义的中共杭州县委书记',
     roleInArchiveEn: 'CCP Hangzhou County Committee secretary executed alongside Ma Donglin',
     archiveMentions: [
+      {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》作“沈似莲”，被枪决五人之一；布告称其主办救济在押共产党员事务。","noteEn":"Named Shen Silian in Shibao, one of the five shot; the notice says Shen ran relief for imprisoned Communists."},
       {
         archiveId: 'MDL-MEM-001',
         slugKey: 'family-memory-ma-ping',
@@ -7186,6 +7191,7 @@ export const PEOPLE: PersonRecord[] = [
     "roleInArchiveZh": "曾任桐乡县长、中共杭县县委军事负责人（家族演讲稿记述）",
     "roleInArchiveEn": "County head of Tongxiang and later military officer of the CCP Hang County Committee (per the family speech)",
     "archiveMentions": [
+      {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》所载布告称马东林曾容留其在家，并记其当时已被枪决。","noteEn":"The notice in Shibao says Ma Donglin sheltered Qian at home and that Qian had already been shot."},
       {
         "archiveId": "MDL-MEM-001",
         "slugKey": "family-memory-ma-ping",
@@ -7215,6 +7221,30 @@ export const PEOPLE: PersonRecord[] = [
     "externalLinks": [
       {"labelZh":"浙江在线：金华英烈钱独罕","labelEn":"Zhejiang Online: Jinhua martyr Qian Duhan","url":"https://jinhua.zjol.com.cn/ydds/202004/t20200406_11853035.shtml","kind":"reference"}
     ]
+  },
+  {
+    "slug": "shi-xuezhang",
+    "nameZh": "史学章",
+    "nameEn": "Shi Xuezhang",
+    "group": "family-record",
+    "wikiStatus": 'archive-only',
+    "roleInArchiveZh": "《时报》所载布告提及的共产党案当事人",
+    "roleInArchiveEn": "Party to a Communist case named in the notice printed by Shibao",
+    "archiveMentions": [
+      {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"布告称其已被枪决，并在其案内搜出涉及马东林的证据。","noteEn":"The notice says Shi had been shot and that evidence concerning Ma Donglin was seized in the case."},
+      {"archiveId":"MDL-MEM-001","slugKey":"family-memory-ma-ping","noteZh":"马平演讲稿引《时报》时提及。","noteEn":"Named where Ma Ping’s speech quotes Shibao."}
+    ],
+    "summaryZh": [
+      {"text":"《时报》1928年2月10日所载特种刑庭布告称，沈似莲曾与史学章共同工作，史学章当时已被枪决。","origin":"《时报》1928年2月10日〈浙省鎗决共党五名〉（展板翻拍，MDL-DOC-008）"},
+      {"text":"布告又称，在史学章案内搜出的证据中，马东林被列为在杭暴动的重要分子。","origin":"《时报》1928年2月10日〈浙省鎗决共党五名〉（展板翻拍，MDL-DOC-008）"},
+      {"text":"其生平本馆尚未查到其他资料。","origin":"本馆编者说明"}
+    ],
+    "summaryEn": [
+      {"text":"The Special Criminal Court’s notice printed in Shibao on February 10, 1928 says that Shen Silian had worked with Shi Xuezhang, who had by then been shot.","origin":"Shibao, Feb. 10, 1928, “Five Communists Shot in Zhejiang” (photograph of an exhibition panel; MDL-DOC-008)"},
+      {"text":"It also says that evidence seized in Shi’s case named Ma Donglin as an important figure in a planned Hangzhou uprising.","origin":"Shibao, Feb. 10, 1928, “Five Communists Shot in Zhejiang” (photograph of an exhibition panel; MDL-DOC-008)"},
+      {"text":"The archive has found nothing else on Shi’s life.","origin":"Archive editorial note"}
+    ],
+    "externalLinks": []
   },
   {
     "slug": "bei-jiefu",
@@ -7344,6 +7374,7 @@ export const PEOPLE: PersonRecord[] = [
     "roleInArchiveZh": "浙江省特种刑庭庭长",
     "roleInArchiveEn": "Head of the Zhejiang Special Criminal Court",
     "archiveMentions": [
+      {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》记其以特种刑庭庭长身份呈请枪决五人。","noteEn":"Shibao says that Qian, as head of the Special Criminal Court, applied for the five executions."},
       {
         "archiveId": "MDL-MEM-001",
         "slugKey": "family-memory-ma-ping",

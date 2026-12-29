@@ -450,7 +450,6 @@ input {
 
 .origin-tag.is-collapsed,
 .prose cite.origin-tag.is-collapsed {
-  font-size: 0;
   margin-left: 2px;
   padding: 0;
   border: 0;
@@ -462,7 +461,7 @@ input {
   margin-left: 0.6em;
 }
 
-.origin-tag.is-collapsed a {
+.origin-tag.is-collapsed .origin-text {
   display: none;
 }
 
@@ -3103,7 +3102,7 @@ a.summary-link {
     content: none;
   }
 
-  .origin-tag.is-collapsed a {
+  .origin-tag.is-collapsed .origin-text {
     display: inline;
   }
 

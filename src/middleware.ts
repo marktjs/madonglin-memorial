@@ -73,11 +73,15 @@ export function linkNames(html: string, locale: Locale, pathname: string): strin
           if (el === 'main') inMain = !close;
           else if (SKIP.has(el) && !part.endsWith('/>')) skipping += close ? -1 : 1;
           if (el === 'cite') {
-            if (!close) citation = part.includes('origin-tag') ? '' : null;
+            if (!close) {
+              citation = part.includes('origin-tag') ? '' : null;
+              // The wrapper lets the page hide the text and keep only a numbered marker.
+              if (citation !== null) return part + '<span class="origin-text">';
+            }
             else if (citation !== null) {
               const links = skipping > 0 ? '' : sourceLinks(citation, locale, pathname);
               citation = null;
-              return links + part;
+              return `${links}</span>${part}`;
             }
           }
         }

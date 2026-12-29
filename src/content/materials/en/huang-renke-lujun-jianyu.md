@@ -48,7 +48,7 @@ Transcribed in Chinese from p. 104 of the book. <cite class="origin-tag">[Origin
 
 Transcribed in Chinese from p. 137 of the book. <cite class="origin-tag">[Origin: Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 137 (MDL-LIT-001)]</cite>
 
-### Headline of a Shibao report of February 10, 1928, as quoted in the book (original not checked)
+### Headline of a Shibao report of February 10, 1928, as quoted in the book (panel photograph in MDL-DOC-008)
 
 > 浙省枪决共党五名张秋人 叶天底 赵晋先 沈似莲 马东林
 

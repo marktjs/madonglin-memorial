@@ -194,14 +194,13 @@ const menuCategories = numberedCategories(held.map((e) => e.data.category));
           toggle.setAttribute('aria-pressed', String(open));
           toggle.textContent = toggle.getAttribute(open ? 'data-label-hide' : 'data-label-show');
         };
-        let saved = false;
-        try { saved = localStorage.getItem('show-sources') === '1'; } catch {}
-        setAll(saved);
+        // Every page opens with sources folded; the button affects this page only.
+        try { localStorage.removeItem('show-sources'); } catch {}
+        setAll(false);
         toggle.hidden = false;
         toggle.addEventListener('click', () => {
           const open = toggle.getAttribute('aria-pressed') !== 'true';
           setAll(open);
-          try { localStorage.setItem('show-sources', open ? '1' : '0'); } catch {}
         });
       })();
     </script>

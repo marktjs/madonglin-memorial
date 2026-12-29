@@ -9,6 +9,7 @@ export const SOURCES = [
   { id: 'MDL-DOC-005', slug: 'wu-zhihui-1927-petition', zh: '《吴稚晖反共文汇》节录', en: 'Wu Zhihui anti-Communist collection', match: /反共文汇|[Ff]angong [Ww]enhui/ },
   { id: 'MDL-DOC-006', slug: '1951-04-19-martyr-family-certificate', zh: '1951年烈属证明书', en: '1951 martyr-family certificate', match: /烈士家属证明书|family of a revolutionary martyr/ },
   { id: 'MDL-DOC-007', slug: '1983-martyr-certificate', zh: '1983年烈士证明书', en: '1983 martyr certificate', match: /《革命烈士证明书》|certificate of revolutionary martyr/i },
+  { id: 'MDL-DOC-008', slug: '1928-02-10-shibao-execution-report', zh: '《时报》处决报道', en: 'Shibao execution report', match: /《时报》[^；]*2月10日|Shibao[^;]*(February|Feb\.) 10/ },
   { id: 'MDL-HZ-001', slug: 'li-yunhan-qingdang-hangzhou', zh: '李云汉著作节录', en: 'Li Yunhan excerpts', match: /李云汉|Li Yunhan/ },
   { id: 'MDL-HZ-002', slug: 'shao-yuanchong-diary-hangzhou-1927', zh: '《邵元冲日记》节录', en: 'Shao Yuanchong diary excerpts', match: /邵元冲日记|Shao Yuanchong Diary/i },
   { id: 'MDL-LIT-001', slug: 'huang-renke-lujun-jianyu', zh: '纪实文学《陆军监狱》', en: 'The Army Prison (documentary literature)', match: /《陆军监狱》|黄仁柯|Huang Renke/ },

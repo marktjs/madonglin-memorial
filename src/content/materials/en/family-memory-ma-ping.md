@@ -89,7 +89,9 @@ The deck says Ma Donglin wrote this poem in prison. <cite class="origin-tag">〔
 
 “A horse let loose in the eastern wood wags its tail and chews the grass; a man held in the western cell sleeps on brushwood and tastes gall.” The first two characters of name, 东林 (“eastern wood”), are worked into line one. <cite class="origin-tag">〔Origin: archive translation and note〕</cite>
 
-The calligraphy is a later work; the archive has found no early source for the poem. <cite class="origin-tag">〔Origin: archive editorial note〕</cite>
+The calligraphy is a later work; its inscription calls the lines the poem Martyr Ma Donglin left in prison. <cite class="origin-tag">〔Origin: archive editorial note〕</cite>
+
+The earliest source for the poem that the archive has seen so far is the documentary-literature book The Army Prison, published in 1993, which says Ma Donglin scratched the lines in his cell with a piece of glass but does not say where they come from. <cite class="origin-tag">〔Origin: Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 104 (MDL-LIT-001)〕</cite>
 
 ## Official recognition
 
@@ -258,7 +260,11 @@ It places the arrest in the small hours of lunar New Year’s Eve and dates it J
 
 It gives seventeen days in prison; January 20 to February 8 is about nineteen. <cite class="origin-tag">〔Origin: archive calculation〕</cite>
 
-It has Ma active in peasant and strike-support work from 1921 to 1923; the 1928 essay says Ma began revolutionary work in 1927. <cite class="origin-tag">〔Origin: compared with MDL-BIO-001〕</cite>
+It has Ma active in peasant and strike-support work from 1921 to 1923; the archive has not yet found corroboration for these years. <cite class="origin-tag">〔Origin: archive editorial note〕</cite>
+
+Zhuo Lanfang’s 1928 essay says that Ma began revolutionary work in 1927. <cite class="origin-tag">〔Origin: Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), p. 30 (MDL-BIO-001)〕</cite>
+
+The essay also says he had been in the Party “only a little over a year,” which, counted back from February 1928, puts his joining in about 1926; “1927” is therefore probably when Zhuo considered his revolutionary work to have begun, not when he joined the Party. <cite class="origin-tag">〔Origin: archive’s inference from MDL-BIO-001〕</cite>
 
 It dates the Huabei Ribao list to April 20, 1929; the masthead held here reads April 12. <cite class="origin-tag">〔Origin: MDL-DOC-002〕</cite>
 

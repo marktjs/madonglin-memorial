@@ -594,7 +594,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）；黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第104页（MDL-LIT-001）',
         },
         {
-          text: '本馆所见这首诗较早的文字记载，是1993年出版的《陆军监狱》，但书中未交代出处。',
+          text: '本馆目前所见这首诗的最早出处，是1993年出版的《陆军监狱》，但书中未交代诗句的来源。',
           origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第104页（MDL-LIT-001）',
         },
         {
@@ -618,8 +618,12 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
         },
         {
-          text: '《陆军监狱》转引的1928年2月10日《时报》消息也说，五人在陆军监狱被枪决；本馆尚未核对原报。',
-          origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第136页（MDL-LIT-001）',
+          text: '1928年2月10日《时报》也报道，五人于2月8日下午在陆军监狱被枪决，此前由特种刑庭庭长钱西樵呈请，经省政府委员会议决照准。',
+          origin: '《时报》1928年2月10日〈浙省鎗决共党五名〉（展板翻拍，MDL-DOC-008）',
+        },
+        {
+          text: '《时报》所载特种刑庭布告称，马东林担任共产党农民运动，在史学章案内搜出的证据中被列为“在杭暴動之重要份子”，并曾容留钱独罕在家秘密活动；这是国民党当局的说法。',
+          origin: '《时报》1928年2月10日〈浙省鎗决共党五名〉（展板翻拍，MDL-DOC-008）',
         },
       ],
     ],
@@ -708,12 +712,17 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002)',
         },
         {
-          text: 'A Shibao report of February 10, 1928, as quoted in The Army Prison, also says the five were shot at the Army Prison; the archive has not checked the original newspaper.',
-          origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 136 (MDL-LIT-001)',
+          text: 'Shibao also reported on February 10, 1928 that the five were shot at the Army Prison on the afternoon of February 8, after the head of the Special Criminal Court, Qian Xiqiao, had applied to the provincial government and its committee had approved.',
+          origin: 'Shibao, Feb. 10, 1928, “Five Communists Shot in Zhejiang” (photograph of an exhibition panel; MDL-DOC-008)',
+        },
+        {
+          text: 'The court’s notice, as printed in Shibao, says that Ma ran the Communist peasant movement, that evidence seized in the case of Shi Xuezhang named him as an important figure in a planned Hangzhou uprising, and that he had sheltered Qian Duhan at his home; this is the Kuomintang authorities’ account.',
+          origin: 'Shibao, Feb. 10, 1928, “Five Communists Shot in Zhejiang” (photograph of an exhibition panel; MDL-DOC-008)',
         },
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-DOC-008', slugKey: '1928-02-10-shibao-execution-report' },
       { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-DOC-006', slugKey: '1951-04-19-martyr-family-certificate' },
@@ -771,8 +780,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
       [
         {
-          text: '本传主要依据六件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-002）与一种研究著作的节录（MDL-HZ-001），互相比勘写成。',
-          origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-001、MDL-HZ-002）',
+          text: '本传主要依据七件当时史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008、MDL-HZ-002；其中 MDL-DOC-002 为1929年重刊，MDL-DOC-008 为展板翻拍）与一种研究著作的节录（MDL-HZ-001），互相比勘写成。',
+          origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008、MDL-HZ-001、MDL-HZ-002）',
         },
         {
           text: '本传并参考1983年墓碑碑文（MDL-SITE-002）、烈士证明书（MDL-DOC-006、MDL-DOC-007）、家族资料（MDL-MEM-001）和纪实文学《陆军监狱》（MDL-LIT-001）等后出文字。',
@@ -833,8 +842,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
       [
         {
-          text: 'This biography rests mainly on six primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, and MDL-HZ-002) and excerpts from one scholarly study (MDL-HZ-001), checked against one another.',
-          origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 to MDL-DOC-004, MDL-HZ-001, MDL-HZ-002)',
+          text: 'This biography rests mainly on seven contemporary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, MDL-DOC-008 and MDL-HZ-002; MDL-DOC-002 is a 1929 reprint and MDL-DOC-008 a photograph of an exhibition panel) and excerpts from one scholarly study (MDL-HZ-001), checked against one another.',
+          origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 to MDL-DOC-004, MDL-DOC-008, MDL-HZ-001, MDL-HZ-002)',
         },
         {
           text: 'It also draws on later texts: the 1983 tomb stele (MDL-SITE-002), the martyr certificates (MDL-DOC-006, MDL-DOC-007), family material (MDL-MEM-001) and the documentary-literature book The Army Prison (MDL-LIT-001).',
@@ -855,6 +864,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-DOC-008', slugKey: '1928-02-10-shibao-execution-report' },
       { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-DOC-006', slugKey: '1951-04-19-martyr-family-certificate' },
       { archiveId: 'MDL-DOC-007', slugKey: '1983-martyr-certificate' },
@@ -877,6 +887,7 @@ export const ALL_BIOGRAPHY_REFS: TimelineMaterialRef[] = [
   { archiveId: 'MDL-DOC-002', slugKey: '1929-04-12-huabei-ribao-qingdang-list' },
   { archiveId: 'MDL-DOC-003', slugKey: '1927-04-02-shishi-xinbao-delegation-arrival' },
   { archiveId: 'MDL-DOC-004', slugKey: '1928-01-28-minguo-ribao-arrest-report' },
+  { archiveId: 'MDL-DOC-008', slugKey: '1928-02-10-shibao-execution-report' },
   { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
   { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
   { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },

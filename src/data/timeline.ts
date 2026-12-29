@@ -1402,8 +1402,12 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         text: '1928年2月8日（悼文误作“去年二月八日”，本馆据署期考订），与张秋人、门启冲（即赵晋先）、沈芝田（即沈士莲）、叶天底同被国民党政府枪决，就刑时高呼“共产党万岁”。',
         origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
       },      {
-        text: '刑场据1983年墓碑碑文，悼文未记。',
+        text: '刑场见于1983年墓碑碑文，悼文未记。',
         origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
+      },
+      {
+        text: '《时报》2月10日报道，五人经省政府委员会议决照准，当日下午在陆军监狱被枪决。',
+        origin: '《时报》1928年2月10日〈浙省鎗决共党五名〉（展板翻拍，MDL-DOC-008）',
       },
 
     ],
@@ -1415,9 +1419,14 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         text: 'The execution site comes from the 1983 stele; the essay does not give it.',
         origin: '“Life of Martyr Ma Donglin,” tomb stele, Nanshan Martyrs’ Cemetery (Hangzhou Municipal People’s Government, June 1983; MDL-SITE-002)',
       },
+      {
+        text: 'Shibao reported on February 10 that the provincial government committee approved the executions and the five were shot at the Army Prison that afternoon.',
+        origin: 'Shibao, Feb. 10, 1928, “Five Communists Shot in Zhejiang” (photograph of an exhibition panel; MDL-DOC-008)',
+      },
 
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-DOC-008', slugKey: '1928-02-10-shibao-execution-report' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
     ],

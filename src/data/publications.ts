@@ -755,9 +755,11 @@ export const PUBLICATIONS: Publication[] = [
       "en": "Eastern Times (Shibao)"
     },
     "aliases": [
-      "《时报》"
+      "《时报》",
+      "Shibao"
     ],
     "records": [
+      "1928-02-10-shibao-execution-report",
       "huang-renke-lujun-jianyu",
       "family-memory-ma-ping"
     ],

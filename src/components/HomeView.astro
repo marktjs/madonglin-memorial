@@ -351,7 +351,7 @@ const formatOriginInline = (origin: string) =>
           zoomBtn.setAttribute('data-zoom-caption', `${txt} ${originLabel}`);
           textEl.textContent = txt;
 
-          const cite = captionEl.querySelector('.origin-tag');
+          const cite = captionEl.querySelector('.origin-tag .origin-text');
           if (cite) {
             const prefix = locale === 'zh' ? '来源：' : 'Origin: ';
             const open = locale === 'zh' ? '〔' : '[';
