@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>東林館</title>
+<defs><filter id="stone" x="-5%" y="-5%" width="110%" height="110%">
+<feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.08" numOctaves="2" seed="11" result="s"/>
+<feColorMatrix in="s" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -14 0 0 0 11.6" result="m"/>
+<feComposite in="d" in2="m" operator="in"/></filter></defs>
+<rect width="600" height="600" fill="#fbf7ee"/>
+<g filter="url(#stone)">
+<rect x="10" y="10" width="580" height="580" rx="10" fill="#a4302a"/>
+<g fill="none" stroke="#fbf7ee" stroke-width="25" stroke-linecap="square" stroke-linejoin="miter"><path d="M346 70 V103 H518 V70"/><path d="M432 62 V278"/><path d="M346 140 H518 V214 H346 Z"/><path d="M346 177 H518"/><path d="M346 278 V248 H518 V278"/><path d="M378 326 V540"/><path d="M341 330 V390 H415 V330"/><path d="M341 540 V434 H415 V540"/><path d="M486 326 V540"/><path d="M449 330 V390 H523 V330"/><path d="M449 540 V434 H523 V540"/><path d="M62 128 V108 L106 68 L150 108 V128"/><path d="M90 146 H122"/><path d="M106 146 V182"/><path d="M70 182 H144 V340 H70 Z"/><path d="M70 261 H144"/><path d="M106 340 V438 H148 V540"/><path d="M106 396 H70 V540"/><path d="M243 62 V104"/><path d="M184 344 V106 H302 V344"/><path d="M216 154 H266"/><path d="M216 154 V540"/><path d="M216 204 H264 V298 H216"/><path d="M216 372 H296"/><path d="M216 418 H278 V498 H216"/></g>
+</g></svg>

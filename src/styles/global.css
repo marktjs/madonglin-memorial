@@ -170,24 +170,25 @@ input {
 }
 
 .brand-seal {
-  width: 34px;
-  height: 34px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background-color: var(--accent-cinnabar);
-  color: var(--bg-paper);
-  font-family: var(--font-serif-zh);
-  font-size: 19px;
-  font-weight: 600;
-  line-height: 1;
-  border-radius: 2px;
-  box-shadow: inset 0 0 0 2px rgba(250, 247, 240, 0.3);
-  transition: transform var(--transition), background-color var(--transition);
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
 }
 
-.brand:hover .brand-seal {
-  background-color: var(--accent-cinnabar-dark);
+.brand-seal-ground {
+  fill: var(--accent-cinnabar);
+  transition: fill var(--transition);
+}
+
+.brand-seal-strokes {
+  fill: none;
+  stroke: var(--bg-paper);
+  stroke-width: 26;
+  stroke-linecap: square;
+}
+
+.brand:hover .brand-seal-ground {
+  fill: var(--accent-cinnabar-dark);
 }
 
 .brand-text {
@@ -2474,10 +2475,8 @@ a.summary-link {
   }
 
   .brand-seal {
-    width: 30px;
-    height: 30px;
-    font-size: 17px;
-    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
   }
 
   .brand-text {

@@ -1,4 +1,5 @@
 ---
+import SealLogo from '../components/SealLogo.astro';
 import { getCollection } from 'astro:content';
 import '../styles/global.css';
 import OriginTag from '../components/OriginTag.astro';
@@ -66,7 +67,7 @@ const menuCategories = numberedCategories(held.map((e) => e.data.category));
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href={localePath(locale, '/')}>
-          <span class="brand-seal" aria-hidden="true">马</span>
+          <SealLogo />
           <span class="brand-text">
             <span class="brand-title">{t.siteTitle}</span>
             <span class="brand-subtitle">{t.siteSubtitle}</span>

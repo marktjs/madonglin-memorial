@@ -316,6 +316,10 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第97—98页（MDL-LIT-001）',
       },
       {
+        text: '卓兰芳1928年2月悼文称他“加入本党祇有一年多”，又记1927年4月国民党清党时他“入党不久”，与1926年入党之说相合。',
+        origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+      },
+      {
         text: '1926年冬，发展鸭兰村青年马国华加入中国共产党。',
         origin: '展板“中共鸭兰村支部成立”（照片见 MDL-MEM-001；展陈单位未显示）',
       },
@@ -330,11 +334,16 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 97–98 (MDL-LIT-001)',
       },
       {
+        text: 'Zhuo Lanfang’s essay of February 1928 says he had been in the Party “only a little over a year” and was still a recent member when the Kuomintang purge came in April 1927, which agrees with a 1926 joining.',
+        origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+      },
+      {
         text: 'In the winter of 1926 he recruited Ma Guohua, a young man of Yalan village, into the Party.',
         origin: 'Exhibition panel on the Yalan village branch (photograph in MDL-MEM-001; venue not shown)',
       },
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
       { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },

@@ -1,14 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="4" fill="#FAF7F0"/>
-  <rect x="6" y="6" width="52" height="52" rx="3" fill="#8B3427"/>
-  <rect x="10" y="10" width="44" height="44" rx="1.5" fill="none" stroke="#FAF7F0" stroke-width="1.2" stroke-opacity="0.45"/>
-  <text
-    x="32"
-    y="44"
-    text-anchor="middle"
-    font-family="'Songti SC', 'Noto Serif SC', 'STSong', serif"
-    font-size="34"
-    font-weight="600"
-    fill="#FAF7F0"
-  >马</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <title>東</title>
+  <rect width="600" height="600" rx="70" fill="#8b3427"/>
+  <g fill="none" stroke="#faf7f0" stroke-width="52" stroke-linecap="square">
+    <path d="M140 90 V184 H460 V90"/>
+    <path d="M300 80 V520"/>
+    <path d="M140 262 H460 V410 H140 Z"/>
+    <path d="M140 336 H460"/>
+    <path d="M140 530 V478 H460 V530"/>
+  </g>
 </svg>

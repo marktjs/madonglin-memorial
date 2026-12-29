@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>東林館</title>
+<defs><filter id="stone" x="-5%" y="-5%" width="110%" height="110%">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="7" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.22" numOctaves="2" seed="11" result="s"/>
+<feColorMatrix in="s" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -9 0 0 0 6.9" result="m"/>
+<feComposite in="d" in2="m" operator="in"/></filter></defs>
+<rect width="600" height="600" fill="#fbf7ee"/>
+<g filter="url(#stone)">
+<rect x="10" y="10" width="580" height="580" rx="22" fill="#a4302a"/><rect x="30" y="30" width="540" height="540" rx="10" fill="none" stroke="#fbf7ee" stroke-width="7"/>
+<g transform="translate(30 30) scale(0.9)" fill="none" stroke="#fbf7ee" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"><path d="M425 68 V288"/><path d="M360 74 C360 112 390 124 425 124 C460 124 490 112 490 74"/><path d="M356 158 Q356 144 370 144 H480 Q494 144 494 158 V212 Q494 226 480 226 H370 Q356 226 356 212 Z"/><path d="M356 185 H494"/><path d="M344 288 C344 254 380 244 425 244 C470 244 506 254 506 288"/><path d="M371 320 V536"/><path d="M333 326 C333 378 351 396 371 396 C391 396 409 378 409 326"/><path d="M333 536 C333 474 351 450 371 450 C391 450 409 474 409 536"/><path d="M479 320 V536"/><path d="M441 326 C441 378 459 396 479 396 C499 396 517 378 517 326"/><path d="M441 536 C441 474 459 450 479 450 C499 450 517 474 517 536"/><path d="M119 68 C106 102 90 126 68 148"/><path d="M119 68 C132 102 148 126 170 148"/><path d="M94 146 H144"/><path d="M119 180 L84 214 V306 H154 V214 Z"/><path d="M84 260 H154"/><path d="M84 306 V494 Q84 532 120 532 H166"/><path d="M160 362 C142 396 112 412 84 416"/><path d="M240 68 V104"/><path d="M188 204 V146 C188 116 210 104 240 104 C270 104 292 116 292 146 V204"/><path d="M208 196 V536"/><path d="M208 236 H250 C292 236 292 340 250 340 H208"/><path d="M208 374 H250 C296 374 296 508 250 508 H208"/></g>
+</g></svg>

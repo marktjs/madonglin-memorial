@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>馬東林</title>
+<defs><filter id="stone" x="-5%" y="-5%" width="110%" height="110%">
+<feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.08" numOctaves="2" seed="11" result="s"/>
+<feColorMatrix in="s" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -14 0 0 0 11.6" result="m"/>
+<feComposite in="d" in2="m" operator="in"/></filter></defs>
+<rect width="600" height="600" fill="#fbf7ee"/>
+<g filter="url(#stone)">
+<rect x="10" y="10" width="580" height="580" rx="10" fill="#a4302a"/>
+<g fill="none" stroke="#fbf7ee" stroke-width="28" stroke-linecap="square" stroke-linejoin="miter"><path d="M68 70 V103 H272 V70"/><path d="M170 62 V278"/><path d="M68 140 H272 V214 H68 Z"/><path d="M68 177 H272"/><path d="M68 278 V248 H272 V278"/><path d="M115 326 V540"/><path d="M70 330 V390 H160 V330"/><path d="M70 540 V434 H160 V540"/><path d="M225 326 V540"/><path d="M180 330 V390 H270 V330"/><path d="M180 540 V434 H270 V540"/><path d="M344 76 H530"/><path d="M344 76 V300 H428"/><path d="M428 76 V300"/><path d="M344 150 H530"/><path d="M344 224 H530"/><path d="M428 300 H530 V540 H506"/><path d="M344 372 H530"/><path d="M344 372 V540"/><path d="M386 372 V540"/><path d="M428 372 V540"/><path d="M470 372 V540"/></g>
+</g></svg>
