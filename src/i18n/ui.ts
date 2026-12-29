@@ -371,11 +371,11 @@ export const UI_TEXT = {
       eyebrow: '人物传记 · 逐句溯源',
       title: '马东林传',
       subtitle: {
-        text: '依据六件一手史料与一则二手研究节录编撰，并参照后人纪念文字与家族资料，分六章串联马东林生平与同时期杭州时局。',
+        text: '依据六件一手史料与一种研究著作的节录编撰，并参照后人纪念文字与家族资料，分六章串联马东林生平与同时期杭州时局。',
         origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-HZ-001、MDL-HZ-002）',
       } as CitedText,
       note: {
-        text: '生年、籍贯、刑场等仅见于1983年墓碑的内容均注明出处；不同立场之报道、清党当事者日记及后人研究著作均注明来源与视角；与当时史料不合处以史料为准，家族记忆与纪实文学内容在句中标明。',
+        text: '生年、籍贯、刑场等未见于本馆所收1920年代史料，出自1983年墓碑等后出文字，均注明出处；立场不同的报道、清党当事人的日记和后人研究著作，均注明来源与视角。各说不合时以当时史料为准，家族记忆与纪实文学的内容在句中标明。',
         origin: '本站编纂体例',
       } as CitedText,
       tocLabel: '章节目录',
@@ -671,11 +671,11 @@ export const UI_TEXT = {
       eyebrow: 'Editorial Monograph · Sentence-Cited',
       title: 'Biography of Ma Donglin',
       subtitle: {
-        text: 'A six-chapter biography grounded strictly in six published primary sources and one secondary study excerpt, with reference to later commemorations and family material, situating Ma Donglin’s life within Hangzhou’s turbulent 1926–1928 history.',
+        text: 'A six-chapter biography based on six primary sources and excerpts from one scholarly study, with reference to later commemorations and family material, situating Ma Donglin’s life within Hangzhou’s turbulent 1926–1928 history.',
         origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-007, MDL-HZ-001 and MDL-HZ-002)',
       } as CitedText,
       note: {
-        text: 'Details known only from the 1983 tomb stele (birth year, native place, execution site) are cited as such; opposing newspaper accounts, a purge organizer’s diary, and secondary scholarship are labeled clearly by perspective; contemporary sources prevail, and family memory and documentary literature are identified in the sentence.',
+        text: 'Birth year, native place and execution site are not recorded in the 1920s sources held here; they come from the 1983 tomb stele and other later texts and are cited as such; opposing newspaper accounts, a purge organizer’s diary, and secondary scholarship are labeled clearly by perspective; contemporary sources prevail, and family memory and documentary literature are identified in the sentence.',
         origin: 'Archive editorial policy',
       } as CitedText,
       tocLabel: 'Chapters',

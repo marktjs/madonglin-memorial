@@ -776,7 +776,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     locationEn: 'Hangzhou',
     sentencesZh: [
       {
-        text: '3月30日职工联合会游行与总工会纠察队爆发冲突，双方均称对方先启衅并有伤亡；3月31日市民大会游行遭留守主任罗为雄及公安局长章烈所辖军警鸣枪驱散并捕人，杭州总工会发起总同盟罢工并致电武汉国民政府。',
+        text: '3月30日职工联合会游行与总工会纠察队爆发冲突，双方均称对方先启衅并有伤亡；3月31日杭州总工会发起总同盟罢工并召开市民大会，会后请愿队伍遭留守主任罗为雄及公安局长章烈所辖军警鸣枪驱散，多人被捕，各团体代表随后致电武汉国民政府。',
         origin: '《时事新报》1927年4月3日第一张第四版各稿（MDL-DOC-001）；李云汉《从容共到清党》第十章第三节（MDL-HZ-001）',
       },
       {
@@ -786,7 +786,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     ],
     sentencesEn: [
       {
-        text: 'On March 30, clashes broke out between the marching Workers’ Federation and General Labor Union pickets with casualties reported; on March 31, troops and police under garrison chief Luo Weixiong and Public Security Director Zhang Lie opened fire to disperse the civic demonstration and made arrests, triggering a general strike and a telegram to Wuhan.',
+        text: 'On March 30, clashes broke out between the marching Workers’ Federation and General Labor Union pickets with casualties reported; on March 31 the union began a general strike and held a mass meeting, after which troops and police under Luo Weixiong, rear-headquarters director of the Eastern Route Army, and Public Security Director Zhang Lie fired to disperse the petitioners and made arrests; delegates of the city’s organizations then telegraphed Wuhan.',
         origin: 'Shishi Xinbao, April 3, 1927 (MDL-DOC-001); Li Yunhan, ch. 10 §3 (MDL-HZ-001)',
       },
       {

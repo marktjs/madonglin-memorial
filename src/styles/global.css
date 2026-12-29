@@ -9,9 +9,9 @@
   --bg-mount: #ffffff;
   --bg-tint: rgba(139, 52, 39, 0.045);
 
-  --ink-primary: #1d1b18;
-  --ink-secondary: #5c564d;
-  --ink-muted: #8a8276;
+  --ink-primary: #161411;
+  --ink-secondary: #453f37;
+  --ink-muted: #696257;
 
   --accent-cinnabar: #8b3427;
   --accent-cinnabar-dark: #6e261b;
@@ -36,8 +36,8 @@
   --rule-light: #ded7c8;
   --rule-strong: #c9c0af;
 
-  --font-serif-zh: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
-  --font-serif-en: "Newsreader", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-serif-zh: "Noto Serif SC Variable", "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --font-serif-en: "Newsreader Variable", "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --container-width: 1080px;
@@ -90,8 +90,18 @@ body {
 
 html[lang="zh-Hans"] body {
   font-family: var(--font-serif-zh), var(--font-serif-en);
+  font-weight: 500;
   line-height: 1.84;
   letter-spacing: 0.012em;
+}
+
+/* Heavy newspaper-style headings on Chinese pages */
+html[lang="zh-Hans"] :is(h1, .page-title, .detail-title, .section-title, .brand-title) {
+  font-weight: 900;
+}
+
+html[lang="zh-Hans"] :is(h2, h3, .directory-card-title, .catalog-title, .timeline-title, .prose h2, .prose h3) {
+  font-weight: 800;
 }
 
 img {
@@ -202,6 +212,14 @@ input {
   font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--ink-primary);
+}
+
+/* Site name on Chinese pages, drawn as an image (see design/logo-drafts/make_masthead.py) */
+.brand-masthead {
+  width: 211px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 3px;
 }
 
 .brand-subtitle {
@@ -2481,6 +2499,10 @@ a.summary-link {
 
   .brand-text {
     min-width: 0;
+  }
+
+  .brand-masthead {
+    width: 176px;
   }
 
   .brand-title {

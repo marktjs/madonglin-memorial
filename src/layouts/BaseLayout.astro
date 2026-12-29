@@ -1,6 +1,7 @@
 ---
 import SealLogo from '../components/SealLogo.astro';
 import { getCollection } from 'astro:content';
+import '../styles/fonts.css';
 import '../styles/global.css';
 import OriginTag from '../components/OriginTag.astro';
 import { UI_TEXT, assetPath, localePath, numberedCategories, switchLocalePath, type Locale } from '../i18n/ui';
@@ -55,13 +56,6 @@ const menuCategories = numberedCategories(held.map((e) => e.data.category));
     <link rel="alternate" hreflang="zh-Hans" href={zhCanonical} />
     <link rel="alternate" hreflang="en" href={enCanonical} />
     <link rel="alternate" hreflang="x-default" href={zhCanonical} />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Noto+Serif+SC:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
   </head>
   <body id="top">
     <header class="site-header">
@@ -69,7 +63,11 @@ const menuCategories = numberedCategories(held.map((e) => e.data.category));
         <a class="brand" href={localePath(locale, '/')}>
           <SealLogo />
           <span class="brand-text">
-            <span class="brand-title">{t.siteTitle}</span>
+            {locale === 'zh' ? (
+              <img class="brand-masthead" src={assetPath('/masthead.svg')} alt={t.siteTitle} width="211" height="24" />
+            ) : (
+              <span class="brand-title">{t.siteTitle}</span>
+            )}
             <span class="brand-subtitle">{t.siteSubtitle}</span>
           </span>
         </a>
