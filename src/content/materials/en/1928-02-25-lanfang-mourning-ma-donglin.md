@@ -70,6 +70,10 @@ The essay is signed “Lan Fang,” that is, Zhuo Lanfang; the publication is no
 
 The arrest date the essay gives, the 28th day of the 12th lunar month, is January 20, 1928. <cite class="origin-tag">[Origin: Lunar-to-Gregorian calendar conversion]</cite>
 
+Shibao of January 27, 1928 calls Ma Donglin “a well-known figure in the locality,” which agrees with the essay’s account of several thousand peasants organized and of peasants praying and weeping for Ma. <cite class="origin-tag">[Origin: MDL-BIO-001 compared with MDL-DOC-009]</cite>
+
+Shibao also describes a grave-hill owner with ample savings, while the essay speaks of a “bankrupt” petty-bourgeois family. The lawsuit and the two hired hands in the essay suggest that the family may still have had some property, but the two accounts of its circumstances do not fully agree. <cite class="origin-tag">[Origin: MDL-BIO-001 compared with MDL-DOC-009; the point about property is an inference]</cite>
+
 ## Full Verbatim Transcription (Traditional Chinese)
 
 > **我們的死者**

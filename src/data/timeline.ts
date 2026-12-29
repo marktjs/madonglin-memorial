@@ -1351,6 +1351,10 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
       },
       {
+        text: '《时报》1月27日报道，二十日下午公安局派探员十名到岳坟，捕获马东林等三人，解送特种刑庭；日期与悼文相合，时辰和人数不同。',
+        origin: '《时报》1928年1月27日第一张第二版〈西湖岳坟马东林等被捕〉（MDL-DOC-009）；本馆据 MDL-BIO-001 比勘',
+      },
+      {
         text: '1月28日《民国日报》报道称，公安局长章烈据报西湖岳坟马东林家设有共党秘密机关，派队缉拿到局，“昨”（约1月27日）已解送特种刑庭讯办。',
         origin: '《民国日报》1928年1月28日第二张第三版〈杭州短简〉（MDL-DOC-004）',
       },
@@ -1369,6 +1373,10 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
       },
       {
+        text: 'Shibao reported on January 27 that on the afternoon of the 20th ten detectives were sent to Yuefen and seized Ma Donglin and two others, who were passed to the Special Criminal Court; the date agrees with the essay, the hour and number do not.',
+        origin: 'Shibao, Jan. 27, 1928, Sheet 1, p. 2, “Ma Donglin and Others of Yuefen, West Lake, Arrested” (MDL-DOC-009); compared with MDL-BIO-001',
+      },
+      {
         text: 'Minguo Ribao reported on January 28 that Public Security Director Zhang Lie raided Ma Donglin’s home at Yuefen, West Lake, and transferred the case to the Special Criminal Court “yesterday” (c. January 27).',
         origin: 'Minguo Ribao, January 28, 1928, Sheet 2, p. 3, “Hangzhou Briefs” (MDL-DOC-004)',
       },
@@ -1384,6 +1392,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     relatedMaterials: [
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
+      { archiveId: 'MDL-DOC-009', slugKey: '1928-01-27-shibao-arrest-report' },
       { archiveId: 'MDL-DOC-004', slugKey: '1928-01-28-minguo-ribao-arrest-report' },
     ],
   },
@@ -1406,8 +1415,12 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
       },
       {
-        text: '《时报》2月10日报道，五人经省政府委员会议决照准，当日下午在陆军监狱被枪决。',
-        origin: '《时报》1928年2月10日〈浙省鎗决共党五名〉（展板翻拍，MDL-DOC-008）',
+        text: '《时报》2月10日报道，五人经省政府委员会议议决照准，当日下午在陆军监狱被枪决。',
+        origin: '《时报》1928年2月10日第一张第二版〈浙省鎗决共党五名〉（MDL-DOC-008）',
+      },
+      {
+        text: '《申报》同日刊出同一份布告，记布告于2月9日宣布，并称马东林“曾經通緝在逃”。',
+        origin: '《申报》1928年2月10日第9版〈浙省又枪毙共党五名〉（MDL-DOC-010）',
       },
 
     ],
@@ -1421,12 +1434,17 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       },
       {
         text: 'Shibao reported on February 10 that the provincial government committee approved the executions and the five were shot at the Army Prison that afternoon.',
-        origin: 'Shibao, Feb. 10, 1928, “Five Communists Shot in Zhejiang” (photograph of an exhibition panel; MDL-DOC-008)',
+        origin: 'Shibao, Feb. 10, 1928, Sheet 1, p. 2, “Five Communists Shot in Zhejiang” (MDL-DOC-008)',
+      },
+      {
+        text: 'Shenbao printed the same notice that day, says it was announced on February 9, and describes Ma as having been “wanted and at large.”',
+        origin: 'Shenbao, Feb. 10, 1928, p. 9, “Five More Communists Shot in Zhejiang” (MDL-DOC-010)',
       },
 
     ],
     relatedMaterials: [
       { archiveId: 'MDL-DOC-008', slugKey: '1928-02-10-shibao-execution-report' },
+      { archiveId: 'MDL-DOC-010', slugKey: '1928-02-10-shenbao-execution-report' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
     ],

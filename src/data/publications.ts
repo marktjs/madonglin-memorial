@@ -759,12 +759,20 @@ export const PUBLICATIONS: Publication[] = [
       "Shibao"
     ],
     "records": [
+      "1928-01-27-shibao-arrest-report",
       "1928-02-10-shibao-execution-report",
       "huang-renke-lujun-jianyu",
       "family-memory-ma-ping"
     ],
     "people": [
       "ma-donglin",
+      "zhang-qiuren",
+      "ye-tiandi",
+      "men-qichong",
+      "shen-zhitian",
+      "qian-xiqiao",
+      "zhang-lie",
+      "jin-ran",
       "ma-ping"
     ],
     "zh": [
@@ -789,6 +797,44 @@ export const PUBLICATIONS: Publication[] = [
       {
         "label": "维基百科：《时报》",
         "url": "https://zh.wikipedia.org/wiki/%E6%97%B6%E6%8A%A5%20%28%E4%B8%8A%E6%B5%B7%29"
+      }
+    ]
+  },
+  {
+    "slug": "shenbao",
+    "name": {
+      "zh": "《申报》",
+      "en": "Shenbao (Shun Pao)"
+    },
+    "aliases": [
+      "《申报》",
+      "Shenbao"
+    ],
+    "records": [
+      "1928-02-10-shenbao-execution-report"
+    ],
+    "people": [
+      "ma-donglin",
+      "zhang-qiuren",
+      "ye-tiandi",
+      "men-qichong",
+      "shen-zhitian",
+      "qian-xiqiao"
+    ],
+    "zh": [
+      {"text":"1872年4月30日创刊于上海，原名《申江新报》，创办人为英国商人安纳斯脱·美查。","origin":"维基百科《申报》条目","originUrl":"https://zh.wikipedia.org/wiki/%E7%94%B3%E6%8A%A5"},
+      {"text":"1912年转售予史量才等人，1915年起由史量才独资经营。","origin":"维基百科《申报》条目","originUrl":"https://zh.wikipedia.org/wiki/%E7%94%B3%E6%8A%A5"},
+      {"text":"1949年5月27日停刊，共出25599号。","origin":"维基百科《申报》条目","originUrl":"https://zh.wikipedia.org/wiki/%E7%94%B3%E6%8A%A5"}
+    ],
+    "en": [
+      {"text":"Founded in Shanghai on April 30, 1872 by the British merchant Ernest Major, originally as Shenjiang Xinbao.","origin":"Chinese Wikipedia, “Shenbao”","originUrl":"https://zh.wikipedia.org/wiki/%E7%94%B3%E6%8A%A5"},
+      {"text":"It was sold to Shi Liangcai and partners in 1912, and Shi was sole owner from 1915.","origin":"Chinese Wikipedia, “Shenbao”","originUrl":"https://zh.wikipedia.org/wiki/%E7%94%B3%E6%8A%A5"},
+      {"text":"It ceased publication on May 27, 1949, with issue no. 25,599.","origin":"Chinese Wikipedia, “Shenbao”","originUrl":"https://zh.wikipedia.org/wiki/%E7%94%B3%E6%8A%A5"}
+    ],
+    "links": [
+      {
+        "label": "维基百科：《申报》",
+        "url": "https://zh.wikipedia.org/wiki/%E7%94%B3%E6%8A%A5"
       }
     ]
   },

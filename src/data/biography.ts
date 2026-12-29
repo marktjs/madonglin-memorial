@@ -56,6 +56,28 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
         },
       ],
+      [
+        {
+          text: '关于马东林的家业和名望，1928年1月27日《时报》的被捕报道称，他是岳坟当地的坟山业主，“既富積蓄、尤爲地方上之著名人物”。',
+          origin: '《时报》1928年1月27日第一张第二版〈西湖岳坟马东林等被捕〉（MDL-DOC-009）',
+        },
+        {
+          text: '据家族记忆，这里的“坟山”指岳坟的后山。',
+          origin: '马氏家族成员口述（本馆资料提供者转述）',
+        },
+        {
+          text: '“地方上之著名人物”一语，可与悼文相互印证：悼文记他组织了几千名农民，农民听说他被捕，天天为他求神祷祝，听说他被枪决，都为他痛哭流涕。',
+          origin: '《时报》1928年1月27日第一张第二版〈西湖岳坟马东林等被捕〉（MDL-DOC-009）；卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）',
+        },
+        {
+          text: '家业方面，悼文虽称他家已经“破產”，仍把它归入小资产阶级，并记他家曾与人涉讼，被捕者中又有两名雇工；由此推测，马家可能仍有一些产业，与坟山业主之说并不相悖。',
+          origin: '卓兰芳〈悼马东林同志〉（1928年2月25日），第29—30页（MDL-BIO-001）；推测为本馆据 MDL-DOC-009 比勘',
+        },
+        {
+          text: '不过，“破產”与“既富積蓄”仍有出入：悼文出自同志之手，报道则依据公安局一方的消息，实际家境尚待地契、税册等材料查证。',
+          origin: '本馆据 MDL-BIO-001 与 MDL-DOC-009 比勘',
+        },
+      ],
     ],
     paragraphsEn: [
       [
@@ -94,12 +116,35 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
         },
       ],
+      [
+        {
+          text: 'On his property and standing, Shibao’s report of the arrest on January 27, 1928 calls him the owner of grave-hill land at Yuefen, a man “with ample savings, and moreover a well-known figure in the locality.”',
+          origin: 'Shibao, Jan. 27, 1928, Sheet 1, p. 2, “Ma Donglin and Others of Yuefen, West Lake, Arrested” (MDL-DOC-009)',
+        },
+        {
+          text: 'According to family memory, the “grave-hill” was the hill behind the Yue Fei tomb.',
+          origin: 'Ma family members’ account, relayed by the archive’s contributor',
+        },
+        {
+          text: 'On his being well known, the newspaper and the memorial essay support each other: the essay says that he organized several thousand peasants, who prayed for him every day after hearing of his arrest and wept bitterly when they heard he had been shot.',
+          origin: 'Shibao, Jan. 27, 1928, Sheet 1, p. 2, “Ma Donglin and Others of Yuefen, West Lake, Arrested” (MDL-DOC-009); Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001)',
+        },
+        {
+          text: 'On property, the essay calls the family “bankrupt” but still petty-bourgeois, mentions its lawsuit with others, and lists two hired hands among those arrested; the family may therefore still have had some property, which would be compatible with owning the grave-hill.',
+          origin: 'Zhuo Lanfang, “Mourning Comrade Ma Donglin” (Feb. 25, 1928), pp. 29–30 (MDL-BIO-001); archive inference from comparison with MDL-DOC-009',
+        },
+        {
+          text: '“Bankrupt” and “ample savings” still do not agree: the essay was written by a comrade, while the newspaper relied on information from the police side, and the family’s real circumstances remain to be checked against land deeds or tax registers.',
+          origin: 'MDL-BIO-001 compared with MDL-DOC-009',
+        },
+      ],
     ],
     relatedMaterials: [
       { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
+      { archiveId: 'MDL-DOC-009', slugKey: '1928-01-27-shibao-arrest-report' },
     ],
   },
   {
@@ -249,11 +294,11 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       [
         {
           text: '4月1日下午三时，代表团赴国民革命军总司令部谒见蒋总司令，请求撤换公安局长章烈，封闭职工联合会，并拘捕杜震卿（次日同报作“杜震乡”）等四人。',
-          origin: '《时事新报》1927年4月2日第二张第一版〈杭州总工会代表来沪〉（MDL-DOC-003）；职官考订据中文维基百科〈马文车〉',
+          origin: '《时事新报》1927年4月2日第二张第一版〈杭州总工会代表来沪〉（MDL-DOC-003）；姓名据《时报》1927年4月3日',
         },
         {
-          text: '蒋氏因军务繁忙，由“马秘书处长”代见，答应转达；原报未写其全名，本馆据1927年总司令部职官推测为马文车。',
-          origin: '《时事新报》1927年4月2日第二张第一版〈杭州总工会代表来沪〉（MDL-DOC-003）；职官考订据中文维基百科〈马文车〉',
+          text: '蒋氏因军务繁忙，由“马秘书处长”代见，答应转达；原报未写其全名，《时报》4月3日记代见者为秘书长马文车。',
+          origin: '《时事新报》1927年4月2日第二张第一版〈杭州总工会代表来沪〉（MDL-DOC-003）；姓名据《时报》1927年4月3日',
         },
         {
           text: '4月2日下午四时，代表团在上海总工会议事厅招待新闻记者，由梁子光陈述事变经过。',
@@ -313,11 +358,11 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       [
         {
           text: 'At 3:00 p.m. on April 1, the delegation called at General Headquarters in Shanghai to ask Chiang Kai-shek to dismiss Zhang Lie, close the Workers’ Federation, and arrest Du Zhenqing (printed “Du Zhenxiang” the next day) and three others.',
-          origin: 'Shishi Xinbao, April 2, 1927, Sheet 2, p. 1 (MDL-DOC-003); identification cross-checked with Chinese Wikipedia (“马文车”)',
+          origin: 'Shishi Xinbao, April 2, 1927, Sheet 2, p. 1 (MDL-DOC-003); name from Shibao, April 3, 1927',
         },
         {
-          text: 'Chiang being occupied with military affairs, Secretariat Chief Ma received them and agreed to pass on their requests; the report gives no personal name, and the archive infers from the headquarters’ 1927 officeholders that he was Ma Wenche.',
-          origin: 'Shishi Xinbao, April 2, 1927, Sheet 2, p. 1 (MDL-DOC-003); identification cross-checked with Chinese Wikipedia (“马文车”)',
+          text: 'Chiang being occupied with military affairs, Secretariat Chief Ma received them and agreed to pass on their requests; the report gives no personal name, but Shibao of April 3 names the man who received them as Secretary-General Ma Wenche.',
+          origin: 'Shishi Xinbao, April 2, 1927, Sheet 2, p. 1 (MDL-DOC-003); name from Shibao, April 3, 1927',
         },
         {
           text: 'At 4:00 p.m. on April 2, the delegates met the press at the Shanghai General Labor Union assembly hall, where Liang Ziguang described the events.',
@@ -579,6 +624,18 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           text: '章烈正是1927年4月杭州代表团请求撤换的公安局长；这则短讯没有写明被捕者的姓名、人数和缉拿日期。',
           origin: '《民国日报》1928年1月28日第二张第三版〈杭州短简〉（MDL-DOC-004）；章烈关联见 MDL-DOC-001、MDL-DOC-003',
         },
+        {
+          text: '1月27日《时报》对抓捕经过记得更详细：二十日下午，公安局据密探报告，由局长章一定（即章烈）、侦探长金然派探员十名到岳坟，捕获马东林等三人，略加审讯后解送特种刑庭。',
+          origin: '《时报》1928年1月27日第一张第二版〈西湖岳坟马东林等被捕〉（MDL-DOC-009）；章烈字一定，据〈黄埔军校第一二期步科考官章烈〉，抗日战争纪念网',
+        },
+        {
+          text: '《时报》所记日期与悼文相合，时辰和人数则不同：悼文记在晚上，被捕五人；报道没有写明另外两人的姓名。',
+          origin: '《时报》1928年1月27日第一张第二版〈西湖岳坟马东林等被捕〉（MDL-DOC-009）；本馆据 MDL-BIO-001 比勘',
+        },
+        {
+          text: '《时报》又称马东林是当地坟山业主、地方上的著名人物，与悼文的比照见第一章。',
+          origin: '《时报》1928年1月27日第一张第二版〈西湖岳坟马东林等被捕〉（MDL-DOC-009）',
+        },
       ],
       [
         {
@@ -618,12 +675,16 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '杭州南山烈士陵园马东林墓碑背面〈马东林烈士简历〉（杭州市人民政府1983年6月，MDL-SITE-002）',
         },
         {
-          text: '1928年2月10日《时报》也报道，五人于2月8日下午在陆军监狱被枪决，此前由特种刑庭庭长钱西樵呈请，经省政府委员会议决照准。',
-          origin: '《时报》1928年2月10日〈浙省鎗决共党五名〉（展板翻拍，MDL-DOC-008）',
+          text: '1928年2月10日《时报》也报道，五人于2月8日下午在陆军监狱被枪决，此前由特种刑庭庭长钱西樵呈请，经省政府委员会议议决照准。',
+          origin: '《时报》1928年2月10日第一张第二版〈浙省鎗决共党五名〉（MDL-DOC-008）',
         },
         {
           text: '《时报》所载特种刑庭布告称，马东林担任共产党农民运动，在史学章案内搜出的证据中被列为“在杭暴動之重要份子”，并曾容留钱独罕在家秘密活动；这是国民党当局的说法。',
-          origin: '《时报》1928年2月10日〈浙省鎗决共党五名〉（展板翻拍，MDL-DOC-008）',
+          origin: '《时报》1928年2月10日第一张第二版〈浙省鎗决共党五名〉（MDL-DOC-008）',
+        },
+        {
+          text: '《申报》同日也刊出这份布告，并记布告于2月9日宣布；从它的断句可知，“曾經通緝在逃”一语说的是马东林。',
+          origin: '《申报》1928年2月10日第9版〈浙省又枪毙共党五名〉（MDL-DOC-010）；本馆据 MDL-DOC-008 比勘',
         },
       ],
     ],
@@ -673,6 +734,18 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           text: 'Zhang Lie was the very official whose dismissal the Hangzhou delegation had sought in April 1927; the brief gives no names or number of those arrested, nor the date of the raid.',
           origin: 'Minguo Ribao, January 28, 1928, Sheet 2, p. 3 (MDL-DOC-004); Zhang Lie cross-ref to MDL-DOC-001 & MDL-DOC-003',
         },
+        {
+          text: 'Shibao of January 27 describes the arrest more fully: on the afternoon of the 20th, acting on a secret agent’s report, police chief Zhang Yiding (Zhang Lie) and chief detective Jin Ran sent ten detectives to Yuefen, who seized Ma Donglin and two others; after brief questioning they were sent to the Special Criminal Court.',
+          origin: 'Shibao, Jan. 27, 1928, Sheet 1, p. 2, “Ma Donglin and Others of Yuefen, West Lake, Arrested” (MDL-DOC-009); Yiding as Zhang Lie’s courtesy name from biography of Zhang Lie, Anti-Japanese War Memorial Net',
+        },
+        {
+          text: 'The date agrees with the essay, but the hour and the number do not: the essay says evening and five people arrested, and the newspaper does not name the other two.',
+          origin: 'Shibao, Jan. 27, 1928, Sheet 1, p. 2, “Ma Donglin and Others of Yuefen, West Lake, Arrested” (MDL-DOC-009); compared with MDL-BIO-001',
+        },
+        {
+          text: 'Shibao also calls Ma the owner of grave-hill land there and a well-known local figure; Chapter I compares this with the essay.',
+          origin: 'Shibao, Jan. 27, 1928, Sheet 1, p. 2, “Ma Donglin and Others of Yuefen, West Lake, Arrested” (MDL-DOC-009)',
+        },
       ],
       [
         {
@@ -713,16 +786,22 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
         },
         {
           text: 'Shibao also reported on February 10, 1928 that the five were shot at the Army Prison on the afternoon of February 8, after the head of the Special Criminal Court, Qian Xiqiao, had applied to the provincial government and its committee had approved.',
-          origin: 'Shibao, Feb. 10, 1928, “Five Communists Shot in Zhejiang” (photograph of an exhibition panel; MDL-DOC-008)',
+          origin: 'Shibao, Feb. 10, 1928, Sheet 1, p. 2, “Five Communists Shot in Zhejiang” (MDL-DOC-008)',
         },
         {
           text: 'The court’s notice, as printed in Shibao, says that Ma ran the Communist peasant movement, that evidence seized in the case of Shi Xuezhang named him as an important figure in a planned Hangzhou uprising, and that he had sheltered Qian Duhan at his home; this is the Kuomintang authorities’ account.',
-          origin: 'Shibao, Feb. 10, 1928, “Five Communists Shot in Zhejiang” (photograph of an exhibition panel; MDL-DOC-008)',
+          origin: 'Shibao, Feb. 10, 1928, Sheet 1, p. 2, “Five Communists Shot in Zhejiang” (MDL-DOC-008)',
+        },
+        {
+          text: 'Shenbao printed the same notice that day and says it was announced on February 9; its punctuation shows that the words “wanted and at large” refer to Ma.',
+          origin: 'Shenbao, Feb. 10, 1928, p. 9, “Five More Communists Shot in Zhejiang” (MDL-DOC-010); compared with MDL-DOC-008',
         },
       ],
     ],
     relatedMaterials: [
       { archiveId: 'MDL-DOC-008', slugKey: '1928-02-10-shibao-execution-report' },
+      { archiveId: 'MDL-DOC-009', slugKey: '1928-01-27-shibao-arrest-report' },
+      { archiveId: 'MDL-DOC-010', slugKey: '1928-02-10-shenbao-execution-report' },
       { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-DOC-006', slugKey: '1951-04-19-martyr-family-certificate' },
@@ -780,8 +859,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
       [
         {
-          text: '本传主要依据七件当时史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008、MDL-HZ-002；其中 MDL-DOC-002 为1929年重刊，MDL-DOC-008 为展板翻拍）与一种研究著作的节录（MDL-HZ-001），互相比勘写成。',
-          origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008、MDL-HZ-001、MDL-HZ-002）',
+          text: '本传主要依据九件当时史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008 至 MDL-DOC-010、MDL-HZ-002；其中 MDL-DOC-002 为1929年重刊）与一种研究著作的节录（MDL-HZ-001），互相比勘写成。',
+          origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002）',
         },
         {
           text: '本传并参考1983年墓碑碑文（MDL-SITE-002）、烈士证明书（MDL-DOC-006、MDL-DOC-007）、家族资料（MDL-MEM-001）和纪实文学《陆军监狱》（MDL-LIT-001）等后出文字。',
@@ -842,8 +921,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       ],
       [
         {
-          text: 'This biography rests mainly on seven contemporary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, MDL-DOC-008 and MDL-HZ-002; MDL-DOC-002 is a 1929 reprint and MDL-DOC-008 a photograph of an exhibition panel) and excerpts from one scholarly study (MDL-HZ-001), checked against one another.',
-          origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 to MDL-DOC-004, MDL-DOC-008, MDL-HZ-001, MDL-HZ-002)',
+          text: 'This biography rests mainly on nine contemporary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, MDL-DOC-008 through MDL-DOC-010, and MDL-HZ-002; MDL-DOC-002 is a 1929 reprint) and excerpts from one scholarly study (MDL-HZ-001), checked against one another.',
+          origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 to MDL-DOC-004, MDL-DOC-008 to MDL-DOC-010, MDL-HZ-001, MDL-HZ-002)',
         },
         {
           text: 'It also draws on later texts: the 1983 tomb stele (MDL-SITE-002), the martyr certificates (MDL-DOC-006, MDL-DOC-007), family material (MDL-MEM-001) and the documentary-literature book The Army Prison (MDL-LIT-001).',
@@ -865,6 +944,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
     ],
     relatedMaterials: [
       { archiveId: 'MDL-DOC-008', slugKey: '1928-02-10-shibao-execution-report' },
+      { archiveId: 'MDL-DOC-009', slugKey: '1928-01-27-shibao-arrest-report' },
+      { archiveId: 'MDL-DOC-010', slugKey: '1928-02-10-shenbao-execution-report' },
       { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-DOC-006', slugKey: '1951-04-19-martyr-family-certificate' },
       { archiveId: 'MDL-DOC-007', slugKey: '1983-martyr-certificate' },
@@ -888,6 +969,8 @@ export const ALL_BIOGRAPHY_REFS: TimelineMaterialRef[] = [
   { archiveId: 'MDL-DOC-003', slugKey: '1927-04-02-shishi-xinbao-delegation-arrival' },
   { archiveId: 'MDL-DOC-004', slugKey: '1928-01-28-minguo-ribao-arrest-report' },
   { archiveId: 'MDL-DOC-008', slugKey: '1928-02-10-shibao-execution-report' },
+  { archiveId: 'MDL-DOC-009', slugKey: '1928-01-27-shibao-arrest-report' },
+  { archiveId: 'MDL-DOC-010', slugKey: '1928-02-10-shenbao-execution-report' },
   { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
   { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
   { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },

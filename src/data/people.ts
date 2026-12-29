@@ -98,6 +98,8 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveEn: 'Archive subject · Hang County Peasant Association delegate & CCP Zhejiang peasant-movement organizer',
     archiveMentions: [
       {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》报道其于2月8日在陆军监狱被枪决，并录特种刑庭所列罪状。","noteEn":"Shibao reports Ma’s execution at the Army Prison on February 8 and prints the court’s charges."},
+      {"archiveId":"MDL-DOC-009","slugKey":"1928-01-27-shibao-arrest-report","noteZh":"《时报》报道其于1月20日下午在西湖岳坟被捕，同时被捕共三人。","noteEn":"Shibao reports that Ma was seized at Yuefen, West Lake, on the afternoon of January 20, one of three arrested."},
+      {"archiveId":"MDL-DOC-010","slugKey":"1928-02-10-shenbao-execution-report","noteZh":"《申报》报道其被枪决，所录布告称其曾经通缉在逃。","noteEn":"Shenbao reports the execution; the notice it prints says Ma had been wanted and at large."},
       {
         archiveId: 'MDL-HZ-001',
         slugKey: M_HZ_001,
@@ -286,6 +288,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveEn: 'CCP Zhejiang Provincial Committee secretary executed alongside Ma Donglin',
     archiveMentions: [
       {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》所载被枪决五人之一；布告称其曾任共产党上海区执行委员。","noteEn":"One of the five shot, according to Shibao; the notice says Zhang had served on the CCP Shanghai regional committee."},
+      {"archiveId":"MDL-DOC-010","slugKey":"1928-02-10-shenbao-execution-report","noteZh":"《申报》同日报道所载被枪决五人之一。","noteEn":"One of the five shot, according to Shenbao’s report of the same day."},
       {
         archiveId: 'MDL-BIO-001',
         slugKey: M_BIO_001,
@@ -343,6 +346,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveEn: 'Early CCP organizer and artist executed alongside Ma Donglin',
     archiveMentions: [
       {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》所载被枪决五人之一；布告称其任上虞县执行委员。","noteEn":"One of the five shot, according to Shibao; the notice says Ye served on the Shangyu county committee."},
+      {"archiveId":"MDL-DOC-010","slugKey":"1928-02-10-shenbao-execution-report","noteZh":"《申报》同日报道所载被枪决五人之一。","noteEn":"One of the five shot, according to Shenbao’s report of the same day."},
       {
         archiveId: 'MDL-BIO-001',
         slugKey: M_BIO_001,
@@ -411,6 +415,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveEn: 'CCP Hangzhou County Committee standing member executed alongside Ma Donglin',
     archiveMentions: [
       {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》作“赵晋先”，被枪决五人之一；布告称其为中央特派员，携款来杭。","noteEn":"Named Zhao Jinxian in Shibao, one of the five shot; the notice calls Zhao a special envoy of the central Party who brought funds to Hangzhou."},
+      {"archiveId":"MDL-DOC-010","slugKey":"1928-02-10-shenbao-execution-report","noteZh":"《申报》同日报道所载被枪决五人之一。","noteEn":"One of the five shot, according to Shenbao’s report of the same day."},
       {
         archiveId: 'MDL-BIO-001',
         slugKey: M_BIO_001,
@@ -471,6 +476,7 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveEn: 'CCP Hangzhou County Committee secretary executed alongside Ma Donglin',
     archiveMentions: [
       {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》作“沈似莲”，被枪决五人之一；布告称其主办救济在押共产党员事务。","noteEn":"Named Shen Silian in Shibao, one of the five shot; the notice says Shen ran relief for imprisoned Communists."},
+      {"archiveId":"MDL-DOC-010","slugKey":"1928-02-10-shenbao-execution-report","noteZh":"《申报》同日报道所载被枪决五人之一。","noteEn":"One of the five shot, according to Shenbao’s report of the same day."},
       {
         archiveId: 'MDL-MEM-001',
         slugKey: 'family-memory-ma-ping',
@@ -1000,8 +1006,8 @@ export const PEOPLE: PersonRecord[] = [
     slug: 'zhang-lie',
     nameZh: '章烈',
     nameEn: 'Zhang Lie',
-    aliasesZh: '原报繁体：章烈',
-    aliasesEn: 'Traditional: 章烈',
+    aliasesZh: '字一定；《时报》1928年1月27日作“章一定”',
+    aliasesEn: 'Courtesy name Yiding; “章一定” in Shibao, January 27, 1928',
     lifespanZh: '1889年—1945年',
     lifespanEn: '1889 – 1945',
     group: 'officials-opponents',
@@ -1009,6 +1015,8 @@ export const PEOPLE: PersonRecord[] = [
     roleInArchiveZh: '浙江省会公安局长（代表团请愿要求撤换对象）',
     roleInArchiveEn: 'Zhejiang Provincial Capital Public Security Director (target of dismissal petition)',
     archiveMentions: [
+      {"archiveId":"MDL-DOC-009","slugKey":"1928-01-27-shibao-arrest-report","noteZh":"《时报》作“章一定局长”，记其派探员到岳坟捕获马东林等三人。","noteEn":"Named as “Chief Zhang Yiding”; sent detectives who seized Ma Donglin and two others at Yuefen."},
+      {"archiveId":"MDL-DOC-004","slugKey":"1928-01-28-minguo-ribao-arrest-report","noteZh":"以市公安局长身份派队到马东林家缉拿。","noteEn":"As city police chief, sent a squad to make arrests at Ma Donglin’s home."},
       {
         archiveId: 'MDL-HZ-001',
         slugKey: M_HZ_001,
@@ -1040,6 +1048,7 @@ export const PEOPLE: PersonRecord[] = [
         originUrl: 'https://m.krzzjn.com/show-1495-73080.html',
       },
       {"text":"章烈字一定，杭州卸任后历任南京下关公安分局局长、武进及辉县县长，抗战时期任陕西行政督察专员，1941年因病辞职，后在西安病逝。","origin":"〈黄埔军校第一二期步科考官章烈〉，抗日战争纪念网，2018-05-09","originUrl":"https://m.krzzjn.com/show-1495-73080.html"},
+      {"text":"1928年1月下旬的两份报纸仍称他为杭州公安局长，与“1927年7月前后卸任”的说法不合，是否离任后复职待查。","origin":"《时报》1928年1月27日（MDL-DOC-009）；《民国日报》1928年1月28日（MDL-DOC-004）"},
       {"text":"中共党史文章记，1927年3月31日他率军警冲入杭州湖滨抗议集会企图强行解散。","origin":"张守刚〈马东林：“人囚西湖，卧薪尝胆”〉，中共浙江省委党史和文献研究室（中国军网英烈纪念堂转载，2024-03-26）","originUrl":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html"},
     ],
     summaryEn: [
@@ -1054,6 +1063,7 @@ export const PEOPLE: PersonRecord[] = [
         originUrl: 'https://m.krzzjn.com/show-1495-73080.html',
       },
       {"text":"Zhang Lie (courtesy name Yiding) later headed the Xiaguan police sub-bureau in Nanjing, served as magistrate of Wujin and Huixian, and was a regional inspector-commissioner in Shaanxi during the War of Resistance; he resigned for illness in 1941 and died in Xi’an.","origin":"Anti-Japanese War Memorial Net, May 9, 2018","originUrl":"https://m.krzzjn.com/show-1495-73080.html"},
+      {"text":"Two newspapers of late January 1928 still call him Hangzhou police chief, which does not fit the statement that he left office around July 1927; whether he returned to the post is unverified.","origin":"Shibao, January 27, 1928 (MDL-DOC-009); Minguo Ribao, January 28, 1928 (MDL-DOC-004)"},
       {"text":"A CCP party-history article records that on March 31, 1927 he led police into the protest rally at the Hangzhou lakeside and tried to break it up.","origin":"Zhang Shougang, biography of Ma Donglin, CCP Zhejiang Party History Research Office (China Military Online, Mar. 26, 2024)","originUrl":"http://www.81.cn/yljnt_208627/ylml/M_208642/16296654.html"},
     ],
     externalLinks: [
@@ -1125,11 +1135,32 @@ export const PEOPLE: PersonRecord[] = [
     ],
   },
   {
+    slug: 'jin-ran',
+    nameZh: '金然',
+    nameEn: 'Jin Ran',
+    group: 'officials-opponents',
+    wikiStatus: 'archive-only',
+    roleInArchiveZh: '杭州公安局侦探长（1928年1月）',
+    roleInArchiveEn: 'Chief detective, Hangzhou Public Security Bureau (January 1928)',
+    archiveMentions: [
+      {"archiveId":"MDL-DOC-009","slugKey":"1928-01-27-shibao-arrest-report","noteZh":"以侦探长身份与局长章一定派探员到岳坟捕人。","noteEn":"As chief detective, sent men with Chief Zhang Yiding to make the arrests at Yuefen."},
+    ],
+    summaryZh: [
+      {"text":"《时报》1928年1月27日报道，侦探长金然与公安局长章一定派探员十名到西湖岳坟，捕获马东林等三人。","origin":"《时报》1928年1月27日第一张第二版〈西湖岳坟马东林等被捕〉（MDL-DOC-009）"},
+      {"text":"其生平本馆尚未查到其他资料。","origin":"本馆编者说明"},
+    ],
+    summaryEn: [
+      {"text":"Shibao reported on January 27, 1928 that chief detective Jin Ran and police chief Zhang Yiding sent ten detectives to Yuefen, West Lake, who seized Ma Donglin and two others.","origin":"Shibao, Jan. 27, 1928, Sheet 1, p. 2, “Ma Donglin and Others of Yuefen, West Lake, Arrested” (MDL-DOC-009)"},
+      {"text":"The archive has found nothing else on Jin’s life.","origin":"Archive editorial note"},
+    ],
+    externalLinks: [],
+  },
+  {
     slug: 'ma-wenche',
-    nameZh: '马秘书处长（考：马文车）',
-    nameEn: 'Chief of Secretariat Ma (Ma Wenche)',
-    aliasesZh: '原报仅称「馬秘書處長 / 馬處長」；考订疑为马文车（号心竹）',
-    aliasesEn: 'Report prints “馬秘書處長” without given name; identified contextually as Ma Wenche',
+    nameZh: '马文车（马秘书处长）',
+    nameEn: 'Ma Wenche (Chief of Secretariat Ma)',
+    aliasesZh: '号心竹；《时事新报》仅称「馬秘書處長 / 馬處長」',
+    aliasesEn: 'Shishi Xinbao prints “馬秘書處長” without a given name',
     lifespanZh: '1890年—1961年8月',
     lifespanEn: '1890 – Aug. 1961',
     group: 'officials-opponents',
@@ -1155,6 +1186,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: '中文维基百科〈马文车〉及党史文化网资料',
         originUrl: 'https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6',
       },
+      {"text":"《时报》1927年4月3日报道同一次谒见，写明由“秘書長馬文車代見”，可证《时事新报》所称的马秘书处长就是马文车。","origin":"《时报》1927年4月3日","originUrl":"https://archive.org/details/shibao-1927.04.03"},
       {"text":"他1911年毕业于浙江两级师范学堂，后赴日本法政大学留学，1925年起在黄埔军校、广州及国民政府军事系统任职。","origin":"中文维基百科〈马文车〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6"},
       {"text":"1927年他曾设法营救被张静江逮捕的褚辅成、沈钧儒。","origin":"中文维基百科〈马文车〉","originUrl":"https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6"},
     ],
@@ -1169,6 +1201,7 @@ export const PEOPLE: PersonRecord[] = [
         origin: 'Chinese Wikipedia, “马文车”',
         originUrl: 'https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6',
       },
+      {"text":"Reporting the same visit, Shibao of April 3, 1927 says that Secretary-General Ma Wenche received the delegates, which confirms who Shishi Xinbao’s “Secretariat Chief Ma” was.","origin":"Shibao, April 3, 1927","originUrl":"https://archive.org/details/shibao-1927.04.03"},
       {"text":"He graduated from the Zhejiang Two-Level Normal School in 1911, studied at Hosei University in Japan, and from 1925 held posts at Whampoa, in Guangzhou and in the Nationalist military administration.","origin":"Chinese Wikipedia, “马文车”","originUrl":"https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6"},
       {"text":"In 1927 he tried to rescue Chu Fucheng and Shen Junru, who had been arrested on Zhang Jingjiang’s orders.","origin":"Chinese Wikipedia, “马文车”","originUrl":"https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%87%E8%BD%A6"},
     ],
@@ -7192,6 +7225,8 @@ export const PEOPLE: PersonRecord[] = [
     "roleInArchiveEn": "County head of Tongxiang and later military officer of the CCP Hang County Committee (per the family speech)",
     "archiveMentions": [
       {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》所载布告称马东林曾容留其在家，并记其当时已被枪决。","noteEn":"The notice in Shibao says Ma Donglin sheltered Qian at home and that Qian had already been shot."},
+      {"archiveId":"MDL-DOC-009","slugKey":"1928-01-27-shibao-arrest-report","noteZh":"同版所录布告称其为杭县执行委员，1月20日被处决。","noteEn":"A notice on the same page calls Qian a Hang County executive committee member, executed on January 20."},
+      {"archiveId":"MDL-DOC-010","slugKey":"1928-02-10-shenbao-execution-report","noteZh":"所录布告称马东林曾容留其在家。","noteEn":"The notice says Ma Donglin sheltered Qian at home."},
       {
         "archiveId": "MDL-MEM-001",
         "slugKey": "family-memory-ma-ping",
@@ -7232,16 +7267,20 @@ export const PEOPLE: PersonRecord[] = [
     "roleInArchiveEn": "Party to a Communist case named in the notice printed by Shibao",
     "archiveMentions": [
       {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"布告称其已被枪决，并在其案内搜出涉及马东林的证据。","noteEn":"The notice says Shi had been shot and that evidence concerning Ma Donglin was seized in the case."},
+      {"archiveId":"MDL-DOC-009","slugKey":"1928-01-27-shibao-arrest-report","noteZh":"同版所录布告称其为杭县常务委员，1月20日被处决。","noteEn":"A notice on the same page calls Shi a Hang County standing committee member, executed on January 20."},
+      {"archiveId":"MDL-DOC-010","slugKey":"1928-02-10-shenbao-execution-report","noteZh":"布告称在史学章等案内搜出涉及马东林的证据。","noteEn":"The notice says evidence concerning Ma Donglin was seized in the case of Shi and others."},
       {"archiveId":"MDL-MEM-001","slugKey":"family-memory-ma-ping","noteZh":"马平演讲稿引《时报》时提及。","noteEn":"Named where Ma Ping’s speech quotes Shibao."}
     ],
     "summaryZh": [
-      {"text":"《时报》1928年2月10日所载特种刑庭布告称，沈似莲曾与史学章共同工作，史学章当时已被枪决。","origin":"《时报》1928年2月10日〈浙省鎗决共党五名〉（展板翻拍，MDL-DOC-008）"},
-      {"text":"布告又称，在史学章案内搜出的证据中，马东林被列为在杭暴动的重要分子。","origin":"《时报》1928年2月10日〈浙省鎗决共党五名〉（展板翻拍，MDL-DOC-008）"},
+      {"text":"《时报》1928年2月10日所载特种刑庭布告称，沈似莲曾与史学章共同工作，史学章当时已被枪决。","origin":"《时报》1928年2月10日第一张第二版〈浙省鎗决共党五名〉（MDL-DOC-008）"},
+      {"text":"布告又称，在史学章案内搜出的证据中，马东林被列为在杭暴动的重要分子。","origin":"《时报》1928年2月10日第一张第二版〈浙省鎗决共党五名〉（MDL-DOC-008）"},
+      {"text":"《时报》1928年1月27日所录特种刑庭布告称，史学章任杭县常务委员，1月20日在陆军监狱被处决；这是国民党当局的说法。","origin":"《时报》1928年1月27日第一张第二版〈浙省鎗决共党七名续志〉（与 MDL-DOC-009 同版）"},
       {"text":"其生平本馆尚未查到其他资料。","origin":"本馆编者说明"}
     ],
     "summaryEn": [
-      {"text":"The Special Criminal Court’s notice printed in Shibao on February 10, 1928 says that Shen Silian had worked with Shi Xuezhang, who had by then been shot.","origin":"Shibao, Feb. 10, 1928, “Five Communists Shot in Zhejiang” (photograph of an exhibition panel; MDL-DOC-008)"},
-      {"text":"It also says that evidence seized in Shi’s case named Ma Donglin as an important figure in a planned Hangzhou uprising.","origin":"Shibao, Feb. 10, 1928, “Five Communists Shot in Zhejiang” (photograph of an exhibition panel; MDL-DOC-008)"},
+      {"text":"The Special Criminal Court’s notice printed in Shibao on February 10, 1928 says that Shen Silian had worked with Shi Xuezhang, who had by then been shot.","origin":"Shibao, Feb. 10, 1928, Sheet 1, p. 2, “Five Communists Shot in Zhejiang” (MDL-DOC-008)"},
+      {"text":"It also says that evidence seized in Shi’s case named Ma Donglin as an important figure in a planned Hangzhou uprising.","origin":"Shibao, Feb. 10, 1928, Sheet 1, p. 2, “Five Communists Shot in Zhejiang” (MDL-DOC-008)"},
+      {"text":"A Special Criminal Court notice printed in Shibao on January 27, 1928 calls Shi a standing committee member for Hang County, executed at the Army Prison on January 20; this is the Kuomintang authorities’ account.","origin":"Shibao, Jan. 27, 1928, Sheet 1, p. 2, follow-up on the seven Communists shot in Zhejiang (same page as MDL-DOC-009)"},
       {"text":"The archive has found nothing else on Shi’s life.","origin":"Archive editorial note"}
     ],
     "externalLinks": []
@@ -7375,6 +7414,7 @@ export const PEOPLE: PersonRecord[] = [
     "roleInArchiveEn": "Head of the Zhejiang Special Criminal Court",
     "archiveMentions": [
       {"archiveId":"MDL-DOC-008","slugKey":"1928-02-10-shibao-execution-report","noteZh":"《时报》记其以特种刑庭庭长身份呈请枪决五人。","noteEn":"Shibao says that Qian, as head of the Special Criminal Court, applied for the five executions."},
+      {"archiveId":"MDL-DOC-010","slugKey":"1928-02-10-shenbao-execution-report","noteZh":"《申报》记其呈请枪决五人。","noteEn":"Shenbao says that Qian applied for the five executions."},
       {
         "archiveId": "MDL-MEM-001",
         "slugKey": "family-memory-ma-ping",
