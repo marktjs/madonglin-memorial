@@ -166,6 +166,49 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     relatedMaterials: [],
   },
   {
+    track: 'ma',
+    yearLabelZh: '1924',
+    yearLabelEn: '1924',
+    dateZh: '年内',
+    dateEn: 'During 1924',
+    titleZh: '加入中国国民党（后出记载）',
+    titleEn: 'Joining the Kuomintang (Later Accounts)',
+    locationZh: '杭州',
+    locationEn: 'Hangzhou',
+    sentencesZh: [
+      {
+        text: '《陆军监狱》记马东林1924年加入国民党。',
+        origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第97—98页（MDL-LIT-001）',
+      },
+      {
+        text: '青芝坞长廊纪念文字亦记他1924年国共合作时期加入国民党。',
+        origin: '青芝坞长廊纪念文字（MDL-SITE-001）',
+      },
+      {
+        text: '卓兰芳1928年悼文未记此事，本馆尚未见当时史料印证。',
+        origin: '本馆据 MDL-BIO-001 比勘',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'The Army Prison says Ma Donglin joined the Kuomintang in 1924.',
+        origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 97–98 (MDL-LIT-001)',
+      },
+      {
+        text: 'The Qingzhiwu corridor memorial text also says he joined the Kuomintang in 1924, during the period of KMT–CCP cooperation.',
+        origin: 'Qingzhiwu corridor memorial text (MDL-SITE-001)',
+      },
+      {
+        text: 'Zhuo Lanfang’s 1928 essay does not mention this, and the archive has found no contemporary source for it.',
+        origin: 'Compared with MDL-BIO-001',
+      },
+    ],
+    relatedMaterials: [
+      { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
+      { archiveId: 'MDL-SITE-001', slugKey: 'qingzhiwu-corridor-plaque' },
+    ],
+  },
+  {
     track: 'hangzhou',
     yearLabelZh: '1925',
     yearLabelEn: '1925',
@@ -269,6 +312,10 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         origin: '马东林孙女马平整理《我的爷爷马东林》（2026年1月25日定稿，MDL-MEM-001）',
       },
       {
+        text: '《陆军监狱》亦记他1926年加入中国共产党，在灵隐、玉泉一带发展党员、建立秘密党组织。',
+        origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第97—98页（MDL-LIT-001）',
+      },
+      {
         text: '1926年冬，发展鸭兰村青年马国华加入中国共产党。',
         origin: '展板“中共鸭兰村支部成立”（照片见 MDL-MEM-001；展陈单位未显示）',
       },
@@ -279,11 +326,16 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         origin: '“My Grandfather Ma Donglin,” compiled by Ma Ping, Ma Donglin’s granddaughter (Jan. 25, 2026; MDL-MEM-001)',
       },
       {
+        text: 'The Army Prison likewise says he joined the Communist Party in 1926, and that he recruited members and built a clandestine organization around Lingyin and Yuquan.',
+        origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 97–98 (MDL-LIT-001)',
+      },
+      {
         text: 'In the winter of 1926 he recruited Ma Guohua, a young man of Yalan village, into the Party.',
         origin: 'Exhibition panel on the Yalan village branch (photograph in MDL-MEM-001; venue not shown)',
       },
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
     ],

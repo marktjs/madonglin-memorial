@@ -240,3 +240,4 @@ src/
 | 2026-12-28 | Timeline: added December 1926, 陈仪 and 周凤岐 going over to the Northern Expedition (both dates shown: novel Dec. 11, Wikipedia Dec. 20); people page for 陈仪. | `src/data/{timeline,people}.ts` |
 | 2026-12-28 | Timeline: added Feb. 23, 1927, the Zhejiang government affairs committee (10 members from the novel, p. 6); 宣中华 marked as CCP, 韩宝华’s membership marked unconfirmed. Also added earlier: 陈仪’s appointment as governor in the Oct. 1926 entry. | `src/data/timeline.ts` |
 | 2026-12-28 | Timeline Feb. 23, 1927 entry compared with 马叙伦 memoir p. 103 (two unnamed Communist members; other members differ) and 李云汉; card for 王廷扬. | `src/data/{timeline,people}.ts` |
+| 2026-12-28 | Timeline: added 1924 (joining the Kuomintang; novel and corridor text, no contemporary source) and the novel’s account to the 1926 CCP entry. Self-study stays in 1926, checked against the scan of the 1928 essay. | `src/data/timeline.ts` |
