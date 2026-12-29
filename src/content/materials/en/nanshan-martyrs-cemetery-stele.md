@@ -18,7 +18,7 @@ summaryOrigin: "Photograph of the stele inscription"
 
 <figure class="artifact-figure" id="photo-nanshan-cemetery-ma-donglin-stele">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/nanshan-cemetery-ma-donglin-stele.jpg" data-zoom-caption="Back of Martyr Ma Donglin’s tomb stele" data-zoom-alt="Back of Martyr Ma Donglin’s tomb stele">
-    <img src="/images/materials/nanshan-cemetery-ma-donglin-stele.jpg" alt="Back of Martyr Ma Donglin’s tomb stele" />
+    <img src="/images/materials/nanshan-cemetery-ma-donglin-stele.jpg" loading="lazy" alt="Back of Martyr Ma Donglin’s tomb stele" />
   </button>
   <figcaption class="artifact-caption">
     Back of Martyr Ma Donglin’s tomb stele <cite class="origin-tag">〔old photograph of the back of the stele, Nanshan Martyrs’ Cemetery, supplied by the archive’s contributor〕</cite>

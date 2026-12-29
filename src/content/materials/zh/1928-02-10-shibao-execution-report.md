@@ -22,13 +22,18 @@ addedOrder: 18
 ## 原报链接与局部影印
 
 <p>
+  <a class="download-pdf-link" href="https://github.com/marktjs/madonglin-memorial/raw/main/hisotry_materials/%E6%97%B6%E6%8A%A5/%E6%97%B6%E6%8A%A51928.02.10.pdf" target="_blank" rel="noopener noreferrer">下载整期原报 PDF（《时报》1928年2月10日，约 16 MB） ↗</a>
+  <cite class="origin-tag">〔来源：互联网档案馆（Internet Archive）所藏扫描件〕</cite>
+</p>
+
+<p>
   <a class="download-pdf-link" href="https://archive.org/details/shibao-1928.02.10" target="_blank" rel="noopener noreferrer">在互联网档案馆查看《时报》1928年2月10日原报 ↗</a>
   <cite class="origin-tag">〔来源：互联网档案馆（Internet Archive）所藏扫描件〕</cite>
 </p>
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shibao-1928-02-10-report-1.jpg" data-zoom-caption="〈浙省鎗决共党五名〉标题与前段" data-zoom-alt="〈浙省鎗决共党五名〉标题与前段">
-    <img src="/images/materials/shibao-1928-02-10-report-1.jpg" alt="〈浙省鎗决共党五名〉标题与前段" />
+    <img src="/images/materials/shibao-1928-02-10-report-1.jpg" loading="lazy" alt="〈浙省鎗决共党五名〉标题与前段" />
   </button>
   <figcaption class="artifact-caption">
     〈浙省鎗决共党五名〉标题与前段 <cite class="origin-tag"><cite class="origin-tag">〔来源：《时报》1928年2月10日第一张第二版〈浙省鎗决共党五名〉（MDL-DOC-008）〕</cite></cite>
@@ -37,7 +42,7 @@ addedOrder: 18
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shibao-1928-02-10-report-2.jpg" data-zoom-caption="〈浙省鎗决共党五名〉后段，含马东林一项" data-zoom-alt="〈浙省鎗决共党五名〉后段，含马东林一项">
-    <img src="/images/materials/shibao-1928-02-10-report-2.jpg" alt="〈浙省鎗决共党五名〉后段，含马东林一项" />
+    <img src="/images/materials/shibao-1928-02-10-report-2.jpg" loading="lazy" alt="〈浙省鎗决共党五名〉后段，含马东林一项" />
   </button>
   <figcaption class="artifact-caption">
     〈浙省鎗决共党五名〉后段，含马东林一项 <cite class="origin-tag"><cite class="origin-tag">〔来源：《时报》1928年2月10日第一张第二版〈浙省鎗决共党五名〉（MDL-DOC-008）〕</cite></cite>

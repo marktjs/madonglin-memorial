@@ -17,7 +17,7 @@ addedOrder: 13
 
 <figure class="artifact-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/martyr-certificate-1983.jpg" data-zoom-caption="1983年《革命烈士证明书》" data-zoom-alt="1983年《革命烈士证明书》">
-    <img src="/images/materials/martyr-certificate-1983.jpg" alt="1983年《革命烈士证明书》" />
+    <img src="/images/materials/martyr-certificate-1983.jpg" loading="lazy" alt="1983年《革命烈士证明书》" />
   </button>
   <figcaption class="artifact-caption">
     1983年《革命烈士证明书》 <cite class="origin-tag">〔中华人民共和国民政部《革命烈士证明书》（1983年）照片；本馆裁去含住址的存根栏〕</cite>

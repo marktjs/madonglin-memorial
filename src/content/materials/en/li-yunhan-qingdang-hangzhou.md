@@ -33,7 +33,7 @@ This section gathers the excerpts directly leading to and containing the wanted 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-qingdang-meeting.jpg" data-zoom-caption="Supervisory Committee meetings" data-zoom-alt="Supervisory Committee meetings">
-    <img src="/images/materials/li-yunhan-qingdang-meeting.jpg" alt="Supervisory Committee meetings" />
+    <img src="/images/materials/li-yunhan-qingdang-meeting.jpg" loading="lazy" alt="Supervisory Committee meetings" />
   </button>
   <figcaption class="artifact-caption">
     Supervisory Committee meetings <cite class="origin-tag">[Origin: Li Yunhan, “From Admitting the Communists to the Party Purge,” ch. 10 (e-book; page numbers to be checked)]</cite>
@@ -42,7 +42,7 @@ This section gathers the excerpts directly leading to and containing the wanted 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-qingdang-order.jpg" data-zoom-caption="Wanted order and list" data-zoom-alt="Wanted order and list">
-    <img src="/images/materials/li-yunhan-qingdang-order.jpg" alt="Wanted order and list" />
+    <img src="/images/materials/previews/li-yunhan-qingdang-order.jpg" loading="lazy" alt="Wanted order and list" />
   </button>
   <figcaption class="artifact-caption">
     Wanted order and list <cite class="origin-tag">[Origin: Li Yunhan, “From Admitting the Communists to the Party Purge,” ch. 10 (e-book; page numbers to be checked)]</cite>
@@ -88,7 +88,7 @@ The following excerpts provide contemporary background on the Eastern Route Army
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-dongluju-hangzhou.jpg" data-zoom-caption="Passages on Zhejiang and the taking of Hangzhou" data-zoom-alt="Passages on Zhejiang and the taking of Hangzhou">
-    <img src="/images/materials/li-yunhan-dongluju-hangzhou.jpg" alt="Passages on Zhejiang and the taking of Hangzhou" />
+    <img src="/images/materials/previews/li-yunhan-dongluju-hangzhou.jpg" loading="lazy" alt="Passages on Zhejiang and the taking of Hangzhou" />
   </button>
   <figcaption class="artifact-caption">
     Passages on Zhejiang and the taking of Hangzhou <cite class="origin-tag">[Origin: Li Yunhan, “From Admitting the Communists to the Party Purge,” chs. 9–10 (e-book; page numbers to be checked)]</cite>
@@ -97,7 +97,7 @@ The following excerpts provide contemporary background on the Eastern Route Army
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-dongluju-advance.jpg" data-zoom-caption="Passages on the advance toward Shanghai and Zhejiang" data-zoom-alt="Passages on the advance toward Shanghai and Zhejiang">
-    <img src="/images/materials/li-yunhan-dongluju-advance.jpg" alt="Passages on the advance toward Shanghai and Zhejiang" />
+    <img src="/images/materials/li-yunhan-dongluju-advance.jpg" loading="lazy" alt="Passages on the advance toward Shanghai and Zhejiang" />
   </button>
   <figcaption class="artifact-caption">
     Passages on the advance toward Shanghai and Zhejiang <cite class="origin-tag">[Origin: Li Yunhan, “From Admitting the Communists to the Party Purge,” chs. 9–10 (e-book; page numbers to be checked)]</cite>
@@ -106,7 +106,7 @@ The following excerpts provide contemporary background on the Eastern Route Army
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-qingdang-zhejiang.jpg" data-zoom-caption="Purge in Zhejiang" data-zoom-alt="Purge in Zhejiang">
-    <img src="/images/materials/li-yunhan-qingdang-zhejiang.jpg" alt="Purge in Zhejiang" />
+    <img src="/images/materials/previews/li-yunhan-qingdang-zhejiang.jpg" loading="lazy" alt="Purge in Zhejiang" />
   </button>
   <figcaption class="artifact-caption">
     Purge in Zhejiang <cite class="origin-tag">[Origin: Li Yunhan, “From Admitting the Communists to the Party Purge,” ch. 10 (e-book; page numbers to be checked)]</cite>
@@ -115,7 +115,7 @@ The following excerpts provide contemporary background on the Eastern Route Army
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-dongluju-purge.jpg" data-zoom-caption="Passages on the army and the purge" data-zoom-alt="Passages on the army and the purge">
-    <img src="/images/materials/li-yunhan-dongluju-purge.jpg" alt="Passages on the army and the purge" />
+    <img src="/images/materials/li-yunhan-dongluju-purge.jpg" loading="lazy" alt="Passages on the army and the purge" />
   </button>
   <figcaption class="artifact-caption">
     Passages on the army and the purge <cite class="origin-tag">[Origin: Li Yunhan, “From Admitting the Communists to the Party Purge,” chs. 9–10 (e-book; page numbers to be checked)]</cite>

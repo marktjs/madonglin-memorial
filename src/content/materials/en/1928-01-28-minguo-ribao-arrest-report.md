@@ -28,7 +28,7 @@ addedOrder: 5
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/minguo-ribao-1928-01-28-ma-donglin.jpg" data-zoom-caption="The item naming Ma Donglin" data-zoom-alt="The item naming Ma Donglin">
-    <img src="/images/materials/minguo-ribao-1928-01-28-ma-donglin.jpg" alt="The item naming Ma Donglin" />
+    <img src="/images/materials/minguo-ribao-1928-01-28-ma-donglin.jpg" loading="lazy" alt="The item naming Ma Donglin" />
   </button>
   <figcaption class="artifact-caption">
     The item naming Ma Donglin <cite class="origin-tag">[Origin: Minguo Ribao, January 28, 1928, Sheet 2, p. 3, “Hangzhou Briefs”]</cite>
@@ -37,7 +37,7 @@ addedOrder: 5
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/minguo-ribao-1928-01-28-hangzhou.jpg" data-zoom-caption="The “Hangzhou Briefs” column" data-zoom-alt="The “Hangzhou Briefs” column">
-    <img src="/images/materials/minguo-ribao-1928-01-28-hangzhou.jpg" alt="The “Hangzhou Briefs” column" />
+    <img src="/images/materials/previews/minguo-ribao-1928-01-28-hangzhou.jpg" loading="lazy" alt="The “Hangzhou Briefs” column" />
   </button>
   <figcaption class="artifact-caption">
     The “Hangzhou Briefs” column <cite class="origin-tag">[Origin: Minguo Ribao, January 28, 1928, Sheet 2, p. 3, “Hangzhou Briefs”]</cite>

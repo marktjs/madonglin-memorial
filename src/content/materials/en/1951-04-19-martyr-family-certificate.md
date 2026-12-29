@@ -18,7 +18,7 @@ addedOrder: 11
 
 <figure class="artifact-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/martyr-family-certificate-1951.jpg" data-zoom-caption="The original certificate" data-zoom-alt="The original certificate">
-    <img src="/images/materials/martyr-family-certificate-1951.jpg" alt="The original certificate" />
+    <img src="/images/materials/martyr-family-certificate-1951.jpg" loading="lazy" alt="The original certificate" />
   </button>
   <figcaption class="artifact-caption">
     The original certificate <cite class="origin-tag">〔Photograph of the original certificate〕</cite>

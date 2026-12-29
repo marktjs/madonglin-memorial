@@ -29,7 +29,7 @@ addedOrder: 4
     data-zoom-caption="Page 29: the essay opens on the left half; the right half ends an unrelated article"
     data-zoom-alt="Page 29: the essay opens on the left half; the right half ends an unrelated article"
   >
-    <img src="/images/materials/lanfang-1928-ma-donglin-p29.jpg" alt="Page 29: the essay opens on the left half; the right half ends an unrelated article" />
+    <img src="/images/materials/previews/lanfang-1928-ma-donglin-p29.jpg" loading="lazy" alt="Page 29: the essay opens on the left half; the right half ends an unrelated article" />
   </button>
   <figcaption class="artifact-caption">
     Page 29: the essay opens on the left half; the right half ends an unrelated article <cite class="origin-tag">[Origin: Photograph of the reproduction]</cite>
@@ -44,7 +44,7 @@ addedOrder: 4
     data-zoom-caption="Page 30: body of the essay and its date"
     data-zoom-alt="Page 30: body of the essay and its date"
   >
-    <img src="/images/materials/lanfang-1928-ma-donglin-p30.jpg" alt="Page 30: body of the essay and its date" />
+    <img src="/images/materials/previews/lanfang-1928-ma-donglin-p30.jpg" loading="lazy" alt="Page 30: body of the essay and its date" />
   </button>
   <figcaption class="artifact-caption">
     Page 30: body of the essay and its date <cite class="origin-tag">[Origin: Photograph of the reproduction]</cite>

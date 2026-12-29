@@ -1,3 +1,5 @@
+import { PEOPLE } from '../data/people';
+
 export type Locale = 'zh' | 'en';
 
 export type CategoryId =
@@ -480,7 +482,7 @@ export const UI_TEXT = {
       eyebrow: '关联人物',
       title: '人物志',
       subtitle: {
-        text: '汇集本馆已录入史料及报刊页面中提及的 163 位历史人物，并以不同颜色标示其维基百科词条与外部史料考证的收录状态。',
+        text: `汇集本馆已录入史料及报刊页面中提及的 ${PEOPLE.length} 位历史人物，并以不同颜色标示其维基百科词条与外部史料考证的收录状态。`,
         origin: '本站人物志目录与维基百科API检索',
       } as CitedText,
       cta: '浏览全部人物',
@@ -489,7 +491,7 @@ export const UI_TEXT = {
       eyebrow: '史料关联人物索引',
       title: '人物志',
       subtitle: {
-        text: '收录本馆已公布史料及报刊页面中提及的 163 位人物，逐人摘要可信公开信息并附来源链接。',
+        text: `收录本馆已公布史料及报刊页面中提及的 ${PEOPLE.length} 位人物，逐人摘要可信公开信息并附来源链接。`,
         origin: '本馆四件已公布一手史料及维基百科/权威网站检索',
       } as CitedText,
       legendTitle: '词条颜色图例（点击可筛选）',
@@ -519,6 +521,8 @@ export const UI_TEXT = {
         'source-authors': '史料作者',
       },
       searchPlaceholder: '搜索姓名、异写、身份或档号…',
+      indexTitle: '姓名索引（按拼音）',
+      indexAll: '全部',
       resultsCount: (shown: number, total: number) => `显示 ${shown} / ${total} 位人物`,
       emptyTitle: '暂无符合条件的人物',
       emptyDesc: {
@@ -780,7 +784,7 @@ export const UI_TEXT = {
       eyebrow: 'Historical Figures',
       title: 'People Index',
       subtitle: {
-        text: 'Catalogs 163 individuals named in the published primary sources and publication pages, color-coded by whether an independent Wikipedia article or external biographical reference exists.',
+        text: `Catalogs ${PEOPLE.length} individuals named in the published primary sources and publication pages, color-coded by whether an independent Wikipedia article or external biographical reference exists.`,
         origin: 'Archive People Index & Wikipedia API check',
       } as CitedText,
       cta: 'Explore all people',
@@ -789,7 +793,7 @@ export const UI_TEXT = {
       eyebrow: 'Cross-Referenced Directory',
       title: 'Historical Figures',
       subtitle: {
-        text: '163 individuals named in our published records and publication pages, with sourced summaries and verified external links.',
+        text: `${PEOPLE.length} individuals named in our published records and publication pages, with sourced summaries and verified external links.`,
         origin: 'Published archive records & Wikipedia / authoritative web search',
       } as CitedText,
       legendTitle: 'Wiki Coverage Color Legend (click to filter)',
@@ -819,6 +823,8 @@ export const UI_TEXT = {
         'source-authors': 'Source Authors',
       },
       searchPlaceholder: 'Search by name, alias, role, or archive ID…',
+      indexTitle: 'Name index (by surname)',
+      indexAll: 'All',
       resultsCount: (shown: number, total: number) => `Showing ${shown} of ${total} figures`,
       emptyTitle: 'No matching figures found',
       emptyDesc: {

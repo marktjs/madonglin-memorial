@@ -28,7 +28,7 @@ addedOrder: 5
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/minguo-ribao-1928-01-28-ma-donglin.jpg" data-zoom-caption="〈杭州短简〉中马东林一则" data-zoom-alt="〈杭州短简〉中马东林一则">
-    <img src="/images/materials/minguo-ribao-1928-01-28-ma-donglin.jpg" alt="〈杭州短简〉中马东林一则" />
+    <img src="/images/materials/minguo-ribao-1928-01-28-ma-donglin.jpg" loading="lazy" alt="〈杭州短简〉中马东林一则" />
   </button>
   <figcaption class="artifact-caption">
     〈杭州短简〉中马东林一则 <cite class="origin-tag">〔来源：《民国日报》民国十七年一月二十八日第二张第三版〈杭州短简〉〕</cite>
@@ -37,7 +37,7 @@ addedOrder: 5
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/minguo-ribao-1928-01-28-hangzhou.jpg" data-zoom-caption="〈杭州短简〉栏全貌" data-zoom-alt="〈杭州短简〉栏全貌">
-    <img src="/images/materials/minguo-ribao-1928-01-28-hangzhou.jpg" alt="〈杭州短简〉栏全貌" />
+    <img src="/images/materials/previews/minguo-ribao-1928-01-28-hangzhou.jpg" loading="lazy" alt="〈杭州短简〉栏全貌" />
   </button>
   <figcaption class="artifact-caption">
     〈杭州短简〉栏全貌 <cite class="origin-tag">〔来源：《民国日报》民国十七年一月二十八日第二张第三版〈杭州短简〉〕</cite>

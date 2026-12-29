@@ -29,7 +29,7 @@ addedOrder: 4
     data-zoom-caption="第29页：左半为〈悼马东林同志〉开篇，右半为前一篇文章结尾"
     data-zoom-alt="第29页：左半为〈悼马东林同志〉开篇，右半为前一篇文章结尾"
   >
-    <img src="/images/materials/lanfang-1928-ma-donglin-p29.jpg" alt="第29页：左半为〈悼马东林同志〉开篇，右半为前一篇文章结尾" />
+    <img src="/images/materials/previews/lanfang-1928-ma-donglin-p29.jpg" loading="lazy" alt="第29页：左半为〈悼马东林同志〉开篇，右半为前一篇文章结尾" />
   </button>
   <figcaption class="artifact-caption">
     第29页：左半为〈悼马东林同志〉开篇，右半为前一篇文章结尾 <cite class="origin-tag">〔来源：原件复制件照片〕</cite>
@@ -44,7 +44,7 @@ addedOrder: 4
     data-zoom-caption="第30页：〈悼马东林同志〉正文与署期"
     data-zoom-alt="第30页：〈悼马东林同志〉正文与署期"
   >
-    <img src="/images/materials/lanfang-1928-ma-donglin-p30.jpg" alt="第30页：〈悼马东林同志〉正文与署期" />
+    <img src="/images/materials/previews/lanfang-1928-ma-donglin-p30.jpg" loading="lazy" alt="第30页：〈悼马东林同志〉正文与署期" />
   </button>
   <figcaption class="artifact-caption">
     第30页：〈悼马东林同志〉正文与署期 <cite class="origin-tag">〔来源：原件复制件照片〕</cite>

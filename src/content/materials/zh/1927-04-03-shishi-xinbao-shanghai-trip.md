@@ -38,7 +38,7 @@ addedOrder: 1
     data-zoom-caption="报头〈杭州昨日已复业〉、〈东方社一日杭州电〉、〈沪杭甬铁路南站工会消息〉及本报编者按拼图（来源：《时事新报》民国十六年四月三日第一张第四版）"
     data-zoom-alt="杭州昨日已复业与东方社电讯拼图"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-03-headline.jpg" alt="《时事新报》杭州昨日已复业、东方社电及铁路消息局部拼图" />
+    <img src="/images/materials/previews/shishi-xinbao-1927-04-03-headline.jpg" loading="lazy" alt="《时事新报》杭州昨日已复业、东方社电及铁路消息局部拼图" />
   </button>
   <figcaption class="artifact-caption">
     报头〈杭州昨日已复业〉导语、〈东方社一日杭州电〉、〈沪杭甬铁路南站工会消息〉与本报编者按拼图（点击放大检视） <cite class="origin-tag">〔来源：《时事新报》民国十六年四月三日第一张第四版〕</cite>
@@ -53,7 +53,7 @@ addedOrder: 1
     data-zoom-caption="〈袭击总工会经过〉、〈总罢工决定办法〉与〈各团体致中央电〉局部影印（来源：《时事新报》民国十六年四月三日第一张第四版）"
     data-zoom-alt="袭击总工会经过与总罢工决定办法影印"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-03-strike-bg.jpg" alt="《时事新报》袭击总工会经过、总罢工决定办法及各团体致中央电局部影印" />
+    <img src="/images/materials/previews/shishi-xinbao-1927-04-03-strike-bg.jpg" loading="lazy" alt="《时事新报》袭击总工会经过、总罢工决定办法及各团体致中央电局部影印" />
   </button>
   <figcaption class="artifact-caption">
     〈袭击总工会经过〉、〈总罢工决定办法〉与〈各团体致中央电〉局部影印（点击放大检视） <cite class="origin-tag">〔来源：《时事新报》民国十六年四月三日第一张第四版〕</cite>
@@ -68,7 +68,7 @@ addedOrder: 1
     data-zoom-caption="〈来沪代表之报告〉局部影印（来源：《时事新报》民国十六年四月三日第一张第四版）"
     data-zoom-alt="来沪代表之报告局部影印"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-03-report.jpg" alt="《时事新报》来沪代表之报告局部影印" />
+    <img src="/images/materials/previews/shishi-xinbao-1927-04-03-report.jpg" loading="lazy" alt="《时事新报》来沪代表之报告局部影印" />
   </button>
   <figcaption class="artifact-caption">
     〈来沪代表之报告〉局部影印（点击放大检视） <cite class="origin-tag">〔来源：《时事新报》民国十六年四月三日第一张第四版〕</cite>
@@ -83,7 +83,7 @@ addedOrder: 1
     data-zoom-caption="〈代表上总司令文〉及末尾署名处局部拼图（来源：《时事新报》民国十六年四月三日第一张第四版）"
     data-zoom-alt="代表上总司令文及署名局部影印"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-03-petition.jpg" alt="《时事新报》代表上总司令文及署名局部影印" />
+    <img src="/images/materials/previews/shishi-xinbao-1927-04-03-petition.jpg" loading="lazy" alt="《时事新报》代表上总司令文及署名局部影印" />
   </button>
   <figcaption class="artifact-caption">
     〈代表上总司令文〉正文及末尾「杭縣農民協會馬東林」署名处局部拼图（点击放大检视） <cite class="origin-tag">〔来源：《时事新报》民国十六年四月三日第一张第四版〕</cite>
@@ -98,7 +98,7 @@ addedOrder: 1
     data-zoom-caption="〈另一方面之报告〉局部影印（大公通信社稿，来源：《时事新报》民国十六年四月三日第一张第四版）"
     data-zoom-alt="另一方面之报告局部影印"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-03-opposite.jpg" alt="《时事新报》另一方面之报告（大公通信社稿）局部影印" />
+    <img src="/images/materials/shishi-xinbao-1927-04-03-opposite.jpg" loading="lazy" alt="《时事新报》另一方面之报告（大公通信社稿）局部影印" />
   </button>
   <figcaption class="artifact-caption">
     〈另一方面之报告〉（大公通信社稿）局部影印（点击放大检视） <cite class="origin-tag">〔来源：《时事新报》民国十六年四月三日第一张第四版〕</cite>

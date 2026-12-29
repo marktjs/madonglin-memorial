@@ -38,7 +38,7 @@ addedOrder: 2
     data-zoom-caption="右：发文署名与〈中央监察委员会举发之共党名单〉标题；左：右下栏前五列（含馬東林、宓維琮、裘英、梁子光）（来源：《华北日报》民国十八年四月十二日第七版）"
     data-zoom-alt="中央监察委员会举发之共党名单马东林列名处拼图"
   >
-    <img src="/images/materials/huabei-ribao-1929-04-12-ma-donglin-list.jpg" alt="《华北日报》中央监察委员会举发之共党名单马东林列名处拼图" />
+    <img src="/images/materials/huabei-ribao-1929-04-12-ma-donglin-list.jpg" loading="lazy" alt="《华北日报》中央监察委员会举发之共党名单马东林列名处拼图" />
   </button>
   <figcaption class="artifact-caption">
     〈中央监察委员会举发之共党名单〉标题、发文署名及「馬東林」列名处拼图（点击放大检视） <cite class="origin-tag">〔来源：《华北日报》民国十八年四月十二日第七版〕</cite>

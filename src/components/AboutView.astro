@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import OriginTag from './OriginTag.astro';
+import SiteStats from './SiteStats.astro';
 import { PORTRAIT_SOURCE_URL, UI_TEXT, localePath, type Locale } from '../i18n/ui';
 
 interface Props {
@@ -90,20 +91,8 @@ const t = UI_TEXT[locale];
             首页目前暂用公开网络流传的马东林黑白历史照片作为首页主图，并另行制作了数字化上色版本供并置切换查看。
             <OriginTag locale={locale} origin="搜狐公开文章历史照片（2021-07-10）" href={PORTRAIT_SOURCE_URL} />
           </p>
-          <p>
-            若日后取得更清晰的馆藏或家族原照，可直接替换 <code>public/images/</code> 下的对应文件。
-            <OriginTag locale={locale} origin="本站维护说明（README.md）" />
-          </p>
 
-          <h2>后续增补方式</h2>
-          <p>
-            新增正式史料只需在 <code>src/content/materials/zh/</code> 与 <code>src/content/materials/en/</code> 中添加 Markdown 文件，并将扫描影像放入 <code>public/images/materials/</code> 即可。
-            <OriginTag locale={locale} origin="本站维护说明（README.md）" />
-          </p>
-          <p>
-            详细操作步骤与 <code>madonglin.syson.top</code> 部署方式请参阅根目录下的 <code>README.md</code>。
-            <OriginTag locale={locale} origin="本站维护说明（README.md）" />
-          </p>
+          <SiteStats locale={locale} />
 
           <p style="margin-top: 2.2em;">
             <a class="btn btn-primary" href={localePath(locale, '/archive/')}>浏览史料馆藏</a>
@@ -164,20 +153,8 @@ const t = UI_TEXT[locale];
             The homepage temporarily displays a publicly circulated monochrome historical portrait of Ma Donglin alongside a digital colorization for comparison.
             <OriginTag locale={locale} origin="Publicly circulated Sohu article photo (2021-07-10)" href={PORTRAIT_SOURCE_URL} />
           </p>
-          <p>
-            Once higher-resolution archival or family prints are available, overwrite the image files inside <code>public/images/</code>.
-            <OriginTag locale={locale} origin="Authoring guide (README.md)" />
-          </p>
 
-          <h2>Adding Future Materials</h2>
-          <p>
-            Add new entries by creating paired Markdown files inside <code>src/content/materials/zh/</code> and <code>src/content/materials/en/</code> and placing scans inside <code>public/images/materials/</code>.
-            <OriginTag locale={locale} origin="Authoring guide (README.md)" />
-          </p>
-          <p>
-            Full authoring and deployment steps for <code>madonglin.syson.top</code> are documented in <code>README.md</code>.
-            <OriginTag locale={locale} origin="Authoring guide (README.md)" />
-          </p>
+          <SiteStats locale={locale} />
 
           <p style="margin-top: 2.2em;">
             <a class="btn btn-primary" href={localePath(locale, '/archive/')}>Browse Archive</a>

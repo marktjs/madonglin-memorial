@@ -40,7 +40,7 @@ The transcription follows the traditional-character vertical original page by pa
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p01.jpg" data-zoom-caption="Page 1" data-zoom-alt="Page 1">
-    <img src="/images/materials/wu-zhihui-fangong-p01.jpg" alt="Page 1" />
+    <img src="/images/materials/wu-zhihui-fangong-p01.jpg" loading="lazy" alt="Page 1" />
   </button>
   <figcaption class="artifact-caption">
     Page 1 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 1]</cite>
@@ -57,7 +57,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p02.jpg" data-zoom-caption="Page 2" data-zoom-alt="Page 2">
-    <img src="/images/materials/wu-zhihui-fangong-p02.jpg" alt="Page 2" />
+    <img src="/images/materials/wu-zhihui-fangong-p02.jpg" loading="lazy" alt="Page 2" />
   </button>
   <figcaption class="artifact-caption">
     Page 2 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 2]</cite>
@@ -72,7 +72,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p03.jpg" data-zoom-caption="Page 3" data-zoom-alt="Page 3">
-    <img src="/images/materials/wu-zhihui-fangong-p03.jpg" alt="Page 3" />
+    <img src="/images/materials/wu-zhihui-fangong-p03.jpg" loading="lazy" alt="Page 3" />
   </button>
   <figcaption class="artifact-caption">
     Page 3 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 3]</cite>
@@ -87,7 +87,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p04.jpg" data-zoom-caption="Page 4" data-zoom-alt="Page 4">
-    <img src="/images/materials/wu-zhihui-fangong-p04.jpg" alt="Page 4" />
+    <img src="/images/materials/wu-zhihui-fangong-p04.jpg" loading="lazy" alt="Page 4" />
   </button>
   <figcaption class="artifact-caption">
     Page 4 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 4]</cite>
@@ -102,7 +102,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p05.jpg" data-zoom-caption="Page 5" data-zoom-alt="Page 5">
-    <img src="/images/materials/wu-zhihui-fangong-p05.jpg" alt="Page 5" />
+    <img src="/images/materials/wu-zhihui-fangong-p05.jpg" loading="lazy" alt="Page 5" />
   </button>
   <figcaption class="artifact-caption">
     Page 5 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 5]</cite>
@@ -125,7 +125,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p06.jpg" data-zoom-caption="Page 6" data-zoom-alt="Page 6">
-    <img src="/images/materials/wu-zhihui-fangong-p06.jpg" alt="Page 6" />
+    <img src="/images/materials/wu-zhihui-fangong-p06.jpg" loading="lazy" alt="Page 6" />
   </button>
   <figcaption class="artifact-caption">
     Page 6 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 6]</cite>
@@ -144,7 +144,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p07.jpg" data-zoom-caption="Page 7" data-zoom-alt="Page 7">
-    <img src="/images/materials/wu-zhihui-fangong-p07.jpg" alt="Page 7" />
+    <img src="/images/materials/wu-zhihui-fangong-p07.jpg" loading="lazy" alt="Page 7" />
   </button>
   <figcaption class="artifact-caption">
     Page 7 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 7]</cite>
@@ -159,7 +159,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p08.jpg" data-zoom-caption="Page 8" data-zoom-alt="Page 8">
-    <img src="/images/materials/wu-zhihui-fangong-p08.jpg" alt="Page 8" />
+    <img src="/images/materials/wu-zhihui-fangong-p08.jpg" loading="lazy" alt="Page 8" />
   </button>
   <figcaption class="artifact-caption">
     Page 8 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 8]</cite>
@@ -178,7 +178,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p09.jpg" data-zoom-caption="Page 9" data-zoom-alt="Page 9">
-    <img src="/images/materials/wu-zhihui-fangong-p09.jpg" alt="Page 9" />
+    <img src="/images/materials/wu-zhihui-fangong-p09.jpg" loading="lazy" alt="Page 9" />
   </button>
   <figcaption class="artifact-caption">
     Page 9 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 9]</cite>
@@ -193,7 +193,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p10.jpg" data-zoom-caption="Page 10" data-zoom-alt="Page 10">
-    <img src="/images/materials/wu-zhihui-fangong-p10.jpg" alt="Page 10" />
+    <img src="/images/materials/wu-zhihui-fangong-p10.jpg" loading="lazy" alt="Page 10" />
   </button>
   <figcaption class="artifact-caption">
     Page 10 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 10]</cite>
@@ -210,7 +210,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p11.jpg" data-zoom-caption="Page 11" data-zoom-alt="Page 11">
-    <img src="/images/materials/wu-zhihui-fangong-p11.jpg" alt="Page 11" />
+    <img src="/images/materials/wu-zhihui-fangong-p11.jpg" loading="lazy" alt="Page 11" />
   </button>
   <figcaption class="artifact-caption">
     Page 11 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 11]</cite>
@@ -229,7 +229,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p12.jpg" data-zoom-caption="Page 12" data-zoom-alt="Page 12">
-    <img src="/images/materials/wu-zhihui-fangong-p12.jpg" alt="Page 12" />
+    <img src="/images/materials/wu-zhihui-fangong-p12.jpg" loading="lazy" alt="Page 12" />
   </button>
   <figcaption class="artifact-caption">
     Page 12 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 12]</cite>
@@ -244,7 +244,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p13.jpg" data-zoom-caption="Page 13" data-zoom-alt="Page 13">
-    <img src="/images/materials/wu-zhihui-fangong-p13.jpg" alt="Page 13" />
+    <img src="/images/materials/wu-zhihui-fangong-p13.jpg" loading="lazy" alt="Page 13" />
   </button>
   <figcaption class="artifact-caption">
     Page 13 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 13]</cite>
@@ -259,7 +259,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Wu Zhihui fangong 
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p94.jpg" data-zoom-caption="Page 94" data-zoom-alt="Page 94">
-    <img src="/images/materials/wu-zhihui-fangong-p94.jpg" alt="Page 94" />
+    <img src="/images/materials/wu-zhihui-fangong-p94.jpg" loading="lazy" alt="Page 94" />
   </button>
   <figcaption class="artifact-caption">
     Page 94 <cite class="origin-tag">[Origin: Wu Zhihui fangong wenhui (Daidan Book Society, undated), p. 94]</cite>

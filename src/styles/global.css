@@ -121,6 +121,11 @@ input {
   color: inherit;
 }
 
+/* Elements hidden by search and filter scripts stay hidden whatever their display rule. */
+[hidden] {
+  display: none !important;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -2188,6 +2193,104 @@ a.summary-link {
   background-color: #ffffff;
 }
 
+/* About page: archive figures */
+.site-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin: 0 0 20px;
+}
+
+.site-stats > div {
+  padding: 14px 16px;
+  background-color: var(--bg-mount);
+  border: 1px solid var(--rule-light);
+  border-radius: var(--radius-sm);
+}
+
+.site-stats dt {
+  font-size: 14px;
+  color: var(--ink-secondary);
+}
+
+.site-stats dd {
+  margin: 2px 0 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* People page: search box with name index */
+.name-index-panel {
+  margin-bottom: 24px;
+  padding: 18px 20px;
+  background-color: var(--bg-mount);
+  border: 1px solid var(--rule-light);
+  border-radius: var(--radius-sm);
+}
+
+.name-index-search {
+  max-width: none;
+  margin-bottom: 14px;
+}
+
+.name-index-letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.name-index-letter {
+  min-width: 34px;
+  min-height: 34px;
+  padding: 4px 8px;
+  font-size: 14px;
+  color: var(--ink-secondary);
+  background: transparent;
+  border: 1px solid var(--rule-light);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.name-index-letter:hover {
+  border-color: var(--rule-strong);
+  color: var(--ink-primary);
+}
+
+.name-index-letter.is-active {
+  background-color: var(--ink-primary);
+  border-color: var(--ink-primary);
+  color: var(--bg-paper);
+}
+
+.name-index-list {
+  margin-top: 14px;
+}
+
+.name-index-row {
+  display: flex;
+  gap: 12px;
+  padding: 5px 0;
+  border-top: 1px solid var(--rule-light);
+}
+
+.name-index-heading {
+  flex: 0 0 20px;
+  font-weight: 700;
+  color: var(--accent-cinnabar);
+}
+
+.name-index-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  margin: 0;
+}
+
+.name-index-names a {
+  font-size: 15px;
+}
+
 .people-filter-stack {
   margin-bottom: 8px;
 }
@@ -2697,6 +2800,24 @@ a.summary-link {
     min-width: 0;
     max-width: none;
     width: 100%;
+  }
+
+  /* On phones the full name list opens once a letter is chosen or a search typed. */
+  .name-index-panel {
+    padding: 14px;
+  }
+
+  .name-index-list.is-idle {
+    display: none;
+  }
+
+  .name-index-letter {
+    min-width: 40px;
+    min-height: 40px;
+  }
+
+  .name-index-names a {
+    padding: 6px 0;
   }
 
   .search-input {

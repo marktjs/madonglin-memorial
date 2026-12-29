@@ -2,7 +2,7 @@
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import OriginTag from './OriginTag.astro';
-import { IN_GALLERY } from '../utils/images';
+import { IN_GALLERY, previewOf } from '../utils/images';
 import { CATEGORY_MAP, UI_TEXT, assetPath, localePath, type Locale } from '../i18n/ui';
 
 interface Props {
@@ -129,7 +129,7 @@ const alternateHref = localePath(alternateLocale, `/archive/${entry.data.slugKey
             data-zoom-caption={entry.data.imageCaption ?? entry.data.title}
             data-zoom-alt={entry.data.title}
           >
-            <img src={assetPath(entry.data.image)} alt={entry.data.title} />
+            <img src={assetPath(previewOf(entry.data.image))} alt={entry.data.title} />
           </button>
           <figcaption class="artifact-caption">
             {entry.data.imageCaption ?? entry.data.title} · {t.metadata.zoomAction}

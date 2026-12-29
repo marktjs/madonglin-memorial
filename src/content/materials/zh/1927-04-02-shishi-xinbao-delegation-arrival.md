@@ -38,7 +38,7 @@ addedOrder: 3
     data-zoom-caption="右：〈杭州总工会代表来沪〉；左：〈杭总工会电迎蒋总司令〉（来源：《时事新报》民国十六年四月二日第二张第一版）"
     data-zoom-alt="杭州总工会代表来沪与杭总工会电迎蒋总司令局部拼图"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-02-hangzhou.jpg" alt="《时事新报》杭州总工会代表来沪与杭总工会电迎蒋总司令局部拼图" />
+    <img src="/images/materials/shishi-xinbao-1927-04-02-hangzhou.jpg" loading="lazy" alt="《时事新报》杭州总工会代表来沪与杭总工会电迎蒋总司令局部拼图" />
   </button>
   <figcaption class="artifact-caption">
     右为〈杭州总工会代表来沪〉，左为〈杭总工会电迎蒋总司令〉（点击放大检视） <cite class="origin-tag">〔来源：《时事新报》民国十六年四月二日第二张第一版〕</cite>

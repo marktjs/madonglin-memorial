@@ -17,7 +17,7 @@ addedOrder: 13
 
 <figure class="artifact-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/martyr-certificate-1983.jpg" data-zoom-caption="1983 certificate of revolutionary martyr" data-zoom-alt="1983 certificate of revolutionary martyr">
-    <img src="/images/materials/martyr-certificate-1983.jpg" alt="1983 certificate of revolutionary martyr" />
+    <img src="/images/materials/martyr-certificate-1983.jpg" loading="lazy" alt="1983 certificate of revolutionary martyr" />
   </button>
   <figcaption class="artifact-caption">
     1983 certificate of revolutionary martyr <cite class="origin-tag">〔Photograph of the certificate; the stub with a home address is cropped out〕</cite>

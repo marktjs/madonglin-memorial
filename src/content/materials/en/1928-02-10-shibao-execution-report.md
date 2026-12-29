@@ -22,13 +22,18 @@ addedOrder: 18
 ## Original Newspaper & Cropped Scans
 
 <p>
+  <a class="download-pdf-link" href="https://github.com/marktjs/madonglin-memorial/raw/main/hisotry_materials/%E6%97%B6%E6%8A%A5/%E6%97%B6%E6%8A%A51928.02.10.pdf" target="_blank" rel="noopener noreferrer">Download the full issue as PDF (Shibao, February 10, 1928; about 16 MB) ↗</a>
+  <cite class="origin-tag">[Origin: scan held by the Internet Archive]</cite>
+</p>
+
+<p>
   <a class="download-pdf-link" href="https://archive.org/details/shibao-1928.02.10" target="_blank" rel="noopener noreferrer">View the February 10, 1928 issue of Shibao at the Internet Archive ↗</a>
   <cite class="origin-tag">[Origin: scan held by the Internet Archive]</cite>
 </p>
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shibao-1928-02-10-report-1.jpg" data-zoom-caption="Headline and first part of the report" data-zoom-alt="Headline and first part of the report">
-    <img src="/images/materials/shibao-1928-02-10-report-1.jpg" alt="Headline and first part of the report" />
+    <img src="/images/materials/shibao-1928-02-10-report-1.jpg" loading="lazy" alt="Headline and first part of the report" />
   </button>
   <figcaption class="artifact-caption">
     Headline and first part of the report <cite class="origin-tag"><cite class="origin-tag">[Origin: Shibao, Feb. 10, 1928, Sheet 1, p. 2, “Five Communists Shot in Zhejiang” (MDL-DOC-008)]</cite></cite>
@@ -37,7 +42,7 @@ addedOrder: 18
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shibao-1928-02-10-report-2.jpg" data-zoom-caption="Remainder of the report, including the charges against Ma Donglin" data-zoom-alt="Remainder of the report, including the charges against Ma Donglin">
-    <img src="/images/materials/shibao-1928-02-10-report-2.jpg" alt="Remainder of the report, including the charges against Ma Donglin" />
+    <img src="/images/materials/shibao-1928-02-10-report-2.jpg" loading="lazy" alt="Remainder of the report, including the charges against Ma Donglin" />
   </button>
   <figcaption class="artifact-caption">
     Remainder of the report, including the charges against Ma Donglin <cite class="origin-tag"><cite class="origin-tag">[Origin: Shibao, Feb. 10, 1928, Sheet 1, p. 2, “Five Communists Shot in Zhejiang” (MDL-DOC-008)]</cite></cite>

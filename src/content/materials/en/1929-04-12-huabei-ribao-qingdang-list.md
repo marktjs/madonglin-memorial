@@ -38,7 +38,7 @@ This record transcribes and summarizes **only the portion directly related to Ma
     data-zoom-caption="Right: issuing signatories and heading of the List of Communists Denounced by the Central Supervisory Committee; Left: lower-right columns including 馬東林 (Ma Donglin), 宓維琮 (Mi Weicong), 裘英 (Qiu Ying), and 梁子光 (Liang Ziguang) (Huabei Ribao, April 12, 1929, Page 7)"
     data-zoom-alt="Composite scan showing Ma Donglin listed in Huabei Ribao"
   >
-    <img src="/images/materials/huabei-ribao-1929-04-12-ma-donglin-list.jpg" alt="Composite scan of Huabei Ribao showing signatories, heading, and Ma Donglin's listing" />
+    <img src="/images/materials/huabei-ribao-1929-04-12-ma-donglin-list.jpg" loading="lazy" alt="Composite scan of Huabei Ribao showing signatories, heading, and Ma Donglin's listing" />
   </button>
   <figcaption class="artifact-caption">
     Composite scan of the list heading, issuing signatories, and the columns containing 馬東林 (click to zoom) <cite class="origin-tag">[Origin: Huabei Ribao, April 12, 1929, Page 7]</cite>

@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import type { CollectionEntry } from 'astro:content';
 
 type Material = CollectionEntry<'materials'>;
@@ -13,6 +14,12 @@ const inGallery = new RegExp(IN_GALLERY);
 export interface ArchiveImage {
   src: string;
   caption: string;
+}
+
+/** The light display copy of a large scan (scripts/make-previews.py), or the picture itself. */
+export function previewOf(src: string) {
+  const preview = src.replace('/images/materials/', '/images/materials/previews/');
+  return existsSync(`public${preview}`) ? preview : src;
 }
 
 export const imageAnchor = (src: string) => `img-${src.split('/').pop()!.replace(/\.[a-z]+$/i, '')}`;

@@ -18,7 +18,7 @@ summaryOrigin: "墓碑背面碑文照片"
 
 <figure class="artifact-figure" id="photo-nanshan-cemetery-ma-donglin-stele">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/nanshan-cemetery-ma-donglin-stele.jpg" data-zoom-caption="马东林烈士墓碑背面" data-zoom-alt="马东林烈士墓碑背面">
-    <img src="/images/materials/nanshan-cemetery-ma-donglin-stele.jpg" alt="马东林烈士墓碑背面" />
+    <img src="/images/materials/nanshan-cemetery-ma-donglin-stele.jpg" loading="lazy" alt="马东林烈士墓碑背面" />
   </button>
   <figcaption class="artifact-caption">
     马东林烈士墓碑背面 <cite class="origin-tag">〔南山烈士陵园墓碑背面老照片（本馆资料提供者提供）〕</cite>

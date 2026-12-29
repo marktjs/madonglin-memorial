@@ -40,7 +40,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p01.jpg" data-zoom-caption="原书第1页" data-zoom-alt="原书第1页">
-    <img src="/images/materials/wu-zhihui-fangong-p01.jpg" alt="原书第1页" />
+    <img src="/images/materials/wu-zhihui-fangong-p01.jpg" loading="lazy" alt="原书第1页" />
   </button>
   <figcaption class="artifact-caption">
     原书第1页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第1页〕</cite>
@@ -57,7 +57,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p02.jpg" data-zoom-caption="原书第2页" data-zoom-alt="原书第2页">
-    <img src="/images/materials/wu-zhihui-fangong-p02.jpg" alt="原书第2页" />
+    <img src="/images/materials/wu-zhihui-fangong-p02.jpg" loading="lazy" alt="原书第2页" />
   </button>
   <figcaption class="artifact-caption">
     原书第2页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第2页〕</cite>
@@ -72,7 +72,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p03.jpg" data-zoom-caption="原书第3页" data-zoom-alt="原书第3页">
-    <img src="/images/materials/wu-zhihui-fangong-p03.jpg" alt="原书第3页" />
+    <img src="/images/materials/wu-zhihui-fangong-p03.jpg" loading="lazy" alt="原书第3页" />
   </button>
   <figcaption class="artifact-caption">
     原书第3页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第3页〕</cite>
@@ -87,7 +87,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p04.jpg" data-zoom-caption="原书第4页" data-zoom-alt="原书第4页">
-    <img src="/images/materials/wu-zhihui-fangong-p04.jpg" alt="原书第4页" />
+    <img src="/images/materials/wu-zhihui-fangong-p04.jpg" loading="lazy" alt="原书第4页" />
   </button>
   <figcaption class="artifact-caption">
     原书第4页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第4页〕</cite>
@@ -102,7 +102,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p05.jpg" data-zoom-caption="原书第5页" data-zoom-alt="原书第5页">
-    <img src="/images/materials/wu-zhihui-fangong-p05.jpg" alt="原书第5页" />
+    <img src="/images/materials/wu-zhihui-fangong-p05.jpg" loading="lazy" alt="原书第5页" />
   </button>
   <figcaption class="artifact-caption">
     原书第5页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第5页〕</cite>
@@ -125,7 +125,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p06.jpg" data-zoom-caption="原书第6页" data-zoom-alt="原书第6页">
-    <img src="/images/materials/wu-zhihui-fangong-p06.jpg" alt="原书第6页" />
+    <img src="/images/materials/wu-zhihui-fangong-p06.jpg" loading="lazy" alt="原书第6页" />
   </button>
   <figcaption class="artifact-caption">
     原书第6页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第6页〕</cite>
@@ -144,7 +144,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p07.jpg" data-zoom-caption="原书第7页" data-zoom-alt="原书第7页">
-    <img src="/images/materials/wu-zhihui-fangong-p07.jpg" alt="原书第7页" />
+    <img src="/images/materials/wu-zhihui-fangong-p07.jpg" loading="lazy" alt="原书第7页" />
   </button>
   <figcaption class="artifact-caption">
     原书第7页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第7页〕</cite>
@@ -159,7 +159,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p08.jpg" data-zoom-caption="原书第8页" data-zoom-alt="原书第8页">
-    <img src="/images/materials/wu-zhihui-fangong-p08.jpg" alt="原书第8页" />
+    <img src="/images/materials/wu-zhihui-fangong-p08.jpg" loading="lazy" alt="原书第8页" />
   </button>
   <figcaption class="artifact-caption">
     原书第8页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第8页〕</cite>
@@ -178,7 +178,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p09.jpg" data-zoom-caption="原书第9页" data-zoom-alt="原书第9页">
-    <img src="/images/materials/wu-zhihui-fangong-p09.jpg" alt="原书第9页" />
+    <img src="/images/materials/wu-zhihui-fangong-p09.jpg" loading="lazy" alt="原书第9页" />
   </button>
   <figcaption class="artifact-caption">
     原书第9页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第9页〕</cite>
@@ -193,7 +193,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p10.jpg" data-zoom-caption="原书第10页" data-zoom-alt="原书第10页">
-    <img src="/images/materials/wu-zhihui-fangong-p10.jpg" alt="原书第10页" />
+    <img src="/images/materials/wu-zhihui-fangong-p10.jpg" loading="lazy" alt="原书第10页" />
   </button>
   <figcaption class="artifact-caption">
     原书第10页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第10页〕</cite>
@@ -210,7 +210,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p11.jpg" data-zoom-caption="原书第11页" data-zoom-alt="原书第11页">
-    <img src="/images/materials/wu-zhihui-fangong-p11.jpg" alt="原书第11页" />
+    <img src="/images/materials/wu-zhihui-fangong-p11.jpg" loading="lazy" alt="原书第11页" />
   </button>
   <figcaption class="artifact-caption">
     原书第11页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第11页〕</cite>
@@ -229,7 +229,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p12.jpg" data-zoom-caption="原书第12页" data-zoom-alt="原书第12页">
-    <img src="/images/materials/wu-zhihui-fangong-p12.jpg" alt="原书第12页" />
+    <img src="/images/materials/wu-zhihui-fangong-p12.jpg" loading="lazy" alt="原书第12页" />
   </button>
   <figcaption class="artifact-caption">
     原书第12页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第12页〕</cite>
@@ -244,7 +244,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p13.jpg" data-zoom-caption="原书第13页" data-zoom-alt="原书第13页">
-    <img src="/images/materials/wu-zhihui-fangong-p13.jpg" alt="原书第13页" />
+    <img src="/images/materials/wu-zhihui-fangong-p13.jpg" loading="lazy" alt="原书第13页" />
   </button>
   <figcaption class="artifact-caption">
     原书第13页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第13页〕</cite>
@@ -259,7 +259,7 @@ addedOrder: 8
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/wu-zhihui-fangong-p94.jpg" data-zoom-caption="原书第94页" data-zoom-alt="原书第94页">
-    <img src="/images/materials/wu-zhihui-fangong-p94.jpg" alt="原书第94页" />
+    <img src="/images/materials/wu-zhihui-fangong-p94.jpg" loading="lazy" alt="原书第94页" />
   </button>
   <figcaption class="artifact-caption">
     原书第94页 <cite class="origin-tag">〔来源：《吴稚晖反共文汇》（待旦书社印行，出版年不详），第94页〕</cite>

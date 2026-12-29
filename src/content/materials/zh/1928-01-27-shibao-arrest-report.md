@@ -22,13 +22,18 @@ addedOrder: 19
 ## 原报链接与局部影印
 
 <p>
+  <a class="download-pdf-link" href="https://github.com/marktjs/madonglin-memorial/raw/main/hisotry_materials/%E6%97%B6%E6%8A%A5/%E6%97%B6%E6%8A%A51928.01.27.pdf" target="_blank" rel="noopener noreferrer">下载整期原报 PDF（《时报》1928年1月27日，约 16 MB） ↗</a>
+  <cite class="origin-tag">〔来源：互联网档案馆（Internet Archive）所藏扫描件〕</cite>
+</p>
+
+<p>
   <a class="download-pdf-link" href="https://archive.org/details/shibao-1928.01.27" target="_blank" rel="noopener noreferrer">在互联网档案馆查看《时报》1928年1月27日原报 ↗</a>
   <cite class="origin-tag">〔来源：互联网档案馆（Internet Archive）所藏扫描件〕</cite>
 </p>
 
 <figure class="inline-scan-figure is-tall">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shibao-1928-01-27-ma-donglin.jpg" data-zoom-caption="〈西湖岳坟马东林等被捕〉标题与前段" data-zoom-alt="〈西湖岳坟马东林等被捕〉标题与前段">
-    <img src="/images/materials/shibao-1928-01-27-ma-donglin.jpg" alt="〈西湖岳坟马东林等被捕〉标题与前段" />
+    <img src="/images/materials/shibao-1928-01-27-ma-donglin.jpg" loading="lazy" alt="〈西湖岳坟马东林等被捕〉标题与前段" />
   </button>
   <figcaption class="artifact-caption">
     〈西湖岳坟马东林等被捕〉标题与前段 <cite class="origin-tag"><cite class="origin-tag">〔来源：《时报》1928年1月27日第一张第二版〈西湖岳坟马东林等被捕〉（MDL-DOC-009）〕</cite></cite>
@@ -37,7 +42,7 @@ addedOrder: 19
 
 <figure class="inline-scan-figure is-tall">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shibao-1928-01-27-ma-donglin-2.jpg" data-zoom-caption="同篇末两行，接排于下一栏右端" data-zoom-alt="同篇末两行，接排于下一栏右端">
-    <img src="/images/materials/shibao-1928-01-27-ma-donglin-2.jpg" alt="同篇末两行，接排于下一栏右端" />
+    <img src="/images/materials/shibao-1928-01-27-ma-donglin-2.jpg" loading="lazy" alt="同篇末两行，接排于下一栏右端" />
   </button>
   <figcaption class="artifact-caption">
     同篇末两行，接排于下一栏右端 <cite class="origin-tag"><cite class="origin-tag">〔来源：《时报》1928年1月27日第一张第二版〈西湖岳坟马东林等被捕〉（MDL-DOC-009）〕</cite></cite>

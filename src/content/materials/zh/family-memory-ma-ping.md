@@ -39,7 +39,7 @@ addedOrder: 12
 
 <figure class="artifact-figure" id="photo-family-yalan-branch-panel">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-yalan-branch-panel.jpg" data-zoom-caption="“中共鸭兰村支部成立”展板" data-zoom-alt="“中共鸭兰村支部成立”展板">
-    <img src="/images/materials/family-yalan-branch-panel.jpg" alt="“中共鸭兰村支部成立”展板" />
+    <img src="/images/materials/previews/family-yalan-branch-panel.jpg" loading="lazy" alt="“中共鸭兰村支部成立”展板" />
   </button>
   <figcaption class="artifact-caption">
     “中共鸭兰村支部成立”展板 <cite class="origin-tag">〔来源：马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）所收照片〕</cite>
@@ -52,7 +52,7 @@ addedOrder: 12
 
 <figure class="artifact-figure" id="photo-family-hang-county-panel">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-hang-county-panel.jpg" data-zoom-caption="“杭县党组织的发展壮大”展板" data-zoom-alt="“杭县党组织的发展壮大”展板">
-    <img src="/images/materials/family-hang-county-panel.jpg" alt="“杭县党组织的发展壮大”展板" />
+    <img src="/images/materials/family-hang-county-panel.jpg" loading="lazy" alt="“杭县党组织的发展壮大”展板" />
   </button>
   <figcaption class="artifact-caption">
     “杭县党组织的发展壮大”展板 <cite class="origin-tag">〔来源：马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）所收照片〕</cite>
@@ -75,7 +75,7 @@ addedOrder: 12
 
 <figure class="artifact-figure" id="photo-family-prison-poem">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-prison-poem.jpg" data-zoom-caption="书写《狱中咏怀》的书法作品" data-zoom-alt="书写《狱中咏怀》的书法作品">
-    <img src="/images/materials/family-prison-poem.jpg" alt="书写《狱中咏怀》的书法作品" />
+    <img src="/images/materials/family-prison-poem.jpg" loading="lazy" alt="书写《狱中咏怀》的书法作品" />
   </button>
   <figcaption class="artifact-caption">
     书写《狱中咏怀》的书法作品 <cite class="origin-tag">〔来源：马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿），第14页〕</cite>
@@ -97,7 +97,7 @@ addedOrder: 12
 
 <figure class="artifact-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-certificate-1983.jpg" data-zoom-caption="1983年民政部《革命烈士证明书》" data-zoom-alt="1983年民政部《革命烈士证明书》">
-    <img src="/images/materials/family-certificate-1983.jpg" alt="1983年民政部《革命烈士证明书》" />
+    <img src="/images/materials/family-certificate-1983.jpg" loading="lazy" alt="1983年民政部《革命烈士证明书》" />
   </button>
   <figcaption class="artifact-caption">
     1983年民政部《革命烈士证明书》 <cite class="origin-tag">〔来源：马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）所收照片；本馆裁去含住址的存根栏〕</cite>
@@ -112,7 +112,7 @@ addedOrder: 12
 
 <figure class="artifact-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-certificate-2014.jpg" data-zoom-caption="2014年民政部《烈士证明书》" data-zoom-alt="2014年民政部《烈士证明书》">
-    <img src="/images/materials/family-certificate-2014.jpg" alt="2014年民政部《烈士证明书》" />
+    <img src="/images/materials/family-certificate-2014.jpg" loading="lazy" alt="2014年民政部《烈士证明书》" />
   </button>
   <figcaption class="artifact-caption">
     2014年民政部《烈士证明书》 <cite class="origin-tag">〔来源：马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）所收照片；本馆裁去含住址的登记栏〕</cite>
@@ -127,7 +127,7 @@ addedOrder: 12
 
 <figure class="artifact-figure" id="photo-family-museum-tablet">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-museum-tablet.jpg" data-zoom-caption="展馆中的马东林烈士展牌" data-zoom-alt="展馆中的马东林烈士展牌">
-    <img src="/images/materials/family-museum-tablet.jpg" alt="展馆中的马东林烈士展牌" />
+    <img src="/images/materials/family-museum-tablet.jpg" loading="lazy" alt="展馆中的马东林烈士展牌" />
   </button>
   <figcaption class="artifact-caption">
     展馆中的马东林烈士展牌 <cite class="origin-tag">〔来源：马平整理《我的爷爷马东林》（演示文稿，2026年1月25日定稿）所收照片〕</cite>

@@ -1,0 +1,48 @@
+---
+import OriginTag from './OriginTag.astro';
+import { localePath, type Locale } from '../i18n/ui';
+import { ONLINE_SINCE, holdings } from '../utils/site-stats';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const zh = locale === 'zh';
+const h = await holdings();
+const num = (n: number) => n.toLocaleString('en-US');
+const date = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString(zh ? 'zh-CN' : 'en-US', {
+    year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
+  });
+
+const holdingItems = [
+  { label: zh ? '史料条目' : 'Source records', value: num(h.records), href: '/archive/' },
+  { label: zh ? '人物' : 'People', value: num(h.people), href: '/people/' },
+  { label: zh ? '报刊与出版物' : 'Publications', value: num(h.publications), href: '/publications/' },
+  { label: zh ? '年表条目' : 'Timeline entries', value: num(h.timeline), href: '/timeline/' },
+];
+---
+
+<h2>{zh ? '馆藏数据' : 'The Archive in Numbers'}</h2>
+<dl class="site-stats">
+  {holdingItems.map((i) => (
+    <div>
+      <dt><a href={localePath(locale, i.href)}>{i.label}</a></dt>
+      <dd>{i.value}</dd>
+    </div>
+  ))}
+</dl>
+<p>
+  {zh
+    ? `本站于${date(ONLINE_SINCE)}上线${h.updated ? `，最近一次更新是${date(h.updated)}` : ''}。`
+    : `The site went online on ${date(ONLINE_SINCE)}${h.updated ? ` and was last updated on ${date(h.updated)}` : ''}.`}
+  <OriginTag locale={locale} origin={zh ? '本站馆藏目录与更新记录' : 'Archive catalog and update history'} />
+</p>
+
+<p>
+  {zh
+    ? '本站用 Cloudflare Web Analytics 统计浏览量；据该服务说明，它不收集访客的个人资料。'
+    : 'Page views are counted with Cloudflare Web Analytics, which states that it does not collect visitors’ personal data.'}
+  <OriginTag locale={locale} origin={zh ? 'Cloudflare Web Analytics 说明' : 'Cloudflare Web Analytics documentation'} href="https://developers.cloudflare.com/web-analytics/about/" />
+</p>

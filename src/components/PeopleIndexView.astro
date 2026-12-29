@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import OriginTag from './OriginTag.astro';
-import { PEOPLE, PERSON_GROUPS, getPeopleStats } from '../data/people';
+import { PEOPLE, PERSON_GROUPS, getPeopleStats, type PersonRecord } from '../data/people';
 import { UI_TEXT, localePath, type Locale } from '../i18n/ui';
 
 interface Props {
@@ -12,6 +12,25 @@ const { locale } = Astro.props;
 const t = UI_TEXT[locale];
 const tp = t.people;
 const stats = getPeopleStats();
+
+// Name index: Chinese names by the pinyin of the first character, English names by
+// surname (page slugs start with it). Each letter is paired with the first character
+// that sorts under it in pinyin order.
+const pinyin = new Intl.Collator('zh-Hans-u-co-pinyin');
+const LETTER_STARTS = Object.entries({
+  A: '阿', B: '八', C: '嚓', D: '咑', E: '妸', F: '发', G: '旮', H: '哈', J: '丌', K: '咔', L: '垃', M: '妈',
+  N: '拿', O: '噢', P: '趴', Q: '七', R: '呥', S: '仨', T: '他', W: '屲', X: '夕', Y: '丫', Z: '帀',
+});
+const letterOf = (p: PersonRecord) =>
+  locale === 'zh'
+    ? LETTER_STARTS.reduce((found, [letter, start]) => (pinyin.compare(p.nameZh[0], start) >= 0 ? letter : found), 'A')
+    : p.slug[0].toUpperCase();
+const sortedPeople = [...PEOPLE].sort((a, b) =>
+  locale === 'zh' ? pinyin.compare(a.nameZh, b.nameZh) : a.slug.localeCompare(b.slug)
+);
+const nameIndex = [...new Set(sortedPeople.map(letterOf))]
+  .sort()
+  .map((letter) => ({ letter, people: sortedPeople.filter((p) => letterOf(p) === letter) }));
 ---
 
 <BaseLayout
@@ -38,6 +57,38 @@ const stats = getPeopleStats();
 
   <section class="page-section">
     <div class="container">
+      <!-- Search and name index -->
+      <div class="name-index-panel">
+        <div class="search-box name-index-search">
+          <label for="people-search" class="sr-only">{tp.searchPlaceholder}</label>
+          <input
+            id="people-search"
+            type="search"
+            class="search-input"
+            placeholder={tp.searchPlaceholder}
+            autocomplete="off"
+          />
+        </div>
+        <div class="name-index-letters" role="group" aria-label={tp.indexTitle}>
+          <button type="button" class="name-index-letter is-active" data-letter="all" aria-pressed="true">{tp.indexAll}</button>
+          {nameIndex.map(({ letter }) => (
+            <button type="button" class="name-index-letter" data-letter={letter} aria-pressed="false">{letter}</button>
+          ))}
+        </div>
+        <div id="name-index" class="name-index-list is-idle">
+          {nameIndex.map(({ letter, people }) => (
+            <div class="name-index-row">
+              <span class="name-index-heading" aria-hidden="true">{letter}</span>
+              <p class="name-index-names">
+                {people.map((p) => (
+                  <a href={localePath(locale, `/people/${p.slug}/`)} data-slug={p.slug}>{locale === 'zh' ? p.nameZh : p.nameEn}</a>
+                ))}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+
       <!-- Color-Coded Wiki Coverage Legend (interactive quick filter) -->
       <div class="wiki-legend-panel" aria-label={tp.legendTitle}>
         <p class="wiki-legend-title">{tp.legendTitle}</p>
@@ -79,17 +130,6 @@ const stats = getPeopleStats();
               <span class="wiki-dot" aria-hidden="true"></span>
               {tp.statusShortLabels['archive-only']} ({stats.archiveOnly})
             </button>
-          </div>
-
-          <div class="search-box">
-            <label for="people-search" class="sr-only">{tp.searchPlaceholder}</label>
-            <input
-              id="people-search"
-              type="search"
-              class="search-input"
-              placeholder={tp.searchPlaceholder}
-              autocomplete="off"
-            />
           </div>
         </div>
 
@@ -149,6 +189,9 @@ const stats = getPeopleStats();
               data-status={person.wikiStatus}
               data-group={person.group}
               data-search={searchBlob}
+              data-names={[person.nameZh, person.nameEn, person.aliasesZh ?? '', person.aliasesEn ?? ''].join(' ').toLowerCase()}
+              data-letter-key={letterOf(person)}
+              data-slug={person.slug}
             >
               <div class="person-card-header">
                 <div class="person-card-title-wrap">
@@ -242,6 +285,15 @@ const stats = getPeopleStats();
       const total = cards.length;
       let activeStatus = 'all';
       let activeGroup = 'all';
+      let activeLetter = 'all';
+      const letterButtons = Array.from(document.querySelectorAll('[data-letter]'));
+      const indexList = document.getElementById('name-index');
+      const indexLinks = new Map(
+        Array.from(indexList.querySelectorAll('a')).map((a) => [a.getAttribute('data-slug'), a])
+      );
+      // Every word must match; "madonglin" also finds "Ma Donglin".
+      const matches = (text, words) =>
+        words.every((w) => text.includes(w) || text.replace(/[\s·’'-]/g, '').includes(w));
 
       const syncActive = () => {
         statusButtons.forEach((btn) => {
@@ -254,11 +306,17 @@ const stats = getPeopleStats();
           btn.classList.toggle('is-active', val === activeGroup);
           btn.setAttribute('aria-pressed', val === activeGroup ? 'true' : 'false');
         });
+        letterButtons.forEach((btn) => {
+          const on = btn.getAttribute('data-letter') === activeLetter;
+          btn.classList.toggle('is-active', on);
+          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
       };
 
       const update = () => {
-        const query = (searchInput.value || '').trim().toLowerCase();
+        const words = (searchInput.value || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
         let shown = 0;
+        const found = [];
 
         cards.forEach((card) => {
           const status = card.getAttribute('data-status') || '';
@@ -267,10 +325,27 @@ const stats = getPeopleStats();
           const visible =
             (activeStatus === 'all' || status === activeStatus) &&
             (activeGroup === 'all' || group === activeGroup) &&
-            (!query || haystack.includes(query));
+            (activeLetter === 'all' || card.getAttribute('data-letter-key') === activeLetter) &&
+            matches(haystack, words);
+          const byName = visible && words.length > 0 && matches(card.getAttribute('data-names') || '', words);
           card.hidden = !visible;
-          if (visible) shown += 1;
+          // People whose own name matches come before those who are only mentioned with it.
+          card.style.order = byName ? '-1' : '';
+          if (visible) {
+            shown += 1;
+            found.push({ slug: card.getAttribute('data-slug'), byName });
+          }
         });
+
+        const named = found.filter((f) => f.byName);
+        const listed = new Set((named.length ? named : found).map((f) => f.slug));
+        indexLinks.forEach((link, slug) => {
+          link.hidden = !listed.has(slug);
+        });
+        indexList.querySelectorAll('.name-index-row').forEach((row) => {
+          row.hidden = !row.querySelector('a:not([hidden])');
+        });
+        indexList.classList.toggle('is-idle', !words.length && activeLetter === 'all');
 
         meta.textContent =
           locale === 'zh'
@@ -295,7 +370,21 @@ const stats = getPeopleStats();
         });
       });
 
-      searchInput.addEventListener('input', update);
+      letterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeLetter = btn.getAttribute('data-letter') || 'all';
+          update();
+        });
+      });
+
+      searchInput.addEventListener('input', () => {
+        activeLetter = 'all';
+        update();
+      });
+      // Browsers may restore the typed text when the reader comes back to this page.
+      window.addEventListener('pageshow', () => {
+        if (searchInput.value) update();
+      });
     })();
   </script>
 </BaseLayout>

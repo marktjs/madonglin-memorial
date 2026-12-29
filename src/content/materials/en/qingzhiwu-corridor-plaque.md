@@ -17,7 +17,7 @@ addedOrder: 9
 
 <figure class="artifact-figure" id="photo-qingzhi-corridor-plaque">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/qingzhi-corridor-plaque.jpg" data-zoom-caption="The Ma Donglin plaque" data-zoom-alt="The Ma Donglin plaque">
-    <img src="/images/materials/qingzhi-corridor-plaque.jpg" alt="The Ma Donglin plaque" />
+    <img src="/images/materials/qingzhi-corridor-plaque.jpg" loading="lazy" alt="The Ma Donglin plaque" />
   </button>
   <figcaption class="artifact-caption">
     The Ma Donglin plaque <cite class="origin-tag">〔Qingzhiwu corridor plaque, photographed by the archive’s contributor〕</cite>
@@ -26,7 +26,7 @@ addedOrder: 9
 
 <figure class="artifact-figure" id="photo-qingzhi-corridor-view">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/qingzhi-corridor-view.jpg" data-zoom-caption="The plaque inside the corridor" data-zoom-alt="The plaque inside the corridor">
-    <img src="/images/materials/qingzhi-corridor-view.jpg" alt="The plaque inside the corridor" />
+    <img src="/images/materials/previews/qingzhi-corridor-view.jpg" loading="lazy" alt="The plaque inside the corridor" />
   </button>
   <figcaption class="artifact-caption">
     The plaque inside the corridor <cite class="origin-tag">〔Qingzhiwu corridor plaque, photographed by the archive’s contributor〕</cite>

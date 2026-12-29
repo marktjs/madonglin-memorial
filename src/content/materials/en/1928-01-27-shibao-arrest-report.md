@@ -22,13 +22,18 @@ addedOrder: 19
 ## Original Newspaper & Cropped Scans
 
 <p>
+  <a class="download-pdf-link" href="https://github.com/marktjs/madonglin-memorial/raw/main/hisotry_materials/%E6%97%B6%E6%8A%A5/%E6%97%B6%E6%8A%A51928.01.27.pdf" target="_blank" rel="noopener noreferrer">Download the full issue as PDF (Shibao, January 27, 1928; about 16 MB) ↗</a>
+  <cite class="origin-tag">[Origin: scan held by the Internet Archive]</cite>
+</p>
+
+<p>
   <a class="download-pdf-link" href="https://archive.org/details/shibao-1928.01.27" target="_blank" rel="noopener noreferrer">View the January 27, 1928 issue of Shibao at the Internet Archive ↗</a>
   <cite class="origin-tag">[Origin: scan held by the Internet Archive]</cite>
 </p>
 
 <figure class="inline-scan-figure is-tall">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shibao-1928-01-27-ma-donglin.jpg" data-zoom-caption="Headline and first part of the report" data-zoom-alt="Headline and first part of the report">
-    <img src="/images/materials/shibao-1928-01-27-ma-donglin.jpg" alt="Headline and first part of the report" />
+    <img src="/images/materials/shibao-1928-01-27-ma-donglin.jpg" loading="lazy" alt="Headline and first part of the report" />
   </button>
   <figcaption class="artifact-caption">
     Headline and first part of the report <cite class="origin-tag"><cite class="origin-tag">[Origin: Shibao, Jan. 27, 1928, Sheet 1, p. 2, “Ma Donglin and Others of Yuefen, West Lake, Arrested” (MDL-DOC-009)]</cite></cite>
@@ -37,7 +42,7 @@ addedOrder: 19
 
 <figure class="inline-scan-figure is-tall">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shibao-1928-01-27-ma-donglin-2.jpg" data-zoom-caption="The last two lines, carried over to the right end of the next band of type" data-zoom-alt="The last two lines, carried over to the right end of the next band of type">
-    <img src="/images/materials/shibao-1928-01-27-ma-donglin-2.jpg" alt="The last two lines, carried over to the right end of the next band of type" />
+    <img src="/images/materials/shibao-1928-01-27-ma-donglin-2.jpg" loading="lazy" alt="The last two lines, carried over to the right end of the next band of type" />
   </button>
   <figcaption class="artifact-caption">
     The last two lines, carried over to the right end of the next band of type <cite class="origin-tag"><cite class="origin-tag">[Origin: Shibao, Jan. 27, 1928, Sheet 1, p. 2, “Ma Donglin and Others of Yuefen, West Lake, Arrested” (MDL-DOC-009)]</cite></cite>

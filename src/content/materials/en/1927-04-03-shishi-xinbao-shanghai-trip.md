@@ -38,7 +38,7 @@ This record presents the complete transcriptions, cropped high-resolution scans,
     data-zoom-caption="Composite scan: Headline lead, Oriental News Agency Hangzhou wire, Railway Union notice, and editor’s note (Shishi Xinbao, April 3, 1927, Sheet 1, p. 4)"
     data-zoom-alt="Cropped composite of Hangzhou headline lead and Oriental wire"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-03-headline.jpg" alt="Cropped composite of Hangzhou headline lead, Oriental wire, and railway notice" />
+    <img src="/images/materials/previews/shishi-xinbao-1927-04-03-headline.jpg" loading="lazy" alt="Cropped composite of Hangzhou headline lead, Oriental wire, and railway notice" />
   </button>
   <figcaption class="artifact-caption">
     Composite scan of the headline lead <em>Hangzhou Resumed Work Yesterday</em>, Oriental News Agency Hangzhou wire, Railway Union notice, and editor’s note (click to zoom) <cite class="origin-tag">[Origin: Shishi Xinbao, April 3, 1927, Sheet 1, p. 4]</cite>
@@ -53,7 +53,7 @@ This record presents the complete transcriptions, cropped high-resolution scans,
     data-zoom-caption="Cropped scan: Account of the Attack on the General Labor Union, General Strike Decisions, and Telegram to Central Government (Shishi Xinbao, April 3, 1927, Sheet 1, p. 4)"
     data-zoom-alt="Cropped scan of attack account, strike terms, and telegram to Wuhan"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-03-strike-bg.jpg" alt="Cropped scan of Attack on General Labor Union, Strike Decisions, and Telegram to Central Government" />
+    <img src="/images/materials/previews/shishi-xinbao-1927-04-03-strike-bg.jpg" loading="lazy" alt="Cropped scan of Attack on General Labor Union, Strike Decisions, and Telegram to Central Government" />
   </button>
   <figcaption class="artifact-caption">
     Cropped scan of <em>Attack on the General Labor Union</em>, <em>General Strike Decisions</em>, and <em>Telegram to the Central Government</em> (click to zoom) <cite class="origin-tag">[Origin: Shishi Xinbao, April 3, 1927, Sheet 1, p. 4]</cite>
@@ -68,7 +68,7 @@ This record presents the complete transcriptions, cropped high-resolution scans,
     data-zoom-caption="Cropped scan: Report of the Delegation to Shanghai (Shishi Xinbao, April 3, 1927, Sheet 1, p. 4)"
     data-zoom-alt="Cropped scan of Report of the Delegation to Shanghai"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-03-report.jpg" alt="Cropped scan of Report of the Delegation to Shanghai" />
+    <img src="/images/materials/previews/shishi-xinbao-1927-04-03-report.jpg" loading="lazy" alt="Cropped scan of Report of the Delegation to Shanghai" />
   </button>
   <figcaption class="artifact-caption">
     Cropped scan of <em>Report of the Delegation to Shanghai</em> (click to zoom) <cite class="origin-tag">[Origin: Shishi Xinbao, April 3, 1927, Sheet 1, p. 4]</cite>
@@ -83,7 +83,7 @@ This record presents the complete transcriptions, cropped high-resolution scans,
     data-zoom-caption="Cropped composite: Petition to the Commander-in-Chief and signatory line (Shishi Xinbao, April 3, 1927, Sheet 1, p. 4)"
     data-zoom-alt="Cropped scan of Petition to the Commander-in-Chief and signatures"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-03-petition.jpg" alt="Cropped scan of Petition to the Commander-in-Chief and signatures" />
+    <img src="/images/materials/previews/shishi-xinbao-1927-04-03-petition.jpg" loading="lazy" alt="Cropped scan of Petition to the Commander-in-Chief and signatures" />
   </button>
   <figcaption class="artifact-caption">
     Cropped composite of <em>Petition to the Commander-in-Chief</em> showing the signatory entry 杭縣農民協會馬東林 (“Ma Donglin, Hangxian Peasant Association”) (click to zoom) <cite class="origin-tag">[Origin: Shishi Xinbao, April 3, 1927, Sheet 1, p. 4]</cite>
@@ -98,7 +98,7 @@ This record presents the complete transcriptions, cropped high-resolution scans,
     data-zoom-caption="Cropped scan: Report from the Other Side (Dagong News Agency dispatch, Shishi Xinbao, April 3, 1927, Sheet 1, p. 4)"
     data-zoom-alt="Cropped scan of Report from the Other Side"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-03-opposite.jpg" alt="Cropped scan of Report from the Other Side (Dagong News Agency)" />
+    <img src="/images/materials/shishi-xinbao-1927-04-03-opposite.jpg" loading="lazy" alt="Cropped scan of Report from the Other Side (Dagong News Agency)" />
   </button>
   <figcaption class="artifact-caption">
     Cropped scan of <em>Report from the Other Side</em> (Dagong News Agency dispatch) (click to zoom) <cite class="origin-tag">[Origin: Shishi Xinbao, April 3, 1927, Sheet 1, p. 4]</cite>

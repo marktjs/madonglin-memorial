@@ -42,7 +42,7 @@ addedOrder: 7
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shao-yuanchong-diary-p317.jpg" data-zoom-caption="原书第317页" data-zoom-alt="原书第317页">
-    <img src="/images/materials/shao-yuanchong-diary-p317.jpg" alt="原书第317页" />
+    <img src="/images/materials/shao-yuanchong-diary-p317.jpg" loading="lazy" alt="原书第317页" />
   </button>
   <figcaption class="artifact-caption">
     原书第317页 <cite class="origin-tag">〔来源：《邵元冲日记》（上海人民出版社1990年版），第317页〕</cite>
@@ -77,7 +77,7 @@ addedOrder: 7
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shao-yuanchong-diary-p318.jpg" data-zoom-caption="原书第318页" data-zoom-alt="原书第318页">
-    <img src="/images/materials/shao-yuanchong-diary-p318.jpg" alt="原书第318页" />
+    <img src="/images/materials/previews/shao-yuanchong-diary-p318.jpg" loading="lazy" alt="原书第318页" />
   </button>
   <figcaption class="artifact-caption">
     原书第318页 <cite class="origin-tag">〔来源：《邵元冲日记》（上海人民出版社1990年版），第318页〕</cite>
@@ -98,7 +98,7 @@ addedOrder: 7
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shao-yuanchong-diary-p319.jpg" data-zoom-caption="原书第319页" data-zoom-alt="原书第319页">
-    <img src="/images/materials/shao-yuanchong-diary-p319.jpg" alt="原书第319页" />
+    <img src="/images/materials/previews/shao-yuanchong-diary-p319.jpg" loading="lazy" alt="原书第319页" />
   </button>
   <figcaption class="artifact-caption">
     原书第319页 <cite class="origin-tag">〔来源：《邵元冲日记》（上海人民出版社1990年版），第319页〕</cite>
@@ -129,7 +129,7 @@ addedOrder: 7
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shao-yuanchong-diary-p320.jpg" data-zoom-caption="原书第320页" data-zoom-alt="原书第320页">
-    <img src="/images/materials/shao-yuanchong-diary-p320.jpg" alt="原书第320页" />
+    <img src="/images/materials/shao-yuanchong-diary-p320.jpg" loading="lazy" alt="原书第320页" />
   </button>
   <figcaption class="artifact-caption">
     原书第320页 <cite class="origin-tag">〔来源：《邵元冲日记》（上海人民出版社1990年版），第320页〕</cite>
@@ -160,7 +160,7 @@ addedOrder: 7
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shao-yuanchong-diary-p321.jpg" data-zoom-caption="原书第321页" data-zoom-alt="原书第321页">
-    <img src="/images/materials/shao-yuanchong-diary-p321.jpg" alt="原书第321页" />
+    <img src="/images/materials/previews/shao-yuanchong-diary-p321.jpg" loading="lazy" alt="原书第321页" />
   </button>
   <figcaption class="artifact-caption">
     原书第321页 <cite class="origin-tag">〔来源：《邵元冲日记》（上海人民出版社1990年版），第321页〕</cite>

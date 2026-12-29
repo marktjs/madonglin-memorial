@@ -22,13 +22,18 @@ addedOrder: 20
 ## 原报链接与局部影印
 
 <p>
+  <a class="download-pdf-link" href="https://github.com/marktjs/madonglin-memorial/raw/main/hisotry_materials/%E7%94%B3%E6%8A%A5/%E7%94%B3%E6%8A%A51928.02.10.pdf" target="_blank" rel="noopener noreferrer">下载整期原报 PDF（《申报》1928年2月10日，约 24 MB） ↗</a>
+  <cite class="origin-tag">〔来源：互联网档案馆（Internet Archive）所藏扫描件〕</cite>
+</p>
+
+<p>
   <a class="download-pdf-link" href="https://archive.org/details/shenbao-1928.02-32" target="_blank" rel="noopener noreferrer">在互联网档案馆查看《申报》1928年2月10日原报 ↗</a>
   <cite class="origin-tag">〔来源：互联网档案馆（Internet Archive）所藏扫描件〕</cite>
 </p>
 
 <figure class="inline-scan-figure is-tall">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shenbao-1928-02-10-headline.jpg" data-zoom-caption="〈浙省又枪毙共党五名〉标题" data-zoom-alt="〈浙省又枪毙共党五名〉标题">
-    <img src="/images/materials/shenbao-1928-02-10-headline.jpg" alt="〈浙省又枪毙共党五名〉标题" />
+    <img src="/images/materials/shenbao-1928-02-10-headline.jpg" loading="lazy" alt="〈浙省又枪毙共党五名〉标题" />
   </button>
   <figcaption class="artifact-caption">
     〈浙省又枪毙共党五名〉标题 <cite class="origin-tag"><cite class="origin-tag">〔来源：《申报》1928年2月10日第9版〈浙省又枪毙共党五名〉（MDL-DOC-010）〕</cite></cite>
@@ -37,7 +42,7 @@ addedOrder: 20
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shenbao-1928-02-10-report.jpg" data-zoom-caption="〈浙省又枪毙共党五名〉正文全貌" data-zoom-alt="〈浙省又枪毙共党五名〉正文全貌">
-    <img src="/images/materials/shenbao-1928-02-10-report.jpg" alt="〈浙省又枪毙共党五名〉正文全貌" />
+    <img src="/images/materials/previews/shenbao-1928-02-10-report.jpg" loading="lazy" alt="〈浙省又枪毙共党五名〉正文全貌" />
   </button>
   <figcaption class="artifact-caption">
     〈浙省又枪毙共党五名〉正文全貌 <cite class="origin-tag"><cite class="origin-tag">〔来源：《申报》1928年2月10日第9版〈浙省又枪毙共党五名〉（MDL-DOC-010）〕</cite></cite>
@@ -46,7 +51,7 @@ addedOrder: 20
 
 <figure class="inline-scan-figure is-tall">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shenbao-1928-02-10-ma-donglin.jpg" data-zoom-caption="正文后段，含马东林一项" data-zoom-alt="正文后段，含马东林一项">
-    <img src="/images/materials/shenbao-1928-02-10-ma-donglin.jpg" alt="正文后段，含马东林一项" />
+    <img src="/images/materials/previews/shenbao-1928-02-10-ma-donglin.jpg" loading="lazy" alt="正文后段，含马东林一项" />
   </button>
   <figcaption class="artifact-caption">
     正文后段，含马东林一项 <cite class="origin-tag"><cite class="origin-tag">〔来源：《申报》1928年2月10日第9版〈浙省又枪毙共党五名〉（MDL-DOC-010）〕</cite></cite>

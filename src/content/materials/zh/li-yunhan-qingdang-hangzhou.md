@@ -33,7 +33,7 @@ addedOrder: 6
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-qingdang-meeting.jpg" data-zoom-caption="中央监察委员会会议段落" data-zoom-alt="中央监察委员会会议段落">
-    <img src="/images/materials/li-yunhan-qingdang-meeting.jpg" alt="中央监察委员会会议段落" />
+    <img src="/images/materials/li-yunhan-qingdang-meeting.jpg" loading="lazy" alt="中央监察委员会会议段落" />
   </button>
   <figcaption class="artifact-caption">
     中央监察委员会会议段落 <cite class="origin-tag">〔来源：李云汉《从容共到清党》第十章（电子书，页码待核）〕</cite>
@@ -42,7 +42,7 @@ addedOrder: 6
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-qingdang-order.jpg" data-zoom-caption="通缉令与名单段落" data-zoom-alt="通缉令与名单段落">
-    <img src="/images/materials/li-yunhan-qingdang-order.jpg" alt="通缉令与名单段落" />
+    <img src="/images/materials/previews/li-yunhan-qingdang-order.jpg" loading="lazy" alt="通缉令与名单段落" />
   </button>
   <figcaption class="artifact-caption">
     通缉令与名单段落 <cite class="origin-tag">〔来源：李云汉《从容共到清党》第十章（电子书，页码待核）〕</cite>
@@ -88,7 +88,7 @@ addedOrder: 6
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-dongluju-hangzhou.jpg" data-zoom-caption="东路军入浙与克复杭州段落" data-zoom-alt="东路军入浙与克复杭州段落">
-    <img src="/images/materials/li-yunhan-dongluju-hangzhou.jpg" alt="东路军入浙与克复杭州段落" />
+    <img src="/images/materials/previews/li-yunhan-dongluju-hangzhou.jpg" loading="lazy" alt="东路军入浙与克复杭州段落" />
   </button>
   <figcaption class="artifact-caption">
     东路军入浙与克复杭州段落 <cite class="origin-tag">〔来源：李云汉《从容共到清党》第九、十章（电子书，页码待核）〕</cite>
@@ -97,7 +97,7 @@ addedOrder: 6
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-dongluju-advance.jpg" data-zoom-caption="东路军进兵沪浙段落" data-zoom-alt="东路军进兵沪浙段落">
-    <img src="/images/materials/li-yunhan-dongluju-advance.jpg" alt="东路军进兵沪浙段落" />
+    <img src="/images/materials/li-yunhan-dongluju-advance.jpg" loading="lazy" alt="东路军进兵沪浙段落" />
   </button>
   <figcaption class="artifact-caption">
     东路军进兵沪浙段落 <cite class="origin-tag">〔来源：李云汉《从容共到清党》第九、十章（电子书，页码待核）〕</cite>
@@ -106,7 +106,7 @@ addedOrder: 6
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-qingdang-zhejiang.jpg" data-zoom-caption="浙江清党段落" data-zoom-alt="浙江清党段落">
-    <img src="/images/materials/li-yunhan-qingdang-zhejiang.jpg" alt="浙江清党段落" />
+    <img src="/images/materials/previews/li-yunhan-qingdang-zhejiang.jpg" loading="lazy" alt="浙江清党段落" />
   </button>
   <figcaption class="artifact-caption">
     浙江清党段落 <cite class="origin-tag">〔来源：李云汉《从容共到清党》第十章（电子书，页码待核）〕</cite>
@@ -115,7 +115,7 @@ addedOrder: 6
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/li-yunhan-dongluju-purge.jpg" data-zoom-caption="东路军与清党段落" data-zoom-alt="东路军与清党段落">
-    <img src="/images/materials/li-yunhan-dongluju-purge.jpg" alt="东路军与清党段落" />
+    <img src="/images/materials/li-yunhan-dongluju-purge.jpg" loading="lazy" alt="东路军与清党段落" />
   </button>
   <figcaption class="artifact-caption">
     东路军与清党段落 <cite class="origin-tag">〔来源：李云汉《从容共到清党》第九、十章（电子书，页码待核）〕</cite>

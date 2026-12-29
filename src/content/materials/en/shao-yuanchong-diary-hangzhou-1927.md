@@ -42,7 +42,7 @@ The transcription gives the diary text only, without the annotators’ footnotes
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shao-yuanchong-diary-p317.jpg" data-zoom-caption="Page 317" data-zoom-alt="Page 317">
-    <img src="/images/materials/shao-yuanchong-diary-p317.jpg" alt="Page 317" />
+    <img src="/images/materials/shao-yuanchong-diary-p317.jpg" loading="lazy" alt="Page 317" />
   </button>
   <figcaption class="artifact-caption">
     Page 317 <cite class="origin-tag">[Origin: Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 317]</cite>
@@ -77,7 +77,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Shao Yuanchong Dia
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shao-yuanchong-diary-p318.jpg" data-zoom-caption="Page 318" data-zoom-alt="Page 318">
-    <img src="/images/materials/shao-yuanchong-diary-p318.jpg" alt="Page 318" />
+    <img src="/images/materials/previews/shao-yuanchong-diary-p318.jpg" loading="lazy" alt="Page 318" />
   </button>
   <figcaption class="artifact-caption">
     Page 318 <cite class="origin-tag">[Origin: Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 318]</cite>
@@ -98,7 +98,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Shao Yuanchong Dia
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shao-yuanchong-diary-p319.jpg" data-zoom-caption="Page 319" data-zoom-alt="Page 319">
-    <img src="/images/materials/shao-yuanchong-diary-p319.jpg" alt="Page 319" />
+    <img src="/images/materials/previews/shao-yuanchong-diary-p319.jpg" loading="lazy" alt="Page 319" />
   </button>
   <figcaption class="artifact-caption">
     Page 319 <cite class="origin-tag">[Origin: Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 319]</cite>
@@ -129,7 +129,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Shao Yuanchong Dia
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shao-yuanchong-diary-p320.jpg" data-zoom-caption="Page 320" data-zoom-alt="Page 320">
-    <img src="/images/materials/shao-yuanchong-diary-p320.jpg" alt="Page 320" />
+    <img src="/images/materials/shao-yuanchong-diary-p320.jpg" loading="lazy" alt="Page 320" />
   </button>
   <figcaption class="artifact-caption">
     Page 320 <cite class="origin-tag">[Origin: Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 320]</cite>
@@ -160,7 +160,7 @@ Transcribed from this page. <cite class="origin-tag">[Origin: Shao Yuanchong Dia
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shao-yuanchong-diary-p321.jpg" data-zoom-caption="Page 321" data-zoom-alt="Page 321">
-    <img src="/images/materials/shao-yuanchong-diary-p321.jpg" alt="Page 321" />
+    <img src="/images/materials/previews/shao-yuanchong-diary-p321.jpg" loading="lazy" alt="Page 321" />
   </button>
   <figcaption class="artifact-caption">
     Page 321 <cite class="origin-tag">[Origin: Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), p. 321]</cite>

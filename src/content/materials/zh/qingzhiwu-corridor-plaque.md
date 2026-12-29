@@ -17,7 +17,7 @@ addedOrder: 9
 
 <figure class="artifact-figure" id="photo-qingzhi-corridor-plaque">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/qingzhi-corridor-plaque.jpg" data-zoom-caption="马东林展板近照" data-zoom-alt="马东林展板近照">
-    <img src="/images/materials/qingzhi-corridor-plaque.jpg" alt="马东林展板近照" />
+    <img src="/images/materials/qingzhi-corridor-plaque.jpg" loading="lazy" alt="马东林展板近照" />
   </button>
   <figcaption class="artifact-caption">
     马东林展板近照 <cite class="origin-tag">〔青芝坞长廊展板（本馆资料提供者摄）〕</cite>
@@ -26,7 +26,7 @@ addedOrder: 9
 
 <figure class="artifact-figure" id="photo-qingzhi-corridor-view">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/qingzhi-corridor-view.jpg" data-zoom-caption="长廊内的马东林展板" data-zoom-alt="长廊内的马东林展板">
-    <img src="/images/materials/qingzhi-corridor-view.jpg" alt="长廊内的马东林展板" />
+    <img src="/images/materials/previews/qingzhi-corridor-view.jpg" loading="lazy" alt="长廊内的马东林展板" />
   </button>
   <figcaption class="artifact-caption">
     长廊内的马东林展板 <cite class="origin-tag">〔青芝坞长廊展板（本馆资料提供者摄）〕</cite>

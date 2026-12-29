@@ -39,7 +39,7 @@ Ma Donglin and Lin Qingzeng sponsored Ma Guohua, who joined the Party’s Jinsha
 
 <figure class="artifact-figure" id="photo-family-yalan-branch-panel">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-yalan-branch-panel.jpg" data-zoom-caption="Panel on the founding of the Yalan village branch" data-zoom-alt="Panel on the founding of the Yalan village branch">
-    <img src="/images/materials/family-yalan-branch-panel.jpg" alt="Panel on the founding of the Yalan village branch" />
+    <img src="/images/materials/previews/family-yalan-branch-panel.jpg" loading="lazy" alt="Panel on the founding of the Yalan village branch" />
   </button>
   <figcaption class="artifact-caption">
     Panel on the founding of the Yalan village branch <cite class="origin-tag">〔Origin: photograph in Ma Ping’s deck〕</cite>
@@ -52,7 +52,7 @@ The panel says Ma Donglin recruited Ma Guohua in the winter of 1926 and, in June
 
 <figure class="artifact-figure" id="photo-family-hang-county-panel">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-hang-county-panel.jpg" data-zoom-caption="Panel on the growth of the Hang County Party organization" data-zoom-alt="Panel on the growth of the Hang County Party organization">
-    <img src="/images/materials/family-hang-county-panel.jpg" alt="Panel on the growth of the Hang County Party organization" />
+    <img src="/images/materials/family-hang-county-panel.jpg" loading="lazy" alt="Panel on the growth of the Hang County Party organization" />
   </button>
   <figcaption class="artifact-caption">
     Panel on the growth of the Hang County Party organization <cite class="origin-tag">〔Origin: photograph in Ma Ping’s deck〕</cite>
@@ -73,7 +73,7 @@ The panel says Ma Donglin recruited Ma Guohua in the winter of 1926 and, in June
 
 <figure class="artifact-figure" id="photo-family-prison-poem">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-prison-poem.jpg" data-zoom-caption="Calligraphy of the prison poem" data-zoom-alt="Calligraphy of the prison poem">
-    <img src="/images/materials/family-prison-poem.jpg" alt="Calligraphy of the prison poem" />
+    <img src="/images/materials/family-prison-poem.jpg" loading="lazy" alt="Calligraphy of the prison poem" />
   </button>
   <figcaption class="artifact-caption">
     Calligraphy of the prison poem <cite class="origin-tag">〔Origin: Ma Ping, “My Grandfather Ma Donglin” (slide deck, final version January 25, 2026), slide 14〕</cite>
@@ -97,7 +97,7 @@ The earliest source for the poem that the archive has seen so far is the documen
 
 <figure class="artifact-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-certificate-1983.jpg" data-zoom-caption="1983 Ministry of Civil Affairs certificate of revolutionary martyr" data-zoom-alt="1983 Ministry of Civil Affairs certificate of revolutionary martyr">
-    <img src="/images/materials/family-certificate-1983.jpg" alt="1983 Ministry of Civil Affairs certificate of revolutionary martyr" />
+    <img src="/images/materials/family-certificate-1983.jpg" loading="lazy" alt="1983 Ministry of Civil Affairs certificate of revolutionary martyr" />
   </button>
   <figcaption class="artifact-caption">
     1983 Ministry of Civil Affairs certificate of revolutionary martyr <cite class="origin-tag">〔Origin: photograph in Ma Ping’s deck; the stub with a home address is cropped out〕</cite>
@@ -106,7 +106,7 @@ The earliest source for the poem that the archive has seen so far is the documen
 
 <figure class="artifact-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-certificate-2014.jpg" data-zoom-caption="2014 Ministry of Civil Affairs martyr certificate" data-zoom-alt="2014 Ministry of Civil Affairs martyr certificate">
-    <img src="/images/materials/family-certificate-2014.jpg" alt="2014 Ministry of Civil Affairs martyr certificate" />
+    <img src="/images/materials/family-certificate-2014.jpg" loading="lazy" alt="2014 Ministry of Civil Affairs martyr certificate" />
   </button>
   <figcaption class="artifact-caption">
     2014 Ministry of Civil Affairs martyr certificate <cite class="origin-tag">〔Origin: photograph in Ma Ping’s deck; the register column with a home address is cropped out〕</cite>
@@ -117,7 +117,7 @@ The 2014 register gives: born 1906; native place West Lake District; joined the 
 
 <figure class="artifact-figure" id="photo-family-museum-tablet">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/family-museum-tablet.jpg" data-zoom-caption="Museum tablet for Martyr Ma Donglin" data-zoom-alt="Museum tablet for Martyr Ma Donglin">
-    <img src="/images/materials/family-museum-tablet.jpg" alt="Museum tablet for Martyr Ma Donglin" />
+    <img src="/images/materials/family-museum-tablet.jpg" loading="lazy" alt="Museum tablet for Martyr Ma Donglin" />
   </button>
   <figcaption class="artifact-caption">
     Museum tablet for Martyr Ma Donglin <cite class="origin-tag">〔Origin: photograph in Ma Ping’s deck〕</cite>

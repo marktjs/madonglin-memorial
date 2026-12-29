@@ -22,13 +22,18 @@ addedOrder: 20
 ## Original Newspaper & Cropped Scans
 
 <p>
+  <a class="download-pdf-link" href="https://github.com/marktjs/madonglin-memorial/raw/main/hisotry_materials/%E7%94%B3%E6%8A%A5/%E7%94%B3%E6%8A%A51928.02.10.pdf" target="_blank" rel="noopener noreferrer">Download the full issue as PDF (Shenbao, February 10, 1928; about 24 MB) ↗</a>
+  <cite class="origin-tag">[Origin: scan held by the Internet Archive]</cite>
+</p>
+
+<p>
   <a class="download-pdf-link" href="https://archive.org/details/shenbao-1928.02-32" target="_blank" rel="noopener noreferrer">View the February 10, 1928 issue of Shenbao at the Internet Archive ↗</a>
   <cite class="origin-tag">[Origin: scan held by the Internet Archive]</cite>
 </p>
 
 <figure class="inline-scan-figure is-tall">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shenbao-1928-02-10-headline.jpg" data-zoom-caption="Headline of the report" data-zoom-alt="Headline of the report">
-    <img src="/images/materials/shenbao-1928-02-10-headline.jpg" alt="Headline of the report" />
+    <img src="/images/materials/shenbao-1928-02-10-headline.jpg" loading="lazy" alt="Headline of the report" />
   </button>
   <figcaption class="artifact-caption">
     Headline of the report <cite class="origin-tag"><cite class="origin-tag">[Origin: Shenbao, Feb. 10, 1928, p. 9, “Five More Communists Shot in Zhejiang” (MDL-DOC-010)]</cite></cite>
@@ -37,7 +42,7 @@ addedOrder: 20
 
 <figure class="inline-scan-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shenbao-1928-02-10-report.jpg" data-zoom-caption="The whole text of the report" data-zoom-alt="The whole text of the report">
-    <img src="/images/materials/shenbao-1928-02-10-report.jpg" alt="The whole text of the report" />
+    <img src="/images/materials/previews/shenbao-1928-02-10-report.jpg" loading="lazy" alt="The whole text of the report" />
   </button>
   <figcaption class="artifact-caption">
     The whole text of the report <cite class="origin-tag"><cite class="origin-tag">[Origin: Shenbao, Feb. 10, 1928, p. 9, “Five More Communists Shot in Zhejiang” (MDL-DOC-010)]</cite></cite>
@@ -46,7 +51,7 @@ addedOrder: 20
 
 <figure class="inline-scan-figure is-tall">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/shenbao-1928-02-10-ma-donglin.jpg" data-zoom-caption="Second half of the text, including the charges against Ma Donglin" data-zoom-alt="Second half of the text, including the charges against Ma Donglin">
-    <img src="/images/materials/shenbao-1928-02-10-ma-donglin.jpg" alt="Second half of the text, including the charges against Ma Donglin" />
+    <img src="/images/materials/previews/shenbao-1928-02-10-ma-donglin.jpg" loading="lazy" alt="Second half of the text, including the charges against Ma Donglin" />
   </button>
   <figcaption class="artifact-caption">
     Second half of the text, including the charges against Ma Donglin <cite class="origin-tag"><cite class="origin-tag">[Origin: Shenbao, Feb. 10, 1928, p. 9, “Five More Communists Shot in Zhejiang” (MDL-DOC-010)]</cite></cite>

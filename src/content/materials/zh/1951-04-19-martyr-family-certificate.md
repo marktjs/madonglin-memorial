@@ -18,7 +18,7 @@ addedOrder: 11
 
 <figure class="artifact-figure">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/martyr-family-certificate-1951.jpg" data-zoom-caption="烈士家属证明书原件" data-zoom-alt="烈士家属证明书原件">
-    <img src="/images/materials/martyr-family-certificate-1951.jpg" alt="烈士家属证明书原件" />
+    <img src="/images/materials/martyr-family-certificate-1951.jpg" loading="lazy" alt="烈士家属证明书原件" />
   </button>
   <figcaption class="artifact-caption">
     烈士家属证明书原件 <cite class="origin-tag">〔《中国人民解放军华东军区革命烈士家属证明书》烈字第107号（1951年4月19日）原件照片〕</cite>

@@ -38,7 +38,7 @@ This record transcribes and summarizes both articles related to Hangzhou and Ma 
     data-zoom-caption="Right: Hangzhou General Labor Union Delegates Arrive in Shanghai; Left: Hangzhou General Labor Union Welcomes Commander-in-Chief Chiang by Telegram (Shishi Xinbao, April 2, 1927, Sheet 2, p. 1)"
     data-zoom-alt="Composite scan of both Hangzhou articles from Shishi Xinbao, April 2, 1927"
   >
-    <img src="/images/materials/shishi-xinbao-1927-04-02-hangzhou.jpg" alt="Composite scan of both Hangzhou articles from Shishi Xinbao, April 2, 1927" />
+    <img src="/images/materials/shishi-xinbao-1927-04-02-hangzhou.jpg" loading="lazy" alt="Composite scan of both Hangzhou articles from Shishi Xinbao, April 2, 1927" />
   </button>
   <figcaption class="artifact-caption">
     Right: <em>Hangzhou General Labor Union Delegates Arrive in Shanghai</em>; Left: <em>Welcome Telegram to Commander-in-Chief Chiang</em> (click to zoom) <cite class="origin-tag">[Origin: Shishi Xinbao, April 2, 1927, Sheet 2, p. 1]</cite>
