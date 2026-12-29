@@ -307,6 +307,10 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         text: '夏超旋即败亡，浙江重为孙传芳部将孟昭月所据并大事搜捕，许宝驹、马叙伦等离浙，浙江党务复由左派及共产党人主持活动。',
         origin: '李云汉《从容共到清党》第十章第三节（电子书，页码待核，MDL-HZ-001）',
       },
+      {
+        text: '夏超败亡后，孙传芳于1926年10月25日委任浙江陆军第一师师长陈仪为浙江省长。',
+        origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第5页（MDL-LIT-001）',
+      },
     ],
     sentencesEn: [
       {
@@ -317,8 +321,13 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         text: 'Xia was swiftly defeated and Zhejiang fell back to Sun Chuanfang’s commander Meng Zhaoyue, forcing Xu Baoju, Ma Xulun and others to leave while leftists and Communists resumed Party work.',
         origin: 'Li Yunhan, ch. 10 §3 (MDL-HZ-001)',
       },
+      {
+        text: 'After Xia Chao’s defeat, on October 25, 1926 Sun Chuanfang appointed Chen Yi, commander of the Zhejiang First Division, governor of Zhejiang.',
+        origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 5 (MDL-LIT-001)',
+      },
     ],
     relatedMaterials: [
+      { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
       { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
     ],
   },
@@ -380,6 +389,60 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     ],
     relatedMaterials: [
       { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
+    ],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1926',
+    yearLabelEn: '1926',
+    dateZh: '12月11日—22日',
+    dateEn: 'Dec. 11–22, 1926',
+    titleZh: '陈仪、周凤岐脱离孙传芳投向北伐军',
+    titleEn: 'Chen Yi and Zhou Fengqi Go Over to the Northern Expedition',
+    locationZh: '衢州 · 浙江',
+    locationEn: 'Quzhou · Zhejiang',
+    sentencesZh: [
+      {
+        text: '投北伐军之前，陈仪是孙传芳部浙江陆军第一师师长，并自1926年10月25日起由孙传芳委任为浙江省长；周凤岐是孙传芳部浙江陆军第三师师长，驻守九江。',
+        origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第5页（MDL-LIT-001）',
+      },
+      {
+        text: '《陆军监狱》记1926年12月11日周凤岐率军回到衢州，通电就任国民革命军第二十六军军长；浙江陆军第一师师长陈仪同时通电就任第十九军军长。',
+        origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第5—6页（MDL-LIT-001）',
+      },
+      {
+        text: '中文维基百科则记周凤岐与陈仪于1926年12月20日投北伐军，两说相差九天。',
+        origin: '中文维基百科〈周凤岐〉',
+        originUrl: 'https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)',
+      },
+      {
+        text: '中文维基百科记陈仪12月22日遭孙传芳部突袭被扣，押往南京，经蒋方震营救免死。',
+        origin: '中文维基百科〈陈仪〉',
+        originUrl: 'https://zh.wikipedia.org/zh-hans/%E9%99%88%E4%BB%AA',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'Before going over, Chen Yi commanded the Zhejiang First Division under Sun Chuanfang and, from October 25, 1926, was also Sun’s appointee as governor of Zhejiang; Zhou Fengqi commanded the Zhejiang Third Division under Sun and was stationed at Jiujiang.',
+        origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 5 (MDL-LIT-001)',
+      },
+      {
+        text: 'The Army Prison says that on December 11, 1926 Zhou Fengqi brought his troops back to Quzhou and announced by telegram that he took command of the Twenty-sixth Army of the National Revolutionary Army, and that Chen Yi, commander of the Zhejiang First Division, announced at the same time as commander of the Nineteenth Army.',
+        origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 5–6 (MDL-LIT-001)',
+      },
+      {
+        text: 'Chinese Wikipedia instead dates the move of Zhou Fengqi and Chen Yi to the Northern Expedition to December 20, 1926, nine days later.',
+        origin: 'Chinese Wikipedia, “周凤岐”',
+        originUrl: 'https://zh.wikipedia.org/zh-hans/%E5%91%A8%E5%87%A4%E5%B2%90_(%E8%BF%91%E4%BB%A3%E5%86%9B%E6%94%BF%E4%BA%BA%E7%89%A9)',
+      },
+      {
+        text: 'According to Chinese Wikipedia, on December 22 Sun Chuanfang’s forces raided Chen Yi, seized him and took him to Nanjing, where Jiang Fangzhen’s intercession saved his life.',
+        origin: 'Chinese Wikipedia, “陈仪”',
+        originUrl: 'https://zh.wikipedia.org/zh-hans/%E9%99%88%E4%BB%AA',
+      },
+    ],
+    relatedMaterials: [
+      { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
     ],
   },
   {
@@ -445,6 +508,159 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       {
         text: 'The central authorities appointed Zhang Renjie, Cai Yuanpei, Jiang Zungui, Chu Fucheng, and others to form Zhejiang’s Provisional Political Conference and Administrative Committee, with Chu Fucheng serving as acting chair.',
         origin: 'Li Yunhan, ch. 10 §3 (MDL-HZ-001)',
+      },
+    ],
+    relatedMaterials: [
+      { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
+    ],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1927',
+    yearLabelEn: '1927',
+    dateZh: '2月23日',
+    dateEn: 'Feb. 23, 1927',
+    titleZh: '浙江省政务委员会成立，组织临时政务会议',
+    titleEn: 'Zhejiang Government Affairs Committee Appointed',
+    locationZh: '杭州',
+    locationEn: 'Hangzhou',
+    sentencesZh: [
+      {
+        text: '《陆军监狱》记1927年2月23日国民党中央指派蔡元培、褚辅成、陈其采、宣中华、韩金华（即韩宝华）、周凤岐、马叙伦、经亨颐、蒋梦麟、戴任为浙江省政务委员，组织浙江省临时政务会议。',
+        origin: '黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第6页（MDL-LIT-001）',
+      },
+      {
+        text: '李云汉记东路军克复杭州后设浙江临时政治会议和临时政务委员会，政务委员会主席本为张人杰，由褚辅成暂代；未记任命日期和全部委员。',
+        origin: '李云汉《从容共到清党》第十章第三节（电子书，页码待核，MDL-HZ-001）',
+      },
+      {
+        text: '李云汉又记省政府部分人选出于宣中华推荐，因之表现左倾。',
+        origin: '李云汉《从容共到清党》第十章第三节（电子书，页码待核，MDL-HZ-001）',
+      },
+      {
+        text: '马叙伦回忆他到杭州后出席政务委员会：褚先生兼民政科，查先生兼建设科，朱先生兼教育科，他与蔡元培等为“散员”，委员中又有庄崧甫、王廷扬。',
+        origin: '马叙伦《我在六十岁以前》（生活书店1947年版），第103页',
+      },
+      {
+        text: '马叙伦所记的庄崧甫、王廷扬、查先生、朱先生不在《陆军监狱》的十人名单中，两者差异原因待考。',
+        origin: '本馆据马叙伦回忆与《陆军监狱》比勘',
+      },
+      {
+        text: '马叙伦称政务委员中有两位共产党委员，其中一位年轻，每件公事经这两位许可就成了决议案；这两页未写出两人姓名。',
+        origin: '马叙伦《我在六十岁以前》（生活书店1947年版），第103页',
+      },
+      {
+        text: '其中宣中华是中共党员，1924年入党。',
+        origin: '《邵元冲日记》（上海人民出版社1990年版），第318页注',
+      },
+      {
+        text: '另一名可能是韩宝华：李云汉称他与宣中华同为“共党份子”。',
+        origin: '李云汉《从容共到清党》第十章第三节（电子书，页码待核，MDL-HZ-001）',
+      },
+      {
+        text: '中文维基百科则记韩宝华属国民党左派，他是否中共党员，本馆未能证实。',
+        origin: '中文维基百科〈韩宝华〉',
+        originUrl: 'https://zh.wikipedia.org/zh-hans/%E9%9F%A9%E5%AE%9D%E5%8D%8E',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'The Army Prison says that on February 23, 1927 the Kuomintang centre appointed Cai Yuanpei, Chu Fucheng, Chen Qicai, Xuan Zhonghua, Han Jinhua (that is, Han Baohua), Zhou Fengqi, Ma Xulun, Jing Hengyi, Jiang Menglin and Dai Ren as members of the Zhejiang government affairs committee, which formed the provincial provisional government affairs council.',
+        origin: 'Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 6 (MDL-LIT-001)',
+      },
+      {
+        text: 'Li Yunhan records that after the Eastern Route Army took Hangzhou a provisional political council and a provisional government affairs committee were set up, the latter chaired in name by Zhang Renjie and in practice by Chu Fucheng; he gives neither the date of appointment nor the full membership.',
+        origin: 'Li Yunhan, ch. 10 §3 (e-book, pagination pending, MDL-HZ-001)',
+      },
+      {
+        text: 'Li also records that some members of the provincial government were recommended by Xuan Zhonghua, and that it therefore leaned left.',
+        origin: 'Li Yunhan, ch. 10 §3 (e-book, pagination pending, MDL-HZ-001)',
+      },
+      {
+        text: 'Ma Xulun recalls attending the committee after reaching Hangzhou: Mr. Chu headed civil affairs, Mr. Zha construction and Mr. Zhu education, while he, Cai Yuanpei and others had no section; Zhuang Songfu and Wang Tingyang were also members.',
+        origin: 'Ma Xulun, Wo zai liushi sui yiqian (Shenghuo Bookstore, 1947), p. 103',
+      },
+      {
+        text: 'Zhuang Songfu, Wang Tingyang, Mr. Zha and Mr. Zhu in Ma’s account are not among the ten names in The Army Prison; the reason for the difference is not known.',
+        origin: 'Ma Xulun’s memoir compared with The Army Prison',
+      },
+      {
+        text: 'Ma says two members of the committee were Communists, one of them young, and that every item of business became a resolution once the two approved it; these pages do not name them.',
+        origin: 'Ma Xulun, Wo zai liushi sui yiqian (Shenghuo Bookstore, 1947), p. 103',
+      },
+      {
+        text: 'Of these, Xuan Zhonghua was a Communist Party member, having joined in 1924.',
+        origin: 'Shao Yuanchong Diary (Shanghai People’s Publishing House, 1990), note on p. 318',
+      },
+      {
+        text: 'The second may be Han Baohua: Li Yunhan calls him, with Xuan, a Communist element.',
+        origin: 'Li Yunhan, ch. 10 §3 (e-book, pagination pending, MDL-HZ-001)',
+      },
+      {
+        text: 'Chinese Wikipedia instead places Han on the Kuomintang left; the archive has not been able to confirm that he was a Communist Party member.',
+        origin: 'Chinese Wikipedia, “韩宝华”',
+        originUrl: 'https://zh.wikipedia.org/zh-hans/%E9%9F%A9%E5%AE%9D%E5%8D%8E',
+      },
+    ],
+    relatedMaterials: [
+      { archiveId: 'MDL-LIT-001', slugKey: 'huang-renke-lujun-jianyu' },
+      { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
+    ],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1927',
+    yearLabelEn: '1927',
+    dateZh: '3月21日',
+    dateEn: 'Mar. 21, 1927',
+    titleZh: '北伐军克复上海',
+    titleEn: 'Northern Expedition Takes Shanghai',
+    locationZh: '上海',
+    locationEn: 'Shanghai',
+    sentencesZh: [
+      {
+        text: '3月21日，北伐军东路军前敌总指挥白崇禧率部占领上海。',
+        origin: '李云汉《从容共到清党》第十章第一节（电子书，页码待核，MDL-HZ-001）',
+      },
+      {
+        text: '同日上海爆发工人第三次武装起义。',
+        origin: '李云汉《从容共到清党》第九章第四节（电子书，页码待核，MDL-HZ-001）',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'On March 21, Bai Chongxi, front-line commander of the Eastern Route Army, occupied Shanghai with his troops.',
+        origin: 'Li Yunhan, ch. 10 §1 (e-book, pagination pending, MDL-HZ-001)',
+      },
+      {
+        text: 'The third armed uprising of Shanghai workers broke out the same day.',
+        origin: 'Li Yunhan, ch. 9 §4 (e-book, pagination pending, MDL-HZ-001)',
+      },
+    ],
+    relatedMaterials: [
+      { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
+    ],
+  },
+  {
+    track: 'hangzhou',
+    yearLabelZh: '1927',
+    yearLabelEn: '1927',
+    dateZh: '3月23日—24日',
+    dateEn: 'Mar. 23–24, 1927',
+    titleZh: '北伐军克复南京',
+    titleEn: 'Northern Expedition Takes Nanjing',
+    locationZh: '南京',
+    locationEn: 'Nanjing',
+    sentencesZh: [
+      {
+        text: '3月23日，国民革命军江右军占领南京；据南京特派员章杰报告，最早一批部队于24日凌晨3时进城。',
+        origin: '李云汉《从容共到清党》第九章第四节（电子书，页码待核，MDL-HZ-001）',
+      },
+    ],
+    sentencesEn: [
+      {
+        text: 'On March 23 the Right River Army of the National Revolutionary Army took Nanjing; according to a report by the special commissioner there, Zhang Jie, the first units entered the city at 3 a.m. on the 24th.',
+        origin: 'Li Yunhan, ch. 9 §4 (e-book, pagination pending, MDL-HZ-001)',
       },
     ],
     relatedMaterials: [

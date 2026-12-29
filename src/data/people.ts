@@ -9685,6 +9685,154 @@ export const PEOPLE: PersonRecord[] = [
     ],
     "externalLinks": []
   },
+  {
+    "slug": "chen-yi-1883",
+    "nameZh": "陈仪",
+    "nameEn": "Chen Yi",
+    "group": "northern-expedition",
+    "wikiStatus": "wiki",
+    "roleInArchiveZh": "浙江省长兼浙江陆军第一师师长（孙传芳部）；1926年12月投向北伐军",
+    "roleInArchiveEn": "Governor of Zhejiang and commander of the Zhejiang First Division under Sun Chuanfang; went over to the Northern Expedition in December 1926",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "第5—6页记他通电就任第十九军军长。",
+        "noteEn": "Pages 5–6 record his telegram taking command of the Nineteenth Army."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "陈仪字公侠，后改公洽；原为孙传芳部浙江陆军第一师师长。",
+        "origin": "中文维基百科〈陈仪〉",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E4%BB%AA"
+      },
+      {
+        "text": "1926年10月夏超败亡后，孙传芳委他为浙江省长。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第5—6页（MDL-LIT-001）"
+      },
+      {
+        "text": "《陆军监狱》记1926年12月11日周凤岐率军回到衢州，通电就任国民革命军第二十六军军长；浙江陆军第一师师长陈仪同时通电就任第十九军军长。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第5—6页（MDL-LIT-001）"
+      },
+      {
+        "text": "中文维基百科记陈仪12月22日遭孙传芳部突袭被扣，押往南京，经蒋方震营救免死。",
+        "origin": "中文维基百科〈陈仪〉",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E4%BB%AA"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Chen Yi, courtesy name Gongxia and later Gongqia, commanded the Zhejiang First Division under Sun Chuanfang.",
+        "origin": "Chinese Wikipedia, “陈仪”",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E4%BB%AA"
+      },
+      {
+        "text": "After Xia Chao’s defeat in October 1926, Sun Chuanfang appointed him governor of Zhejiang.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 5–6 (MDL-LIT-001)"
+      },
+      {
+        "text": "The Army Prison says that on December 11, 1926 Zhou Fengqi brought his troops back to Quzhou and announced by telegram that he took command of the Twenty-sixth Army of the National Revolutionary Army, and that Chen Yi, commander of the Zhejiang First Division, announced at the same time as commander of the Nineteenth Army.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, pp. 5–6 (MDL-LIT-001)"
+      },
+      {
+        "text": "According to Chinese Wikipedia, on December 22 Sun Chuanfang’s forces raided Chen Yi, seized him and took him to Nanjing, where Jiang Fangzhen’s intercession saved his life.",
+        "origin": "Chinese Wikipedia, “陈仪”",
+        "originUrl": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E4%BB%AA"
+      }
+    ],
+    "externalLinks": [
+      {
+        "labelZh": "维基百科：陈仪",
+        "labelEn": "Wikipedia (ZH): Chen Yi",
+        "url": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E4%BB%AA",
+        "kind": "wikipedia-zh"
+      }
+    ]
+  },
+  {
+    "slug": "jing-hengyi",
+    "nameZh": "经亨颐",
+    "nameEn": "Jing Hengyi",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "1927年2月受指派为浙江省政务委员",
+    "roleInArchiveEn": "Appointed to the Zhejiang government affairs committee, February 1927",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "《陆军监狱》记1927年2月23日受指派为浙江省政务委员。",
+        "noteEn": "The Army Prison records that he was appointed a member of the Zhejiang government affairs committee on February 23, 1927."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "《陆军监狱》记1927年2月23日受指派为浙江省政务委员。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第6页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The Army Prison records that he was appointed a member of the Zhejiang government affairs committee on February 23, 1927.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 6 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "dai-ren",
+    "nameZh": "戴任",
+    "nameEn": "Dai Ren",
+    "group": "literature-record",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "1927年2月受指派为浙江省政务委员",
+    "roleInArchiveEn": "Appointed to the Zhejiang government affairs committee, February 1927",
+    "archiveMentions": [
+      {
+        "archiveId": "MDL-LIT-001",
+        "slugKey": "huang-renke-lujun-jianyu",
+        "noteZh": "《陆军监狱》记1927年2月23日受指派为浙江省政务委员。",
+        "noteEn": "The Army Prison records that he was appointed a member of the Zhejiang government affairs committee on February 23, 1927."
+      }
+    ],
+    "summaryZh": [
+      {
+        "text": "《陆军监狱》记1927年2月23日受指派为浙江省政务委员。",
+        "origin": "黄仁柯《陆军监狱》（中共中央党校出版社1993年版，纪实文学），第6页（MDL-LIT-001）"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "The Army Prison records that he was appointed a member of the Zhejiang government affairs committee on February 23, 1927.",
+        "origin": "Huang Renke, The Army Prison (Lujun Jianyu; CCP Central Party School Press, 1993), documentary literature, p. 6 (MDL-LIT-001)"
+      }
+    ],
+    "externalLinks": []
+  },
+  {
+    "slug": "wang-tingyang",
+    "nameZh": "王廷扬",
+    "nameEn": "Wang Tingyang",
+    "group": "northern-expedition",
+    "wikiStatus": "archive-only",
+    "roleInArchiveZh": "1927年浙江临时政务委员会委员",
+    "roleInArchiveEn": "Member of the Zhejiang provisional government affairs committee, 1927",
+    "archiveMentions": [],
+    "summaryZh": [
+      {
+        "text": "马叙伦回忆记他是浙江临时政务委员会委员，称之为浙江“名宿”。",
+        "origin": "马叙伦《我在六十岁以前》（生活书店1947年版），第103页"
+      }
+    ],
+    "summaryEn": [
+      {
+        "text": "Ma Xulun’s memoir records him as a member of the Zhejiang provisional government affairs committee and calls him one of the province’s elder notables.",
+        "origin": "Ma Xulun, Wo zai liushi sui yiqian (Shenghuo Bookstore, 1947), p. 103"
+      }
+    ],
+    "externalLinks": []
+  },
 ];
 
 export function getPeopleStats() {
