@@ -637,7 +637,7 @@ export const UI_TEXT = {
           origin: 'Zhuo Lanfang (MDL-BIO-001); Shishi Xinbao, Huabei Ribao & Minguo Ribao (MDL-DOC-001 to MDL-DOC-005); Yalan branch from a panel photograph (MDL-MEM-001)',
         },
         {
-          text: 'This archive preserves thirteen first-hand and secondary historical records on Ma Donglin and Hangzhou in his era—with scans, transcriptions, people and publication indexes, a dual-track chronology, and a sentence-cited biography.',
+          text: 'This archive preserves 14 first-hand and secondary historical records on Ma Donglin and Hangzhou in his era—with scans, transcriptions, people and publication indexes, a dual-track chronology, and a sentence-cited biography.',
           origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001, MDL-HZ-002, MDL-LIT-001, MDL-MEM-001, MDL-SITE-001 and MDL-SITE-002)',
         },
       ] as CitedText[],
