@@ -2,7 +2,7 @@
 
 A bilingual (Chinese / English) static archival website built with **Astro 5 + Markdown Content Collections**, configured for **`https://madonglin.syson.top`**.
 
-Four verified primary historical records (`MDL-BIO-001` and `MDL-DOC-001` through `MDL-DOC-003`) and a bilingual **人物 / People** index covering all 42 figures mentioned in those records (color-coded by Wikipedia/reference coverage) are published on the live site; all placeholder entries (`isPlaceholder: true`) and empty series are disabled and excluded from the build until verified primary sources are added. Every sentence displayed on the website includes an inline origin tag (`〔来源：……〕` / `[Origin: ...]`).
+The published records (listed in the archive catalog and counted on the About page) and a bilingual **人物 / People** index covering the figures mentioned in them (color-coded by Wikipedia/reference coverage) are published on the live site; all placeholder entries (`isPlaceholder: true`) and empty series are disabled and excluded from the build until verified primary sources are added. Every sentence displayed on the website includes an inline origin tag (`〔来源：……〕` / `[Origin: ...]`).
 
 ---
 

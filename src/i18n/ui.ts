@@ -1,5 +1,8 @@
 import { PEOPLE } from '../data/people';
 
+/** Published records. When one is added, update this and the lists that follow it; the build stops if it is wrong. */
+export const RECORD_COUNT = 17;
+
 export type Locale = 'zh' | 'en';
 
 export type CategoryId =
@@ -131,11 +134,11 @@ export const CATEGORIES: CategoryMeta[] = [
     },
     description: {
       zh: {
-        text: '收录后人研究著作、专题考证与史料汇编节录，用以对照印证马东林生平与同时期杭州时局（现已录入 MDL-HZ-001）。',
+        text: '收录后人研究著作、专题考证与史料汇编节录，用以对照印证马东林生平与同时期杭州时局（现已录入 MDL-HZ-001、MDL-LIT-001）。',
         origin: '本站馆藏目录状态',
       },
       en: {
-        text: 'Post-event historical studies, scholarly monographs, and documentary compilations providing context on Ma Donglin and Hangzhou in his era (now holding MDL-HZ-001).',
+        text: 'Post-event historical studies, scholarly monographs, and documentary compilations providing context on Ma Donglin and Hangzhou in his era (now holding MDL-HZ-001 and MDL-LIT-001).',
         origin: 'Archive catalog status',
       },
     },
@@ -320,7 +323,7 @@ export const UI_TEXT = {
       courtesy: 'Ma Donglin',
       metaPrimary: {
         text: '现藏 1926–1983 年一手与二手史料 14 件 · 附《马东林传》与双侧年表',
-        origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002）',
+        origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002、MDL-LIT-001、MDL-MEM-001、MDL-SITE-001、MDL-SITE-002）',
       } as CitedText,
       leadSentences: [
         {
@@ -333,7 +336,7 @@ export const UI_TEXT = {
         },
         {
           text: '本馆汇集关于马东林与同时期杭州的一手及二手历史资料（现藏 14 件），提供原件影印校录、人物与报刊索引、双侧对照年表及逐句溯源的《马东林传》。',
-          origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002）',
+          origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002、MDL-LIT-001、MDL-MEM-001、MDL-SITE-001、MDL-SITE-002）',
         },
       ] as CitedText[],
       biographyBtn: '阅读《马东林传》',
@@ -400,8 +403,8 @@ export const UI_TEXT = {
       eyebrow: '馆藏总目',
       title: '已录入史料总目',
       subtitle: {
-        text: '目前已公开展示七件民国报纸原件档案、一篇悼念文章、一篇清党呈文、两件烈士证明书、一则二手研究著作节录与一则日记节录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002），全部提供影印扫描或段落截图及逐句来源校录。',
-        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002）',
+        text: `目前已公开 ${RECORD_COUNT} 条史料：民国报纸报道七件、悼念文章一篇、清党呈文一篇、烈士证明书两件、研究著作节录一种、日记节录一种、纪实文学节录一种、家族记忆资料一份、纪念场所记录两处（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002、MDL-LIT-001、MDL-MEM-001、MDL-SITE-001、MDL-SITE-002），均附影印件、照片或段落截图，并逐句标注来源。`,
+        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002、MDL-LIT-001、MDL-MEM-001、MDL-SITE-001、MDL-SITE-002）',
       } as CitedText,
       viewAll: '查看全部条目',
       placeholderTag: '占位模板',
@@ -465,7 +468,7 @@ export const UI_TEXT = {
       title: '生平年表',
       subtitle: {
         text: '采用双侧对照时间轴编排：左侧为马东林生平大事与身后纪念（1906—2014年），右侧为同时期杭州与浙江时局背景，全部事件均截取自本馆已录入史料并逐句标注来源。',
-        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002）',
+        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002、MDL-LIT-001、MDL-MEM-001、MDL-SITE-001、MDL-SITE-002）',
       } as CitedText,
       note: {
         text: '本页为生平年表，不同于按报刊出版年排列的史料目录：如 1929 年《华北日报》重刊的 1927 年 4 月 9 日通缉名单，已按事发时间归入 1927 年条目。',
@@ -578,7 +581,7 @@ export const UI_TEXT = {
         origin: '本站编纂体例',
       } as CitedText,
       note: {
-        text: '已公开展示 1926–1929 年七件民国报纸原件档案、一篇悼念文章、一篇清党呈文、两件烈士证明书、一则研究著作节录与一则日记节录，并附《马东林传》，托管于 GitHub Pages。',
+        text: `已公开 ${RECORD_COUNT} 条史料：民国报纸报道七件、悼念文章一篇、清党呈文一篇、烈士证明书两件、研究著作节录一种、日记节录一种、纪实文学节录一种、家族记忆资料一份、纪念场所记录两处；并附《马东林传》，托管于 GitHub Pages。`,
         origin: '本站馆藏目录与部署说明',
       } as CitedText,
       domain: 'madonglin.syson.top',
@@ -622,7 +625,7 @@ export const UI_TEXT = {
       courtesy: '马东林',
       metaPrimary: {
         text: '14 cataloged primary & secondary records (1926–1983) · Editorial biography & dual-track chronology',
-        origin: 'Archive catalog & editorial scope (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001 and MDL-HZ-002)',
+        origin: 'Archive catalog & editorial scope (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001, MDL-HZ-002, MDL-LIT-001, MDL-MEM-001, MDL-SITE-001 and MDL-SITE-002)',
       } as CitedText,
       leadSentences: [
         {
@@ -635,7 +638,7 @@ export const UI_TEXT = {
         },
         {
           text: 'This archive preserves thirteen first-hand and secondary historical records on Ma Donglin and Hangzhou in his era—with scans, transcriptions, people and publication indexes, a dual-track chronology, and a sentence-cited biography.',
-          origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001 and MDL-HZ-002)',
+          origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001, MDL-HZ-002, MDL-LIT-001, MDL-MEM-001, MDL-SITE-001 and MDL-SITE-002)',
         },
       ] as CitedText[],
       biographyBtn: 'Read Biography',
@@ -676,7 +679,7 @@ export const UI_TEXT = {
       title: 'Biography of Ma Donglin',
       subtitle: {
         text: 'A six-chapter biography based on seven primary sources and excerpts from one scholarly study, with reference to later commemorations and family material, situating Ma Donglin’s life within Hangzhou’s turbulent 1926–1928 history.',
-        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001 and MDL-HZ-002)',
+        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001, MDL-HZ-002, MDL-LIT-001, MDL-MEM-001, MDL-SITE-001 and MDL-SITE-002)',
       } as CitedText,
       note: {
         text: 'Birth year, native place and execution site are not recorded in the 1920s sources held here; they come from the 1983 tomb stele and other later texts and are cited as such; opposing newspaper accounts, a purge organizer’s diary, and secondary scholarship are labeled clearly by perspective; contemporary sources prevail, and family memory and documentary literature are identified in the sentence.',
@@ -702,8 +705,8 @@ export const UI_TEXT = {
       eyebrow: 'Catalog Index',
       title: 'Published Archive Records',
       subtitle: {
-        text: 'Features seven Republican-era newspaper records, one memorial essay, one 1927 petition, two martyr certificates (1951 and 1983), excerpts from one secondary study, and excerpts from one diary (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001, and MDL-HZ-002) with scans or passage images and per-sentence origin citations.',
-        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001 and MDL-HZ-002)',
+        text: `The archive now holds ${RECORD_COUNT} records: seven Republican-era newspaper records, one memorial essay, one 1927 petition, two martyr certificates (1951 and 1983), one file of family memory, two records of memorial sites, and excerpts from one scholarly study, one diary and one work of documentary literature (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001, MDL-HZ-002, MDL-LIT-001, MDL-MEM-001, MDL-SITE-001 and MDL-SITE-002), with scans, photographs or passage images and an origin for every sentence.`,
+        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001, MDL-HZ-002, MDL-LIT-001, MDL-MEM-001, MDL-SITE-001 and MDL-SITE-002)',
       } as CitedText,
       viewAll: 'View full catalog',
       placeholderTag: 'Placeholder',
@@ -767,7 +770,7 @@ export const UI_TEXT = {
       title: 'Life Chronology',
       subtitle: {
         text: 'A dual-sided chronological view placing Ma Donglin’s life and later commemoration on the left (1906–2014) opposite contemporary Hangzhou and Zhejiang background events on the right, each drawn from our published archive records.',
-        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001 and MDL-HZ-002)',
+        origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-010, MDL-HZ-001, MDL-HZ-002, MDL-LIT-001, MDL-MEM-001, MDL-SITE-001 and MDL-SITE-002)',
       } as CitedText,
       note: {
         text: 'Unlike a source-publication list, events are placed by event date—for example, the April 9, 1927 denounced list reprinted in 1929 by Huabei Ribao appears under 1927.',
@@ -880,7 +883,7 @@ export const UI_TEXT = {
         origin: 'Archive editorial policy',
       } as CitedText,
       note: {
-        text: 'Seven Republican-era newspaper records, one memorial essay, one 1927 petition, two martyr certificates (1951 and 1983), excerpts from one study, excerpts from one diary, and an editorial biography, hosted on GitHub Pages.',
+        text: `${RECORD_COUNT} records: seven Republican-era newspaper records, one memorial essay, one 1927 petition, two martyr certificates (1951 and 1983), one file of family memory, two records of memorial sites, and excerpts from one scholarly study, one diary and one work of documentary literature; with an editorial biography, hosted on GitHub Pages.`,
         origin: 'Archive catalog & deployment documentation',
       } as CitedText,
       domain: 'madonglin.syson.top',
