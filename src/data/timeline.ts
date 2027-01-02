@@ -1049,7 +1049,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       },
       {
         text: '1927年6月在马九成家主持召开党员会议，宣布成立中共鸭兰村支部，马国华任书记；展板称这是杭州市第一个村支部。',
-        origin: '展板“中共鸭兰村支部成立”（照片见 MDL-MEM-001；展陈单位未显示）',
+        origin: '展板“中共鸭兰村支部成立”（照片见 MDL-MEM-001；展陈单位未显示）；中共杭州市委党史研究室复函（2022年1月25日，MDL-DOC-011）',
       },
     ],
     sentencesEn: [
@@ -1059,11 +1059,12 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       },
       {
         text: 'In June 1927 he chaired a members’ meeting at Ma Jiucheng’s home that founded the Yalan village branch, with Ma Guohua as secretary; the panel calls it Hangzhou’s first village branch.',
-        origin: 'Exhibition panel on the Yalan village branch (photograph in MDL-MEM-001; venue not shown)',
+        origin: 'Exhibition panel on the Yalan village branch (photograph in MDL-MEM-001; venue not shown); Reply of the CCP Hangzhou Municipal Committee Party History Research Office (Jan. 25, 2022; MDL-DOC-011)',
       },
     ],
     relatedMaterials: [
       { archiveId: 'MDL-MEM-001', slugKey: 'family-memory-ma-ping' },
+      { archiveId: 'MDL-DOC-011', slugKey: '2022-yalan-branch-reply' },
     ],
   },
   {

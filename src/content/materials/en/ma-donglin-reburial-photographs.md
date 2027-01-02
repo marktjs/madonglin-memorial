@@ -11,18 +11,9 @@ date: "Date of photographs unknown"
 location: "Nanshan Martyrs’ Cemetery, Hangzhou"
 materialType: "Black-and-white photographs"
 source: "Two old photographs supplied by the archive’s contributor"
-summary: "Two black-and-white photographs: Ma Donglin’s son Ma Liecheng bending to lay the martyr’s ashes in the grave at a stone reading “Tomb of the Martyr Ma Donglin”, and Ma Liecheng walking with the ashes. The contributor identifies them as the moving of the grave at the Nanshan Martyrs’ Cemetery, with Ma Donglin’s son Ma Liecheng in both."
+summary: "Two black-and-white photographs: Ma Donglin’s son Ma Liecheng walking with the martyr’s ashes, and Ma Liecheng bending to lay them in the grave at a stone reading “Tomb of the Martyr Ma Donglin”. The contributor identifies them as the moving of the grave at the Nanshan Martyrs’ Cemetery, with Ma Donglin’s son Ma Liecheng in both."
 summaryOrigin: "Old photograph supplied by the archive’s contributor, whose file name reads “Ma Donglin, moving of the grave”"
 ---
-
-<figure class="artifact-figure" id="photo-reburial-tomb">
-  <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/reburial-tomb.jpg" data-zoom-caption="Ma Liecheng, Ma Donglin’s son, bending to lay the martyr’s ashes in the grave" data-zoom-alt="Ma Liecheng, Ma Donglin’s son, bending to lay the martyr’s ashes in the grave">
-    <img src="/images/materials/reburial-tomb.jpg" loading="lazy" alt="Ma Liecheng, Ma Donglin’s son, bending to lay the martyr’s ashes in the grave" />
-  </button>
-  <figcaption class="artifact-caption">
-    Ma Liecheng, Ma Donglin’s son, bending to lay the martyr’s ashes in the grave <cite class="origin-tag">[Origin: Old photograph supplied by the archive’s contributor, who identifies the person and the action]</cite>
-  </figcaption>
-</figure>
 
 <figure class="artifact-figure" id="photo-reburial-caskets">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/reburial-caskets.jpg" data-zoom-caption="Ma Liecheng, Ma Donglin’s son, walking with the martyr’s ashes" data-zoom-alt="Ma Liecheng, Ma Donglin’s son, walking with the martyr’s ashes">
@@ -30,6 +21,15 @@ summaryOrigin: "Old photograph supplied by the archive’s contributor, whose fi
   </button>
   <figcaption class="artifact-caption">
     Ma Liecheng, Ma Donglin’s son, walking with the martyr’s ashes <cite class="origin-tag">[Origin: Old photograph supplied by the archive’s contributor, who identifies the person and the action]</cite>
+  </figcaption>
+</figure>
+
+<figure class="artifact-figure" id="photo-reburial-tomb">
+  <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/reburial-tomb.jpg" data-zoom-caption="Ma Liecheng, Ma Donglin’s son, bending to lay the martyr’s ashes in the grave" data-zoom-alt="Ma Liecheng, Ma Donglin’s son, bending to lay the martyr’s ashes in the grave">
+    <img src="/images/materials/reburial-tomb.jpg" loading="lazy" alt="Ma Liecheng, Ma Donglin’s son, bending to lay the martyr’s ashes in the grave" />
+  </button>
+  <figcaption class="artifact-caption">
+    Ma Liecheng, Ma Donglin’s son, bending to lay the martyr’s ashes in the grave <cite class="origin-tag">[Origin: Old photograph supplied by the archive’s contributor, who identifies the person and the action]</cite>
   </figcaption>
 </figure>
 

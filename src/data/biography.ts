@@ -424,7 +424,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
         },
         {
           text: '据展板记述，“四一二”政变后，他到鸭兰村与马国华一起发展党员，6月在马九成家主持成立中共鸭兰村支部，由马国华任书记；展板称这是杭州市第一个村支部。',
-          origin: '展板“中共鸭兰村支部成立”（照片见 MDL-MEM-001；展陈单位未显示）',
+          origin: '展板“中共鸭兰村支部成立”（照片见 MDL-MEM-001；展陈单位未显示）；中共杭州市委党史研究室复函（2022年1月25日，MDL-DOC-011）',
         },
         {
           text: '另一展板记，1927年9月中共杭县县委建立，他任县委委员，与马国华一起建立王家庄、林家兜、行宫塘三个党支部；10月，又与王家谟主持成立中共西镇区委。',
@@ -510,7 +510,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
         },
         {
           text: 'An exhibition panel records that after the April 1927 purge he and Ma Guohua recruited members at Yalan village and that in June 1927 he chaired the founding of the branch there, the first village branch in Hangzhou according to the panel.',
-          origin: 'Exhibition panel on the Yalan village branch (photograph in MDL-MEM-001; venue not shown)',
+          origin: 'Exhibition panel on the Yalan village branch (photograph in MDL-MEM-001; venue not shown); Reply of the CCP Hangzhou Municipal Committee Party History Research Office (Jan. 25, 2022; MDL-DOC-011)',
         },
         {
           text: 'A second panel records that he was a member of the Hang County Committee formed in September 1927, that he and Ma Guohua set up branches at Wangjiazhuang, Linjiadou and Xinggongtang, and that in October he and Wang Jiamo presided over the founding of the Xizhen District Committee.',
@@ -570,6 +570,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
       { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
       { archiveId: 'MDL-BIO-001', slugKey: '1928-02-25-lanfang-mourning-ma-donglin' },
+      { archiveId: 'MDL-DOC-011', slugKey: '2022-yalan-branch-reply' },
     ],
   },
   {
@@ -677,6 +678,11 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
         {
           text: '1928年2月10日《时报》也报道，五人于2月8日下午在陆军监狱被枪决，此前由特种刑庭庭长钱西樵呈请，经省政府委员会议议决照准。',
           origin: '《时报》1928年2月10日第一张第二版〈浙省鎗决共党五名〉（MDL-DOC-008）',
+        },
+        {
+          text: '浙江陆军监狱原在钱塘路六号，遗留建筑1978年拆除，今立有旧址碑；照片提供者指认原址现为望湖宾馆。',
+          origin: '浙江陆军监狱旧址碑碑文与照片提供者说明（MDL-SITE-003）',
+          originUrl: '/archive/zhejiang-army-prison-site/',
         },
         {
           text: '《时报》所载特种刑庭布告称，马东林担任共产党农民运动，在史学章案内搜出的证据中被列为“在杭暴動之重要份子”，并曾容留钱独罕在家秘密活动；这是国民党当局的说法。',
@@ -789,6 +795,11 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Shibao, Feb. 10, 1928, Sheet 1, p. 2, “Five Communists Shot in Zhejiang” (MDL-DOC-008)',
         },
         {
+          text: 'The Zhejiang Army Prison stood at 6 Qiantang Road; its remaining buildings were demolished in 1978 and a marker stele now stands there. The contributor of the photographs identifies the site as that of today’s Wanghu Hotel.',
+          origin: 'Marker stele at the former Zhejiang Army Prison and the contributor’s note (MDL-SITE-003)',
+          originUrl: '/en/archive/zhejiang-army-prison-site/',
+        },
+        {
           text: 'The court’s notice, as printed in Shibao, says that Ma ran the Communist peasant movement, that evidence seized in the case of Shi Xuezhang named him as an important figure in a planned Hangzhou uprising, and that he had sheltered Qian Duhan at his home; this is the Kuomintang authorities’ account.',
           origin: 'Shibao, Feb. 10, 1928, Sheet 1, p. 2, “Five Communists Shot in Zhejiang” (MDL-DOC-008)',
         },
@@ -810,6 +821,7 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       { archiveId: 'MDL-DOC-004', slugKey: '1928-01-28-minguo-ribao-arrest-report' },
       { archiveId: 'MDL-DOC-001', slugKey: '1927-04-03-shishi-xinbao-shanghai-trip' },
       { archiveId: 'MDL-DOC-003', slugKey: '1927-04-02-shishi-xinbao-delegation-arrival' },
+      { archiveId: 'MDL-SITE-003', slugKey: 'zhejiang-army-prison-site' },
     ],
   },
   {
@@ -845,6 +857,11 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '马平《我的爷爷马东林》演讲稿（2026年1月23日，MDL-MEM-001）；所引《杭州日报》2009年4月21日丁云川文本馆尚未查阅',
         },
         {
+          text: '两张迁坟老照片摄于南山烈士陵园。',
+          origin: '迁坟老照片（MDL-PHO-001）；地点据本馆资料提供者指认',
+          originUrl: '/archive/ma-donglin-reburial-photographs/',
+        },
+        {
           text: '1983年2月，民政部颁发《革命烈士证明书》。',
           origin: '民政部《革命烈士证明书》（1983年，MDL-DOC-007）',
         },
@@ -863,8 +880,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: '本站馆藏目录与编纂体例（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002）',
         },
         {
-          text: '本传并参考1983年墓碑碑文（MDL-SITE-002）、烈士证明书（MDL-DOC-006、MDL-DOC-007）、家族资料（MDL-MEM-001）和纪实文学《陆军监狱》（MDL-LIT-001）等后出文字。',
-          origin: '本站馆藏目录（MDL-SITE-002、MDL-DOC-006、MDL-DOC-007、MDL-MEM-001、MDL-LIT-001）',
+          text: '本传并参考1983年墓碑碑文（MDL-SITE-002）、烈士证明书（MDL-DOC-006、MDL-DOC-007）、家族资料（MDL-MEM-001）、党史部门复函（MDL-DOC-011）、旧址与迁坟照片（MDL-SITE-003、MDL-PHO-001）和纪实文学《陆军监狱》（MDL-LIT-001）等后出文字。',
+          origin: '本站馆藏目录（MDL-SITE-002、MDL-DOC-006、MDL-DOC-007、MDL-DOC-011、MDL-MEM-001、MDL-LIT-001、MDL-PHO-001、MDL-SITE-003）',
         },
         {
           text: '各文献立场不同：大公通信社的报告接近职工联合会一方，邵元冲是浙江清党的主持者之一，日记节录也未提及马东林，李云汉的著作则站在清党一方，读者宜比照阅读。',
@@ -907,6 +924,11 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Ma Ping, “My Grandfather Ma Donglin,” speech text (Jan. 23, 2026; MDL-MEM-001); the text it cites by Ding Yunchuan (Hangzhou Daily, Apr. 21, 2009) has not been consulted by the archive',
         },
         {
+          text: 'Two photographs of the moving of the grave were taken at the Nanshan Martyrs’ Cemetery.',
+          origin: 'Reburial photographs (MDL-PHO-001); place as identified by the archive’s contributor',
+          originUrl: '/en/archive/ma-donglin-reburial-photographs/',
+        },
+        {
           text: 'In February 1983 the Ministry of Civil Affairs issued a certificate of revolutionary martyr.',
           origin: 'Ministry of Civil Affairs certificate of revolutionary martyr (1983; MDL-DOC-007)',
         },
@@ -925,8 +947,8 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
           origin: 'Archive catalog & editorial policy (MDL-BIO-001, MDL-DOC-001 to MDL-DOC-004, MDL-DOC-008 to MDL-DOC-010, MDL-HZ-001, MDL-HZ-002)',
         },
         {
-          text: 'It also draws on later texts: the 1983 tomb stele (MDL-SITE-002), the martyr certificates (MDL-DOC-006, MDL-DOC-007), family material (MDL-MEM-001) and the documentary-literature book The Army Prison (MDL-LIT-001).',
-          origin: 'Archive catalog (MDL-SITE-002, MDL-DOC-006, MDL-DOC-007, MDL-MEM-001, MDL-LIT-001)',
+          text: 'It also draws on later texts: the 1983 tomb stele (MDL-SITE-002), the martyr certificates (MDL-DOC-006, MDL-DOC-007), family material (MDL-MEM-001), the 2022 official reply (MDL-DOC-011), photographs of the prison site and the reburial (MDL-SITE-003, MDL-PHO-001) and the documentary-literature book The Army Prison (MDL-LIT-001).',
+          origin: 'Archive catalog (MDL-SITE-002, MDL-DOC-006, MDL-DOC-007, MDL-DOC-011, MDL-MEM-001, MDL-LIT-001, MDL-PHO-001, MDL-SITE-003)',
         },
         {
           text: 'The sources take different sides: the Dagong News Agency report is close to the Workers’ Federation; Shao Yuanchong helped direct the purge in Zhejiang, and the diary excerpts do not mention Ma Donglin; Li Yunhan’s study sides with the purge. Readers should compare them.',
@@ -958,6 +980,9 @@ export const BIOGRAPHY_SECTIONS: BiographySection[] = [
       { archiveId: 'MDL-HZ-001', slugKey: 'li-yunhan-qingdang-hangzhou' },
       { archiveId: 'MDL-HZ-002', slugKey: 'shao-yuanchong-diary-hangzhou-1927' },
       { archiveId: 'MDL-SITE-002', slugKey: 'nanshan-martyrs-cemetery-stele' },
+      { archiveId: 'MDL-PHO-001', slugKey: 'ma-donglin-reburial-photographs' },
+      { archiveId: 'MDL-DOC-011', slugKey: '2022-yalan-branch-reply' },
+      { archiveId: 'MDL-SITE-003', slugKey: 'zhejiang-army-prison-site' },
     ],
   },
 ];

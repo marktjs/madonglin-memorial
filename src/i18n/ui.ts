@@ -361,8 +361,8 @@ export const UI_TEXT = {
       title: '《马东林传》',
       summary: [
         {
-          text: '基于九件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008 至 MDL-DOC-010 及杭州日记节录 MDL-HZ-002）与一则二手研究节录（MDL-HZ-001），并参照墓碑碑文、烈士证明书与家族资料（MDL-SITE-002、MDL-DOC-006、MDL-DOC-007、MDL-MEM-001），分六章记述马东林从身世与辍耕自学、入党、西湖农民别动队、杭州工潮赴沪请愿、列名清党转入地下，直至1928年1月被捕、2月8日就义及身后褒扬的生平始末。',
-          origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002）',
+          text: '基于九件一手史料（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008 至 MDL-DOC-010 及杭州日记节录 MDL-HZ-002）与一则二手研究节录（MDL-HZ-001），并参照墓碑碑文、烈士证明书、家族资料、党史部门复函与旧址、迁坟照片（MDL-SITE-002、MDL-DOC-006、MDL-DOC-007、MDL-MEM-001、MDL-DOC-011、MDL-SITE-003、MDL-PHO-001），分六章记述马东林从身世与辍耕自学、入党、西湖农民别动队、杭州工潮赴沪请愿、列名清党转入地下，直至1928年1月被捕、2月8日就义及身后褒扬的生平始末。',
+          origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008 至 MDL-DOC-010、MDL-DOC-011、MDL-SITE-003、MDL-PHO-001、MDL-HZ-001、MDL-HZ-002）',
         },
         {
           text: '全篇逐句标明信息来源，对后人纪念文字所记内容、原文异文及「去年二月八日」等考订之处均如实注明，不作臆补。',
@@ -376,8 +376,8 @@ export const UI_TEXT = {
       eyebrow: '人物传记 · 逐句溯源',
       title: '马东林传',
       subtitle: {
-        text: '本传以九件一手史料为主要依据，并参考一部研究著作、后人的纪念文字和家族资料，分六章讲述马东林的生平，以及当时杭州的局势。',
-        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008 至 MDL-DOC-010、MDL-HZ-001、MDL-HZ-002）',
+        text: '本传以九件一手史料为主要依据，并参考一部研究著作、后人的纪念文字、家族资料、党史部门复函和实地照片，分六章讲述马东林的生平，以及当时杭州的局势。',
+        origin: '本站馆藏目录（MDL-BIO-001、MDL-DOC-001 至 MDL-DOC-004、MDL-DOC-008 至 MDL-DOC-010、MDL-DOC-011、MDL-SITE-003、MDL-PHO-001、MDL-HZ-001、MDL-HZ-002）',
       } as CitedText,
       note: {
         text: '生年、籍贯、刑场等未见于本馆所收1920年代史料，出自1983年墓碑等后出文字，均注明出处；立场不同的报道、清党当事人的日记和后人研究著作，均注明来源与视角。各说不合时以当时史料为准，家族记忆与纪实文学的内容在句中标明。',
@@ -495,7 +495,7 @@ export const UI_TEXT = {
       title: '人物志',
       subtitle: {
         text: `收录本馆已公布史料及报刊页面中提及的 ${PEOPLE.length} 位人物，逐人摘要可信公开信息并附来源链接。`,
-        origin: '本馆四件已公布一手史料及维基百科/权威网站检索',
+        origin: '本馆已公布史料及维基百科/权威网站检索',
       } as CitedText,
       legendTitle: '词条颜色图例（点击可筛选）',
       statusLabels: {
@@ -663,8 +663,8 @@ export const UI_TEXT = {
       title: 'Biography of Ma Donglin',
       summary: [
         {
-          text: 'Synthesized strictly from the nine published primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, MDL-DOC-008 through MDL-DOC-010, and the Hangzhou diary excerpt MDL-HZ-002) and one secondary study excerpt (MDL-HZ-001), with reference to the tomb stele, martyr certificates and family material (MDL-SITE-002, MDL-DOC-006, MDL-DOC-007, MDL-MEM-001), tracing six chapters from childhood, self-education, Party entry and the West Lake action corps through the Shanghai petition, the April purge, underground peasant organizing, arrest, execution on February 8, 1928, and later recognition.',
-          origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, MDL-DOC-008 through MDL-DOC-010, MDL-HZ-001 and MDL-HZ-002)',
+          text: 'Synthesized strictly from the nine published primary sources (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, MDL-DOC-008 through MDL-DOC-010, and the Hangzhou diary excerpt MDL-HZ-002) and one secondary study excerpt (MDL-HZ-001), with reference to the tomb stele, martyr certificates, family material, a 2022 official reply and photographs of the prison site and the reburial (MDL-SITE-002, MDL-DOC-006, MDL-DOC-007, MDL-MEM-001, MDL-DOC-011, MDL-SITE-003, MDL-PHO-001), tracing six chapters from childhood, self-education, Party entry and the West Lake action corps through the Shanghai petition, the April purge, underground peasant organizing, arrest, execution on February 8, 1928, and later recognition.',
+          origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-004, MDL-DOC-008 through MDL-DOC-010, MDL-DOC-011, MDL-SITE-003, MDL-PHO-001, MDL-HZ-001 and MDL-HZ-002)',
         },
         {
           text: 'Every sentence carries an inline origin tag, and details known only from later commemoration, textual variants, and the “last year, February 8” correction—are explicitly noted.',
@@ -678,7 +678,7 @@ export const UI_TEXT = {
       eyebrow: 'Editorial Monograph · Sentence-Cited',
       title: 'Biography of Ma Donglin',
       subtitle: {
-        text: 'A six-chapter biography based on seven primary sources and excerpts from one scholarly study, with reference to later commemorations and family material, situating Ma Donglin’s life within Hangzhou’s turbulent 1926–1928 history.',
+        text: 'A six-chapter biography based on nine primary sources and excerpts from one scholarly study, with reference to later commemorations, family material, a 2022 official reply and site photographs, situating Ma Donglin’s life within Hangzhou’s turbulent 1926–1928 history.',
         origin: 'Archive catalog (MDL-BIO-001, MDL-DOC-001 through MDL-DOC-011, MDL-HZ-001, MDL-HZ-002, MDL-LIT-001, MDL-MEM-001, MDL-PHO-001 and MDL-SITE-001 through MDL-SITE-003)',
       } as CitedText,
       note: {

@@ -11,18 +11,9 @@ date: "拍摄时间未详"
 location: "杭州 · 南山烈士陵园"
 materialType: "黑白老照片"
 source: "老照片两张，本馆资料提供者提供"
-summary: "两张黑白照片：马东林之子马烈诚在“马东林烈士之墓”墓穴前俯身安放烈士骨灰；马烈诚捧烈士骨灰前行。提供者指认摄于南山烈士陵园迁坟时，两张照片中均有马东林之子马烈诚。"
+summary: "两张黑白照片：马东林之子马烈诚捧烈士骨灰前行；马烈诚在“马东林烈士之墓”墓穴前俯身安放烈士骨灰。提供者指认摄于南山烈士陵园迁坟时，两张照片中均有马东林之子马烈诚。"
 summaryOrigin: "老照片（本馆资料提供者提供，原文件名标注“马东林迁坟”）"
 ---
-
-<figure class="artifact-figure" id="photo-reburial-tomb">
-  <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/reburial-tomb.jpg" data-zoom-caption="马东林之子马烈诚俯身安放烈士骨灰" data-zoom-alt="马东林之子马烈诚俯身安放烈士骨灰">
-    <img src="/images/materials/reburial-tomb.jpg" loading="lazy" alt="马东林之子马烈诚俯身安放烈士骨灰" />
-  </button>
-  <figcaption class="artifact-caption">
-    马东林之子马烈诚俯身安放烈士骨灰 <cite class="origin-tag">〔来源：老照片（本馆资料提供者提供）；人物与情节据提供者指认〕</cite>
-  </figcaption>
-</figure>
 
 <figure class="artifact-figure" id="photo-reburial-caskets">
   <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/reburial-caskets.jpg" data-zoom-caption="马东林之子马烈诚捧烈士骨灰前行" data-zoom-alt="马东林之子马烈诚捧烈士骨灰前行">
@@ -30,6 +21,15 @@ summaryOrigin: "老照片（本馆资料提供者提供，原文件名标注“�
   </button>
   <figcaption class="artifact-caption">
     马东林之子马烈诚捧烈士骨灰前行 <cite class="origin-tag">〔来源：老照片（本馆资料提供者提供）；人物与情节据提供者指认〕</cite>
+  </figcaption>
+</figure>
+
+<figure class="artifact-figure" id="photo-reburial-tomb">
+  <button type="button" class="artifact-zoom-btn" data-zoom-src="/images/materials/reburial-tomb.jpg" data-zoom-caption="马东林之子马烈诚俯身安放烈士骨灰" data-zoom-alt="马东林之子马烈诚俯身安放烈士骨灰">
+    <img src="/images/materials/reburial-tomb.jpg" loading="lazy" alt="马东林之子马烈诚俯身安放烈士骨灰" />
+  </button>
+  <figcaption class="artifact-caption">
+    马东林之子马烈诚俯身安放烈士骨灰 <cite class="origin-tag">〔来源：老照片（本馆资料提供者提供）；人物与情节据提供者指认〕</cite>
   </figcaption>
 </figure>
 
