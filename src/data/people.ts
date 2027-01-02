@@ -6288,6 +6288,12 @@ export const PEOPLE: PersonRecord[] = [
         "slugKey": "1951-04-19-martyr-family-certificate",
         "noteZh": "证明书领受人。",
         "noteEn": "Recipient of the certificate."
+      },
+      {
+        "archiveId": "MDL-PHO-001",
+        "slugKey": "ma-donglin-reburial-photographs",
+        "noteZh": "南山烈士陵园迁坟老照片中出现（本馆资料提供者指认）。",
+        "noteEn": "Appears in the photographs of the moving of the grave at Nanshan (identified by the archive’s contributor)."
       }
     ],
     "summaryZh": [

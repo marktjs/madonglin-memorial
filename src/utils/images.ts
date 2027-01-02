@@ -8,7 +8,7 @@ type Material = CollectionEntry<'materials'>;
  * Scans of books, journals and newspapers stay with their records only.
  * A new photograph needs its file-name prefix listed here.
  */
-export const IN_GALLERY = '/(family|martyr|qingzhi|nanshan|ma-donglin)-[^/]*$';
+export const IN_GALLERY = '/(family|martyr|qingzhi|nanshan|ma-donglin|prison|reburial|yalan)-[^/]*$';
 const inGallery = new RegExp(IN_GALLERY);
 
 export interface ArchiveImage {

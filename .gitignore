@@ -13,3 +13,6 @@ dist/
 # family originals (contain home addresses) stay local
 *.pptx
 hisotry_materials/历史文件/革命烈士证明书.jpg
+
+# camera originals (contain GPS location) stay local
+hisotry_materials/照片原件/
